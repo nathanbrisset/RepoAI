@@ -157,6 +157,22 @@ const COLLISION_RENAMES = {}
 
 const CURRENCY_LEAK = /\$|(?:^|\s)USD\b|\bdollars?\b|£|(?:^|\s)GBP\b/i
 
+const INTERNAL_TAG_VALUES = new Set(["new-not-in-catalogue", "established", "new-30d"])
+
+function isInternalCatalogueTag(tag) {
+  const t = String(tag).trim().toLowerCase()
+  return INTERNAL_TAG_VALUES.has(t) || t.startsWith("promo-")
+}
+
+function tagsFromCsvField(raw) {
+  const tags = (raw || "")
+    .split(",")
+    .map((t) => t.trim().toLowerCase().replace(/\s+/g, "-"))
+    .filter(Boolean)
+    .filter((t) => !isInternalCatalogueTag(t))
+  return tags
+}
+
 function writeJson(file, value) {
   if (dryRun) return
   fs.writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`)
@@ -603,11 +619,8 @@ function main() {
 
     const pricingRow = { ...row, pricing: (copy.pricing_label || row.pricing || "").trim() }
 
-    const tags = (row.tags || "")
-      .split(",")
-      .map((t) => t.trim().toLowerCase().replace(/\s+/g, "-"))
-      .filter(Boolean)
-    if (!tags.length) throw new Error(`No tags for ${name}`)
+    const tags = tagsFromCsvField(row.tags)
+    if (!tags.length) throw new Error(`No public tags for ${name} after stripping internal CSV tags`)
 
     const summary = row.short_description.trim()
     let description = row.long_description.trim()

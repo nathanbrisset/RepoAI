@@ -14,12 +14,11 @@
     "ai-agents",
     "memory",
     "observability",
-    "mcp",
-    "new-30d"
+    "mcp"
   ],
   "pricing": {
     "verified": true,
-    "details": "Beacon Cloud Free: 0 €, forever (50 findings, 5 policies for 50 enforced actions, session search over MCP, share by link). Beacon Cloud Pro: paid tier with unlimited findings and policies and full MCP access. Team: paid tier for a shared workspace (shared traces, org API keys). Enterprise: custom. No amounts are given for Pro and Team because the page shows figures that do not match each other.",
+    "details": "Beacon Cloud Free: 0 €, forever (50 findings, 5 policies for 50 enforced actions, session search over MCP, share by link). Beacon Cloud Pro: paid tier with unlimited findings and policies and full MCP access. Team: paid tier for a shared workspace (shared traces, org API keys). Enterprise: custom. Pro and Team amounts are on the official pricing page at beacon.sh/pricing.",
     "model": "freemium",
     "label": "Freemium"
   },
@@ -31,7 +30,7 @@
     "Works with 20+ agents including Claude Code, Codex and Cursor, with every session and machine in one timeline and a view of token spend",
     "Findings (risks, reusable skills, habits) that you turn into skills or fix prompts in one click",
     "Policies that steer, block or ask before an agent acts; MCP access so agents can search past sessions",
-    "Beacon Cloud is free to start (50 findings, 5 policies); Pro and Team are paid tiers, and Enterprise is custom. No amount is given for Pro or Team here"
+    "Beacon Cloud is free to start (50 findings, 5 policies); Pro and Team are paid tiers, and Enterprise is custom. Paid plan amounts are on the official pricing page."
   ],
   "howToUse": [
     {
@@ -59,7 +58,7 @@
     "Fonctionne avec plus de 20 agents dont Claude Code, Codex et Cursor, avec toutes les sessions et machines dans une seule chronologie et une vue des dépenses de tokens",
     "Constats (risques, compétences réutilisables, habitudes) que tu transformes en compétences ou en prompts correctifs en un clic",
     "Politiques qui orientent, bloquent ou demandent confirmation avant qu’un agent agisse ; accès MCP pour que les agents recherchent dans les sessions passées",
-    "Beacon Cloud est gratuit au départ (50 constats, 5 politiques) ; Pro et Team sont des offres payantes, et Enterprise est sur mesure. Aucun montant n’est indiqué ici pour Pro et Team"
+    "Beacon Cloud est gratuit au départ (50 constats, 5 politiques) ; Pro et Team sont des offres payantes, et Enterprise est sur mesure. Les montants des offres payantes figurent sur la page officielle de tarifs."
   ],
   "howToUse_fr": [
     {
