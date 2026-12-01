@@ -1,0 +1,85 @@
+{
+  "id": "fadr",
+  "name": "Fadr",
+  "url": "https://fadr.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI music studio for stem separation, remixes and related plugins, with a lasting free plan and a Plus subscription.",
+  "description": "AI music studio for stem separation, remixes and related plugins, with a lasting free plan and a Plus subscription.",
+  "categories": [
+    "music"
+  ],
+  "tags": [
+    "audio",
+    "music",
+    "stems",
+    "vocal-removal",
+    "plugins"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: the free plan (Fadr Unlimited) costs 0 € and covers stems, remixes and DJ sets with high-quality MP3 downloads. Fadr Plus: 9.17 €/month or 91.68 €/year, with pro stems, individual drum separation, lossless WAV downloads, 1-hour uploads, unlimited storage and the DrumGPT, Siren and Stems plugins at no extra plugin fee.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/fadr.png",
+  "image": "/screenshots/fadr.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "Stem separation, remixes and DJ sets from your own songs, with free high-quality MP3 downloads",
+    "Fadr Plus adds pro stems (18 stem types), individual vocal, drum and melody stems, lossless WAV downloads and 1-hour uploads",
+    "DrumGPT, Siren and Stems plugins for your DAW, plus unlimited storage and API access, included in Plus",
+    "Free plan at 0 €; Fadr Plus at 9.17 €/month or 91.68 €/year"
+  ],
+  "howToUse": [
+    {
+      "title": "Open fadr.com and sign up for the free plan.",
+      "description": "Open fadr.com and sign up for the free plan.",
+      "links": [
+        {
+          "label": "Fadr",
+          "url": "https://fadr.com/"
+        }
+      ]
+    },
+    {
+      "title": "Upload a song to separate its stems, then export your results as MP3.",
+      "description": "Upload a song to separate its stems, then export your results as MP3."
+    },
+    {
+      "title": "Subscribe to Fadr Plus on the pricing page if you need drum-level stems, lossless WAV...",
+      "description": "Subscribe to Fadr Plus on the pricing page if you need drum-level stems, lossless WAV downloads or the DrumGPT, Siren and Stems plugins."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Studio de musique IA pour la séparation de stems, les remixes et des plugins associés, avec une offre gratuite durable et un abonnement Plus.",
+  "description_fr": "Studio de musique IA pour la séparation de stems, les remixes et des plugins associés, avec une offre gratuite durable et un abonnement Plus.",
+  "features_fr": [
+    "Séparation de stems, remixes et sets DJ à partir de tes propres morceaux, avec téléchargements MP3 de haute qualité gratuits",
+    "Fadr Plus ajoute les stems pro (18 types de stems), des stems individuels de voix, de batterie et de mélodies, les téléchargements WAV sans perte et les imports d’une heure",
+    "Plugins DrumGPT, Siren et Stems pour ta station audio (DAW), plus le stockage illimité et l’accès à l’API, inclus dans Plus",
+    "Offre gratuite à 0 € ; Fadr Plus à 9,17 €/mois ou 91,68 €/an"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre fadr.com et inscris-toi à l’offre gratuite.",
+      "description": "Ouvre fadr.com et inscris-toi à l’offre gratuite.",
+      "links": [
+        {
+          "label": "Fadr",
+          "url": "https://fadr.com/"
+        }
+      ]
+    },
+    {
+      "title": "Importe un morceau pour séparer ses stems, puis exporte tes résultats en MP3.",
+      "description": "Importe un morceau pour séparer ses stems, puis exporte tes résultats en MP3."
+    },
+    {
+      "title": "Abonne-toi à Fadr Plus sur la page des tarifs si tu as besoin de stems de batterie, de...",
+      "description": "Abonne-toi à Fadr Plus sur la page des tarifs si tu as besoin de stems de batterie, de téléchargements WAV sans perte ou des plugins DrumGPT, Siren et Stems."
+    }
+  ]
+}

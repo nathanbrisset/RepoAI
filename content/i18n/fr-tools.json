@@ -3248,6 +3248,38 @@
     ],
     "pricingNote_fr": "Détails tarifaires sur artbreeder.com : consulte la page officielle."
   },
+  "arthur": {
+    "summary_fr": "Plateforme de suivi, d’évaluation et de gouvernance des systèmes d’IA en production, avec une offre gratuite durable et un moteur d’évaluations open source.",
+    "description_fr": "Plateforme de suivi, d’évaluation et de gouvernance des systèmes d’IA en production, avec une offre gratuite durable et un moteur d’évaluations open source.",
+    "features_fr": [
+      "Suivi des modèles et des agents d’IA en production avec des métriques de performance clés et des connecteurs de données cloud",
+      "Offre gratuite avec suivi de 4 cas d’usage maximum et utilisateurs illimités ; Premium passe à 100 cas d’usage",
+      "Premium ajoute des métriques et des tableaux de bord personnalisables, des alertes sur mesure et des intégrations par webhook",
+      "Moteur d’évaluations Arthur Evals Engine en open source avec des règles intégrées (données personnelles, données sensibles, LLM personnalisé, regex), et une offre Enterprise avec options VPC dédié ou géré et SSO",
+      "Gratuit à 0 € ; Premium à 55,01 €/mois, activé sur demande de mise à niveau"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre arthur.ai et démarre avec l’offre gratuite.",
+        "description": "Ouvre arthur.ai et démarre avec l’offre gratuite.",
+        "links": [
+          {
+            "label": "Arthur",
+            "url": "https://www.arthur.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte tes sources de données et suis jusqu’à 4 cas d’usage.",
+        "description": "Connecte tes sources de données et suis jusqu’à 4 cas d’usage."
+      },
+      {
+        "title": "Demande la mise à niveau Premium, ou contacte l’équipe pour Enterprise, sur la page des...",
+        "description": "Demande la mise à niveau Premium, ou contacte l’équipe pour Enterprise, sur la page des tarifs quand tu as besoin de plus de cas d’usage ou d’options de gouvernance."
+      }
+    ],
+    "pricingNote_fr": "Freemium : l’offre Free coûte 0 € (métriques de performance clés, connecteurs de données cloud, suivi de 4 cas d’usage maximum, utilisateurs illimités). Premium : 55,01 €/mois (jusqu’à 100 cas d’usage, métriques et tableaux de bord personnalisables, alertes sur mesure et webhooks) ; le bouton officiel est « Request upgrade », le plan est donc activé sur demande. Enterprise est sur mesure (VPC dédié ou géré, SSO, SLA, responsable de la réussite client dédié). Le moteur open source Arthur Evals Engine est proposé à part."
+  },
   "article-forge": {
     "summary_fr": "Rédacteur IA qui génère des articles complets orientés SEO à partir d’un sujet en un clic, avec une seule offre Standard.",
     "description_fr": "Rédacteur IA qui génère des articles complets orientés SEO à partir d’un sujet en un clic, avec une seule offre Standard.",
@@ -5374,6 +5406,37 @@
       }
     ]
   },
+  "botkeeper": {
+    "summary_fr": "Plateforme de tenue de livres par IA pour cabinets comptables, avec catégorisation, rapprochement bancaire et écritures automatisés, facturée par licence client.",
+    "description_fr": "Plateforme de tenue de livres par IA pour cabinets comptables, avec catégorisation, rapprochement bancaire et écritures automatisés, facturée par licence client.",
+    "features_fr": [
+      "Catégorisation des transactions par IA, rapprochement bancaire et écritures de journal automatisés",
+      "Revue de fin de mois autonome avec détection d’anomalies, tableau de bord d’analyse du cabinet et suivi de clôture",
+      "Facturation par licence, où 1 licence = 1 client, avec des tarifs dégressifs selon les paliers",
+      "De 136,61 € à 54,09 € par licence et par mois en facturation mensuelle, et de 122,86 € à 48,59 € par licence et par mois en facturation annuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre botkeeper.com/pricing et choisis le palier de licences qui correspond à ton nombre...",
+        "description": "Ouvre botkeeper.com/pricing et choisis le palier de licences qui correspond à ton nombre de clients (1 licence = 1 client).",
+        "links": [
+          {
+            "label": "Botkeeper",
+            "url": "https://www.botkeeper.com/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis la facturation mensuelle ou annuelle et inscris-toi.",
+        "description": "Choisis la facturation mensuelle ou annuelle et inscris-toi."
+      },
+      {
+        "title": "Connecte les comptes de tes clients pour que la plateforme catégorise les transactions...",
+        "description": "Connecte les comptes de tes clients pour que la plateforme catégorise les transactions, rapproche les banques et prépare les écritures."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium), facturé par licence (1 licence = 1 client) et par mois. De 1 à 4 licences : 136,61 € par licence, ou 122,86 € par licence en facturation annuelle. De 5 à 9 licences : 99,94 €, ou 89,85 € en facturation annuelle. De 10 à 24 licences : 72,43 €, ou 65,10 € en facturation annuelle. À partir de 25 licences : 54,09 €, ou 48,59 € en facturation annuelle. Toutes les licences incluent la catégorisation des transactions par IA, le rapprochement bancaire automatisé et les écritures de journal automatisées."
+  },
   "botpress": {
     "summary_fr": "Plateforme de création et de déploiement d'agents IA et de chatbots, avec un helpdesk et de nombreuses intégrations.",
     "description_fr": "Botpress fournit un studio visuel et un générateur de langage naturel pour les agents IA, un moteur pour les exécuter, des bases de connaissances et des tableaux, et Botpress Desk, un service d'assistance pour une assistance complexe. Les agents se déploient sur le chat en ligne, WhatsApp et d'autres canaux, et s'intègrent à des outils tels que Zendesk et HubSpot. Le forfait Free comprend 100 conversations ; De plus, cela coûte 136 € par mois, facturé annuellement. Les sièges sont comptés séparément des conversations.",
@@ -5840,6 +5903,37 @@
       }
     ],
     "pricingNote_fr": "Gratuit : 0 € par utilisateur et par mois, 20 messages IA par mois, équipes jusqu’à 3 personnes. Premium : 22,92 € par siège et par mois, ou 16,04 € par siège et par mois avec l’option annuelle (200 messages IA par mois, équipes jusqu’à 200 personnes). Pro : 91,68 € par siège et par mois, ou 64,18 € par siège et par mois avec l’option annuelle (messages IA illimités). Enterprise est sur mesure, pour les équipes de 200 personnes ou plus."
+  },
+  "briefcatch": {
+    "summary_fr": "Logiciel d’écriture juridique et de vérification des citations par IA pour les mémoires, avec une application web et un complément Word.",
+    "description_fr": "Logiciel d’écriture juridique et de vérification des citations par IA pour les mémoires, avec une application web et un complément Word.",
+    "features_fr": [
+      "Assistant d’écriture pour la clarté, la force de persuasion et le professionnalisme des textes juridiques, plus l’assistant IA BriefChat",
+      "Vérificateur IA de citations, de citations textuelles et de faits RealityCheck, contrôles de citations Bluebook et California Style Manual, et outils de table des autorités",
+      "Application web, complément Word, intégration Google Drive et OneDrive ; Pro ajoute le complément Outlook et le Learning Hub",
+      "Individual à 55,01 € et Pro à 68,76 € par siège et par mois, en facturation annuelle ; essai gratuit sans carte bancaire"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre briefcatch.com et lance l’essai gratuit (sans carte bancaire).",
+        "description": "Ouvre briefcatch.com et lance l’essai gratuit (sans carte bancaire).",
+        "links": [
+          {
+            "label": "BriefCatch",
+            "url": "https://www.briefcatch.com/"
+          }
+        ]
+      },
+      {
+        "title": "Ouvre un brouillon dans l’application web ou le complément Word et passe en revue les...",
+        "description": "Ouvre un brouillon dans l’application web ou le complément Word et passe en revue les suggestions d’écriture et de citations."
+      },
+      {
+        "title": "Souscris Individual ou Pro sur la page des tarifs, ou contacte l’équipe commerciale pour...",
+        "description": "Souscris Individual ou Pro sur la page des tarifs, ou contacte l’équipe commerciale pour Enterprise."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : essai gratuit sans carte bancaire, pas d’offre gratuite durable. Seule la facturation annuelle est publiée, par siège et par mois. Individual : 55,01 € (1 siège, 650 crédits IA par mois). Pro : 68,76 € (minimum 5 sièges, 700 crédits IA par mois, complément Outlook, Learning Hub). Enterprise (20 sièges et plus) est sur mesure."
   },
   "brightedge": {
     "summary_fr": "BrightEdge est une plateforme de SEO et de performance de contenu fondée sur l'IA, qui permet aux spécialistes du marketing de découvrir des opportunités, d'optimiser le contenu et de suivre les classements. Sa suite analytique transforme les données de recherche en enseignements exploitables.",
@@ -13709,6 +13803,37 @@
       "enterprise"
     ],
     "pricingNote_fr": "18 €/mois (Pro)"
+  },
+  "fadr": {
+    "summary_fr": "Studio de musique IA pour la séparation de stems, les remixes et des plugins associés, avec une offre gratuite durable et un abonnement Plus.",
+    "description_fr": "Studio de musique IA pour la séparation de stems, les remixes et des plugins associés, avec une offre gratuite durable et un abonnement Plus.",
+    "features_fr": [
+      "Séparation de stems, remixes et sets DJ à partir de tes propres morceaux, avec téléchargements MP3 de haute qualité gratuits",
+      "Fadr Plus ajoute les stems pro (18 types de stems), des stems individuels de voix, de batterie et de mélodies, les téléchargements WAV sans perte et les imports d’une heure",
+      "Plugins DrumGPT, Siren et Stems pour ta station audio (DAW), plus le stockage illimité et l’accès à l’API, inclus dans Plus",
+      "Offre gratuite à 0 € ; Fadr Plus à 9,17 €/mois ou 91,68 €/an"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre fadr.com et inscris-toi à l’offre gratuite.",
+        "description": "Ouvre fadr.com et inscris-toi à l’offre gratuite.",
+        "links": [
+          {
+            "label": "Fadr",
+            "url": "https://fadr.com/"
+          }
+        ]
+      },
+      {
+        "title": "Importe un morceau pour séparer ses stems, puis exporte tes résultats en MP3.",
+        "description": "Importe un morceau pour séparer ses stems, puis exporte tes résultats en MP3."
+      },
+      {
+        "title": "Abonne-toi à Fadr Plus sur la page des tarifs si tu as besoin de stems de batterie, de...",
+        "description": "Abonne-toi à Fadr Plus sur la page des tarifs si tu as besoin de stems de batterie, de téléchargements WAV sans perte ou des plugins DrumGPT, Siren et Stems."
+      }
+    ],
+    "pricingNote_fr": "Freemium : l’offre gratuite (Fadr Unlimited) coûte 0 € et couvre les stems, les remixes et les sets DJ avec téléchargements MP3 de haute qualité. Fadr Plus : 9,17 €/mois ou 91,68 €/an, avec stems pro, séparation individuelle de la batterie, téléchargements WAV sans perte, imports d’une heure, stockage illimité et plugins DrumGPT, Siren et Stems sans frais de plugin supplémentaires."
   },
   "fal": {
     "summary_fr": "Plateforme d'API pour les modèles de médias génératifs et les GPU serverless.",
@@ -24793,6 +24918,38 @@
       "catalogue"
     ]
   },
+  "limbic-unpacked": {
+    "summary_fr": "Thérapie parlée par téléphone, guidée par un agent vocal d’IA et supervisée par des cliniciens diplômés (Unpacked by Limbic).",
+    "description_fr": "Thérapie parlée par téléphone, guidée par un agent vocal d’IA et supervisée par des cliniciens diplômés (Unpacked by Limbic).",
+    "features_fr": [
+      "Tu appelles un numéro de téléphone et tu parles à voix haute ; un agent vocal d’IA guide une conversation structurée de thérapie cognitivo-comportementale (TCC)",
+      "Des cliniciens diplômés supervisent ton suivi et reçoivent les alertes de sécurité ; aucune application à télécharger",
+      "Conçu pour l’anxiété et la dépression, avec un court résumé et un plan pour la semaine après chaque appel",
+      "Ne convient pas aux urgences ; la disponibilité varie selon l’État et l’éligibilité aux États-Unis",
+      "Essai gratuit de 7 jours, puis 17,42 €/mois en paiement personnel ; gratuit pour les bénéficiaires Medicare éligibles (reste à charge pris en charge)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre limbic.ai et clique sur Get started pour commencer Unpacked.",
+        "description": "Ouvre limbic.ai et clique sur Get started pour commencer Unpacked.",
+        "links": [
+          {
+            "label": "Limbic Unpacked",
+            "url": "https://www.limbic.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Lance l’essai gratuit de 7 jours (paiement personnel), ou suis la voie Medicare si tu es...",
+        "description": "Lance l’essai gratuit de 7 jours (paiement personnel), ou suis la voie Medicare si tu es éligible."
+      },
+      {
+        "title": "Appelle le numéro indiqué et parle de ce qui te préoccupe avec l’agent vocal d’IA.",
+        "description": "Appelle le numéro indiqué et parle de ce qui te préoccupe avec l’agent vocal d’IA."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : essai gratuit de 7 jours, puis 17,42 €/mois en paiement personnel. Les bénéficiaires Medicare éligibles aux États-Unis ne paient rien (reste à charge pris en charge ; l’éligibilité est confirmée à l’inscription). La disponibilité varie selon l’État et l’éligibilité."
+  },
   "lindy": {
     "summary_fr": "Crée des agents IA qui automatisent le travail dans tes outils.",
     "description_fr": "Lindy permet aux particuliers et aux équipes de créer des agents IA (« employés IA ») qui se connectent à leurs applications et aux connaissances de l'entreprise pour gérer les e-mails, la planification, les relances commerciales et d'autres tâches. Il se distingue par la création d'agents en no-code et par de nombreuses intégrations. Les nouveaux utilisateurs reçoivent 45 € de crédits gratuits, valables 7 jours, sans carte bancaire requise ; ensuite, le plan Team commence à 45,23 € par mois pour 5 000 crédits.",
@@ -31320,6 +31477,37 @@
     ],
     "pricingNote_fr": "Offre payante ; consulte la page tarifs pour les formules en vigueur."
   },
+  "ordalie": {
+    "summary_fr": "IA juridique française pour avocats et juristes, avec recherche juridique sourcée, analyse de documents et une offre gratuite durable.",
+    "description_fr": "IA juridique française pour avocats et juristes, avec recherche juridique sourcée, analyse de documents et une offre gratuite durable.",
+    "features_fr": [
+      "Recherche juridique sourcée et analyse de documents pour avocats et équipes juridiques, hébergées en France",
+      "Offre gratuite avec modèles d’IA de base, 10 requêtes par semaine, 3 documents importés et 2 sources web personnalisées",
+      "PRO ajoute des modèles d’IA avancés, des documents illimités, l’analyse multi-documents, la traduction de documents, les compléments Word, Gmail et Outlook, et le travail en équipe avec partage et co-édition",
+      "PRO à 75 € HT par utilisateur et par mois, MAX à 99 € ; la facturation annuelle payée 12 mois d’avance fait économiser 10 %"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre ordalie.com et démarre gratuitement, sans carte bancaire.",
+        "description": "Ouvre ordalie.com et démarre gratuitement, sans carte bancaire.",
+        "links": [
+          {
+            "label": "Ordalie",
+            "url": "https://ordalie.com/en/"
+          }
+        ]
+      },
+      {
+        "title": "Pose tes questions de recherche juridique sourcée et importe des documents dans les...",
+        "description": "Pose tes questions de recherche juridique sourcée et importe des documents dans les limites hebdomadaires de l’offre gratuite."
+      },
+      {
+        "title": "Passe à PRO ou MAX sur la page des tarifs (mensuel, ou annuel payé 12 mois d’avance) pour...",
+        "description": "Passe à PRO ou MAX sur la page des tarifs (mensuel, ou annuel payé 12 mois d’avance) pour les modèles avancés, la traduction et le travail en équipe."
+      }
+    ],
+    "pricingNote_fr": "Freemium : l’offre Ordalie coûte 0 € (modèles d’IA de base, recherche juridique sourcée, 10 requêtes par semaine, 3 documents importés jusqu’à 100 Mo par fichier, 2 sources web personnalisées). Prix en euros hors taxes par utilisateur et par mois, tels que publiés. Ordalie PRO : 75 € sans engagement, ou 67,50 € en facturation annuelle (12 mois payés d’avance, remise de 10 %). Ordalie MAX : 99 € sans engagement, ou 89,10 € en facturation annuelle (deux fois l’usage de PRO, SSO, support prioritaire). Les offres sur mesure et Enterprise sont personnalisées."
+  },
   "originality-ai": {
     "summary_fr": "Détection de contenu IA et de plagiat pour éditeurs web.",
     "description_fr": "Originality.ai estime la probabilité qu'un texte ait été rédigé par IA, détecte le plagiat et vérifie les faits. Il cible les éditeurs de sites, agences SEO et rédacteurs qui doivent garantir l'origine de leurs contenus.",
@@ -32344,6 +32532,37 @@
       "phantombuster"
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
+  },
+  "phonicmind": {
+    "summary_fr": "Studio de séparation de stems par IA qui isole voix et instruments, avec paroles, accords et métronome dans un lecteur interactif.",
+    "description_fr": "Studio de séparation de stems par IA qui isole voix et instruments, avec paroles, accords et métronome dans un lecteur interactif.",
+    "features_fr": [
+      "Sépare un morceau en stems, avec jusqu’à 16 classes de stems reconnues, dont la voix principale et les chœurs",
+      "Lecteur interactif avec paroles synchronisées, accords, tempo et métronome",
+      "Trois offres (Sing, Play, Studio) qui diffèrent par la durée des morceaux, la vitesse de traitement, la qualité de lecture et les exports, des mixages MP3 au FLAC sans perte avec Studio",
+      "Sing à partir de 9,16 €/mois ou 91,59 €/an ; Studio jusqu’à 27,50 €/mois ou 274,96 €/an ; achat unique Single à 6,41 €"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre phonicmind.com et importe un morceau pour écouter l’aperçu de la séparation.",
+        "description": "Ouvre phonicmind.com et importe un morceau pour écouter l’aperçu de la séparation.",
+        "links": [
+          {
+            "label": "PhonicMind",
+            "url": "https://phonicmind.com/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis Sing, Play ou Studio sur la page des offres (mensuel ou annuel), ou achète un...",
+        "description": "Choisis Sing, Play ou Studio sur la page des offres (mensuel ou annuel), ou achète un Single unique pour un seul morceau."
+      },
+      {
+        "title": "Ouvre le lecteur interactif pour couper ou isoler des stems, suivre les paroles et les...",
+        "description": "Ouvre le lecteur interactif pour couper ou isoler des stems, suivre les paroles et les accords, et exporter ton mixage si ton offre inclut les téléchargements."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : un aperçu de la séparation est proposé d’abord, mais il n’y a pas d’offre gratuite durable. Sing : 9,16 €/mois ou 91,59 €/an (voix principale, chœurs et instrumental avec paroles synchronisées, morceaux jusqu’à 5 minutes, sans téléchargement). Play : 17,41 €/mois ou 174,11 €/an (stems reconnus, accords, métronome, téléchargements MP3, morceaux jusqu’à 10 minutes). Studio : 27,50 €/mois ou 274,96 €/an (tout Play, plus exports FLAC sans perte, lecture à 320 kbit/s et morceaux jusqu’à 20 minutes). Achat unique Single pour une conversion complète de niveau Studio : 6,41 €."
   },
   "photo-ai": {
     "summary_fr": "Service qui génère des photos et des vidéos IA de toi, sous forme d’offres mensuelles ou annuelles à crédits.",
@@ -37049,6 +37268,38 @@
       "speech"
     ],
     "pricingNote_fr": "Détails tarifaires sur riverside.com : consulte la page officielle."
+  },
+  "rize": {
+    "summary_fr": "Suivi du temps automatique qui utilise l’IA pour proposer des affectations client et projet, un tableau d’efficacité, des automatisations et des agents.",
+    "description_fr": "Suivi du temps automatique qui utilise l’IA pour proposer des affectations client et projet, un tableau d’efficacité, des automatisations et des agents.",
+    "features_fr": [
+      "Suivi automatique des applications et des sites sur Mac et Windows, avec catégorisation et étiquetage par IA par client, projet et tâche",
+      "Clients, projets, facturation et rapports clients planifiés (PDF, CSV) avec Pro et Team",
+      "Tableau d’efficacité IA, automatisations et agents, serveur MCP et API avec webhooks et Zapier avec Pro et Team",
+      "L’offre Team Seat ajoute des tableaux de bord partagés, les droits d’administration, le budget prévisionnel et la rentabilité par client, avec un minimum de 2 sièges",
+      "Basic à partir de 9,16 €/mois en facturation annuelle, Pro à partir de 22,00 €/mois en facturation annuelle, Team à partir de 27,50 €/siège/mois en facturation annuelle ; essai gratuit de 7 jours, sans carte bancaire"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre rize.io et lance l’essai gratuit de 7 jours (sans carte bancaire).",
+        "description": "Ouvre rize.io et lance l’essai gratuit de 7 jours (sans carte bancaire).",
+        "links": [
+          {
+            "label": "Rize",
+            "url": "https://rize.io/"
+          }
+        ]
+      },
+      {
+        "title": "Installe l’application de bureau et laisse-la enregistrer ton activité, puis vérifie les...",
+        "description": "Installe l’application de bureau et laisse-la enregistrer ton activité, puis vérifie les affectations client et projet proposées par l’IA."
+      },
+      {
+        "title": "Choisis Basic, Pro ou Team Seat sur la page des tarifs (mensuel ou annuel) si tu...",
+        "description": "Choisis Basic, Pro ou Team Seat sur la page des tarifs (mensuel ou annuel) si tu continues après l’essai."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : le seul accès gratuit est un essai de 7 jours sans carte bancaire ; il n’y a pas d’offre gratuite durable. Basic : 11,91 €/mois, ou 9,16 €/mois en facturation annuelle (500 crédits IA par mois). Pro : 26,58 €/mois, ou 22,00 €/mois en facturation annuelle (1 000 crédits IA). Team Seat : 36,66 €/siège/mois, ou 27,50 €/siège/mois en facturation annuelle (2 000 crédits IA par siège, minimum 2 sièges). Packs de crédits IA ponctuels : 500 crédits pour 9,17 €, 1 000 pour 18,34 €, 2 000 pour 27,51 €, 4 000 pour 45,84 € ; le rechargement automatique facture les crédits supplémentaires à 0,02 € l’unité. Enterprise est sur mesure."
   },
   "robin-ai": {
     "summary_fr": "Plateforme d'intelligence juridique et services de révision et de recherche de contrats.",
@@ -42938,6 +43189,37 @@
       "systeme"
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
+  },
+  "systran-translate-pro": {
+    "summary_fr": "Service de traduction automatique en ligne pour les professionnels, avec des offres par utilisateur pour traduire textes et documents dans plus de 50 langues.",
+    "description_fr": "Service de traduction automatique en ligne pour les professionnels, avec des offres par utilisateur pour traduire textes et documents dans plus de 50 langues.",
+    "features_fr": [
+      "Traduction automatique neuronale de textes, de fichiers Word, Excel et PowerPoint, de PDF, XML et JSON, dans plus de 50 langues",
+      "Complément Microsoft 365, applications, traduction de pages web et dictionnaires",
+      "Pro Plus (jusqu’à 20 utilisateurs) et Pro Premium (jusqu’à 50 utilisateurs, confidentialité totale des données, connecteurs d’outils de TAO et de TMS, SYSTRAN Model Studio)",
+      "Pro Plus à partir de 17,99 €/utilisateur/mois avec engagement annuel ou 24,99 € sans engagement ; Pro Premium à partir de 34,99 € ou 49,99 €"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre systransoft.com/pricing et lance l’essai gratuit de SYSTRAN Translate Pro.",
+        "description": "Ouvre systransoft.com/pricing et lance l’essai gratuit de SYSTRAN Translate Pro.",
+        "links": [
+          {
+            "label": "SYSTRAN Translate Pro",
+            "url": "https://www.systransoft.com/"
+          }
+        ]
+      },
+      {
+        "title": "Souscris Pro Plus ou Pro Premium par utilisateur, avec facturation mensuelle sans...",
+        "description": "Souscris Pro Plus ou Pro Premium par utilisateur, avec facturation mensuelle sans engagement ou avec engagement annuel."
+      },
+      {
+        "title": "Traduis du texte et importe tes documents, ou utilise le complément Microsoft, dans le...",
+        "description": "Traduis du texte et importe tes documents, ou utilise le complément Microsoft, dans le quota mensuel de ton offre."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : essai gratuit, pas d’offre gratuite durable. Prix par utilisateur et par mois en euros, tels que publiés. Pro Plus : 24,99 € sans engagement, ou 17,99 € avec engagement annuel (environ 600 pages et 1 000 000 de caractères par utilisateur et par mois, jusqu’à 20 utilisateurs). Pro Premium : 49,99 € sans engagement, ou 34,99 € avec engagement annuel (environ 2 000 pages et 3 000 000 de caractères par utilisateur et par mois, jusqu’à 50 utilisateurs). Ces prix concernent SYSTRAN Translate Pro ; Translate Enterprise (cloud ou sur site) est un produit à part, sans prix public."
   },
   "t3": {
     "summary_fr": "Chat multi-modèles rapide et peu cher.",
