@@ -1,0 +1,84 @@
+{
+  "id": "testsprite",
+  "name": "TestSprite",
+  "url": "https://www.testsprite.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI testing agent that plans, writes and runs end-to-end frontend and backend tests, then classifies failures with evidence.",
+  "description": "AI testing agent that plans, writes and runs end-to-end frontend and backend tests, then classifies failures with evidence.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "testing",
+    "qa",
+    "ai-agent"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan available, with a monthly credit allowance. Paid plans: Starter, Standard, Pro and Enterprise (credits, environments, run history, scheduled runs and priority execution grow with each tier). Starter has a promotional first month free; that offer is not the regular price.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/testsprite.png",
+  "image": "/screenshots/testsprite.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "Describe what to test in plain words, or point the agent at PRDs, tickets or designs, and it drafts a test plan for you to approve",
+    "Writes and runs frontend and backend tests in real browsers, then classifies each failure as a bug, a test problem or an environment problem, with replay",
+    "Web app, open-source CLI, IDE plugin through MCP, GitHub pull-request auto-test and Slack notifications",
+    "A free plan is available; paid plans (Starter, Standard, Pro, Enterprise) add credits, environments, run history and scheduled runs"
+  ],
+  "howToUse": [
+    {
+      "title": "Open testsprite.com, create a free account and connect your app or repository.",
+      "description": "Open testsprite.com, create a free account and connect your app or repository.",
+      "links": [
+        {
+          "label": "TestSprite",
+          "url": "https://www.testsprite.com/"
+        }
+      ]
+    },
+    {
+      "title": "Describe what to test or add a PRD or ticket, review the test plan the agent proposes...",
+      "description": "Describe what to test or add a PRD or ticket, review the test plan the agent proposes, then approve it."
+    },
+    {
+      "title": "Run the tests from the web app, the CLI or a GitHub pull request, and read the classified...",
+      "description": "Run the tests from the web app, the CLI or a GitHub pull request, and read the classified failures with their replays."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Agent de test IA qui planifie, écrit et exécute des tests de bout en bout (front et back), puis classe les échecs avec des preuves.",
+  "description_fr": "Agent de test IA qui planifie, écrit et exécute des tests de bout en bout (front et back), puis classe les échecs avec des preuves.",
+  "features_fr": [
+    "Décris en mots simples ce qu’il faut tester, ou donne à l’agent tes PRD, tickets ou maquettes : il rédige un plan de test que tu valides",
+    "Écrit et exécute des tests front et back dans de vrais navigateurs, puis classe chaque échec : bug, problème de test ou problème d’environnement, avec relecture",
+    "Application web, CLI open source, plugin d’IDE via MCP, test automatique des pull requests GitHub et notifications Slack",
+    "Une offre gratuite existe ; les offres payantes (Starter, Standard, Pro, Enterprise) ajoutent crédits, environnements, historique et exécutions planifiées"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre testsprite.com, crée un compte gratuit et connecte ton application ou ton dépôt.",
+      "description": "Ouvre testsprite.com, crée un compte gratuit et connecte ton application ou ton dépôt.",
+      "links": [
+        {
+          "label": "TestSprite",
+          "url": "https://www.testsprite.com/"
+        }
+      ]
+    },
+    {
+      "title": "Décris ce qu’il faut tester ou ajoute un PRD ou un ticket, relis le plan de test proposé...",
+      "description": "Décris ce qu’il faut tester ou ajoute un PRD ou un ticket, relis le plan de test proposé par l’agent, puis valide-le."
+    },
+    {
+      "title": "Lance les tests depuis l’application web, la CLI ou une pull request GitHub, et lis les...",
+      "description": "Lance les tests depuis l’application web, la CLI ou une pull request GitHub, et lis les échecs classés avec leurs relectures."
+    }
+  ]
+}

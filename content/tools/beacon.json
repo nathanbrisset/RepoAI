@@ -1,0 +1,83 @@
+{
+  "id": "beacon",
+  "name": "Beacon",
+  "url": "https://beacon.sh/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Self-improving memory and visibility layer for AI coding agents: it records traces across Claude Code, Cursor, Codex and others, and turns them into skills and policies.",
+  "description": "Self-improving memory and visibility layer for AI coding agents: it records traces across Claude Code, Cursor, Codex and others, and turns them into skills and policies.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "ai-agents",
+    "memory",
+    "observability",
+    "mcp"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Beacon Cloud Free: 0 €, forever (50 findings, 5 policies for 50 enforced actions, session search over MCP, share by link). Beacon Cloud Pro: paid tier with unlimited findings and policies and full MCP access. Team: paid tier for a shared workspace (shared traces, org API keys). Enterprise: custom.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/beacon.png",
+  "image": "/screenshots/beacon.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "Works with 20+ agents including Claude Code, Codex and Cursor, with every session and machine in one timeline and a view of token spend",
+    "Findings (risks, reusable skills, habits) that you turn into skills or fix prompts in one click",
+    "Policies that steer, block or ask before an agent acts; MCP access so agents can search past sessions",
+    "Beacon Cloud is free to start (50 findings, 5 policies); Pro and Team are paid tiers, and Enterprise is custom"
+  ],
+  "howToUse": [
+    {
+      "title": "Open beacon.sh and start free in the cloud, with no card.",
+      "description": "Open beacon.sh and start free in the cloud, with no card.",
+      "links": [
+        {
+          "label": "Beacon",
+          "url": "https://beacon.sh/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your coding agents, then review the findings Beacon surfaces from their sessions.",
+      "description": "Connect your coding agents, then review the findings Beacon surfaces from their sessions."
+    },
+    {
+      "title": "Turn findings into skills or policies, and upgrade to Pro or Team when you need unlimited...",
+      "description": "Turn findings into skills or policies, and upgrade to Pro or Team when you need unlimited findings or a shared workspace."
+    }
+  ],
+  "summary_fr": "Couche de mémoire et de visibilité auto-améliorante pour agents de code IA : elle enregistre les traces de Claude Code, Cursor, Codex et d’autres, et les transforme en compétences et en politiques.",
+  "description_fr": "Couche de mémoire et de visibilité auto-améliorante pour agents de code IA : elle enregistre les traces de Claude Code, Cursor, Codex et d’autres, et les transforme en compétences et en politiques.",
+  "features_fr": [
+    "Fonctionne avec plus de 20 agents dont Claude Code, Codex et Cursor, avec toutes les sessions et machines dans une seule chronologie et une vue des dépenses de tokens",
+    "Constats (risques, compétences réutilisables, habitudes) que tu transformes en compétences ou en prompts correctifs en un clic",
+    "Politiques qui orientent, bloquent ou demandent confirmation avant qu’un agent agisse ; accès MCP pour que les agents recherchent dans les sessions passées",
+    "Beacon Cloud est gratuit au départ (50 constats, 5 politiques) ; Pro et Team sont des offres payantes, et Enterprise est sur mesure"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre beacon.sh et commence gratuitement dans le cloud, sans carte.",
+      "description": "Ouvre beacon.sh et commence gratuitement dans le cloud, sans carte.",
+      "links": [
+        {
+          "label": "Beacon",
+          "url": "https://beacon.sh/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes agents de code, puis passe en revue les constats que Beacon tire de leurs...",
+      "description": "Connecte tes agents de code, puis passe en revue les constats que Beacon tire de leurs sessions."
+    },
+    {
+      "title": "Transforme les constats en compétences ou en politiques, et passe à Pro ou Team quand tu...",
+      "description": "Transforme les constats en compétences ou en politiques, et passe à Pro ou Team quand tu as besoin de constats illimités ou d’un espace partagé."
+    }
+  ]
+}
