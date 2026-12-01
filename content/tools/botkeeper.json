@@ -1,0 +1,82 @@
+{
+  "id": "botkeeper",
+  "name": "Botkeeper",
+  "url": "https://www.botkeeper.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI bookkeeping platform for accounting firms, with automated categorization, bank reconciliation and journal entries licensed per client.",
+  "description": "AI bookkeeping platform for accounting firms, with automated categorization, bank reconciliation and journal entries licensed per client.",
+  "categories": [
+    "finance"
+  ],
+  "tags": [
+    "ai",
+    "accounting",
+    "bookkeeping",
+    "finance"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium), billed per license (1 license = 1 client), per month. 1 to 4 licenses: 136.61 € per license, or 122.86 € per license billed annually. 5 to 9 licenses: 99.94 €, or 89.85 € billed annually. 10 to 24 licenses: 72.43 €, or 65.10 € billed annually. 25 or more licenses: 54.09 €, or 48.59 € billed annually. All licenses include AI-powered transaction categorization, automated bank reconciliation and automated journal entries.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/botkeeper.png",
+  "image": "/screenshots/botkeeper.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "AI-powered transaction categorization, automated bank reconciliation and automated journal entries",
+    "Autonomous month-end review with anomaly detection, a firm insights dashboard and a close tracker",
+    "Billed per license, where 1 license = 1 client, with lower rates in larger bands",
+    "From 136.61 € to 54.09 € per license per month on monthly billing, and 122.86 € to 48.59 € per license per month billed annually"
+  ],
+  "howToUse": [
+    {
+      "title": "Open botkeeper.com/pricing and pick the license band that matches your number of clients...",
+      "description": "Open botkeeper.com/pricing and pick the license band that matches your number of clients (1 license = 1 client).",
+      "links": [
+        {
+          "label": "Botkeeper",
+          "url": "https://www.botkeeper.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choose monthly or annual billing and sign up.",
+      "description": "Choose monthly or annual billing and sign up."
+    },
+    {
+      "title": "Connect your clients’ accounts so the platform can categorize transactions, reconcile...",
+      "description": "Connect your clients’ accounts so the platform can categorize transactions, reconcile banks and draft journal entries."
+    }
+  ],
+  "summary_fr": "Plateforme de tenue de livres par IA pour cabinets comptables, avec catégorisation, rapprochement bancaire et écritures automatisés, facturée par licence client.",
+  "description_fr": "Plateforme de tenue de livres par IA pour cabinets comptables, avec catégorisation, rapprochement bancaire et écritures automatisés, facturée par licence client.",
+  "features_fr": [
+    "Catégorisation des transactions par IA, rapprochement bancaire et écritures de journal automatisés",
+    "Revue de fin de mois autonome avec détection d’anomalies, tableau de bord d’analyse du cabinet et suivi de clôture",
+    "Facturation par licence, où 1 licence = 1 client, avec des tarifs dégressifs selon les paliers",
+    "De 136,61 € à 54,09 € par licence et par mois en facturation mensuelle, et de 122,86 € à 48,59 € par licence et par mois en facturation annuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre botkeeper.com/pricing et choisis le palier de licences qui correspond à ton nombre...",
+      "description": "Ouvre botkeeper.com/pricing et choisis le palier de licences qui correspond à ton nombre de clients (1 licence = 1 client).",
+      "links": [
+        {
+          "label": "Botkeeper",
+          "url": "https://www.botkeeper.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis la facturation mensuelle ou annuelle et inscris-toi.",
+      "description": "Choisis la facturation mensuelle ou annuelle et inscris-toi."
+    },
+    {
+      "title": "Connecte les comptes de tes clients pour que la plateforme catégorise les transactions...",
+      "description": "Connecte les comptes de tes clients pour que la plateforme catégorise les transactions, rapproche les banques et prépare les écritures."
+    }
+  ]
+}

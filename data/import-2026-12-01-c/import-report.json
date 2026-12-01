@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-01",
+  "deliverSlugs": [
+    "phonicmind",
+    "rize",
+    "arthur",
+    "botkeeper",
+    "limbic-unpacked",
+    "systran-translate-pro",
+    "ordalie",
+    "fadr",
+    "briefcatch"
+  ],
+  "toolIds": [
+    "phonicmind",
+    "rize",
+    "arthur",
+    "botkeeper",
+    "limbic-unpacked",
+    "systran-translate-pro",
+    "ordalie",
+    "fadr",
+    "briefcatch"
+  ],
+  "idRenames": [],
+  "homonyms": [],
+  "skipped": [],
+  "toolsWritten": 9,
+  "toolFiles": 1403,
+  "md5Verified": true,
+  "catalogIndexRegenerated": true,
+  "forbiddenExcluded": [
+    "supermaven"
+  ],
+  "categoryMappings": {
+    "Music & Audio": "music",
+    "Productivity & Workspace": "productivity",
+    "Coding & Dev Tools": "coding",
+    "Finance & Accounting": "finance",
+    "Health & Medical": "health",
+    "Writing & Content": "writing",
+    "Legal": "legal"
+  },
+  "currencyLeakCheck": "pass",
+  "howToTitleIssues": {},
+  "howToTitleCheck": "pass",
+  "localLogosCheck": {
+    "lotIds": 9,
+    "missingFromLocalLogos": [],
+    "missingFromCatalogIndex": [],
+    "pass": true
+  },
+  "visitorCopyCheck": {
+    "pass": true,
+    "count": 0,
+    "hits": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "arthur",
+  "name": "Arthur",
+  "url": "https://www.arthur.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Platform for monitoring, evaluating and governing AI systems in production, with a lasting free plan and an open-source evals engine.",
+  "description": "Platform for monitoring, evaluating and governing AI systems in production, with a lasting free plan and an open-source evals engine.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "observability",
+    "llm",
+    "evals",
+    "agents",
+    "open-source"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: the Free plan costs 0 € (core performance metrics, cloud data connectors, monitoring for up to 4 use cases, unlimited users). Premium: 55.01 €/month (up to 100 use cases, customizable metrics and dashboards, custom alerting and webhooks); the official button is \"Request upgrade\", so the plan is activated on request. Enterprise is custom (dedicated or managed VPC, SSO, SLAs, dedicated customer success manager). The open-source Arthur Evals Engine is offered separately.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/arthur.png",
+  "image": "/screenshots/arthur.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "Monitoring of AI models and agents in production with core performance metrics and cloud data connectors",
+    "Free plan with monitoring for up to 4 use cases and unlimited users; Premium raises this to 100 use cases",
+    "Premium adds customizable metrics and dashboards, custom alerting and webhook integrations",
+    "Open-source Arthur Evals Engine with built-in PII, sensitive-data, custom LLM and regex rules, plus an Enterprise tier with dedicated or managed VPC options and SSO",
+    "Free at 0 €; Premium 55.01 €/month, activated through an upgrade request"
+  ],
+  "howToUse": [
+    {
+      "title": "Open arthur.ai and start on the free plan.",
+      "description": "Open arthur.ai and start on the free plan.",
+      "links": [
+        {
+          "label": "Arthur",
+          "url": "https://www.arthur.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your data sources and monitor up to 4 use cases.",
+      "description": "Connect your data sources and monitor up to 4 use cases."
+    },
+    {
+      "title": "Request the Premium upgrade, or talk to the team about Enterprise, on the pricing page...",
+      "description": "Request the Premium upgrade, or talk to the team about Enterprise, on the pricing page when you need more use cases or governance options."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme de suivi, d’évaluation et de gouvernance des systèmes d’IA en production, avec une offre gratuite durable et un moteur d’évaluations open source.",
+  "description_fr": "Plateforme de suivi, d’évaluation et de gouvernance des systèmes d’IA en production, avec une offre gratuite durable et un moteur d’évaluations open source.",
+  "features_fr": [
+    "Suivi des modèles et des agents d’IA en production avec des métriques de performance clés et des connecteurs de données cloud",
+    "Offre gratuite avec suivi de 4 cas d’usage maximum et utilisateurs illimités ; Premium passe à 100 cas d’usage",
+    "Premium ajoute des métriques et des tableaux de bord personnalisables, des alertes sur mesure et des intégrations par webhook",
+    "Moteur d’évaluations Arthur Evals Engine en open source avec des règles intégrées (données personnelles, données sensibles, LLM personnalisé, regex), et une offre Enterprise avec options VPC dédié ou géré et SSO",
+    "Gratuit à 0 € ; Premium à 55,01 €/mois, activé sur demande de mise à niveau"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre arthur.ai et démarre avec l’offre gratuite.",
+      "description": "Ouvre arthur.ai et démarre avec l’offre gratuite.",
+      "links": [
+        {
+          "label": "Arthur",
+          "url": "https://www.arthur.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes sources de données et suis jusqu’à 4 cas d’usage.",
+      "description": "Connecte tes sources de données et suis jusqu’à 4 cas d’usage."
+    },
+    {
+      "title": "Demande la mise à niveau Premium, ou contacte l’équipe pour Enterprise, sur la page des...",
+      "description": "Demande la mise à niveau Premium, ou contacte l’équipe pour Enterprise, sur la page des tarifs quand tu as besoin de plus de cas d’usage ou d’options de gouvernance."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "phonicmind",
+  "name": "PhonicMind",
+  "url": "https://phonicmind.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI stem-separation studio that isolates vocals and instruments, with lyrics, chords and a metronome in an interactive player.",
+  "description": "AI stem-separation studio that isolates vocals and instruments, with lyrics, chords and a metronome in an interactive player.",
+  "categories": [
+    "music"
+  ],
+  "tags": [
+    "audio",
+    "music",
+    "stems",
+    "vocal-removal",
+    "ai"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium): a preview of the separation comes first, but there is no lasting free plan. Sing: 9.16 €/month or 91.59 €/year (lead and backing vocals and instrumental with synced lyrics, songs up to 5 minutes, no downloads). Play: 17.41 €/month or 174.11 €/year (recognized stems, chords, metronome, MP3 downloads, songs up to 10 minutes). Studio: 27.50 €/month or 274.96 €/year (everything in Play, plus lossless FLAC exports, 320 kbps playback and songs up to 20 minutes). One-time Single purchase for one full Studio-grade conversion: 6.41 €.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/phonicmind.png",
+  "image": "/screenshots/phonicmind.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "Separates a song into stems, with up to 16 stem classes recognized, including lead and backing vocals",
+    "Interactive player with synced lyrics, chords, tempo and a metronome",
+    "Three plans (Sing, Play, Studio) that differ by song length, processing speed, playback quality and exports, from MP3 mixes to lossless FLAC on Studio",
+    "Sing from 9.16 €/month or 91.59 €/year; Studio up to 27.50 €/month or 274.96 €/year; one-time Single purchase at 6.41 €"
+  ],
+  "howToUse": [
+    {
+      "title": "Open phonicmind.com and upload a song to preview the separation.",
+      "description": "Open phonicmind.com and upload a song to preview the separation.",
+      "links": [
+        {
+          "label": "PhonicMind",
+          "url": "https://phonicmind.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choose Sing, Play or Studio on the plans page (monthly or yearly), or buy a one-time...",
+      "description": "Choose Sing, Play or Studio on the plans page (monthly or yearly), or buy a one-time Single for one song."
+    },
+    {
+      "title": "Open the interactive player to mute or solo stems, follow the lyrics and chords, and...",
+      "description": "Open the interactive player to mute or solo stems, follow the lyrics and chords, and export your mix if your plan includes downloads."
+    }
+  ],
+  "hqCountry": "LT",
+  "hqCountrySource": "import",
+  "summary_fr": "Studio de séparation de stems par IA qui isole voix et instruments, avec paroles, accords et métronome dans un lecteur interactif.",
+  "description_fr": "Studio de séparation de stems par IA qui isole voix et instruments, avec paroles, accords et métronome dans un lecteur interactif.",
+  "features_fr": [
+    "Sépare un morceau en stems, avec jusqu’à 16 classes de stems reconnues, dont la voix principale et les chœurs",
+    "Lecteur interactif avec paroles synchronisées, accords, tempo et métronome",
+    "Trois offres (Sing, Play, Studio) qui diffèrent par la durée des morceaux, la vitesse de traitement, la qualité de lecture et les exports, des mixages MP3 au FLAC sans perte avec Studio",
+    "Sing à partir de 9,16 €/mois ou 91,59 €/an ; Studio jusqu’à 27,50 €/mois ou 274,96 €/an ; achat unique Single à 6,41 €"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre phonicmind.com et importe un morceau pour écouter l’aperçu de la séparation.",
+      "description": "Ouvre phonicmind.com et importe un morceau pour écouter l’aperçu de la séparation.",
+      "links": [
+        {
+          "label": "PhonicMind",
+          "url": "https://phonicmind.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis Sing, Play ou Studio sur la page des offres (mensuel ou annuel), ou achète un...",
+      "description": "Choisis Sing, Play ou Studio sur la page des offres (mensuel ou annuel), ou achète un Single unique pour un seul morceau."
+    },
+    {
+      "title": "Ouvre le lecteur interactif pour couper ou isoler des stems, suivre les paroles et les...",
+      "description": "Ouvre le lecteur interactif pour couper ou isoler des stems, suivre les paroles et les accords, et exporter ton mixage si ton offre inclut les téléchargements."
+    }
+  ]
+}
