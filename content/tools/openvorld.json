@@ -1,0 +1,84 @@
+{
+  "id": "openvorld",
+  "name": "OpenVorld",
+  "url": "https://openvorld.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Local-first, MIT-licensed desktop harness that gives AI agents roles, permissions and a shared project folder inside a pixel-art “vorld”.",
+  "description": "Local-first, MIT-licensed desktop harness that gives AI agents roles, permissions and a shared project folder inside a pixel-art “vorld”.",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "coding",
+    "ai-agents",
+    "open-source",
+    "mit",
+    "local-first",
+    "new-30d"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free and open source (MIT licence), with no OpenVorld account or hosted service. You bring your own model keys; the connected model providers bill you directly.",
+    "model": "free",
+    "label": "Free"
+  },
+  "logo": "/logos/openvorld.png",
+  "image": "/screenshots/openvorld.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "Desktop app for macOS, Windows and Linux, downloadable from GitHub Releases, or buildable from source with Node.js 20+",
+    "Crew members with roles, each connected to a model provider: Claude Code, Codex, OpenCode, OpenAI-compatible APIs including OpenRouter, Ollama and LM Studio",
+    "Parties, @mentions, local project files and approval “writs” before an agent gets access; no OpenVorld account and no hosted backend",
+    "Free and open source under the MIT licence; you bring your own model keys and providers bill you directly"
+  ],
+  "howToUse": [
+    {
+      "title": "Download the desktop build from openvorld.com...",
+      "description": "Download the desktop build from openvorld.com (or clone the GitHub repository DigitalDreams-Lab/OpenVorld).",
+      "links": [
+        {
+          "label": "OpenVorld",
+          "url": "https://openvorld.com/"
+        }
+      ]
+    },
+    {
+      "title": "Create a vorld, choose a local project folder and give each crew member a model or...",
+      "description": "Create a vorld, choose a local project folder and give each crew member a model or provider."
+    },
+    {
+      "title": "Start a party and approve the access requests as they appear.",
+      "description": "Start a party and approve the access requests as they appear."
+    }
+  ],
+  "summary_fr": "Environnement de bureau local, sous licence MIT, qui donne à des agents IA des rôles, des permissions et un dossier de projet partagé dans un « vorld » en pixel art.",
+  "description_fr": "Environnement de bureau local, sous licence MIT, qui donne à des agents IA des rôles, des permissions et un dossier de projet partagé dans un « vorld » en pixel art.",
+  "features_fr": [
+    "Application de bureau pour macOS, Windows et Linux, à télécharger depuis GitHub Releases, ou à compiler depuis les sources avec Node.js 20+",
+    "Membres d’équipage avec des rôles, chacun relié à un fournisseur de modèle : Claude Code, Codex, OpenCode, API compatibles OpenAI dont OpenRouter, Ollama et LM Studio",
+    "Parties, @mentions, fichiers de projet locaux et « writs » d’approbation avant qu’un agent obtienne un accès ; aucun compte OpenVorld et aucun serveur hébergé",
+    "Gratuit et open source sous licence MIT ; tu apportes tes propres clés de modèles et les fournisseurs te facturent directement"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Télécharge la version de bureau depuis openvorld.com...",
+      "description": "Télécharge la version de bureau depuis openvorld.com (ou clone le dépôt GitHub DigitalDreams-Lab/OpenVorld).",
+      "links": [
+        {
+          "label": "OpenVorld",
+          "url": "https://openvorld.com/"
+        }
+      ]
+    },
+    {
+      "title": "Crée un vorld, choisis un dossier de projet local et attribue un modèle ou un fournisseur...",
+      "description": "Crée un vorld, choisis un dossier de projet local et attribue un modèle ou un fournisseur à chaque membre d’équipage."
+    },
+    {
+      "title": "Lance une partie et approuve les demandes d’accès au fur et à mesure.",
+      "description": "Lance une partie et approuve les demandes d’accès au fur et à mesure."
+    }
+  ]
+}
