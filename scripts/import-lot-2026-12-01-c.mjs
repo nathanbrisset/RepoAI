@@ -284,19 +284,12 @@ function urlsFrom(text) {
   return unique
 }
 
-function pricingSource(source, url) {
-  return urlsFrom(source).find((u) => /pricing|\/plans\b|\/price\b/i.test(u)) || undefined
-}
-
 function pricingFor(row, pricingEn) {
   const label = (row.pricing || "").trim()
   if (!label) return { verified: false, uncertain: true }
-  const url = (row.official_url_final || row.official_url || "").trim()
   const verified = /^\d{4}-\d{2}-\d{2}$/.test((row.pricing_verified_on || "").trim())
-  const sourceUrl = pricingSource(row.source || "", url)
   const base = {
     verified,
-    ...(sourceUrl ? { sourceUrl } : {}),
     ...(pricingEn ? { details: pricingEn } : {}),
   }
 
@@ -719,9 +712,6 @@ function main() {
       ...(howToUse?.length ? { howToUse } : {}),
       ...parseHqCountry(copy.hqCountry || row.hqCountry),
     }
-
-    const sources = urlsFrom(row.source || "")
-    if (sources.length) tool.sources = sources
 
     if (shortFr) {
       tool.summary_fr = shortFr
