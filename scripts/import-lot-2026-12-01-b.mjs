@@ -669,7 +669,8 @@ function main() {
 
     const pricingRow = { ...row, pricing: (copy.pricing_label || row.pricing || "").trim() }
 
-    const tags = publicTagsFromCsv(row.tags || "", name)
+    const tagSource = Array.isArray(copy.tags) && copy.tags.length ? copy.tags.join(",") : row.tags || ""
+    const tags = publicTagsFromCsv(tagSource, name)
 
     const summary = row.short_description.trim()
     let description = row.long_description.trim()

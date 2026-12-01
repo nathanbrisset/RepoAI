@@ -37,8 +37,8 @@
       "Choisis un modèle d’image ou de vidéo, écris ton prompt et génère sur le canevas.",
       "Choisis une offre payante sur la page des tarifs quand tu as besoin de plus de crédits ou de ne plus avoir de filigrane."
     ],
-    "pricing_en": "Paid tool (Premium): the free allowances are not detailed on the pricing grid. Basic: 10.09 €/month, or 7.33 €/month billed annually (1,000 credits per month). Pro: 33.01 €/month, or 22.00 €/month billed annually (3,300 credits). Max: 181.53 €/month, or 110.01 €/month billed annually (18,000 credits). Team: 398.83 €/month, or 242.04 €/month billed annually (36,300 credits, up to 10 members per team). Credit top-ups: 4.58 € for 500 credits (subscription required). Enterprise is custom. The official FAQ mentions a Free plan that may add a small watermark, but its allowances are not published, so no free tier is counted here.",
-    "pricing_fr": "Outil payant (Premium) : les quotas gratuits ne sont pas détaillés dans la grille tarifaire. Basic : 10,09 €/mois, ou 7,33 €/mois en facturation annuelle (1 000 crédits par mois). Pro : 33,01 €/mois, ou 22,00 €/mois en facturation annuelle (3 300 crédits). Max : 181,53 €/mois, ou 110,01 €/mois en facturation annuelle (18 000 crédits). Team : 398,83 €/mois, ou 242,04 €/mois en facturation annuelle (36 300 crédits, jusqu’à 10 membres par équipe). Recharges de crédits : 4,58 € les 500 crédits (abonnement requis). Enterprise est sur mesure. La FAQ officielle mentionne une offre Free pouvant ajouter un petit filigrane, mais ses quotas ne sont pas publiés : aucun palier gratuit n’est donc retenu ici.",
+    "pricing_en": "Paid tool (Premium). Basic: 10.09 €/month, or 7.33 €/month billed annually (1,000 credits per month). Pro: 33.01 €/month, or 22.00 €/month billed annually (3,300 credits). Max: 181.53 €/month, or 110.01 €/month billed annually (18,000 credits). Team: 398.83 €/month, or 242.04 €/month billed annually (36,300 credits, up to 10 members per team). Credit top-ups: 4.58 € for 500 credits (subscription required). Enterprise is custom.",
+    "pricing_fr": "Outil payant (Premium). Basic : 10,09 €/mois, ou 7,33 €/mois en facturation annuelle (1 000 crédits par mois). Pro : 33,01 €/mois, ou 22,00 €/mois en facturation annuelle (3 300 crédits). Max : 181,53 €/mois, ou 110,01 €/mois en facturation annuelle (18 000 crédits). Team : 398,83 €/mois, ou 242,04 €/mois en facturation annuelle (36 300 crédits, jusqu’à 10 membres par équipe). Recharges de crédits : 4,58 € les 500 crédits (abonnement requis). Enterprise est sur mesure.",
     "pricing_usd_official": "Official prices in USD, youart.ai/pricing, checked 2026-12-01 (yearly view default). Basic $11/mo or $7.99/mo billed annually (1,000 credits). Pro $36/mo or $23.99/mo billed annually (3,300 credits). Max $198/mo or $119.99/mo billed annually (18,000 credits). Team $435/mo or $263.99/mo billed annually (36,300 credits). Credit top-up $5 for 500 credits (subscription required). Enterprise custom. A Business API workspace at $299/mo appears only in a page script and is not displayed. FAQ: Free plan might include a small watermark; allowances not isolated -> Premium (PM decision).",
     "hqCountry": "",
     "tier_only": false,
@@ -52,7 +52,13 @@
       "Premium per PM (free allowances not isolated). Business API $299/mo in a page script not displayed.",
       "Annual totals not displayed (only the per-month prices printed on the page)."
     ],
-    "logo_source_url": "https://youart.ai/apple-touch-icon.png"
+    "logo_source_url": "https://youart.ai/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "video",
+      "image-generation",
+      "ai-art"
+    ]
   },
   {
     "slug": "3d-ai-studio",
@@ -92,8 +98,8 @@
       "Écris un prompt ou importe une image, puis génère un asset 3D et télécharge-le dans le format voulu.",
       "Prends un abonnement ou un pack de crédits sur la page des tarifs quand tu as besoin de plus de volume."
     ],
-    "pricing_en": "Free credits are offered to new users; no lasting free plan with a stated allowance is listed (Premium). Paid plans: Basic (1,000 credits per month), Studio (3,500 credits per month) and Pro (18,000 credits per month, 3 team seats), billed monthly or annually, plus one-time credit packs with no subscription. List prices are on the official pricing page.",
-    "pricing_fr": "Des crédits gratuits sont offerts aux nouveaux utilisateurs ; aucune offre gratuite durable avec quota précis n’est indiquée (Premium). Offres payantes : Basic (1 000 crédits par mois), Studio (3 500 crédits par mois) et Pro (18 000 crédits par mois, 3 places d’équipe), en facturation mensuelle ou annuelle, plus des packs de crédits à l’unité sans abonnement. Les tarifs de liste sont sur la page des tarifs officielle.",
+    "pricing_en": "Free credits are offered to new users; no lasting free plan with a stated allowance is listed (Premium). Paid plans: Basic (1,000 credits per month), Studio (3,500 credits per month) and Pro (18,000 credits per month, 3 team seats), billed monthly or annually, plus one-time credit packs with no subscription.",
+    "pricing_fr": "Des crédits gratuits sont offerts aux nouveaux utilisateurs ; aucune offre gratuite durable avec quota précis n’est indiquée (Premium). Offres payantes : Basic (1 000 crédits par mois), Studio (3 500 crédits par mois) et Pro (18 000 crédits par mois, 3 places d’équipe), en facturation mensuelle ou annuelle, plus des packs de crédits à l’unité sans abonnement.",
     "pricing_usd_official": "Official prices in USD, 3daistudio.com (home and /Pricing), checked 2026-12-01. Annual billing per month: Basic $12/mo billed annually at $144; Studio $23/mo at $276; Pro $139/mo at $1,668. Monthly-billed amounts are an animated counter and could not be read reliably (Chercheur $19/$29/$149; the 41% saving for Studio implies $39). One-time packs $34 / 2,000 credits, $69 / 5,000, $399 / 35,000. TIER ONLY per PM correction: no amount displayed.",
     "hqCountry": "",
     "tier_only": true,
@@ -106,7 +112,12 @@
     "flags": [
       "Tier only (no amounts) per PM correction (monthly prices unreadable: animated counter)."
     ],
-    "logo_source_url": "https://www.3daistudio.com/Logo_Filled_HR.png"
+    "logo_source_url": "https://www.3daistudio.com/Logo_Filled_HR.png",
+    "tags": [
+      "image",
+      "3d",
+      "text-to-3d"
+    ]
   },
   {
     "slug": "photo-ai",
@@ -160,7 +171,12 @@
     "flags": [
       "Yearly totals not displayed (per-month prices only)."
     ],
-    "logo_source_url": "https://photoai.com/assets/apple-touch-icon.png"
+    "logo_source_url": "https://photoai.com/assets/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "image-generation",
+      "ai-art"
+    ]
   },
   {
     "slug": "bannerbear",
@@ -212,7 +228,13 @@
       "rounding": "half-up, 2 decimals, never rounded to whole euro"
     },
     "flags": [],
-    "logo_source_url": "https://www.bannerbear.com/images/apple-touch-icon.png"
+    "logo_source_url": "https://www.bannerbear.com/images/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "api",
+      "automation",
+      "templates"
+    ]
   },
   {
     "slug": "removal-ai",
@@ -252,8 +274,8 @@
       "Télécharge gratuitement le résultat en basse résolution, ou affine-le dans l’éditeur.",
       "Prends un pack de crédits ou un abonnement mensuel sur la page des tarifs pour une meilleure résolution et plus de volume."
     ],
-    "pricing_en": "Free for low-resolution images (0.25 megapixels) and personal use. For higher resolution or commercial use: one-time credit packs starting at 1.73 € for 3 credits, and monthly subscriptions starting at 5.49 € for 100 credits. Larger packs and plans (up to 90,000 credits) are listed on the pricing page; only the starting prices are given.",
-    "pricing_fr": "Gratuit pour les images basse résolution (0,25 mégapixel) et l’usage personnel. Pour une meilleure résolution ou un usage commercial : packs de crédits à l’unité à partir de 1,73 € les 3 crédits, et abonnements mensuels à partir de 5,49 € les 100 crédits. Des packs et abonnements plus grands (jusqu’à 90 000 crédits) figurent sur la page des tarifs ; seuls les prix de départ sont donnés.",
+    "pricing_en": "Free for low-resolution images (0.25 megapixels) and personal use. For higher resolution or commercial use: one-time credit packs starting at 1.73 € for 3 credits, and monthly subscriptions starting at 5.49 € for 100 credits. Larger packs and plans (up to 90,000 credits) are listed on the pricing page.",
+    "pricing_fr": "Gratuit pour les images basse résolution (0,25 mégapixel) et l’usage personnel. Pour une meilleure résolution ou un usage commercial : packs de crédits à l’unité à partir de 1,73 € les 3 crédits, et abonnements mensuels à partir de 5,49 € les 100 crédits. Des packs et abonnements plus grands (jusqu’à 90 000 crédits) figurent sur la page des tarifs.",
     "pricing_usd_official": "Official prices in USD, removal.ai/pricing, checked 2026-12-01 (page HTML: each pack is a block pairing credits, per-image rate and price). One-time ('Lifetime') packs from $1.89 for 3 credits, up to $1,499 for 13,000 credits. Monthly plans from $5.99 for 100 credits ($0.05/image), up to $1,650 for 90,000 credits. The first tier of each list is unambiguous, so the starting prices are displayed; only starting prices are shown. Chercheur's note lists $450 for 13,500 credits but the page shows $439.90 for 13,500 and $450 for 14,000 (note error, not displayed). Free for low-res (0.25 MP) and personal use per official FAQ.",
     "hqCountry": "",
     "tier_only": false,
@@ -266,7 +288,12 @@
     "flags": [
       "Only the 'from' prices are displayed (first tier of each list verified unambiguous in the page HTML: 3 credits = $1.89; 100 credits = $5.99/month). Chercheur's $450 for 13,500 credits is a note error ($439.90 on the page); not displayed."
     ],
-    "logo_source_url": "https://cdn.removal.ai/favicon/apple-touch-icon.png"
+    "logo_source_url": "https://cdn.removal.ai/favicon/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "background-removal",
+      "editing"
+    ]
   },
   {
     "slug": "colorize",
@@ -320,7 +347,12 @@
     "flags": [
       "Logo is the official wordmark SVG (no square mark found; favicon is 32 px only)."
     ],
-    "logo_source_url": "https://colorize.cc/images/logo.svg"
+    "logo_source_url": "https://colorize.cc/images/logo.svg",
+    "tags": [
+      "image",
+      "image-editing",
+      "photo-editing"
+    ]
   },
   {
     "slug": "iconifyai",
@@ -372,7 +404,12 @@
       "rounding": "half-up, 2 decimals, never rounded to whole euro"
     },
     "flags": [],
-    "logo_source_url": "https://www.iconifyai.com/logo.svg"
+    "logo_source_url": "https://www.iconifyai.com/logo.svg",
+    "tags": [
+      "design",
+      "icons",
+      "logo"
+    ]
   },
   {
     "slug": "layer",
@@ -424,7 +461,12 @@
       "rounding": "half-up, 2 decimals, never rounded to whole euro"
     },
     "flags": [],
-    "logo_source_url": "https://layer.ai/static/branding/apple-touch-icon.png"
+    "logo_source_url": "https://layer.ai/static/branding/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "video",
+      "3d"
+    ]
   },
   {
     "slug": "leap",
@@ -476,7 +518,12 @@
       "rounding": "half-up, 2 decimals, never rounded to whole euro"
     },
     "flags": [],
-    "logo_source_url": "https://www.tryleap.ai/apple-icon.png?apple-icon.23z8cu-7wk3pf.png"
+    "logo_source_url": "https://www.tryleap.ai/apple-icon.png?apple-icon.23z8cu-7wk3pf.png",
+    "tags": [
+      "image",
+      "video",
+      "image-generation"
+    ]
   },
   {
     "slug": "noteslide",
@@ -531,7 +578,13 @@
       "NoteSlide only; Codia Studio and other Codia products are not covered. No collision with the catalogue (no 'codia' entry).",
       "Yearly totals not displayed."
     ],
-    "logo_source_url": "https://codia.ai/apple-touch-icon.png"
+    "logo_source_url": "https://codia.ai/apple-touch-icon.png",
+    "tags": [
+      "design",
+      "presentations",
+      "slides",
+      "pdf"
+    ]
   },
   {
     "slug": "color-magic",
@@ -571,8 +624,8 @@
       "Clique sur Generate Color Palette.",
       "Copie ou exporte les couleurs dans le format voulu."
     ],
-    "pricing_en": "Free for the palette generator. The homepage also advertises an AI image generator; see the official site for its pricing.",
-    "pricing_fr": "Gratuit pour le générateur de palettes. La page d’accueil annonce aussi un générateur d’images IA ; consulte le site officiel pour ses tarifs.",
+    "pricing_en": "Free for the palette generator.",
+    "pricing_fr": "Gratuit pour le générateur de palettes.",
     "pricing_usd_official": "No amounts. Official site and FAQ describe the palette generator as free; /pricing and /pro returned 404 on 2026-12-01. AI Image Generator advertised on the homepage without a price grid.",
     "hqCountry": "",
     "tier_only": false,
@@ -586,7 +639,12 @@
       "Screenshot: the site shows an unavoidable inline AliExpress ad banner under the header; the shot is cropped below it (hero title, input and image-generator block only, no header).",
       "hqCountry left empty: publisher Organization (Senty, senty.com.au) has no addressCountry."
     ],
-    "logo_source_url": "https://colormagic.app/img/apple-touch-icon.png"
+    "logo_source_url": "https://colormagic.app/img/apple-touch-icon.png",
+    "tags": [
+      "design",
+      "creative",
+      "branding"
+    ]
   },
   {
     "slug": "powerdrill",
@@ -626,8 +684,8 @@
       "Importe ou connecte tes données et discute avec l’agent.",
       "Passe à Pro, Plus, Premium ou Team Pro quand tu as besoin de plus de capacité."
     ],
-    "pricing_en": "Free plan: 0 €, with 1,000 credits that refresh daily. Regular annual prices, billed annually: Pro 182.45 € per year, Plus 365.82 € per year, Premium 1,824.52 € per year. Team Pro costs the same Pro amount per seat. A 20% discount on the first year is offered on the page; it is a promotion, not the regular price,.",
-    "pricing_fr": "Offre gratuite : 0 €, avec 1 000 crédits renouvelés chaque jour. Tarifs annuels habituels, en facturation annuelle : Pro 182,45 € par an, Plus 365,82 € par an, Premium 1 824,52 € par an. Team Pro coûte le même montant que Pro par siège. Une remise de 20 % sur la première année est proposée sur la page ; c’est une promotion, pas le prix habituel,.",
+    "pricing_en": "Free plan: 0 €, with 1,000 credits that refresh daily. Regular annual prices, billed annually: Pro 182.45 € per year, Plus 365.82 € per year, Premium 1,824.52 € per year. Team Pro costs the same Pro amount per seat. A 20% discount on the first year is offered on the page; it is a promotion, not the regular price.",
+    "pricing_fr": "Offre gratuite : 0 €, avec 1 000 crédits renouvelés chaque jour. Tarifs annuels habituels, en facturation annuelle : Pro 182,45 € par an, Plus 365,82 € par an, Premium 1 824,52 € par an. Team Pro coûte le même montant que Pro par siège. Une remise de 20 % sur la première année est proposée sur la page ; c’est une promotion, pas le prix habituel.",
     "pricing_usd_official": "Official prices in USD, powerdrill.ai/pricing, checked 2026-12-01. Free $0, 1,000 credits refreshing daily. Regular annual: Pro $199/year, Plus $399/year, Premium $1,990/year (billed annually). First-year promo -20%: $159.20 / $319.20 / $1,592 (NOT displayed; also the struck-through $16.58 / $33.25 / $165.83 per month equivalents and the $13.27 / $26.60 / $132.67 are not displayed). Team Pro: same Pro amounts per seat.",
     "hqCountry": "",
     "tier_only": false,
@@ -643,7 +701,12 @@
       "Regular annual price only; first-year -20% promo not displayed as a price.",
       "Logo: mark extracted from the official inline SVG in the site header (favicon is 48 px only)."
     ],
-    "logo_source_url": "https://powerdrill.ai/ (official inline SVG mark in the site header)"
+    "logo_source_url": "https://powerdrill.ai/ (official inline SVG mark in the site header)",
+    "tags": [
+      "analytics",
+      "ai-agent",
+      "data"
+    ]
   },
   {
     "slug": "sheetai",
@@ -695,7 +758,12 @@
       "rounding": "half-up, 2 decimals, never rounded to whole euro"
     },
     "flags": [],
-    "logo_source_url": "https://www.sheetai.app/assets/sheetai-logo.png"
+    "logo_source_url": "https://www.sheetai.app/assets/sheetai-logo.png",
+    "tags": [
+      "spreadsheets",
+      "data",
+      "productivity"
+    ]
   },
   {
     "slug": "askyourdatabase",
@@ -747,7 +815,13 @@
       "rounding": "half-up, 2 decimals, never rounded to whole euro"
     },
     "flags": [],
-    "logo_source_url": "https://www.askyourdatabase.com/logo.png"
+    "logo_source_url": "https://www.askyourdatabase.com/logo.png",
+    "tags": [
+      "database",
+      "chatbot",
+      "sql",
+      "data"
+    ]
   },
   {
     "slug": "exploratory",
@@ -801,7 +875,13 @@
     "flags": [
       "Logo is the official 600x600 organization logo, which contains the wordmark."
     ],
-    "logo_source_url": "https://exploratory.io/media/logo600x600.png"
+    "logo_source_url": "https://exploratory.io/media/logo600x600.png",
+    "tags": [
+      "analytics",
+      "desktop",
+      "bi",
+      "data"
+    ]
   },
   {
     "slug": "speak-ai",
@@ -857,7 +937,12 @@
       "Logo: official 512 px PNG (wordmark).",
       "Category Data & Analytics as in Chercheur's notes; Meetings & Notes would also fit."
     ],
-    "logo_source_url": "https://speakai.co/wp-content/uploads/2026/09/speak-ai-square-black-on-white-512.png"
+    "logo_source_url": "https://speakai.co/wp-content/uploads/2026/09/speak-ai-square-black-on-white-512.png",
+    "tags": [
+      "transcription",
+      "analytics",
+      "research"
+    ]
   },
   {
     "slug": "bricks",
@@ -909,7 +994,13 @@
       "rounding": "half-up, 2 decimals, never rounded to whole euro"
     },
     "flags": [],
-    "logo_source_url": "https://www.thebricks.com/_next/static/media/webclip.e0734ed2.png"
+    "logo_source_url": "https://www.thebricks.com/_next/static/media/webclip.e0734ed2.png",
+    "tags": [
+      "spreadsheets",
+      "dashboards",
+      "workspace",
+      "data"
+    ]
   },
   {
     "slug": "preset",
@@ -961,7 +1052,13 @@
       "rounding": "half-up, 2 decimals, never rounded to whole euro"
     },
     "flags": [],
-    "logo_source_url": "https://preset.io/icons/icon-512x512.png"
+    "logo_source_url": "https://preset.io/icons/icon-512x512.png",
+    "tags": [
+      "bi",
+      "cloud",
+      "analytics",
+      "data"
+    ]
   },
   {
     "slug": "compose-ai",
@@ -1001,8 +1098,8 @@
       "Tape // dans n’importe quel champ de texte et décris ce que tu veux écrire, ou sélectionne du texte pour le reformuler.",
       "Passe à Premium ou Ultimate pour plus de mots et des outils illimités."
     ],
-    "pricing_en": "Basic: free, with 1,500 AI-generated words and 25 rephrase uses per month. Premium: 9.16 € per month, billed 109.91 € per year (25,000 words per month and unlimited rephrasing). Ultimate: 27.50 € per month, billed 329.95 € per year (unlimited words). A 7-day trial is offered on Premium and Ultimate. Only the annual-billing prices shown on the pricing page are given here; monthly billing also exists.",
-    "pricing_fr": "Basic : gratuit, avec 1 500 mots générés par l’IA et 25 reformulations par mois. Premium : 9,16 € par mois, facturé 109,91 € par an (25 000 mots par mois et reformulation illimitée). Ultimate : 27,50 € par mois, facturé 329,95 € par an (mots illimités). Un essai de 7 jours est proposé sur Premium et Ultimate. Seuls les prix en facturation annuelle affichés sur la page des tarifs sont indiqués ici ; la facturation mensuelle existe aussi.",
+    "pricing_en": "Basic: free, with 1,500 AI-generated words and 25 rephrase uses per month. Premium: 9.16 € per month, billed 109.91 € per year (25,000 words per month and unlimited rephrasing). Ultimate: 27.50 € per month, billed 329.95 € per year (unlimited words). A 7-day trial is offered on Premium and Ultimate. Monthly billing is also available.",
+    "pricing_fr": "Basic : gratuit, avec 1 500 mots générés par l’IA et 25 reformulations par mois. Premium : 9,16 € par mois, facturé 109,91 € par an (25 000 mots par mois et reformulation illimitée). Ultimate : 27,50 € par mois, facturé 329,95 € par an (mots illimités). Un essai de 7 jours est proposé sur Premium et Ultimate. La facturation mensuelle est aussi disponible.",
     "pricing_usd_official": "Official prices in USD, compose.ai/pricing, rendered page checked 2026-12-01 (headless render; the static HTML is a shell). Basic free: 1,500 words/month, 25 rephrase/month. Premium $9.99/mo billed $119.88/year (25,000 words). Ultimate $29.99/mo billed $359.88/year (unlimited). Monthly-billing amounts ($14.99 / $44.99) exist only in the page's JavaScript, not on the rendered default view: not displayed. 7-day trial.",
     "hqCountry": "",
     "tier_only": false,
@@ -1015,7 +1112,12 @@
     "flags": [
       "Verified on the rendered public page: annual amounts only displayed; monthly $14.99/$44.99 exist only in page JS, not displayed."
     ],
-    "logo_source_url": "https://www.compose.ai/compose_logo_128.png"
+    "logo_source_url": "https://www.compose.ai/compose_logo_128.png",
+    "tags": [
+      "writing",
+      "browser-extension",
+      "email"
+    ]
   },
   {
     "slug": "article-forge",
@@ -1067,7 +1169,12 @@
       "rounding": "half-up, 2 decimals, never rounded to whole euro"
     },
     "flags": [],
-    "logo_source_url": "https://www.articleforge.com/ico/android-icon-192x192.png"
+    "logo_source_url": "https://www.articleforge.com/ico/android-icon-192x192.png",
+    "tags": [
+      "writing",
+      "seo",
+      "content"
+    ]
   },
   {
     "slug": "wordhero",
@@ -1107,8 +1214,8 @@
       "Crée un projet, définis une voix de marque et génère tes textes.",
       "Choisis Lite, Growth ou Business à la fin de l’essai."
     ],
-    "pricing_en": "Every paid plan starts with a 7-day trial (a card is required; cancel before day 7 to avoid being charged). No lasting free plan is listed (Premium). With yearly billing: Lite 13.75 € per month (165.03 € billed yearly); Growth 26.59 € per month (319.06 € billed yearly); Business 54.09 € per month (649.12 € billed yearly). The price with the other billing period is not published.",
-    "pricing_fr": "Chaque offre payante commence par un essai de 7 jours (carte requise ; annule avant le 7e jour pour ne pas être débité). Aucune offre gratuite durable n’est indiquée (Premium). Avec facturation annuelle : Lite 13,75 € par mois (165,03 € facturés par an) ; Growth 26,59 € par mois (319,06 € facturés par an) ; Business 54,09 € par mois (649,12 € facturés par an). Le prix avec l’autre période de facturation n’est pas publié.",
+    "pricing_en": "Every paid plan starts with a 7-day trial (a card is required; cancel before day 7 to avoid being charged). No lasting free plan is listed (Premium). With yearly billing: Lite 13.75 € per month (165.03 € billed yearly); Growth 26.59 € per month (319.06 € billed yearly); Business 54.09 € per month (649.12 € billed yearly).",
+    "pricing_fr": "Chaque offre payante commence par un essai de 7 jours (carte requise ; annule avant le 7e jour pour ne pas être débité). Aucune offre gratuite durable n’est indiquée (Premium). Avec facturation annuelle : Lite 13,75 € par mois (165,03 € facturés par an) ; Growth 26,59 € par mois (319,06 € facturés par an) ; Business 54,09 € par mois (649,12 € facturés par an).",
     "pricing_usd_official": "Official prices in USD, aivolut.com/wordhero (WordHero product page), checked 2026-12-01. Yearly billing: Lite $15/month ($180 billed yearly), Growth $29/month ($348), Business $59/month ($708). The Monthly/Yearly toggle ('Save up to 25%') amounts for the other period were not isolated. Black Friday code BF30 (extra 30% off at checkout) is a promotion: not displayed. Lifetime plans linked but not priced.",
     "hqCountry": "",
     "tier_only": false,
@@ -1124,7 +1231,13 @@
       "Official URL aivolut.com/wordhero (wordhero.co redirects).",
       "Logo: the mascot cropped from the official high-resolution horizontal logo PNG (favicon is 96 px)."
     ],
-    "logo_source_url": "https://aivolut.com/wordhero/wordhero-horizontal-logo.png (mascot cropped)"
+    "logo_source_url": "https://aivolut.com/wordhero/wordhero-horizontal-logo.png (mascot cropped)",
+    "tags": [
+      "writing",
+      "seo",
+      "marketing",
+      "content"
+    ]
   },
   {
     "slug": "textbulker",
@@ -1180,7 +1293,13 @@
       "hqCountry France: legal notice (textbulker.com/en/mentions-legales) names the publisher ASF COLLECTOR, RCS Nice, 21 Avenue Thiers, 06000 Nice; French law applies exclusively. Chercheur had left it empty; PM/Nat asked to verify on a legal page.",
       "Stale JSON-LD ignored."
     ],
-    "logo_source_url": "https://textbulker.com/apple-icon.png?apple-icon.23e54790.png"
+    "logo_source_url": "https://textbulker.com/apple-icon.png?apple-icon.23e54790.png",
+    "tags": [
+      "writing",
+      "seo",
+      "france",
+      "content"
+    ]
   },
   {
     "slug": "rightblogger",
@@ -1220,8 +1339,8 @@
       "Connecte ton site et génère ou planifie des articles.",
       "Lance l’essai de 7 jours de Solo, Pro ou Agency pour des mots IA illimités et les automatisations."
     ],
-    "pricing_en": "Free plan: 2,000 AI words a month, 1 site, no card. Solo: 44.93 € per month billed annually (539.10 € per year), or 54.09 € month to month (1 site). Pro: 63.26 € per month billed annually (759.15 € per year), or 81.60 € month to month (3 sites). Agency: 182.45 € per month billed annually (2,189.42 € per year), or 274.14 € month to month (10 sites). Each extra site costs 18.34 € per month on annual billing or 27.51 € on monthly billing. 7-day free trial on paid plans. Seasonal promotion codes are not regular prices and are not shown.",
-    "pricing_fr": "Offre gratuite : 2 000 mots IA par mois, 1 site, sans carte. Solo : 44,93 € par mois en facturation annuelle (539,10 € par an), ou 54,09 € au mois (1 site). Pro : 63,26 € par mois en facturation annuelle (759,15 € par an), ou 81,60 € au mois (3 sites). Agency : 182,45 € par mois en facturation annuelle (2 189,42 € par an), ou 274,14 € au mois (10 sites). Chaque site supplémentaire coûte 18,34 € par mois en facturation annuelle ou 27,51 € en facturation mensuelle. Essai gratuit de 7 jours sur les offres payantes. Les codes promotionnels saisonniers ne sont pas des prix habituels et ne sont pas affichés.",
+    "pricing_en": "Free plan: 2,000 AI words a month, 1 site, no card. Solo: 44.93 € per month billed annually (539.10 € per year), or 54.09 € month to month (1 site). Pro: 63.26 € per month billed annually (759.15 € per year), or 81.60 € month to month (3 sites). Agency: 182.45 € per month billed annually (2,189.42 € per year), or 274.14 € month to month (10 sites). Each extra site costs 18.34 € per month on annual billing or 27.51 € on monthly billing. 7-day free trial on paid plans.",
+    "pricing_fr": "Offre gratuite : 2 000 mots IA par mois, 1 site, sans carte. Solo : 44,93 € par mois en facturation annuelle (539,10 € par an), ou 54,09 € au mois (1 site). Pro : 63,26 € par mois en facturation annuelle (759,15 € par an), ou 81,60 € au mois (3 sites). Agency : 182,45 € par mois en facturation annuelle (2 189,42 € par an), ou 274,14 € au mois (10 sites). Chaque site supplémentaire coûte 18,34 € par mois en facturation annuelle ou 27,51 € en facturation mensuelle. Essai gratuit de 7 jours sur les offres payantes.",
     "pricing_usd_official": "Official prices in USD, rightblogger.com/pricing FAQ and JSON-LD, checked 2026-12-01. Solo $49/mo billed annually ($588/yr) or $59 month to month; Pro $69 ($828/yr) or $89; Agency $199 ($2,388/yr) or $299. Extra site $20/mo annual, $30/mo monthly. Free plan: 2,000 AI words/month, 1 site, no card. Promo code BF2026-50 (50% off annual; struck prices $24.50/$34.50/$99.50 per month) is a promotion: NOT displayed.",
     "hqCountry": "",
     "tier_only": false,
@@ -1237,7 +1356,13 @@
       "Freemium, not Premium as in Chercheur's CSV: the official FAQ and pricing page state a free plan (2,000 AI words/month, 1 site, no card). PM to confirm.",
       "Month-to-month prices ($59/$89/$299) added from the official FAQ."
     ],
-    "logo_source_url": "https://rightblogger.com/images/rightblogger-icon-square.png"
+    "logo_source_url": "https://rightblogger.com/images/rightblogger-icon-square.png",
+    "tags": [
+      "blogging",
+      "seo",
+      "automation",
+      "writing"
+    ]
   },
   {
     "slug": "mootion",
@@ -1292,6 +1417,11 @@
       "Yearly totals not displayed (per-month prices only).",
       "Logo: official 512 px organization logo PNG from the site's JSON-LD (favicon is 48 px only)."
     ],
-    "logo_source_url": "https://media0.mootion.com/res/images/mootion-organization-logo.png"
+    "logo_source_url": "https://media0.mootion.com/res/images/mootion-organization-logo.png",
+    "tags": [
+      "video",
+      "text-to-video",
+      "ai-video"
+    ]
   }
 ]

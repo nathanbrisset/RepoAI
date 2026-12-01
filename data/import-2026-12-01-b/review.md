@@ -83,3 +83,8 @@ RightBlogger Freemium confirmé ; TextBulker hqCountry France confirmé ; Compos
 - Contrôles propres : aucun $, £, USD, GBP, « dollars », ₹ dans les champs affichés ; aucun vouvoiement FR (regex vous/votre/vos/veuillez) ; aucune formule interne ; parité des montants € FR/EN (notes de prix et features) ; catégories publiques ; logos 128×128 PNG ; WebP 1440×900 ≥ 15 Ko ; md5 : **0 erreur**.
 - Doublons / renommages : 24 noms et 24 hôtes contrôlés contre les 1 349 fiches de #71 (tous statuts), tous les CSV de /workspace/aitools-research/ (dont lot A) et sunset-candidates : **0 collision** (les sous-chaînes « Layer », « Leap », « Bricks » ne correspondent qu’à LayerGrab / HiddenLayer, Leapsome / VideoLeap / Photoleap, Databricks : produits différents).
 - Base : PR #71 head 1c506192 (incl. #72), origin inchangé au moment du contrôle.
+
+## QA #75 (tags et phrases internes)
+
+- Tags : colonne `tags` limitée à des tags déjà utilisés dans le catalogue de PR #71 ; pas de tag de statut, promo, date ou source. Les colonnes CSV `source` et `status` ne sont pas des tags et n’ont pas été modifiées.
+- Palier seul / notes sans amorce interne : 3D AI Studio n’affiche plus de phrase « aucun montant… » ; les motifs (montants mensuels illisibles, compteur animé) restent seulement ici. Phrases équivalentes retirées pour YouArt, Color Magic, WordHero, RightBlogger, Compose AI, Removal.AI (voir CHANGELOG.md).
