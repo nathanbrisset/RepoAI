@@ -1,0 +1,83 @@
+{
+  "id": "leap",
+  "name": "Leap",
+  "url": "https://www.tryleap.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Multi-model image and video studio billed per run with a top-up balance, not a subscription, and an optional 7-day image pass.",
+  "description": "Multi-model image and video studio billed per run with a top-up balance, not a subscription, and an optional 7-day image pass.",
+  "categories": [
+    "image"
+  ],
+  "tags": [
+    "image",
+    "video",
+    "pay-as-you-go",
+    "established",
+    "new-not-in-catalogue"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Pay as you go, not a subscription: you top up a balance from 4.58 € (no card fee on the first top-up) and each run shows its exact price before it starts. Optional 7-day Unlimited Images pass for Nano Banana 2: 8.25 €, with a fair use of 15 images a day. No lasting free balance is listed (Premium).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/leap.png",
+  "image": "/screenshots/leap.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "Image and video studio with models from many providers and one balance for the studio, the API and agents",
+    "The exact price of each run is shown before it starts",
+    "No subscription and no credit plans: pay as you go",
+    "Top up from 4.58 €; optional 7-day Unlimited Images pass at 8.25 € (fair use of 15 images a day)"
+  ],
+  "howToUse": [
+    {
+      "title": "Open tryleap.ai and top up your balance from the minimum amount.",
+      "description": "Open tryleap.ai and top up your balance from the minimum amount.",
+      "links": [
+        {
+          "label": "Leap",
+          "url": "https://www.tryleap.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Choose a model and check the exact price shown before the run.",
+      "description": "Choose a model and check the exact price shown before the run."
+    },
+    {
+      "title": "Generate in the studio, or take the 7-day image pass if you generate many images.",
+      "description": "Generate in the studio, or take the 7-day image pass if you generate many images."
+    }
+  ],
+  "summary_fr": "Studio d’images et de vidéos multi-modèles facturé à la génération avec un solde rechargeable, sans abonnement, et un pass images de 7 jours en option.",
+  "description_fr": "Studio d’images et de vidéos multi-modèles facturé à la génération avec un solde rechargeable, sans abonnement, et un pass images de 7 jours en option.",
+  "features_fr": [
+    "Studio d’images et de vidéos avec des modèles de nombreux fournisseurs et un seul solde pour le studio, l’API et les agents",
+    "Le prix exact de chaque génération est affiché avant son lancement",
+    "Pas d’abonnement ni de forfaits de crédits : paiement à l’usage",
+    "Recharge à partir de 4,58 € ; pass Unlimited Images de 7 jours en option à 8,25 € (usage raisonnable de 15 images par jour)"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre tryleap.ai et recharge ton solde à partir du montant minimum.",
+      "description": "Ouvre tryleap.ai et recharge ton solde à partir du montant minimum.",
+      "links": [
+        {
+          "label": "Leap",
+          "url": "https://www.tryleap.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis un modèle et regarde le prix exact affiché avant la génération.",
+      "description": "Choisis un modèle et regarde le prix exact affiché avant la génération."
+    },
+    {
+      "title": "Génère dans le studio, ou prends le pass images de 7 jours si tu génères beaucoup...",
+      "description": "Génère dans le studio, ou prends le pass images de 7 jours si tu génères beaucoup d’images."
+    }
+  ]
+}

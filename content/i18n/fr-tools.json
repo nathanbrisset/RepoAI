@@ -151,6 +151,37 @@
     ],
     "pricingNote_fr": "Gratuit — crée un compte, 30 minutes d’analyse vidéo IA par mois, visualisation et export des clips déjà générés, accès à toutes les fonctions. Lite 9 €/mois — reprend l’offre gratuite plus 5 heures d’analyse vidéo IA par mois, 60 minutes d’exports rapides côté serveur par mois, imports depuis Google Drive et URL publiques, sans publicité. Pro 18 €/mois — tout Lite, 15 heures d’analyse IA par mois, exports rapides illimités. Premium 45 €/mois — tout Pro, 50 heures d’analyse IA par mois, support prioritaire et accès aux dernières fonctions bêta."
   },
+  "3d-ai-studio": {
+    "summary_fr": "Boîte à outils IA qui transforme un texte ou une image en assets 3D, avec aussi des outils de génération et de retouche d’image dans le même studio.",
+    "description_fr": "Boîte à outils IA qui transforme un texte ou une image en assets 3D, avec aussi des outils de génération et de retouche d’image dans le même studio.",
+    "features_fr": [
+      "Texte vers 3D et image vers 3D, avec téléchargement dans tous les formats",
+      "Génération et retouche d’image, édition de textures, remaillage et rigging dans le même studio",
+      "Crédits mensuels (1 000, 3 500 ou 18 000) et connecteur MCP ; l’offre supérieure ajoute un espace d’équipe avec 3 places",
+      "Crédits gratuits pour démarrer ; offres payantes (Basic, Studio, Pro) et packs de crédits à l’unité. Aucun montant n’est indiqué ici"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre 3daistudio.com et commence avec les crédits gratuits.",
+        "description": "Ouvre 3daistudio.com et commence avec les crédits gratuits.",
+        "links": [
+          {
+            "label": "3D AI Studio",
+            "url": "https://www.3daistudio.com/"
+          }
+        ]
+      },
+      {
+        "title": "Écris un prompt ou importe une image, puis génère un asset 3D et télécharge-le dans le...",
+        "description": "Écris un prompt ou importe une image, puis génère un asset 3D et télécharge-le dans le format voulu."
+      },
+      {
+        "title": "Prends un abonnement ou un pack de crédits sur la page des tarifs quand tu as besoin de...",
+        "description": "Prends un abonnement ou un pack de crédits sur la page des tarifs quand tu as besoin de plus de volume."
+      }
+    ],
+    "pricingNote_fr": "Des crédits gratuits sont offerts aux nouveaux utilisateurs ; aucune offre gratuite durable avec quota précis n’est indiquée (Premium). Offres payantes : Basic (1 000 crédits par mois), Studio (3 500 crédits par mois) et Pro (18 000 crédits par mois, 3 places d’équipe), en facturation mensuelle ou annuelle, plus des packs de crédits à l’unité sans abonnement. Aucun montant n’est indiqué car les tarifs mensuels ne sont pas entièrement confirmés."
+  },
   "abacus-chatllm": {
     "summary_fr": "Un abonnement unique pour accéder à de nombreux modèles d'IA et agents.",
     "description_fr": "ChatLLM d'Abacus.AI regroupe dans une seule interface les principaux modèles de langage et de génération d'images, avec un routage automatique vers le modèle le plus adapté. L'offre inclut aussi des agents capables de chercher sur le web, d'analyser des documents ou de créer des applications simples.",
@@ -3217,6 +3248,37 @@
     ],
     "pricingNote_fr": "Détails tarifaires sur artbreeder.com : consulte la page officielle."
   },
+  "article-forge": {
+    "summary_fr": "Rédacteur IA qui génère des articles complets orientés SEO à partir d’un sujet en un clic, avec une seule offre Standard.",
+    "description_fr": "Rédacteur IA qui génère des articles complets orientés SEO à partir d’un sujet en un clic, avec une seule offre Standard.",
+    "features_fr": [
+      "Génère des articles de plus de 1 500 mots à partir d’un sujet",
+      "Génération d’articles en masse, publication automatique sur les blogs et accès API",
+      "Contenu qui passe Copyscape",
+      "Essai gratuit de 5 jours ; Standard à 11,92 € par mois en facturation annuelle ou 24,75 € par mois en facturation mensuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre articleforge.com et lance l’essai gratuit de 5 jours.",
+        "description": "Ouvre articleforge.com et lance l’essai gratuit de 5 jours.",
+        "links": [
+          {
+            "label": "Article Forge",
+            "url": "https://www.articleforge.com/"
+          }
+        ]
+      },
+      {
+        "title": "Saisis un sujet et des mots-clés, puis génère un article.",
+        "description": "Saisis un sujet et des mots-clés, puis génère un article."
+      },
+      {
+        "title": "Relis, modifie et publie-le, ou connecte ton blog pour la publication automatique.",
+        "description": "Relis, modifie et publie-le, ou connecte ton blog pour la publication automatique."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit de 5 jours ; aucune offre gratuite durable n’est indiquée (Premium). Standard : 24,75 € par mois en facturation mensuelle, ou 11,92 € par mois en facturation annuelle, avec 25 000 mots par mois et 1 utilisateur. Business est sur mesure (500 000 mots et plus, utilisateurs sur mesure)."
+  },
   "articos": {
     "summary_fr": "Plateforme d’études utilisateurs IA : entretiens avec des utilisateurs synthétiques et rapport complet en moins de 30 minutes. Essai 14 jours, 900 crédits, sans carte.",
     "description_fr": "Plateforme d’études utilisateurs IA : entretiens avec des utilisateurs synthétiques et rapport complet en moins de 30 minutes. Essai 14 jours, 900 crédits, sans carte.",
@@ -3385,6 +3447,37 @@
       "questions de code"
     ],
     "pricingNote_fr": "Détails tarifaires sur askcodi.com : consulte la page officielle."
+  },
+  "askyourdatabase": {
+    "summary_fr": "Permet d’interroger des bases de données en langage naturel, avec une application de bureau pour les analystes et un chatbot pour les visiteurs de ton site.",
+    "description_fr": "Permet d’interroger des bases de données en langage naturel, avec une application de bureau pour les analystes et un chatbot pour les visiteurs de ton site.",
+    "features_fr": [
+      "Discussion avec la base de données en langage naturel sur le bureau, avec des modèles comme Claude Haiku 4.5, GPT-4.1 et Claude Sonnet 5",
+      "Chatbot de site web pour tes clients, jusqu’à 6 chatbots, constructeur de tableaux de bord, avec ton logo et ta marque",
+      "Déploiements Enterprise et sur site sur demande",
+      "Desktop à 44,93 € par siège et par mois ou 35,76 € en facturation annuelle ; chatbot de site à partir de 136,61 € par mois"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre askyourdatabase.com et choisis Desktop (par siège) ou le chatbot de site web.",
+        "description": "Ouvre askyourdatabase.com et choisis Desktop (par siège) ou le chatbot de site web.",
+        "links": [
+          {
+            "label": "AskYourDatabase",
+            "url": "https://www.askyourdatabase.com/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte ta base de données.",
+        "description": "Connecte ta base de données."
+      },
+      {
+        "title": "Pose tes questions en langage naturel.",
+        "description": "Pose tes questions en langage naturel."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : aucune offre gratuite durable n’est indiquée. Desktop Ultimate : 44,93 € par siège et par mois, ou 35,76 € par siège et par mois en facturation annuelle. Chatbot de site web : Scale 136,61 €/mois avec 1 000 questions incluses ; Established 301,64 €/mois avec 1 500 questions incluses ; questions supplémentaires 0,14 € chacune sur les deux offres. Enterprise et déploiement sur site sont sur mesure."
   },
   "askyourpdf": {
     "summary_fr": "Chatbot IA pour PDF et sites web : entraîne un agent sur tes documents, discute avec eux et intègre les réponses pour tes visiteurs.",
@@ -4305,6 +4398,37 @@
       "music",
       "catalogue"
     ]
+  },
+  "bannerbear": {
+    "summary_fr": "API et workflows no-code qui génèrent automatiquement des images, des bannières et d’autres visuels à partir de modèles, à grande échelle.",
+    "description_fr": "API et workflows no-code qui génèrent automatiquement des images, des bannières et d’autres visuels à partir de modèles, à grande échelle.",
+    "features_fr": [
+      "API REST, MCP et plus de 50 intégrations pour générer des images à partir de modèles",
+      "Formulaires et workflows pour automatiser images, vidéos et PDF à partir de modèles",
+      "Quotas mensuels de crédits API (1 000, 10 000 ou 50 000) et de crédits IA sur l’offre d’entrée",
+      "Essai gratuit avec 30 crédits API et sans carte ; offres à 44,93 €, 136,61 € et 274,14 € par mois"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre bannerbear.com et lance l’essai gratuit, sans carte.",
+        "description": "Ouvre bannerbear.com et lance l’essai gratuit, sans carte.",
+        "links": [
+          {
+            "label": "Bannerbear",
+            "url": "https://www.bannerbear.com/"
+          }
+        ]
+      },
+      {
+        "title": "Crée un modèle, puis connecte l’API ou une intégration pour le remplir avec tes données.",
+        "description": "Crée un modèle, puis connecte l’API ou une intégration pour le remplir avec tes données."
+      },
+      {
+        "title": "Choisis Automate, Scale ou Enterprise quand les crédits d’essai sont épuisés.",
+        "description": "Choisis Automate, Scale ou Enterprise quand les crédits d’essai sont épuisés."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit avec 30 crédits API et sans carte ; aucune offre gratuite durable n’est indiquée (Premium). Automate : 44,93 €/mois (1 000 crédits API et 200 crédits IA). Scale : 136,61 €/mois (10 000 crédits API). Enterprise : 274,14 €/mois (50 000 crédits API, avec Instant URLs, S3 personnalisé, membres d’équipe et 2FA)."
   },
   "bardeen": {
     "summary_fr": "Outil de grattage Web et d'enrichissement basé sur un navigateur pour rechercher et qualifier des prospects.",
@@ -5685,6 +5809,37 @@
       "generative",
       "api"
     ]
+  },
+  "bricks": {
+    "summary_fr": "Espace de travail IA pour les tableurs, tableaux de bord et documents, avec une offre gratuite et des offres Premium et Pro par siège.",
+    "description_fr": "Espace de travail IA pour les tableurs, tableaux de bord et documents, avec une offre gratuite et des offres Premium et Pro par siège.",
+    "features_fr": [
+      "Messages IA qui construisent des tableaux de bord et analysent les données dans un espace collaboratif",
+      "Fonctionne avec des fichiers PDF, PPTX et XLSX, avec un tableau visuel et des outils de documents",
+      "Offre gratuite de 20 messages IA par mois pour des équipes jusqu’à 3 personnes",
+      "Premium à partir de 16,04 € par siège et par mois avec l’option annuelle (22,92 € en facturation mensuelle) ; Pro avec messages IA illimités"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre thebricks.com et commence gratuitement.",
+        "description": "Ouvre thebricks.com et commence gratuitement.",
+        "links": [
+          {
+            "label": "Bricks",
+            "url": "https://www.thebricks.com/"
+          }
+        ]
+      },
+      {
+        "title": "Importe un tableur ou un document et demande à l’IA de construire un tableau de bord ou...",
+        "description": "Importe un tableur ou un document et demande à l’IA de construire un tableau de bord ou une analyse."
+      },
+      {
+        "title": "Passe à Premium ou Pro pour plus de messages IA et des équipes plus grandes.",
+        "description": "Passe à Premium ou Pro pour plus de messages IA et des équipes plus grandes."
+      }
+    ],
+    "pricingNote_fr": "Gratuit : 0 € par utilisateur et par mois, 20 messages IA par mois, équipes jusqu’à 3 personnes. Premium : 22,92 € par siège et par mois, ou 16,04 € par siège et par mois avec l’option annuelle (200 messages IA par mois, équipes jusqu’à 200 personnes). Pro : 91,68 € par siège et par mois, ou 64,18 € par siège et par mois avec l’option annuelle (messages IA illimités). Enterprise est sur mesure, pour les équipes de 200 personnes ou plus."
   },
   "brightedge": {
     "summary_fr": "BrightEdge est une plateforme de SEO et de performance de contenu fondée sur l'IA, qui permet aux spécialistes du marketing de découvrir des opportunités, d'optimiser le contenu et de suivre les classements. Sa suite analytique transforme les données de recherche en enseignements exploitables.",
@@ -8774,6 +8929,68 @@
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
   },
+  "color-magic": {
+    "summary_fr": "Générateur de palettes de couleurs IA gratuit : saisis une ambiance, une marque ou un nom, ou importe une image, et obtiens des harmonies de couleurs à exporter.",
+    "description_fr": "Générateur de palettes de couleurs IA gratuit : saisis une ambiance, une marque ou un nom, ou importe une image, et obtiens des harmonies de couleurs à exporter.",
+    "features_fr": [
+      "Palettes générées à partir d’un texte, d’un code hexadécimal ou d’une image",
+      "Mélangeur de couleurs, vérificateur de contraste et générateur de nuances",
+      "Export en HEX, RVB et TSL",
+      "Gratuit pour le générateur de palettes"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre colormagic.app et saisis un nom, une ambiance ou un code hexadécimal, ou importe...",
+        "description": "Ouvre colormagic.app et saisis un nom, une ambiance ou un code hexadécimal, ou importe une image.",
+        "links": [
+          {
+            "label": "Color Magic",
+            "url": "https://colormagic.app/"
+          }
+        ]
+      },
+      {
+        "title": "Clique sur Generate Color Palette.",
+        "description": "Clique sur Generate Color Palette."
+      },
+      {
+        "title": "Copie ou exporte les couleurs dans le format voulu.",
+        "description": "Copie ou exporte les couleurs dans le format voulu."
+      }
+    ],
+    "pricingNote_fr": "Gratuit pour le générateur de palettes. La page d’accueil annonce aussi un générateur d’images IA ; aucun prix n’est publié pour lui, donc aucun n’est indiqué ici."
+  },
+  "colorize": {
+    "summary_fr": "Outil en ligne qui colorise et restaure les photos en noir et blanc, avec un aperçu gratuit et des packs de crédits à l’unité.",
+    "description_fr": "Outil en ligne qui colorise et restaure les photos en noir et blanc, avec un aperçu gratuit et des packs de crédits à l’unité.",
+    "features_fr": [
+      "Colorisation par IA de photos en noir et blanc avec plusieurs modèles ; le modèle V12 utilise 4 crédits par photo",
+      "Aperçu gratuit sur la page d’accueil avant d’acheter",
+      "Pas d’abonnement : tu paies une fois un pack de crédits",
+      "Packs à 11,00 € pour 50 crédits, 44,93 € pour 250 crédits et 182,45 € pour 1 250 crédits"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre colorize.cc et importe une photo en noir et blanc.",
+        "description": "Ouvre colorize.cc et importe une photo en noir et blanc.",
+        "links": [
+          {
+            "label": "Colorize",
+            "url": "https://colorize.cc/"
+          }
+        ]
+      },
+      {
+        "title": "Regarde l’aperçu gratuit du résultat colorisé.",
+        "description": "Regarde l’aperçu gratuit du résultat colorisé."
+      },
+      {
+        "title": "Achète un pack de crédits pour télécharger la photo terminée.",
+        "description": "Achète un pack de crédits pour télécharger la photo terminée."
+      }
+    ],
+    "pricingNote_fr": "Aperçu gratuit ; pas d’offre gratuite durable et pas d’abonnement (Premium). Packs de crédits à l’unité : 11,00 € pour 50 crédits (0,22 € le crédit), 44,93 € pour 250 crédits, 182,45 € pour 1 250 crédits. Le modèle V12 utilise 4 crédits par photo."
+  },
   "colormind": {
     "summary_fr": "Générateur de palettes de couleurs par apprentissage automatique.",
     "description_fr": "Colormind propose des palettes apprises à partir de photos, films et œuvres d'art, et permet de les prévisualiser sur un modèle de site. Il est gratuit et dispose d'une API simple.",
@@ -8973,6 +9190,37 @@
       "IA",
       "catalogue"
     ]
+  },
+  "compose-ai": {
+    "summary_fr": "Extension de navigateur qui écrit, reformule et rédige des réponses d’e-mail avec l’IA, avec une offre Basic gratuite plus Premium et Ultimate.",
+    "description_fr": "Extension de navigateur qui écrit, reformule et rédige des réponses d’e-mail avec l’IA, avec une offre Basic gratuite plus Premium et Ultimate.",
+    "features_fr": [
+      "Écriture IA dans le navigateur : tape // pour dire à l’IA ce qu’elle doit écrire",
+      "Reformule, réécris, raccourcis et développe ton texte",
+      "Brouillons de réponses d’e-mail complètes en un clic et saisie semi-automatique assistée par l’IA",
+      "Offre Basic gratuite (1 500 mots par mois) ; Premium à 9,16 € par mois en facturation annuelle ; essai de 7 jours des offres payantes"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Installe l’extension Compose AI depuis compose.ai et inscris-toi à l’offre Basic gratuite.",
+        "description": "Installe l’extension Compose AI depuis compose.ai et inscris-toi à l’offre Basic gratuite.",
+        "links": [
+          {
+            "label": "Compose AI",
+            "url": "https://www.compose.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Tape // dans n’importe quel champ de texte et décris ce que tu veux écrire, ou...",
+        "description": "Tape // dans n’importe quel champ de texte et décris ce que tu veux écrire, ou sélectionne du texte pour le reformuler."
+      },
+      {
+        "title": "Passe à Premium ou Ultimate pour plus de mots et des outils illimités.",
+        "description": "Passe à Premium ou Ultimate pour plus de mots et des outils illimités."
+      }
+    ],
+    "pricingNote_fr": "Basic : gratuit, avec 1 500 mots générés par l’IA et 25 reformulations par mois. Premium : 9,16 € par mois, facturé 109,91 € par an (25 000 mots par mois et reformulation illimitée). Ultimate : 27,50 € par mois, facturé 329,95 € par an (mots illimités). Un essai de 7 jours est proposé sur Premium et Ultimate. Seuls les prix en facturation annuelle affichés sur la page des tarifs sont indiqués ici ; la facturation mensuelle existe aussi."
   },
   "connected-papers": {
     "summary_fr": "Outil visuel qui crée des graphiques d'articles académiques liés à un article choisi.",
@@ -13283,6 +13531,37 @@
       }
     ],
     "pricingNote_fr": "Gratuit 0 €/mois, pour toujours — explications de surlignage illimitées, questions de suivi, import Zotero, modèles IA de base. Pro 14 €/mois, essai de 7 jours — explications des graphiques, figures et équations, GPT-6 Sol, plans automatiques, surlignages enregistrés. Teams — contacter l’éditeur. Une facturation annuelle avec 25 % de réduction est proposée."
+  },
+  "exploratory": {
+    "summary_fr": "Plateforme de workflow analytique pour préparer, visualiser et partager des données, en application de bureau ou sur un serveur hébergé ou sur site.",
+    "description_fr": "Plateforme de workflow analytique pour préparer, visualiser et partager des données, en application de bureau ou sur un serveur hébergé ou sur site.",
+    "features_fr": [
+      "Préparation, visualisation et collaboration sur les données pour les analystes",
+      "Offres Exploratory Desktop pour les individus et les équipes jusqu’à 20, 50 ou 100 membres",
+      "Exploratory Server : hébergé ou sur site, en facturation annuelle uniquement",
+      "Desktop à partir de 44,93 € par mois en facturation annuelle ; serveur hébergé à partir de 540,94 € par mois"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre exploratory.io et lance l’essai gratuit d’une offre Desktop.",
+        "description": "Ouvre exploratory.io et lance l’essai gratuit d’une offre Desktop.",
+        "links": [
+          {
+            "label": "Exploratory",
+            "url": "https://exploratory.io/"
+          }
+        ]
+      },
+      {
+        "title": "Installe Exploratory Desktop et importe tes données.",
+        "description": "Installe Exploratory Desktop et importe tes données."
+      },
+      {
+        "title": "Passe à Server (hébergé ou sur site) si tu as besoin d’un environnement partagé.",
+        "description": "Passe à Server (hébergé ou sur site) si tu as besoin d’un environnement partagé."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit sur les offres payantes ; aucune offre gratuite durable n’est indiquée (Premium). Exploratory Desktop, par mois en facturation annuelle ou par mois en facturation mensuelle : Personal 44,93 € ou 54,09 € ; Business 90,77 € ou 109,10 € (jusqu’à 20 membres) ; Business Plus 108,19 € ou 136,61 € (jusqu’à 50 membres) ; Business Premier 274,14 € ou 365,82 € (jusqu’à 100 membres). Exploratory Server, facturation annuelle uniquement : Standard 540,94 €/mois ; Plus 815,99 €/mois ; On-Prem 297,06 €/mois. L’offre hébergée démarre à partir de 540,94 €/mois."
   },
   "fabric-so": {
     "summary_fr": "Espace de travail IA qui relie fichiers, notes et liens.",
@@ -19925,6 +20204,37 @@
     ],
     "pricingNote_fr": "L’accord vocal, l’auto-tune, l’édition note à note, les harmonies, l’enregistrement, le générateur de backing band, le mixage multipiste, la détection de tonalité/BPM et l’export MIDI sont gratuits et illimités. Un quota mensuel gratuit couvre les exports audio, l’isolation IA et l’assistant IA. IchiPitchy Pro 6 €/mois ou 53 €/an retire ces limites et ajoute la génération de pistes IA."
   },
+  "iconifyai": {
+    "summary_fr": "Générateur d’icônes IA qui transforme un prompt en icônes d’application et en logos dans plusieurs styles, vendu en packs de crédits.",
+    "description_fr": "Générateur d’icônes IA qui transforme un prompt en icônes d’application et en logos dans plusieurs styles, vendu en packs de crédits.",
+    "features_fr": [
+      "Génération d’icônes à partir d’un texte, avec 11 styles d’icônes",
+      "Résultat en moins d’une minute ; 1 crédit = 1 icône",
+      "Packs de crédits sans abonnement",
+      "Packs à 15,59 € pour 80 crédits, 22,00 € pour 200 crédits et 33,92 € pour 450 crédits"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre iconifyai.com et décris l’icône dont tu as besoin.",
+        "description": "Ouvre iconifyai.com et décris l’icône dont tu as besoin.",
+        "links": [
+          {
+            "label": "IconifyAI",
+            "url": "https://www.iconifyai.com/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis un style et achète un pack de crédits.",
+        "description": "Choisis un style et achète un pack de crédits."
+      },
+      {
+        "title": "Génère tes icônes et télécharge-les.",
+        "description": "Génère tes icônes et télécharge-les."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : aucune offre gratuite durable n’est indiquée. Packs de crédits : 15,59 € pour 80 crédits (0,19 € l’icône), 22,00 € pour 200 crédits (0,11 € l’icône), 33,92 € pour 450 crédits (0,07 € l’icône). 1 crédit = 1 icône."
+  },
   "ideogram": {
     "summary_fr": "Ideogram est un outil d'art par IA centré sur la génération d'images comportant du texte et de la typographie. Il permet de créer des affiches, des contenus pour les réseaux sociaux et des graphismes, tous visuellement engageants, en combinant une génération artistique par IA avec des polices et des mises en page personnalisables. Ideogram excelle à produire des images qui intègrent un texte lisible et stylisé.",
     "description_fr": "Ideogram est un outil d'art par IA centré sur la génération d'images comportant du texte et de la typographie. Il permet de créer des affiches, des contenus pour les réseaux sociaux et des graphismes, tous visuellement engageants, en combinant une génération artistique par IA avec des polices et des mises en page personnalisables. Ideogram excelle à produire des images qui intègrent un texte lisible et stylisé. Intégration du texte : génère des images avec un texte intégré et stylisé. Contrôles typographiques : personnalise les polices, la taille et le placement. Art à partir de prompts : créez des visuels uniques à partir de descriptions. Modèles : mises en page prêtes à l'emploi pour les affiches et les graphismes.",
@@ -23611,6 +23921,37 @@
     ],
     "pricingNote_fr": "Consulte lavender.ai pour les formules et limites actuelles."
   },
+  "layer": {
+    "summary_fr": "Studio créatif pour l’image, la vidéo, la 3D et l’audio avec plus de 500 modèles, facturé à l’usage en Creative Units, sans frais par siège.",
+    "description_fr": "Studio créatif pour l’image, la vidéo, la 3D et l’audio avec plus de 500 modèles, facturé à l’usage en Creative Units, sans frais par siège.",
+    "features_fr": [
+      "Image, vidéo, 3D et audio avec accès à plus de 500 modèles, et entraînement de styles",
+      "Facturation à l’usage en Creative Units (CU) : membres illimités, pas de frais par siège",
+      "Les unités non utilisées sont reportées au mois suivant",
+      "Abonnement à partir de 55,01 €/mois pour 1 000 CU ; packs à l’unité à partir de 36,67 € les 500 CU"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre layer.ai et crée un espace de travail ; il n’y a pas de frais par siège.",
+        "description": "Ouvre layer.ai et crée un espace de travail ; il n’y a pas de frais par siège.",
+        "links": [
+          {
+            "label": "Layer",
+            "url": "https://layer.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis un modèle et génère des images, des vidéos, de la 3D ou de l’audio.",
+        "description": "Choisis un modèle et génère des images, des vidéos, de la 3D ou de l’audio."
+      },
+      {
+        "title": "Prends un abonnement ou un pack de Creative Units à l’unité sur la page des tarifs.",
+        "description": "Prends un abonnement ou un pack de Creative Units à l’unité sur la page des tarifs."
+      }
+    ],
+    "pricingNote_fr": "Facturation à l’usage : 0 € par siège, membres illimités ; tu paies des Creative Units (CU), chaque génération en consomme. Abonnement : à partir de 55,01 €/mois pour 1 000 CU, et chaque tranche supplémentaire de 1 000 CU ajoute 55,01 €/mois ; les unités non utilisées sont reportées. Les packs à l’unité démarrent à 36,67 € les 500 CU. Aucune offre d’usage gratuite durable n’est indiquée (Premium)."
+  },
   "layergrab": {
     "summary_fr": "Découpe une image en calques nommés et éditables (jusqu’à 16), reconstitue le fond, et exporte en PNG, ZIP ou PSD, avec des plugins Photoshop, Figma, Sketch et Chrome.",
     "description_fr": "Découpe une image en calques nommés et éditables (jusqu’à 16), reconstitue le fond, et exporte en PNG, ZIP ou PSD, avec des plugins Photoshop, Figma, Sketch et Chrome.",
@@ -23678,6 +24019,37 @@
       "correcteur"
     ],
     "pricingNote_fr": "Offre payante ; consulte la page tarifs pour les formules en vigueur."
+  },
+  "leap": {
+    "summary_fr": "Studio d’images et de vidéos multi-modèles facturé à la génération avec un solde rechargeable, sans abonnement, et un pass images de 7 jours en option.",
+    "description_fr": "Studio d’images et de vidéos multi-modèles facturé à la génération avec un solde rechargeable, sans abonnement, et un pass images de 7 jours en option.",
+    "features_fr": [
+      "Studio d’images et de vidéos avec des modèles de nombreux fournisseurs et un seul solde pour le studio, l’API et les agents",
+      "Le prix exact de chaque génération est affiché avant son lancement",
+      "Pas d’abonnement ni de forfaits de crédits : paiement à l’usage",
+      "Recharge à partir de 4,58 € ; pass Unlimited Images de 7 jours en option à 8,25 € (usage raisonnable de 15 images par jour)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre tryleap.ai et recharge ton solde à partir du montant minimum.",
+        "description": "Ouvre tryleap.ai et recharge ton solde à partir du montant minimum.",
+        "links": [
+          {
+            "label": "Leap",
+            "url": "https://www.tryleap.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis un modèle et regarde le prix exact affiché avant la génération.",
+        "description": "Choisis un modèle et regarde le prix exact affiché avant la génération."
+      },
+      {
+        "title": "Génère dans le studio, ou prends le pass images de 7 jours si tu génères beaucoup...",
+        "description": "Génère dans le studio, ou prends le pass images de 7 jours si tu génères beaucoup d’images."
+      }
+    ],
+    "pricingNote_fr": "Paiement à l’usage, sans abonnement : tu recharges un solde à partir de 4,58 € (sans frais de carte pour la première recharge) et chaque génération affiche son prix exact avant de démarrer. Pass Unlimited Images de 7 jours en option pour Nano Banana 2 : 8,25 €, avec un usage raisonnable de 15 images par jour. Aucun solde gratuit durable n’est indiqué (Premium)."
   },
   "leapsome": {
     "summary_fr": "Plateforme RH pour la performance, l'engagement et les objectifs.",
@@ -28040,6 +28412,37 @@
       "catalogue"
     ]
   },
+  "mootion": {
+    "summary_fr": "Studio vidéo IA qui transforme du texte, des scripts, des idées ou des images en clips cinématographiques, avec des offres de crédits mensuelles et annuelles et des recharges.",
+    "description_fr": "Studio vidéo IA qui transforme du texte, des scripts, des idées ou des images en clips cinématographiques, avec des offres de crédits mensuelles et annuelles et des recharges.",
+    "features_fr": [
+      "Texte vers vidéo et image vers vidéo, avec des modèles premium listés sur la page des tarifs",
+      "Scripts, retouche d’image par IA, voix off réalistes et bibliothèque de personnages",
+      "Six offres de 1 000 à 80 000 crédits par mois, dont une offre EDU",
+      "Standard à partir de 11,00 € par mois en facturation annuelle ou 13,75 € par mois en facturation mensuelle ; recharges à partir de 4,58 € les 500 crédits"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre mootion.com et choisis une offre, mensuelle ou annuelle.",
+        "description": "Ouvre mootion.com et choisis une offre, mensuelle ou annuelle.",
+        "links": [
+          {
+            "label": "Mootion",
+            "url": "https://www.mootion.com/"
+          }
+        ]
+      },
+      {
+        "title": "Saisis un texte, un script ou une image et génère ta vidéo.",
+        "description": "Saisis un texte, un script ou une image et génère ta vidéo."
+      },
+      {
+        "title": "Achète une recharge de crédits si tu en manques en cours de mois.",
+        "description": "Achète une recharge de crédits si tu en manques en cours de mois."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : aucune offre gratuite durable n’est indiquée. Par mois en facturation mensuelle, ou par mois en facturation annuelle : Standard 13,75 € ou 11,00 € (1 500 crédits par mois) ; Plus 22,92 € ou 18,34 € (3 000 crédits) ; Pro 45,84 € ou 36,67 € (8 000 crédits) ; Max 183,37 € ou 146,69 € (32 000 crédits) ; Ultra 458,42 € ou 366,74 € (80 000 crédits) ; EDU 5,50 € ou 4,58 € (1 000 crédits). Les recharges de crédits démarrent à 4,58 € les 500 crédits pour les utilisateurs payants actifs."
+  },
   "morgen": {
     "summary_fr": "Agenda et planificateur de tâches assisté par IA.",
     "description_fr": "Morgen regroupe tous tes calendriers et tâches, puis place automatiquement les tâches dans ton agenda selon tes priorités et ta disponibilité. Il s'intègre à Todoist, Notion, ClickUp et d'autres.",
@@ -29708,6 +30111,37 @@
       "catalogue"
     ],
     "pricingNote_fr": "Détails tarifaires sur notegpt.io : consulte la page officielle."
+  },
+  "noteslide": {
+    "summary_fr": "Transforme les PDF NotebookLM, les diapositives en image et les présentations figées en présentations modifiables, avec des crédits par page ou par image.",
+    "description_fr": "Transforme les PDF NotebookLM, les diapositives en image et les présentations figées en présentations modifiables, avec des crédits par page ou par image.",
+    "features_fr": [
+      "Convertit les PDF NotebookLM, les diapositives en image et les présentations figées en présentations modifiables",
+      "1 crédit = 1 page ou image ; le coût est affiché avant que tu confirmes",
+      "Offre gratuite avec 5 crédits ; offres payantes avec 200, 600 ou 3 000 crédits par mois",
+      "Offres payantes à partir de 11,00 €/mois en facturation annuelle ou 18,34 €/mois en facturation mensuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre codia.ai/noteslide et commence avec l’offre gratuite de 5 crédits.",
+        "description": "Ouvre codia.ai/noteslide et commence avec l’offre gratuite de 5 crédits.",
+        "links": [
+          {
+            "label": "NoteSlide",
+            "url": "https://codia.ai/noteslide"
+          }
+        ]
+      },
+      {
+        "title": "Importe un PDF, des diapositives en image ou une présentation figée à convertir.",
+        "description": "Importe un PDF, des diapositives en image ou une présentation figée à convertir."
+      },
+      {
+        "title": "Passe à Starter, Pro ou Ultra pour plus de crédits chaque mois.",
+        "description": "Passe à Starter, Pro ou Ultra pour plus de crédits chaque mois."
+      }
+    ],
+    "pricingNote_fr": "Offre gratuite avec 5 crédits. Starter : 18,34 €/mois, ou 11,00 €/mois en facturation annuelle (200 crédits par mois). Pro : 44,93 €/mois, ou 26,59 €/mois en facturation annuelle (600 crédits). Ultra : 183,37 €/mois, ou 110,02 €/mois en facturation annuelle (3 000 crédits). 1 crédit = 1 page ou image. Des offres Enterprise sont disponibles sur demande. Cela concerne NoteSlide uniquement ; les autres produits Codia ont leurs propres tarifs."
   },
   "notion-ai": {
     "summary_fr": "Un seul outil qui fait tout. Rechercher, générer, analyser et discuter, directement dans Notion.",
@@ -31911,6 +32345,37 @@
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
   },
+  "photo-ai": {
+    "summary_fr": "Service qui génère des photos et des vidéos IA de toi, sous forme d’offres mensuelles ou annuelles à crédits.",
+    "description_fr": "Service qui génère des photos et des vidéos IA de toi, sous forme d’offres mensuelles ou annuelles à crédits.",
+    "features_fr": [
+      "Photos et vidéos IA de toi, avec des packs pour les looks rencontres, mode, professionnel et réseaux sociaux",
+      "Quatre offres avec crédits mensuels (50, 1 000, 3 000 ou 10 000)",
+      "Les crédits fonctionnent sur tous les outils IA du service, y compris les modèles d’image et de vidéo",
+      "Starter à partir de 8,25 €/mois en facturation annuelle ou 17,42 €/mois en facturation mensuelle ; Ultra jusqu’à 90,77 €/mois en facturation annuelle ou 182,45 €/mois en facturation mensuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre photoai.com et choisis une offre sur la page des tarifs, mensuelle ou annuelle.",
+        "description": "Ouvre photoai.com et choisis une offre sur la page des tarifs, mensuelle ou annuelle.",
+        "links": [
+          {
+            "label": "Photo AI",
+            "url": "https://photoai.com/"
+          }
+        ]
+      },
+      {
+        "title": "Importe quelques photos de toi pour entraîner ton modèle.",
+        "description": "Importe quelques photos de toi pour entraîner ton modèle."
+      },
+      {
+        "title": "Choisis un pack de photos ou un outil vidéo et génère avec tes crédits mensuels.",
+        "description": "Choisis un pack de photos ou un outil vidéo et génère avec tes crédits mensuels."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : aucune offre gratuite durable n’est indiquée. Starter : 17,42 €/mois en facturation mensuelle, ou 8,25 €/mois en facturation annuelle (50 crédits par mois). Pro : 44,93 €/mois, ou 26,59 €/mois en facturation annuelle (1 000 crédits). Max : 90,77 €/mois, ou 44,93 €/mois en facturation annuelle (3 000 crédits). Ultra : 182,45 €/mois, ou 90,77 €/mois en facturation annuelle (10 000 crédits)."
+  },
   "photoleapapp": {
     "summary_fr": "Retouche photo et création d'images IA sur mobile (Lightricks).",
     "description_fr": "Photoleap, de Lightricks, propose sur iPhone et Android des outils génératifs : suppression d'objets, fonds IA, changement de style, animation de photos et création d'avatars. Il s'adresse aux créateurs mobiles.",
@@ -33398,6 +33863,37 @@
     ],
     "pricingNote_fr": "Détails tarifaires sur powerbi.microsoft.com : consulte la page officielle."
   },
+  "powerdrill": {
+    "summary_fr": "Espace de travail IA pour explorer des données avec des agents qui gardent la mémoire entre les analyses, avec une offre gratuite et des offres payantes Pro, Plus et Premium.",
+    "description_fr": "Espace de travail IA pour explorer des données avec des agents qui gardent la mémoire entre les analyses, avec une offre gratuite et des offres payantes Pro, Plus et Premium.",
+    "features_fr": [
+      "Espace de travail avec agents IA pour explorer les données, avec mémoire entre les analyses",
+      "Importe des fichiers Excel, CSV, PDF et des documents, discute avec l’agent et génère des présentations, documents et feuilles",
+      "Tâches planifiées sur les offres payantes, et offre Team Pro facturée par siège",
+      "Offre gratuite avec 1 000 crédits renouvelés chaque jour ; offres payantes à partir de 182,45 € par an en facturation annuelle (Pro)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre powerdrill.ai et commence avec l’offre gratuite.",
+        "description": "Ouvre powerdrill.ai et commence avec l’offre gratuite.",
+        "links": [
+          {
+            "label": "Powerdrill",
+            "url": "https://powerdrill.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Importe ou connecte tes données et discute avec l’agent.",
+        "description": "Importe ou connecte tes données et discute avec l’agent."
+      },
+      {
+        "title": "Passe à Pro, Plus, Premium ou Team Pro quand tu as besoin de plus de capacité.",
+        "description": "Passe à Pro, Plus, Premium ou Team Pro quand tu as besoin de plus de capacité."
+      }
+    ],
+    "pricingNote_fr": "Offre gratuite : 0 €, avec 1 000 crédits renouvelés chaque jour. Tarifs annuels habituels, en facturation annuelle : Pro 182,45 € par an, Plus 365,82 € par an, Premium 1 824,52 € par an. Team Pro coûte le même montant que Pro par siège. Une remise de 20 % sur la première année est proposée sur la page ; c’est une promotion, pas le prix habituel,."
+  },
   "powsight": {
     "summary_fr": "Espace d’intelligence growth pour fondateurs SaaS, avec des agents spécialisés revenu, marketing, produit et avancement. Essai de sept jours sur les offres publiques.",
     "description_fr": "Espace d’intelligence growth pour fondateurs SaaS, avec des agents spécialisés revenu, marketing, produit et avancement. Essai de sept jours sur les offres publiques.",
@@ -33655,6 +34151,37 @@
       }
     ],
     "pricingNote_fr": "Starter 0 € — 200 crédits IA (crédits annuels par cycle de facturation), modèle et agent IA de départ, jusqu’à 20 diapositives. Pro 18 €/mois facturés à l’année (217 €/an) — 5 000 crédits, fonctions IA avancées, export PowerPoint haute qualité, suivi et analytique des présentations, personnalisation de marque. Gold 90 €/mois facturés à l’année (1 086 €/an) — 50 000 crédits, toutes les fonctions Pro, modèles et agents IA de pointe, personnalisation de marque avancée, base de connaissances partagée."
+  },
+  "preset": {
+    "summary_fr": "Apache Superset hébergé dans le cloud : une offre gratuite jusqu’à 5 utilisateurs, puis des offres Professional par utilisateur et des licences de lecteurs intégrés.",
+    "description_fr": "Apache Superset hébergé dans le cloud : une offre gratuite jusqu’à 5 utilisateurs, puis des offres Professional par utilisateur et des licences de lecteurs intégrés.",
+    "features_fr": [
+      "Apache Superset géré (Preset Cloud) avec tableaux de bord et graphiques illimités et plus de 50 types de visualisation",
+      "Tableaux de bord intégrés à ta propre application, avec des licences Embedded Dashboard Viewer",
+      "Essai de 14 jours de l’offre Professional",
+      "Gratuit jusqu’à 5 utilisateurs ; Professional à 18,34 € par utilisateur et par mois en facturation annuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre preset.io et commence avec l’offre gratuite Starter.",
+        "description": "Ouvre preset.io et commence avec l’offre gratuite Starter.",
+        "links": [
+          {
+            "label": "Preset",
+            "url": "https://preset.io/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte tes données et construis des tableaux de bord et des graphiques.",
+        "description": "Connecte tes données et construis des tableaux de bord et des graphiques."
+      },
+      {
+        "title": "Passe à Professional, ou ajoute des licences de lecteurs pour intégrer des tableaux de...",
+        "description": "Passe à Professional, ou ajoute des licences de lecteurs pour intégrer des tableaux de bord dans ton application."
+      }
+    ],
+    "pricingNote_fr": "Starter : 0 € pour toujours, jusqu’à 5 utilisateurs. Professional : 18,34 € par utilisateur et par mois en facturation annuelle, ou 22,92 € par utilisateur et par mois en facturation mensuelle ; essai de 14 jours. Les prix s’entendent hors taxe de vente, qui s’applique aux clients de Californie à partir du 1er janvier 2027. Les licences Embedded Dashboard Viewer démarrent à 458,42 € par mois pour 50 lecteurs. Enterprise est sur mesure."
   },
   "prezi": {
     "summary_fr": "Présentations dynamiques structurées et mises en page par IA.",
@@ -35581,6 +36108,37 @@
     ],
     "pricingNote_fr": "Gratuit 0 € : notes et cartes mémoire illimitées, appareils synchronisés illimités, 3 PDF annotés, 5 cartes à occlusion d’images, 1 document manuscrit. Pro 7,33 €/mois, avec 88,02 € facturés à l’année (annotation de PDF, occlusion d’images, planificateur d’examens, notes manuscrites, 1 000 crédits IA). Pro avec IA 16,50 €/mois, avec 198,04 € facturés à l’année (20 000 crédits IA). Des offres à vie et pour l’éducation existent aussi."
   },
+  "removal-ai": {
+    "summary_fr": "Suppression d’arrière-plan gratuite pour les images basse résolution et l’usage personnel, avec des packs de crédits et des abonnements pour plus de volume.",
+    "description_fr": "Suppression d’arrière-plan gratuite pour les images basse résolution et l’usage personnel, avec des packs de crédits et des abonnements pour plus de volume.",
+    "features_fr": [
+      "Suppression d’arrière-plan par IA pour personnes, produits et objets, avec un éditeur pour effacer et restaurer",
+      "Gratuit pour les images basse résolution (0,25 mégapixel) et l’usage personnel",
+      "Plugin Adobe Photoshop, applications et API pour les gros volumes",
+      "Packs de crédits à l’unité à partir de 1,73 € (3 crédits) et abonnements mensuels à partir de 5,49 € (100 crédits)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre removal.ai et importe une image.",
+        "description": "Ouvre removal.ai et importe une image.",
+        "links": [
+          {
+            "label": "Removal.AI",
+            "url": "https://removal.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Télécharge gratuitement le résultat en basse résolution, ou affine-le dans l’éditeur.",
+        "description": "Télécharge gratuitement le résultat en basse résolution, ou affine-le dans l’éditeur."
+      },
+      {
+        "title": "Prends un pack de crédits ou un abonnement mensuel sur la page des tarifs pour une...",
+        "description": "Prends un pack de crédits ou un abonnement mensuel sur la page des tarifs pour une meilleure résolution et plus de volume."
+      }
+    ],
+    "pricingNote_fr": "Gratuit pour les images basse résolution (0,25 mégapixel) et l’usage personnel. Pour une meilleure résolution ou un usage commercial : packs de crédits à l’unité à partir de 1,73 € les 3 crédits, et abonnements mensuels à partir de 5,49 € les 100 crédits. Des packs et abonnements plus grands (jusqu’à 90 000 crédits) figurent sur la page des tarifs ; seuls les prix de départ sont donnés."
+  },
   "remove-bg": {
     "statusNote_fr": "remove.bg n'est plus disponible. Le service redirige désormais vers Canva.",
     "summary_fr": "Supprim les arrière-plans d'image automatiquement en 5 secondes, d'un seul clic. Ne passez pas des heures à sélectionner manuellement les pixels. Télévers ton photo maintenant et voyez le résultat.",
@@ -36421,6 +36979,37 @@
       }
     ],
     "pricingNote_fr": "Gratuit à vie — 25 réponses pour commencer, ou jusqu’à un MRR Stripe publié de 4 459 € (50 réponses/mois, 1 collecteur). Starter 26 €/mois ou 21 €/mois en facturation annuelle (246 €/an). Growth 88 €/mois ou 70 €/mois en facturation annuelle (845 €/an). Business 267 €/mois ou 213 €/mois en facturation annuelle (2 558 €/an). Packs en plus : 50 réponses 6 € ; 300 réponses 21 € (100 pour 8 € aussi indiqué)."
+  },
+  "rightblogger": {
+    "summary_fr": "Assistant de blogging IA qui recherche, rédige, publie et maintient des articles de blog, avec une offre gratuite et des offres Solo, Pro et Agency.",
+    "description_fr": "Assistant de blogging IA qui recherche, rédige, publie et maintient des articles de blog, avec une offre gratuite et des offres Solo, Pro et Agency.",
+    "features_fr": [
+      "Recherche de mots-clés, rédaction d’articles par l’IA, blogging automatique et publication sur CMS",
+      "Audits de site, rapports SEO et intégrations sociales sur les offres payantes",
+      "Offre gratuite avec 2 000 mots IA par mois et 1 site, sans carte",
+      "Offres payantes à partir de 44,93 € par mois en facturation annuelle ou 54,09 € par mois en facturation mensuelle ; essai de 7 jours"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre rightblogger.com et crée un compte gratuit.",
+        "description": "Ouvre rightblogger.com et crée un compte gratuit.",
+        "links": [
+          {
+            "label": "RightBlogger",
+            "url": "https://rightblogger.com/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte ton site et génère ou planifie des articles.",
+        "description": "Connecte ton site et génère ou planifie des articles."
+      },
+      {
+        "title": "Lance l’essai de 7 jours de Solo, Pro ou Agency pour des mots IA illimités et les...",
+        "description": "Lance l’essai de 7 jours de Solo, Pro ou Agency pour des mots IA illimités et les automatisations."
+      }
+    ],
+    "pricingNote_fr": "Offre gratuite : 2 000 mots IA par mois, 1 site, sans carte. Solo : 44,93 € par mois en facturation annuelle (539,10 € par an), ou 54,09 € au mois (1 site). Pro : 63,26 € par mois en facturation annuelle (759,15 € par an), ou 81,60 € au mois (3 sites). Agency : 182,45 € par mois en facturation annuelle (2 189,42 € par an), ou 274,14 € au mois (10 sites). Chaque site supplémentaire coûte 18,34 € par mois en facturation annuelle ou 27,51 € en facturation mensuelle. Essai gratuit de 7 jours sur les offres payantes. Les codes promotionnels saisonniers ne sont pas des prix habituels et ne sont pas affichés."
   },
   "riversidefm": {
     "summary_fr": "Plateforme professionnelle d'enregistrement de podcasts et de vidéos, avec un traitement audio de haute qualité et des capacités d'enregistrement à distance.",
@@ -38561,6 +39150,37 @@
     ],
     "pricingNote_fr": "Détails tarifaires sur theseventhsense.com : consulte la page officielle."
   },
+  "sheetai": {
+    "summary_fr": "Module complémentaire de Google Sheets qui exécute des formules IA dans ton tableur, avec ta propre clé API ou avec des offres Starter et Pro hébergées.",
+    "description_fr": "Module complémentaire de Google Sheets qui exécute des formules IA dans ton tableur, avec ta propre clé API ou avec des offres Starter et Pro hébergées.",
+    "features_fr": [
+      "Fonctions IA dans Google Sheets, avec des modèles de plusieurs fournisseurs",
+      "Apporte ta propre clé API : usage illimité, tu paies directement ton fournisseur",
+      "Offres hébergées sans clé à configurer, jusqu’à 500 appels IA par mois ou pour un usage quotidien intensif et des traitements médias en masse",
+      "Starter à 11,00 €/mois, Pro à 26,59 €/mois ; packs de crédits à l’unité à partir de 26,59 €"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Installe SheetAI depuis sheetai.app dans Google Sheets.",
+        "description": "Installe SheetAI depuis sheetai.app dans Google Sheets.",
+        "links": [
+          {
+            "label": "SheetAI",
+            "url": "https://www.sheetai.app/"
+          }
+        ]
+      },
+      {
+        "title": "Ajoute ta propre clé API pour rester sur l’offre gratuite, ou prends Starter ou Pro.",
+        "description": "Ajoute ta propre clé API pour rester sur l’offre gratuite, ou prends Starter ou Pro."
+      },
+      {
+        "title": "Utilise les fonctions SheetAI dans tes cellules.",
+        "description": "Utilise les fonctions SheetAI dans tes cellules."
+      }
+    ],
+    "pricingNote_fr": "Gratuit : 0 € avec ta propre clé API, usage illimité ; tu paies directement ton fournisseur d’IA. Starter : 11,00 €/mois, sans clé, jusqu’à 500 appels IA par mois. Pro : 26,59 €/mois, sans clé, pour un usage quotidien intensif et des traitements médias en masse. Packs de crédits ponctuels sans abonnement : 26,59 €, 72,43 €, 127,44 € et 274,14 €."
+  },
   "shopify-magic": {
     "summary_fr": "IA intégrée à Shopify : fiches produits, emails, images et assistant Sidekick.",
     "description_fr": "Shopify Magic regroupe les fonctions IA gratuites de Shopify : rédaction de descriptions produits et d'emails, retouche d'images, réponses aux clients. Sidekick, l'assistant, aide les marchands à gérer et analyser leur boutique.",
@@ -40306,6 +40926,37 @@
       "conversation",
       "IA tutor"
     ]
+  },
+  "speak-ai": {
+    "summary_fr": "Plateforme d’analyse des conversations qui transcrit et analyse entretiens et réunions et les transforme en livrables structurés.",
+    "description_fr": "Plateforme d’analyse des conversations qui transcrit et analyse entretiens et réunions et les transforme en livrables structurés.",
+    "features_fr": [
+      "Transcription, analyse et partage de conversations dans plus de 100 langues",
+      "Paiement à l’usage avec des crédits, ou offre Pro pour des équipes jusqu’à 5 utilisateurs",
+      "Pro inclut 25 crédits par membre chaque mois",
+      "Essai gratuit de 7 jours sans carte bancaire"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre speakai.co et crée un compte pour démarrer l’essai de 7 jours.",
+        "description": "Ouvre speakai.co et crée un compte pour démarrer l’essai de 7 jours.",
+        "links": [
+          {
+            "label": "Speak AI",
+            "url": "https://speakai.co/"
+          }
+        ]
+      },
+      {
+        "title": "Importe ou enregistre une conversation et lance la transcription et l’analyse.",
+        "description": "Importe ou enregistre une conversation et lance la transcription et l’analyse."
+      },
+      {
+        "title": "Après l’essai, recharge des crédits ou choisis l’offre Pro.",
+        "description": "Après l’essai, recharge des crédits ou choisis l’offre Pro."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit de 7 jours sans carte bancaire ; après l’essai, aucune offre gratuite durable (Premium). Paiement à l’usage : 0 € par mois, avec des crédits à 0,92 € l’unité (carte nécessaire après l’essai) ; la transcription standard utilise 2 crédits par heure d’audio. Pro : 22,92 € par membre et par mois en facturation mensuelle, ou 18,34 € par membre et par mois en facturation annuelle (220,04 € par membre et par an), avec 25 crédits par membre chaque mois, pour 5 utilisateurs maximum. Enterprise est sur mesure."
   },
   "specsight": {
     "summary_fr": "Observabilité produit qui apprend les fonctionnalités depuis le code et transforme les releases en mises à jour en langage clair.",
@@ -43530,6 +44181,37 @@
       "text2sql"
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
+  },
+  "textbulker": {
+    "summary_fr": "Outil français de rédaction en masse qui génère des textes optimisés sémantiquement par lots, vendu en packs de crédits à l’unité.",
+    "description_fr": "Outil français de rédaction en masse qui génère des textes optimisés sémantiquement par lots, vendu en packs de crédits à l’unité.",
+    "features_fr": [
+      "Génération en masse de textes optimisés sémantiquement, environ 1 crédit par texte",
+      "Site et packs de crédits en français et en anglais",
+      "Pas d’abonnement : tu paies uniquement les crédits que tu achètes",
+      "Cinq packs de crédits, à partir de 79 € pour 70 crédits, hors taxes"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre textbulker.com et choisis un pack de crédits.",
+        "description": "Ouvre textbulker.com et choisis un pack de crédits.",
+        "links": [
+          {
+            "label": "TextBulker",
+            "url": "https://textbulker.com/en/"
+          }
+        ]
+      },
+      {
+        "title": "Saisis tes mots-clés et génère tes textes en masse.",
+        "description": "Saisis tes mots-clés et génère tes textes en masse."
+      },
+      {
+        "title": "Rachète un pack quand tes crédits sont épuisés.",
+        "description": "Rachète un pack quand tes crédits sont épuisés."
+      }
+    ],
+    "pricingNote_fr": "Packs de crédits à l’unité, sans abonnement (Premium), prix hors taxes : Starter 79 € pour 70 crédits (1,12 € l’unité) ; Premium 199 € pour 200 crédits (0,99 € l’unité) ; Editor 299 € pour 320 crédits (0,93 € l’unité) ; Agency 999 € pour 1 110 crédits (0,90 € l’unité) ; Guru 1 999 € pour 2 300 crédits (0,86 € l’unité). Prix en euros, tels que publiés par l’éditeur."
   },
   "textcortex": {
     "summary_fr": "Espace d’écriture et de base de connaissances IA où les équipes créent des agents, connectent leurs sources et automatisent les flux de texte du quotidien.",
@@ -48785,6 +49467,37 @@
     ],
     "pricingNote_fr": "Deux grilles publiques officielles, montants facturés à l’année et indiqués hors TVA. Prix officiels déjà en euros, affichés tels quels. Éducation : Starter Gratuit, sans carte — 5 questions/mois, 21 types de questions, sessions live, pas d’IA. Basic 7 €/mois facturés à l’année hors TVA — questions illimitées, pas d’IA. Pro 15 € par présentateur / mois facturés à l’année hors TVA — fonctions IA (créateur de questions, étiquetage d’images, diversificateur de questions, suggestions / synthèses de brainstorming et questions de suivi). Un présentateur est quelqu’un qui peut présenter du contenu et recevoir des réponses ; l’admin de l’offre compte comme présentateur (les participants non). Campus est sur mesure (demande de devis), à partir de 6 présentateurs, avec l’IA. Business : Starter Gratuit, sans carte — 5 questions/mois, pas d’IA. Basic 12 €/mois facturés à l’année hors TVA — questions illimitées, pas d’IA. Pro 25 € par mois / présentateur facturés à l’année hors TVA — fonctions IA. Corporate est sur mesure (demande de devis), à partir de 6 présentateurs, avec l’IA. les fonctions IA peuvent être désactivées dans le compte."
   },
+  "wordhero": {
+    "summary_fr": "Rédacteur de contenu IA pour le marketing et le SEO, avec mémoire de projet, voix de marque et canevas réutilisables.",
+    "description_fr": "Rédacteur de contenu IA pour le marketing et le SEO, avec mémoire de projet, voix de marque et canevas réutilisables.",
+    "features_fr": [
+      "Mémoire de projet et voix de marque pour publicités, e-mails, posts sociaux et articles SEO",
+      "Recherche de mots-clés et crédits d’image inclus chaque mois",
+      "Trois offres : Lite (1 projet), Growth (3 projets) et Business (10 projets, jusqu’à 3 membres invités)",
+      "Essai de 7 jours sur les offres payantes ; à partir de 13,75 € par mois avec facturation annuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre aivolut.com/wordhero et lance l’essai de 7 jours sur une offre.",
+        "description": "Ouvre aivolut.com/wordhero et lance l’essai de 7 jours sur une offre.",
+        "links": [
+          {
+            "label": "WordHero",
+            "url": "https://aivolut.com/wordhero"
+          }
+        ]
+      },
+      {
+        "title": "Crée un projet, définis une voix de marque et génère tes textes.",
+        "description": "Crée un projet, définis une voix de marque et génère tes textes."
+      },
+      {
+        "title": "Choisis Lite, Growth ou Business à la fin de l’essai.",
+        "description": "Choisis Lite, Growth ou Business à la fin de l’essai."
+      }
+    ],
+    "pricingNote_fr": "Chaque offre payante commence par un essai de 7 jours (carte requise ; annule avant le 7e jour pour ne pas être débité). Aucune offre gratuite durable n’est indiquée (Premium). Avec facturation annuelle : Lite 13,75 € par mois (165,03 € facturés par an) ; Growth 26,59 € par mois (319,06 € facturés par an) ; Business 54,09 € par mois (649,12 € facturés par an). Le prix avec l’autre période de facturation n’est pas publié."
+  },
   "wordtune": {
     "summary_fr": "Perfectionn ton anglais avec un rédacteur IA gratuit qui peut paraphraser, réécrire, corriger ton grammaire et plus encore.",
     "description_fr": "Perfectionn ton anglais avec un rédacteur IA gratuit qui peut paraphraser, réécrire, corriger ton grammaire et plus encore. Suggestions de réécriture : propose plusieurs réécritures selon le ton (décontracté, formel). Résumeur : condense instantanément de longs documents ou des pages web. Outil d'écriture IA : aide à générer des introductions, des conclusions et des brouillons complets. Grammaire et clarté : améliore la structure des phrases et la lisibilité.",
@@ -49321,6 +50034,37 @@
       "api"
     ],
     "pricingNote_fr": "4,52 € pour 1 000 appels de recherche."
+  },
+  "youart": {
+    "summary_fr": "Studio créatif IA tout-en-un qui génère des images et des vidéos à partir de prompts, avec un canevas partagé pour les individus et les équipes.",
+    "description_fr": "Studio créatif IA tout-en-un qui génère des images et des vidéos à partir de prompts, avec un canevas partagé pour les individus et les équipes.",
+    "features_fr": [
+      "Texte vers image et texte vers vidéo dans un seul studio, avec un catalogue de modèles d’image, de vidéo et de voix",
+      "Un éditeur de workflows, un agent créatif et un éditeur vidéo sur un canevas partagé",
+      "Offre Team avec canevas, workflows et assets partagés, gestion des rôles et plafonds de dépenses",
+      "Offres payantes à partir de 7,33 €/mois en facturation annuelle ou 10,09 €/mois en facturation mensuelle (Basic), jusqu’à 242,04 €/mois en facturation annuelle (Team) ; recharges de crédits à 4,58 € les 500 crédits"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre youart.ai et crée un compte.",
+        "description": "Ouvre youart.ai et crée un compte.",
+        "links": [
+          {
+            "label": "YouArt",
+            "url": "https://youart.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis un modèle d’image ou de vidéo, écris ton prompt et génère sur le canevas.",
+        "description": "Choisis un modèle d’image ou de vidéo, écris ton prompt et génère sur le canevas."
+      },
+      {
+        "title": "Choisis une offre payante sur la page des tarifs quand tu as besoin de plus de crédits ou...",
+        "description": "Choisis une offre payante sur la page des tarifs quand tu as besoin de plus de crédits ou de ne plus avoir de filigrane."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium) : les quotas gratuits ne sont pas détaillés dans la grille tarifaire. Basic : 10,09 €/mois, ou 7,33 €/mois en facturation annuelle (1 000 crédits par mois). Pro : 33,01 €/mois, ou 22,00 €/mois en facturation annuelle (3 300 crédits). Max : 181,53 €/mois, ou 110,01 €/mois en facturation annuelle (18 000 crédits). Team : 398,83 €/mois, ou 242,04 €/mois en facturation annuelle (36 300 crédits, jusqu’à 10 membres par équipe). Recharges de crédits : 4,58 € les 500 crédits (abonnement requis). Enterprise est sur mesure. La FAQ officielle mentionne une offre Free pouvant ajouter un petit filigrane, mais ses quotas ne sont pas publiés : aucun palier gratuit n’est donc retenu ici."
   },
   "yuma": {
     "summary_fr": "Agents IA de service client pour l'e-commerce.",
