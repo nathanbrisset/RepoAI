@@ -1,0 +1,1427 @@
+[
+  {
+    "slug": "youart",
+    "name": "YouArt",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://youart.ai/",
+    "official_url_final": "https://youart.ai/",
+    "url": "https://youart.ai/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "All-in-one AI creative studio that generates images and video from text prompts, with a shared canvas for individuals and teams.",
+    "short_fr": "Studio créatif IA tout-en-un qui génère des images et des vidéos à partir de prompts, avec un canevas partagé pour les individus et les équipes.",
+    "features_en": [
+      "Text-to-image and text-to-video in one studio, with a catalogue of image, video and voice models",
+      "A workflow editor, a creative agent and a video editor on a shared canvas",
+      "Team plan with shared canvas, workflows and assets, role-based management and spending caps",
+      "Paid plans from 7.33 €/month billed annually or 10.09 €/month billed monthly (Basic), up to 242.04 €/month billed annually (Team); credit top-ups at 4.58 € for 500 credits"
+    ],
+    "features_fr": [
+      "Texte vers image et texte vers vidéo dans un seul studio, avec un catalogue de modèles d’image, de vidéo et de voix",
+      "Un éditeur de workflows, un agent créatif et un éditeur vidéo sur un canevas partagé",
+      "Offre Team avec canevas, workflows et assets partagés, gestion des rôles et plafonds de dépenses",
+      "Offres payantes à partir de 7,33 €/mois en facturation annuelle ou 10,09 €/mois en facturation mensuelle (Basic), jusqu’à 242,04 €/mois en facturation annuelle (Team) ; recharges de crédits à 4,58 € les 500 crédits"
+    ],
+    "howTo_en": [
+      "Open youart.ai and create an account.",
+      "Pick an image or video model, write your prompt and generate on the canvas.",
+      "Choose a paid plan on the pricing page when you need more credits or no watermark."
+    ],
+    "howTo_fr": [
+      "Ouvre youart.ai et crée un compte.",
+      "Choisis un modèle d’image ou de vidéo, écris ton prompt et génère sur le canevas.",
+      "Choisis une offre payante sur la page des tarifs quand tu as besoin de plus de crédits ou de ne plus avoir de filigrane."
+    ],
+    "pricing_en": "Paid tool (Premium). Basic: 10.09 €/month, or 7.33 €/month billed annually (1,000 credits per month). Pro: 33.01 €/month, or 22.00 €/month billed annually (3,300 credits). Max: 181.53 €/month, or 110.01 €/month billed annually (18,000 credits). Team: 398.83 €/month, or 242.04 €/month billed annually (36,300 credits, up to 10 members per team). Credit top-ups: 4.58 € for 500 credits (subscription required). Enterprise is custom.",
+    "pricing_fr": "Outil payant (Premium). Basic : 10,09 €/mois, ou 7,33 €/mois en facturation annuelle (1 000 crédits par mois). Pro : 33,01 €/mois, ou 22,00 €/mois en facturation annuelle (3 300 crédits). Max : 181,53 €/mois, ou 110,01 €/mois en facturation annuelle (18 000 crédits). Team : 398,83 €/mois, ou 242,04 €/mois en facturation annuelle (36 300 crédits, jusqu’à 10 membres par équipe). Recharges de crédits : 4,58 € les 500 crédits (abonnement requis). Enterprise est sur mesure.",
+    "pricing_usd_official": "Official prices in USD, youart.ai/pricing, checked 2026-12-01 (yearly view default). Basic $11/mo or $7.99/mo billed annually (1,000 credits). Pro $36/mo or $23.99/mo billed annually (3,300 credits). Max $198/mo or $119.99/mo billed annually (18,000 credits). Team $435/mo or $263.99/mo billed annually (36,300 credits). Credit top-up $5 for 500 credits (subscription required). Enterprise custom. A Business API workspace at $299/mo appears only in a page script and is not displayed. FAQ: Free plan might include a small watermark; allowances not isolated -> Premium (PM decision).",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Premium per PM (free allowances not isolated). Business API $299/mo in a page script not displayed.",
+      "Annual totals not displayed (only the per-month prices printed on the page)."
+    ],
+    "logo_source_url": "https://youart.ai/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "video",
+      "image-generation",
+      "ai-art"
+    ]
+  },
+  {
+    "slug": "3d-ai-studio",
+    "name": "3D AI Studio",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.3daistudio.com/",
+    "official_url_final": "https://www.3daistudio.com/",
+    "url": "https://www.3daistudio.com/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI toolkit that turns text or images into 3D assets, with image generation and editing tools in the same studio.",
+    "short_fr": "Boîte à outils IA qui transforme un texte ou une image en assets 3D, avec aussi des outils de génération et de retouche d’image dans le même studio.",
+    "features_en": [
+      "Text-to-3D and image-to-3D, with downloads in any format",
+      "Image generation and editing, texture editing, remeshing and rigging in the same studio",
+      "Monthly credit allowances (1,000, 3,500 or 18,000) and an MCP connector; the top plan adds a team workspace with 3 seats",
+      "Free credits to start; paid plans (Basic, Studio, Pro) and one-time credit packs"
+    ],
+    "features_fr": [
+      "Texte vers 3D et image vers 3D, avec téléchargement dans tous les formats",
+      "Génération et retouche d’image, édition de textures, remaillage et rigging dans le même studio",
+      "Crédits mensuels (1 000, 3 500 ou 18 000) et connecteur MCP ; l’offre supérieure ajoute un espace d’équipe avec 3 places",
+      "Crédits gratuits pour démarrer ; offres payantes (Basic, Studio, Pro) et packs de crédits à l’unité"
+    ],
+    "howTo_en": [
+      "Open 3daistudio.com and start with the free credits.",
+      "Type a prompt or upload an image, then generate a 3D asset and download it in the format you need.",
+      "Subscribe or buy a credit pack on the pricing page when you need more volume."
+    ],
+    "howTo_fr": [
+      "Ouvre 3daistudio.com et commence avec les crédits gratuits.",
+      "Écris un prompt ou importe une image, puis génère un asset 3D et télécharge-le dans le format voulu.",
+      "Prends un abonnement ou un pack de crédits sur la page des tarifs quand tu as besoin de plus de volume."
+    ],
+    "pricing_en": "Free credits are offered to new users; no lasting free plan with a stated allowance is listed (Premium). Paid plans: Basic (1,000 credits per month), Studio (3,500 credits per month) and Pro (18,000 credits per month, 3 team seats), billed monthly or annually, plus one-time credit packs with no subscription.",
+    "pricing_fr": "Des crédits gratuits sont offerts aux nouveaux utilisateurs ; aucune offre gratuite durable avec quota précis n’est indiquée (Premium). Offres payantes : Basic (1 000 crédits par mois), Studio (3 500 crédits par mois) et Pro (18 000 crédits par mois, 3 places d’équipe), en facturation mensuelle ou annuelle, plus des packs de crédits à l’unité sans abonnement.",
+    "pricing_usd_official": "Official prices in USD, 3daistudio.com (home and /Pricing), checked 2026-12-01. Annual billing per month: Basic $12/mo billed annually at $144; Studio $23/mo at $276; Pro $139/mo at $1,668. Monthly-billed amounts are an animated counter and could not be read reliably (Chercheur $19/$29/$149; the 41% saving for Studio implies $39). One-time packs $34 / 2,000 credits, $69 / 5,000, $399 / 35,000. TIER ONLY per PM correction: no amount displayed.",
+    "hqCountry": "",
+    "tier_only": true,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Tier only (no amounts) per PM correction (monthly prices unreadable: animated counter)."
+    ],
+    "logo_source_url": "https://www.3daistudio.com/Logo_Filled_HR.png",
+    "tags": [
+      "image",
+      "3d",
+      "text-to-3d"
+    ]
+  },
+  {
+    "slug": "photo-ai",
+    "name": "Photo AI",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://photoai.com/",
+    "official_url_final": "https://photoai.com/",
+    "url": "https://photoai.com/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Service that generates AI photos and videos of you from a few selfies, sold as monthly or yearly credit plans.",
+    "short_fr": "Service qui génère des photos et des vidéos IA de toi, sous forme d’offres mensuelles ou annuelles à crédits.",
+    "features_en": [
+      "AI photos and videos of yourself, with packs for dating, fashion, professional and social-media looks",
+      "Four plans with monthly credits (50, 1,000, 3,000 or 10,000)",
+      "Credits work across the AI tools of the service, including image and video models",
+      "Starter from 8.25 €/month billed yearly or 17.42 €/month billed monthly; Ultra up to 90.77 €/month billed yearly or 182.45 €/month billed monthly"
+    ],
+    "features_fr": [
+      "Photos et vidéos IA de toi, avec des packs pour les looks rencontres, mode, professionnel et réseaux sociaux",
+      "Quatre offres avec crédits mensuels (50, 1 000, 3 000 ou 10 000)",
+      "Les crédits fonctionnent sur tous les outils IA du service, y compris les modèles d’image et de vidéo",
+      "Starter à partir de 8,25 €/mois en facturation annuelle ou 17,42 €/mois en facturation mensuelle ; Ultra jusqu’à 90,77 €/mois en facturation annuelle ou 182,45 €/mois en facturation mensuelle"
+    ],
+    "howTo_en": [
+      "Open photoai.com and pick a plan on the pricing page, monthly or yearly.",
+      "Upload a few photos of yourself to train your model.",
+      "Choose a photo pack or a video tool and generate with your monthly credits."
+    ],
+    "howTo_fr": [
+      "Ouvre photoai.com et choisis une offre sur la page des tarifs, mensuelle ou annuelle.",
+      "Importe quelques photos de toi pour entraîner ton modèle.",
+      "Choisis un pack de photos ou un outil vidéo et génère avec tes crédits mensuels."
+    ],
+    "pricing_en": "Paid tool (Premium): no lasting free plan is listed. Starter: 17.42 €/month billed monthly, or 8.25 €/month billed yearly (50 credits per month). Pro: 44.93 €/month, or 26.59 €/month billed yearly (1,000 credits). Max: 90.77 €/month, or 44.93 €/month billed yearly (3,000 credits). Ultra: 182.45 €/month, or 90.77 €/month billed yearly (10,000 credits).",
+    "pricing_fr": "Outil payant (Premium) : aucune offre gratuite durable n’est indiquée. Starter : 17,42 €/mois en facturation mensuelle, ou 8,25 €/mois en facturation annuelle (50 crédits par mois). Pro : 44,93 €/mois, ou 26,59 €/mois en facturation annuelle (1 000 crédits). Max : 90,77 €/mois, ou 44,93 €/mois en facturation annuelle (3 000 crédits). Ultra : 182,45 €/mois, ou 90,77 €/mois en facturation annuelle (10 000 crédits).",
+    "pricing_usd_official": "Official prices in USD, photoai.com/pricing, checked 2026-12-01. Starter $19/mo monthly or $9/mo billed yearly ($99/yr), 50 credits. Pro $49 or $29 yearly ($349/yr), 1,000 credits. Max $99 or $49 yearly ($599/yr), 3,000 credits. Ultra $199 or $99 yearly ($1,199/yr), 10,000 credits.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Yearly totals not displayed (per-month prices only)."
+    ],
+    "logo_source_url": "https://photoai.com/assets/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "image-generation",
+      "ai-art"
+    ]
+  },
+  {
+    "slug": "bannerbear",
+    "name": "Bannerbear",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.bannerbear.com/",
+    "official_url_final": "https://www.bannerbear.com/",
+    "url": "https://www.bannerbear.com/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "API and no-code workflows that generate images, banners and other creatives automatically from templates, at scale.",
+    "short_fr": "API et workflows no-code qui génèrent automatiquement des images, des bannières et d’autres visuels à partir de modèles, à grande échelle.",
+    "features_en": [
+      "REST API, MCP and 50+ app integrations to generate images from templates",
+      "Forms and workflows for template-based image, video and PDF automation",
+      "Monthly allowances of API credits (1,000, 10,000 or 50,000) and AI credits on the entry plan",
+      "Free trial with 30 API credits and no card; plans at 44.93 €, 136.61 € and 274.14 € per month"
+    ],
+    "features_fr": [
+      "API REST, MCP et plus de 50 intégrations pour générer des images à partir de modèles",
+      "Formulaires et workflows pour automatiser images, vidéos et PDF à partir de modèles",
+      "Quotas mensuels de crédits API (1 000, 10 000 ou 50 000) et de crédits IA sur l’offre d’entrée",
+      "Essai gratuit avec 30 crédits API et sans carte ; offres à 44,93 €, 136,61 € et 274,14 € par mois"
+    ],
+    "howTo_en": [
+      "Open bannerbear.com and start the free trial, no card needed.",
+      "Design a template, then connect the API or an integration to fill it with your data.",
+      "Pick Automate, Scale or Enterprise when the trial credits run out."
+    ],
+    "howTo_fr": [
+      "Ouvre bannerbear.com et lance l’essai gratuit, sans carte.",
+      "Crée un modèle, puis connecte l’API ou une intégration pour le remplir avec tes données.",
+      "Choisis Automate, Scale ou Enterprise quand les crédits d’essai sont épuisés."
+    ],
+    "pricing_en": "Free trial with 30 API credits and no card; no lasting free plan is listed (Premium). Automate: 44.93 €/month (1,000 API credits and 200 AI credits). Scale: 136.61 €/month (10,000 API credits). Enterprise: 274.14 €/month (50,000 API credits, with Instant URLs, custom S3, team members and 2FA).",
+    "pricing_fr": "Essai gratuit avec 30 crédits API et sans carte ; aucune offre gratuite durable n’est indiquée (Premium). Automate : 44,93 €/mois (1 000 crédits API et 200 crédits IA). Scale : 136,61 €/mois (10 000 crédits API). Enterprise : 274,14 €/mois (50 000 crédits API, avec Instant URLs, S3 personnalisé, membres d’équipe et 2FA).",
+    "pricing_usd_official": "Official prices in USD, bannerbear.com/pricing, checked 2026-12-01. Automate $49/mo (1,000 API credits, 200 AI credits). Scale $149/mo (10,000 API credits). Enterprise $299/mo (50,000 API credits). Free trial: 30 API credits, no card.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [],
+    "logo_source_url": "https://www.bannerbear.com/images/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "api",
+      "automation",
+      "templates"
+    ]
+  },
+  {
+    "slug": "removal-ai",
+    "name": "Removal.AI",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://removal.ai/",
+    "official_url_final": "https://removal.ai/",
+    "url": "https://removal.ai/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Background remover that is free for low-resolution and personal use, with credit packs and subscriptions for higher volume.",
+    "short_fr": "Suppression d’arrière-plan gratuite pour les images basse résolution et l’usage personnel, avec des packs de crédits et des abonnements pour plus de volume.",
+    "features_en": [
+      "AI background removal for people, products and objects, with an editor to erase and restore",
+      "Free for low-resolution images (0.25 megapixels) and personal use",
+      "Adobe Photoshop plugin, apps and an API for high volumes",
+      "One-time credit packs from 1.73 € (3 credits) and monthly plans from 5.49 € (100 credits)"
+    ],
+    "features_fr": [
+      "Suppression d’arrière-plan par IA pour personnes, produits et objets, avec un éditeur pour effacer et restaurer",
+      "Gratuit pour les images basse résolution (0,25 mégapixel) et l’usage personnel",
+      "Plugin Adobe Photoshop, applications et API pour les gros volumes",
+      "Packs de crédits à l’unité à partir de 1,73 € (3 crédits) et abonnements mensuels à partir de 5,49 € (100 crédits)"
+    ],
+    "howTo_en": [
+      "Open removal.ai and upload an image.",
+      "Download the low-resolution result for free, or fine-tune it in the editor.",
+      "Buy a credit pack or a monthly plan on the pricing page for higher resolution and volume."
+    ],
+    "howTo_fr": [
+      "Ouvre removal.ai et importe une image.",
+      "Télécharge gratuitement le résultat en basse résolution, ou affine-le dans l’éditeur.",
+      "Prends un pack de crédits ou un abonnement mensuel sur la page des tarifs pour une meilleure résolution et plus de volume."
+    ],
+    "pricing_en": "Free for low-resolution images (0.25 megapixels) and personal use. For higher resolution or commercial use: one-time credit packs starting at 1.73 € for 3 credits, and monthly subscriptions starting at 5.49 € for 100 credits. Larger packs and plans (up to 90,000 credits) are listed on the pricing page.",
+    "pricing_fr": "Gratuit pour les images basse résolution (0,25 mégapixel) et l’usage personnel. Pour une meilleure résolution ou un usage commercial : packs de crédits à l’unité à partir de 1,73 € les 3 crédits, et abonnements mensuels à partir de 5,49 € les 100 crédits. Des packs et abonnements plus grands (jusqu’à 90 000 crédits) figurent sur la page des tarifs.",
+    "pricing_usd_official": "Official prices in USD, removal.ai/pricing, checked 2026-12-01 (page HTML: each pack is a block pairing credits, per-image rate and price). One-time ('Lifetime') packs from $1.89 for 3 credits, up to $1,499 for 13,000 credits. Monthly plans from $5.99 for 100 credits ($0.05/image), up to $1,650 for 90,000 credits. The first tier of each list is unambiguous, so the starting prices are displayed; only starting prices are shown. Chercheur's note lists $450 for 13,500 credits but the page shows $439.90 for 13,500 and $450 for 14,000 (note error, not displayed). Free for low-res (0.25 MP) and personal use per official FAQ.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Only the 'from' prices are displayed (first tier of each list verified unambiguous in the page HTML: 3 credits = $1.89; 100 credits = $5.99/month). Chercheur's $450 for 13,500 credits is a note error ($439.90 on the page); not displayed."
+    ],
+    "logo_source_url": "https://cdn.removal.ai/favicon/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "background-removal",
+      "editing"
+    ]
+  },
+  {
+    "slug": "colorize",
+    "name": "Colorize",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://colorize.cc/",
+    "official_url_final": "https://colorize.cc/",
+    "url": "https://colorize.cc/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Online tool that colorizes and restores black-and-white photos, with a free preview and one-time credit packs.",
+    "short_fr": "Outil en ligne qui colorise et restaure les photos en noir et blanc, avec un aperçu gratuit et des packs de crédits à l’unité.",
+    "features_en": [
+      "AI colorization of black-and-white photos with several models; the V12 model uses 4 credits per photo",
+      "Free preview on the landing page before you buy",
+      "No subscription: you pay once for a pack of credits",
+      "Packs of 11.00 € for 50 credits, 44.93 € for 250 credits and 182.45 € for 1,250 credits"
+    ],
+    "features_fr": [
+      "Colorisation par IA de photos en noir et blanc avec plusieurs modèles ; le modèle V12 utilise 4 crédits par photo",
+      "Aperçu gratuit sur la page d’accueil avant d’acheter",
+      "Pas d’abonnement : tu paies une fois un pack de crédits",
+      "Packs à 11,00 € pour 50 crédits, 44,93 € pour 250 crédits et 182,45 € pour 1 250 crédits"
+    ],
+    "howTo_en": [
+      "Open colorize.cc and upload a black-and-white photo.",
+      "Check the free preview of the colorized result.",
+      "Buy a credit pack to download the finished photo."
+    ],
+    "howTo_fr": [
+      "Ouvre colorize.cc et importe une photo en noir et blanc.",
+      "Regarde l’aperçu gratuit du résultat colorisé.",
+      "Achète un pack de crédits pour télécharger la photo terminée."
+    ],
+    "pricing_en": "Free preview; no lasting free plan and no subscription (Premium). One-time credit packs: 11.00 € for 50 credits (0.22 € per credit), 44.93 € for 250 credits, 182.45 € for 1,250 credits. The V12 model uses 4 credits per photo.",
+    "pricing_fr": "Aperçu gratuit ; pas d’offre gratuite durable et pas d’abonnement (Premium). Packs de crédits à l’unité : 11,00 € pour 50 crédits (0,22 € le crédit), 44,93 € pour 250 crédits, 182,45 € pour 1 250 crédits. Le modèle V12 utilise 4 crédits par photo.",
+    "pricing_usd_official": "Official prices in USD, colorize.cc, checked 2026-12-01. One-time packs: $12 for 50 credits ($0.24/credit), $49 for 250 credits ($0.196/credit), $199 for 1,250 credits ($0.1592/credit). $0 free preview. No subscription.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Logo is the official wordmark SVG (no square mark found; favicon is 32 px only)."
+    ],
+    "logo_source_url": "https://colorize.cc/images/logo.svg",
+    "tags": [
+      "image",
+      "image-editing",
+      "photo-editing"
+    ]
+  },
+  {
+    "slug": "iconifyai",
+    "name": "IconifyAI",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique Design & UI (CSV : Design).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.iconifyai.com/",
+    "official_url_final": "https://www.iconifyai.com/",
+    "url": "https://www.iconifyai.com/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI icon generator that turns a text prompt into app icons and logos in several styles, sold as credit packs.",
+    "short_fr": "Générateur d’icônes IA qui transforme un prompt en icônes d’application et en logos dans plusieurs styles, vendu en packs de crédits.",
+    "features_en": [
+      "Text-to-icon generation with 11 icon styles",
+      "Turnaround of under one minute; 1 credit = 1 icon",
+      "Credit packs with no subscription",
+      "Packs of 15.59 € for 80 credits, 22.00 € for 200 credits and 33.92 € for 450 credits"
+    ],
+    "features_fr": [
+      "Génération d’icônes à partir d’un texte, avec 11 styles d’icônes",
+      "Résultat en moins d’une minute ; 1 crédit = 1 icône",
+      "Packs de crédits sans abonnement",
+      "Packs à 15,59 € pour 80 crédits, 22,00 € pour 200 crédits et 33,92 € pour 450 crédits"
+    ],
+    "howTo_en": [
+      "Open iconifyai.com and describe the icon you need.",
+      "Choose a style and buy a credit pack.",
+      "Generate your icons and download them."
+    ],
+    "howTo_fr": [
+      "Ouvre iconifyai.com et décris l’icône dont tu as besoin.",
+      "Choisis un style et achète un pack de crédits.",
+      "Génère tes icônes et télécharge-les."
+    ],
+    "pricing_en": "Paid tool (Premium): no lasting free plan is listed. Credit packs: 15.59 € for 80 credits (0.19 € per icon), 22.00 € for 200 credits (0.11 € per icon), 33.92 € for 450 credits (0.07 € per icon). 1 credit = 1 icon.",
+    "pricing_fr": "Outil payant (Premium) : aucune offre gratuite durable n’est indiquée. Packs de crédits : 15,59 € pour 80 crédits (0,19 € l’icône), 22,00 € pour 200 crédits (0,11 € l’icône), 33,92 € pour 450 crédits (0,07 € l’icône). 1 crédit = 1 icône.",
+    "pricing_usd_official": "Official prices in USD, iconifyai.com, checked 2026-12-01. $17 for 80 credits ($0.21/icon), $24 for 200 credits ($0.12/icon), $37 for 450 credits ($0.08/icon). 1 credit = 1 icon.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [],
+    "logo_source_url": "https://www.iconifyai.com/logo.svg",
+    "tags": [
+      "design",
+      "icons",
+      "logo"
+    ]
+  },
+  {
+    "slug": "layer",
+    "name": "Layer",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://layer.ai/",
+    "official_url_final": "https://layer.ai/",
+    "url": "https://layer.ai/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Creative studio for images, video, 3D and audio with 500+ models, billed per Creative Unit with no per-seat fee.",
+    "short_fr": "Studio créatif pour l’image, la vidéo, la 3D et l’audio avec plus de 500 modèles, facturé à l’usage en Creative Units, sans frais par siège.",
+    "features_en": [
+      "Images, video, 3D and audio with access to 500+ models, and style training",
+      "Usage-based billing in Creative Units (CU): unlimited members, no per-seat fee",
+      "Unused units roll over to the next month",
+      "Subscription from 55.01 €/month for 1,000 CU; one-time packs from 36.67 € for 500 CU"
+    ],
+    "features_fr": [
+      "Image, vidéo, 3D et audio avec accès à plus de 500 modèles, et entraînement de styles",
+      "Facturation à l’usage en Creative Units (CU) : membres illimités, pas de frais par siège",
+      "Les unités non utilisées sont reportées au mois suivant",
+      "Abonnement à partir de 55,01 €/mois pour 1 000 CU ; packs à l’unité à partir de 36,67 € les 500 CU"
+    ],
+    "howTo_en": [
+      "Open layer.ai and create a workspace; there is no per-seat fee.",
+      "Pick a model and generate images, video, 3D or audio.",
+      "Start a subscription or buy a one-time pack of Creative Units on the pricing page."
+    ],
+    "howTo_fr": [
+      "Ouvre layer.ai et crée un espace de travail ; il n’y a pas de frais par siège.",
+      "Choisis un modèle et génère des images, des vidéos, de la 3D ou de l’audio.",
+      "Prends un abonnement ou un pack de Creative Units à l’unité sur la page des tarifs."
+    ],
+    "pricing_en": "Usage-based: 0 € per seat, unlimited members; you pay for Creative Units (CU), and each generation consumes some CU. Subscription: from 55.01 €/month for 1,000 CU, and each further 1,000 CU adds 55.01 €/month; unused units roll over. One-time packs start at 36.67 € for 500 CU. No lasting free usage plan is listed (Premium).",
+    "pricing_fr": "Facturation à l’usage : 0 € par siège, membres illimités ; tu paies des Creative Units (CU), chaque génération en consomme. Abonnement : à partir de 55,01 €/mois pour 1 000 CU, et chaque tranche supplémentaire de 1 000 CU ajoute 55,01 €/mois ; les unités non utilisées sont reportées. Les packs à l’unité démarrent à 36,67 € les 500 CU. Aucune offre d’usage gratuite durable n’est indiquée (Premium).",
+    "pricing_usd_official": "Official prices in USD, layer.ai/pricing, checked 2026-12-01. $0 per seat. Subscriptions from $60/month for 1,000 Creative Units; each further 1,000 CU is another $60/month ($0.06/CU). One-time packs $0.08/CU, from $40 for 500 CU. Unused units roll over.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [],
+    "logo_source_url": "https://layer.ai/static/branding/apple-touch-icon.png",
+    "tags": [
+      "image",
+      "video",
+      "3d"
+    ]
+  },
+  {
+    "slug": "leap",
+    "name": "Leap",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.tryleap.ai/",
+    "official_url_final": "https://www.tryleap.ai/",
+    "url": "https://www.tryleap.ai/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Multi-model image and video studio billed per run with a top-up balance, not a subscription, and an optional 7-day image pass.",
+    "short_fr": "Studio d’images et de vidéos multi-modèles facturé à la génération avec un solde rechargeable, sans abonnement, et un pass images de 7 jours en option.",
+    "features_en": [
+      "Image and video studio with models from many providers and one balance for the studio, the API and agents",
+      "The exact price of each run is shown before it starts",
+      "No subscription and no credit plans: pay as you go",
+      "Top up from 4.58 €; optional 7-day Unlimited Images pass at 8.25 € (fair use of 15 images a day)"
+    ],
+    "features_fr": [
+      "Studio d’images et de vidéos avec des modèles de nombreux fournisseurs et un seul solde pour le studio, l’API et les agents",
+      "Le prix exact de chaque génération est affiché avant son lancement",
+      "Pas d’abonnement ni de forfaits de crédits : paiement à l’usage",
+      "Recharge à partir de 4,58 € ; pass Unlimited Images de 7 jours en option à 8,25 € (usage raisonnable de 15 images par jour)"
+    ],
+    "howTo_en": [
+      "Open tryleap.ai and top up your balance from the minimum amount.",
+      "Choose a model and check the exact price shown before the run.",
+      "Generate in the studio, or take the 7-day image pass if you generate many images."
+    ],
+    "howTo_fr": [
+      "Ouvre tryleap.ai et recharge ton solde à partir du montant minimum.",
+      "Choisis un modèle et regarde le prix exact affiché avant la génération.",
+      "Génère dans le studio, ou prends le pass images de 7 jours si tu génères beaucoup d’images."
+    ],
+    "pricing_en": "Pay as you go, not a subscription: you top up a balance from 4.58 € (no card fee on the first top-up) and each run shows its exact price before it starts. Optional 7-day Unlimited Images pass for Nano Banana 2: 8.25 €, with a fair use of 15 images a day. No lasting free balance is listed (Premium).",
+    "pricing_fr": "Paiement à l’usage, sans abonnement : tu recharges un solde à partir de 4,58 € (sans frais de carte pour la première recharge) et chaque génération affiche son prix exact avant de démarrer. Pass Unlimited Images de 7 jours en option pour Nano Banana 2 : 8,25 €, avec un usage raisonnable de 15 images par jour. Aucun solde gratuit durable n’est indiqué (Premium).",
+    "pricing_usd_official": "Official prices in USD, tryleap.ai/pricing, checked 2026-12-01. No subscription; top up from $5 (no card fee on the first top-up). 7-day Unlimited Images pass $9 for Nano Banana 2, fair use 15 images/day. Per-run example prices (e.g. $0.21, $0.085, $4.00) are not displayed.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [],
+    "logo_source_url": "https://www.tryleap.ai/apple-icon.png?apple-icon.23z8cu-7wk3pf.png",
+    "tags": [
+      "image",
+      "video",
+      "image-generation"
+    ]
+  },
+  {
+    "slug": "noteslide",
+    "name": "NoteSlide",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique Design & UI (CSV : Design).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://codia.ai/noteslide",
+    "official_url_final": "https://codia.ai/noteslide",
+    "url": "https://codia.ai/noteslide",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Turns NotebookLM PDFs, image slides and static decks into editable presentations, with credits per page or image.",
+    "short_fr": "Transforme les PDF NotebookLM, les diapositives en image et les présentations figées en présentations modifiables, avec des crédits par page ou par image.",
+    "features_en": [
+      "Converts NotebookLM PDFs, image slides and static presentation files into editable decks",
+      "1 credit = 1 page or image; the charge is shown before you confirm",
+      "Free plan with 5 credits; paid plans with 200, 600 or 3,000 credits per month",
+      "Paid plans from 11.00 €/month billed annually or 18.34 €/month billed monthly"
+    ],
+    "features_fr": [
+      "Convertit les PDF NotebookLM, les diapositives en image et les présentations figées en présentations modifiables",
+      "1 crédit = 1 page ou image ; le coût est affiché avant que tu confirmes",
+      "Offre gratuite avec 5 crédits ; offres payantes avec 200, 600 ou 3 000 crédits par mois",
+      "Offres payantes à partir de 11,00 €/mois en facturation annuelle ou 18,34 €/mois en facturation mensuelle"
+    ],
+    "howTo_en": [
+      "Open codia.ai/noteslide and start on the Free plan with 5 credits.",
+      "Upload a PDF, image slides or a static deck to convert.",
+      "Upgrade to Starter, Pro or Ultra for more monthly credits."
+    ],
+    "howTo_fr": [
+      "Ouvre codia.ai/noteslide et commence avec l’offre gratuite de 5 crédits.",
+      "Importe un PDF, des diapositives en image ou une présentation figée à convertir.",
+      "Passe à Starter, Pro ou Ultra pour plus de crédits chaque mois."
+    ],
+    "pricing_en": "Free plan with 5 credits. Starter: 18.34 €/month, or 11.00 €/month billed annually (200 credits per month). Pro: 44.93 €/month, or 26.59 €/month billed annually (600 credits). Ultra: 183.37 €/month, or 110.02 €/month billed annually (3,000 credits). 1 credit = 1 page or image. Enterprise plans are available on request. This is NoteSlide only; other Codia products have their own pricing.",
+    "pricing_fr": "Offre gratuite avec 5 crédits. Starter : 18,34 €/mois, ou 11,00 €/mois en facturation annuelle (200 crédits par mois). Pro : 44,93 €/mois, ou 26,59 €/mois en facturation annuelle (600 crédits). Ultra : 183,37 €/mois, ou 110,02 €/mois en facturation annuelle (3 000 crédits). 1 crédit = 1 page ou image. Des offres Enterprise sont disponibles sur demande. Cela concerne NoteSlide uniquement ; les autres produits Codia ont leurs propres tarifs.",
+    "pricing_usd_official": "Official prices in USD, codia.ai/noteslide/pricing, checked 2026-12-01. Free: 5 credits. Starter $20/mo or $12/mo billed annually ($144/yr), 200 credits. Pro $49 or $29 annual ($348/yr), 600 credits. Ultra $200 or $120 annual ($1,440/yr), 3,000 credits.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "NoteSlide only; Codia Studio and other Codia products are not covered. No collision with the catalogue (no 'codia' entry).",
+      "Yearly totals not displayed."
+    ],
+    "logo_source_url": "https://codia.ai/apple-touch-icon.png",
+    "tags": [
+      "design",
+      "presentations",
+      "slides",
+      "pdf"
+    ]
+  },
+  {
+    "slug": "color-magic",
+    "name": "Color Magic",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique Design & UI (CSV : Design).",
+    "converted_from_usd": false,
+    "official_currency": "USD",
+    "official_url": "https://colormagic.app/",
+    "official_url_final": "https://colormagic.app/",
+    "url": "https://colormagic.app/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Free",
+    "short_en": "Free AI color palette generator: type a mood, a brand or a name, or upload an image, and get matching color schemes to export.",
+    "short_fr": "Générateur de palettes de couleurs IA gratuit : saisis une ambiance, une marque ou un nom, ou importe une image, et obtiens des harmonies de couleurs à exporter.",
+    "features_en": [
+      "Palettes generated from a text prompt, a hex code or an image",
+      "Color mixer, contrast checker and shade and tint generator",
+      "Export in HEX, RGB and HSL",
+      "Free to use for the palette generator"
+    ],
+    "features_fr": [
+      "Palettes générées à partir d’un texte, d’un code hexadécimal ou d’une image",
+      "Mélangeur de couleurs, vérificateur de contraste et générateur de nuances",
+      "Export en HEX, RVB et TSL",
+      "Gratuit pour le générateur de palettes"
+    ],
+    "howTo_en": [
+      "Open colormagic.app and type a name, a mood or a hex code, or upload an image.",
+      "Click Generate Color Palette.",
+      "Copy or export the colors in the format you need."
+    ],
+    "howTo_fr": [
+      "Ouvre colormagic.app et saisis un nom, une ambiance ou un code hexadécimal, ou importe une image.",
+      "Clique sur Generate Color Palette.",
+      "Copie ou exporte les couleurs dans le format voulu."
+    ],
+    "pricing_en": "Free for the palette generator.",
+    "pricing_fr": "Gratuit pour le générateur de palettes.",
+    "pricing_usd_official": "No amounts. Official site and FAQ describe the palette generator as free; /pricing and /pro returned 404 on 2026-12-01. AI Image Generator advertised on the homepage without a price grid.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Screenshot: the site shows an unavoidable inline AliExpress ad banner under the header; the shot is cropped below it (hero title, input and image-generator block only, no header).",
+      "hqCountry left empty: publisher Organization (Senty, senty.com.au) has no addressCountry."
+    ],
+    "logo_source_url": "https://colormagic.app/img/apple-touch-icon.png",
+    "tags": [
+      "design",
+      "creative",
+      "branding"
+    ]
+  },
+  {
+    "slug": "powerdrill",
+    "name": "Powerdrill",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://powerdrill.ai/",
+    "official_url_final": "https://powerdrill.ai/",
+    "url": "https://powerdrill.ai/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI workspace for exploring data with agents that keep memory across analyses, with a free plan and paid Pro, Plus and Premium tiers.",
+    "short_fr": "Espace de travail IA pour explorer des données avec des agents qui gardent la mémoire entre les analyses, avec une offre gratuite et des offres payantes Pro, Plus et Premium.",
+    "features_en": [
+      "AI agent workspace for data exploration, with memory across analyses",
+      "Upload Excel, CSV, PDF and documents, chat with the agent and generate slides, docs and sheets",
+      "Scheduled tasks on paid plans, and a Team Pro plan billed per seat",
+      "Free plan with 1,000 credits that refresh daily; paid plans from 182.45 € per year billed annually (Pro)"
+    ],
+    "features_fr": [
+      "Espace de travail avec agents IA pour explorer les données, avec mémoire entre les analyses",
+      "Importe des fichiers Excel, CSV, PDF et des documents, discute avec l’agent et génère des présentations, documents et feuilles",
+      "Tâches planifiées sur les offres payantes, et offre Team Pro facturée par siège",
+      "Offre gratuite avec 1 000 crédits renouvelés chaque jour ; offres payantes à partir de 182,45 € par an en facturation annuelle (Pro)"
+    ],
+    "howTo_en": [
+      "Open powerdrill.ai and start on the Free plan.",
+      "Upload or connect your data and chat with the agent.",
+      "Upgrade to Pro, Plus, Premium or Team Pro when you need more capacity."
+    ],
+    "howTo_fr": [
+      "Ouvre powerdrill.ai et commence avec l’offre gratuite.",
+      "Importe ou connecte tes données et discute avec l’agent.",
+      "Passe à Pro, Plus, Premium ou Team Pro quand tu as besoin de plus de capacité."
+    ],
+    "pricing_en": "Free plan: 0 €, with 1,000 credits that refresh daily. Regular annual prices, billed annually: Pro 182.45 € per year, Plus 365.82 € per year, Premium 1,824.52 € per year. Team Pro costs the same Pro amount per seat. A 20% discount on the first year is offered on the page; it is a promotion, not the regular price.",
+    "pricing_fr": "Offre gratuite : 0 €, avec 1 000 crédits renouvelés chaque jour. Tarifs annuels habituels, en facturation annuelle : Pro 182,45 € par an, Plus 365,82 € par an, Premium 1 824,52 € par an. Team Pro coûte le même montant que Pro par siège. Une remise de 20 % sur la première année est proposée sur la page ; c’est une promotion, pas le prix habituel.",
+    "pricing_usd_official": "Official prices in USD, powerdrill.ai/pricing, checked 2026-12-01. Free $0, 1,000 credits refreshing daily. Regular annual: Pro $199/year, Plus $399/year, Premium $1,990/year (billed annually). First-year promo -20%: $159.20 / $319.20 / $1,592 (NOT displayed; also the struck-through $16.58 / $33.25 / $165.83 per month equivalents and the $13.27 / $26.60 / $132.67 are not displayed). Team Pro: same Pro amounts per seat.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [
+      "First-year 20% discount ($159.20 / $319.20 / $1,592): not displayed as a price"
+    ],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Regular annual price only; first-year -20% promo not displayed as a price.",
+      "Logo: mark extracted from the official inline SVG in the site header (favicon is 48 px only)."
+    ],
+    "logo_source_url": "https://powerdrill.ai/ (official inline SVG mark in the site header)",
+    "tags": [
+      "analytics",
+      "ai-agent",
+      "data"
+    ]
+  },
+  {
+    "slug": "sheetai",
+    "name": "SheetAI",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.sheetai.app/",
+    "official_url_final": "https://www.sheetai.app/",
+    "url": "https://www.sheetai.app/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Google Sheets add-on that runs AI formulas in your spreadsheet, with your own API key or with hosted Starter and Pro plans.",
+    "short_fr": "Module complémentaire de Google Sheets qui exécute des formules IA dans ton tableur, avec ta propre clé API ou avec des offres Starter et Pro hébergées.",
+    "features_en": [
+      "AI functions inside Google Sheets, with models from several providers",
+      "Bring your own API key: unlimited use, you pay your provider directly",
+      "Hosted plans with no key to set up, for up to 500 AI calls a month or for heavy daily use and bulk media workflows",
+      "Starter at 11.00 €/month, Pro at 26.59 €/month; one-time credit packs from 26.59 €"
+    ],
+    "features_fr": [
+      "Fonctions IA dans Google Sheets, avec des modèles de plusieurs fournisseurs",
+      "Apporte ta propre clé API : usage illimité, tu paies directement ton fournisseur",
+      "Offres hébergées sans clé à configurer, jusqu’à 500 appels IA par mois ou pour un usage quotidien intensif et des traitements médias en masse",
+      "Starter à 11,00 €/mois, Pro à 26,59 €/mois ; packs de crédits à l’unité à partir de 26,59 €"
+    ],
+    "howTo_en": [
+      "Install SheetAI from sheetai.app in Google Sheets.",
+      "Add your own API key to stay on the free plan, or subscribe to Starter or Pro.",
+      "Use the SheetAI functions in your cells."
+    ],
+    "howTo_fr": [
+      "Installe SheetAI depuis sheetai.app dans Google Sheets.",
+      "Ajoute ta propre clé API pour rester sur l’offre gratuite, ou prends Starter ou Pro.",
+      "Utilise les fonctions SheetAI dans tes cellules."
+    ],
+    "pricing_en": "Free: 0 € with your own API key, unlimited use; you pay your AI provider directly. Starter: 11.00 €/month, no key needed, up to 500 AI calls a month. Pro: 26.59 €/month, no key needed, for heavy daily use and bulk media workflows. One-off credit packs without a subscription: 26.59 €, 72.43 €, 127.44 € and 274.14 €.",
+    "pricing_fr": "Gratuit : 0 € avec ta propre clé API, usage illimité ; tu paies directement ton fournisseur d’IA. Starter : 11,00 €/mois, sans clé, jusqu’à 500 appels IA par mois. Pro : 26,59 €/mois, sans clé, pour un usage quotidien intensif et des traitements médias en masse. Packs de crédits ponctuels sans abonnement : 26,59 €, 72,43 €, 127,44 € et 274,14 €.",
+    "pricing_usd_official": "Official prices in USD, sheetai.app/pricing, checked 2026-12-01. Free $0 (own API key). Starter $12/mo (500 AI calls/month). Pro $29/mo. One-off credit packs $29, $79, $139, $299. The ~$0.30/mo provider cost is an illustrative estimate, not displayed.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [],
+    "logo_source_url": "https://www.sheetai.app/assets/sheetai-logo.png",
+    "tags": [
+      "spreadsheets",
+      "data",
+      "productivity"
+    ]
+  },
+  {
+    "slug": "askyourdatabase",
+    "name": "AskYourDatabase",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.askyourdatabase.com/",
+    "official_url_final": "https://www.askyourdatabase.com/",
+    "url": "https://www.askyourdatabase.com/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Lets you query databases in natural language, as a desktop app for analysts and as a chatbot for your website visitors.",
+    "short_fr": "Permet d’interroger des bases de données en langage naturel, avec une application de bureau pour les analystes et un chatbot pour les visiteurs de ton site.",
+    "features_en": [
+      "Natural-language database chat on the desktop, with models such as Claude Haiku 4.5, GPT-4.1 and Claude Sonnet 5",
+      "Customer-facing website chatbot with up to 6 chatbots, a dashboard builder and your own logo and brand",
+      "Enterprise and on-premise deployments on request",
+      "Desktop at 44.93 € per seat per month or 35.76 € billed yearly; website chatbot from 136.61 € per month"
+    ],
+    "features_fr": [
+      "Discussion avec la base de données en langage naturel sur le bureau, avec des modèles comme Claude Haiku 4.5, GPT-4.1 et Claude Sonnet 5",
+      "Chatbot de site web pour tes clients, jusqu’à 6 chatbots, constructeur de tableaux de bord, avec ton logo et ta marque",
+      "Déploiements Enterprise et sur site sur demande",
+      "Desktop à 44,93 € par siège et par mois ou 35,76 € en facturation annuelle ; chatbot de site à partir de 136,61 € par mois"
+    ],
+    "howTo_en": [
+      "Open askyourdatabase.com and choose Desktop (per seat) or the website chatbot.",
+      "Connect your database.",
+      "Ask your questions in natural language."
+    ],
+    "howTo_fr": [
+      "Ouvre askyourdatabase.com et choisis Desktop (par siège) ou le chatbot de site web.",
+      "Connecte ta base de données.",
+      "Pose tes questions en langage naturel."
+    ],
+    "pricing_en": "Paid tool (Premium): no lasting free plan is listed. Desktop Ultimate: 44.93 € per seat per month, or 35.76 € per seat per month billed yearly. Website chatbot: Scale 136.61 €/month with 1,000 questions included; Established 301.64 €/month with 1,500 questions included; additional questions 0.14 € each on both plans. Enterprise and on-premise are custom.",
+    "pricing_fr": "Outil payant (Premium) : aucune offre gratuite durable n’est indiquée. Desktop Ultimate : 44,93 € par siège et par mois, ou 35,76 € par siège et par mois en facturation annuelle. Chatbot de site web : Scale 136,61 €/mois avec 1 000 questions incluses ; Established 301,64 €/mois avec 1 500 questions incluses ; questions supplémentaires 0,14 € chacune sur les deux offres. Enterprise et déploiement sur site sont sur mesure.",
+    "pricing_usd_official": "Official prices in USD, askyourdatabase.com/pricing and official meta description, checked 2026-12-01. Desktop Ultimate $49/seat/month, $39/seat billed yearly. Website chatbot Scale $149/month (1,000 questions), Established $329/month (1,500 questions), $0.15 per extra question. Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [],
+    "logo_source_url": "https://www.askyourdatabase.com/logo.png",
+    "tags": [
+      "database",
+      "chatbot",
+      "sql",
+      "data"
+    ]
+  },
+  {
+    "slug": "exploratory",
+    "name": "Exploratory",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://exploratory.io/",
+    "official_url_final": "https://exploratory.io/",
+    "url": "https://exploratory.io/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Analytics workflow platform for data wrangling, visualization and collaboration, as a desktop app or on a hosted or on-premise server.",
+    "short_fr": "Plateforme de workflow analytique pour préparer, visualiser et partager des données, en application de bureau ou sur un serveur hébergé ou sur site.",
+    "features_en": [
+      "Data wrangling, visualization and collaboration for analysts",
+      "Exploratory Desktop plans for individuals and teams of up to 20, 50 or 100 members",
+      "Exploratory Server: hosted or on-premise, with annual billing only",
+      "Desktop from 44.93 € per month billed annually; hosted server from 540.94 € per month"
+    ],
+    "features_fr": [
+      "Préparation, visualisation et collaboration sur les données pour les analystes",
+      "Offres Exploratory Desktop pour les individus et les équipes jusqu’à 20, 50 ou 100 membres",
+      "Exploratory Server : hébergé ou sur site, en facturation annuelle uniquement",
+      "Desktop à partir de 44,93 € par mois en facturation annuelle ; serveur hébergé à partir de 540,94 € par mois"
+    ],
+    "howTo_en": [
+      "Open exploratory.io and start the free trial of a Desktop plan.",
+      "Install Exploratory Desktop and import your data.",
+      "Move to Server (hosted or on-premise) if you need a shared environment."
+    ],
+    "howTo_fr": [
+      "Ouvre exploratory.io et lance l’essai gratuit d’une offre Desktop.",
+      "Installe Exploratory Desktop et importe tes données.",
+      "Passe à Server (hébergé ou sur site) si tu as besoin d’un environnement partagé."
+    ],
+    "pricing_en": "Free trial on the paid plans; no lasting free plan is listed (Premium). Exploratory Desktop, per month billed annually or per month billed monthly: Personal 44.93 € or 54.09 €; Business 90.77 € or 109.10 € (up to 20 members); Business Plus 108.19 € or 136.61 € (up to 50 members); Business Premier 274.14 € or 365.82 € (up to 100 members). Exploratory Server, annual billing only: Standard 540.94 €/month; Plus 815.99 €/month; On-Prem 297.06 €/month. Hosted starts from 540.94 €/month.",
+    "pricing_fr": "Essai gratuit sur les offres payantes ; aucune offre gratuite durable n’est indiquée (Premium). Exploratory Desktop, par mois en facturation annuelle ou par mois en facturation mensuelle : Personal 44,93 € ou 54,09 € ; Business 90,77 € ou 109,10 € (jusqu’à 20 membres) ; Business Plus 108,19 € ou 136,61 € (jusqu’à 50 membres) ; Business Premier 274,14 € ou 365,82 € (jusqu’à 100 membres). Exploratory Server, facturation annuelle uniquement : Standard 540,94 €/mois ; Plus 815,99 €/mois ; On-Prem 297,06 €/mois. L’offre hébergée démarre à partir de 540,94 €/mois.",
+    "pricing_usd_official": "Official prices in USD, exploratory.io/pricing, checked 2026-12-01. Desktop (billed annually / monthly): Personal $49 / $59; Business $99 / $119; Business Plus $118 / $149; Business Premier $299 / $399. Server (annual billing only): Standard $590/mo ($7,080/yr); Plus $890/mo ($10,680/yr); On-Prem $324/mo ($3,888/yr); Hosted from $590/mo.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Logo is the official 600x600 organization logo, which contains the wordmark."
+    ],
+    "logo_source_url": "https://exploratory.io/media/logo600x600.png",
+    "tags": [
+      "analytics",
+      "desktop",
+      "bi",
+      "data"
+    ]
+  },
+  {
+    "slug": "speak-ai",
+    "name": "Speak AI",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://speakai.co/",
+    "official_url_final": "https://speakai.co/",
+    "url": "https://speakai.co/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Conversation intelligence platform that transcribes and analyzes interviews and meetings and turns them into structured outputs.",
+    "short_fr": "Plateforme d’analyse des conversations qui transcrit et analyse entretiens et réunions et les transforme en livrables structurés.",
+    "features_en": [
+      "Transcription, analysis and sharing of conversations in 100+ languages",
+      "Pay as you go with credits, or a Pro plan for teams of up to 5 users",
+      "Pro includes 25 credits per member each month",
+      "7-day free trial with no credit card"
+    ],
+    "features_fr": [
+      "Transcription, analyse et partage de conversations dans plus de 100 langues",
+      "Paiement à l’usage avec des crédits, ou offre Pro pour des équipes jusqu’à 5 utilisateurs",
+      "Pro inclut 25 crédits par membre chaque mois",
+      "Essai gratuit de 7 jours sans carte bancaire"
+    ],
+    "howTo_en": [
+      "Open speakai.co and create an account to start the 7-day trial.",
+      "Upload or record a conversation and run the transcription and analysis.",
+      "After the trial, top up credits or choose the Pro plan."
+    ],
+    "howTo_fr": [
+      "Ouvre speakai.co et crée un compte pour démarrer l’essai de 7 jours.",
+      "Importe ou enregistre une conversation et lance la transcription et l’analyse.",
+      "Après l’essai, recharge des crédits ou choisis l’offre Pro."
+    ],
+    "pricing_en": "7-day free trial with no credit card; after the trial there is no lasting free plan (Premium). Pay as you go: 0 € per month, with credits at 0.92 € each (a card is needed after the trial); standard transcription uses 2 credits per hour of audio. Pro: 22.92 € per team member per month billed monthly, or 18.34 € per member per month billed annually (220.04 € per member per year), including 25 credits per member each month, for up to 5 users. Enterprise is custom.",
+    "pricing_fr": "Essai gratuit de 7 jours sans carte bancaire ; après l’essai, aucune offre gratuite durable (Premium). Paiement à l’usage : 0 € par mois, avec des crédits à 0,92 € l’unité (carte nécessaire après l’essai) ; la transcription standard utilise 2 crédits par heure d’audio. Pro : 22,92 € par membre et par mois en facturation mensuelle, ou 18,34 € par membre et par mois en facturation annuelle (220,04 € par membre et par an), avec 25 crédits par membre chaque mois, pour 5 utilisateurs maximum. Enterprise est sur mesure.",
+    "pricing_usd_official": "Official prices in USD, speakai.co/pricing, checked 2026-12-01 (page body, meta and FAQ agree). Pay as you go $0/month, 1 credit = US$1, 2 credits per hour of standard transcription. Pro US$25 per member per month billed monthly, US$20 per member per month billed annually (US$240/year), 25 credits per member per month, up to 5 users. Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Hidden AI-agent instructions on speakai.co, not followed.",
+      "Logo: official 512 px PNG (wordmark).",
+      "Category Data & Analytics as in Chercheur's notes; Meetings & Notes would also fit."
+    ],
+    "logo_source_url": "https://speakai.co/wp-content/uploads/2026/09/speak-ai-square-black-on-white-512.png",
+    "tags": [
+      "transcription",
+      "analytics",
+      "research"
+    ]
+  },
+  {
+    "slug": "bricks",
+    "name": "Bricks",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.thebricks.com/",
+    "official_url_final": "https://www.thebricks.com/",
+    "url": "https://www.thebricks.com/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI workspace for spreadsheets, dashboards and documents, with a free plan and per-seat Premium and Pro upgrades.",
+    "short_fr": "Espace de travail IA pour les tableurs, tableaux de bord et documents, avec une offre gratuite et des offres Premium et Pro par siège.",
+    "features_en": [
+      "AI messages that build dashboards and analyze data in a collaborative workspace",
+      "Works with PDF, PPTX and XLSX files, with a visual board and document tools",
+      "Free plan with 20 AI messages a month for teams of up to 3",
+      "Premium from 16.04 € per seat per month on the annual option (22.92 € billed monthly); Pro with unlimited AI messages"
+    ],
+    "features_fr": [
+      "Messages IA qui construisent des tableaux de bord et analysent les données dans un espace collaboratif",
+      "Fonctionne avec des fichiers PDF, PPTX et XLSX, avec un tableau visuel et des outils de documents",
+      "Offre gratuite de 20 messages IA par mois pour des équipes jusqu’à 3 personnes",
+      "Premium à partir de 16,04 € par siège et par mois avec l’option annuelle (22,92 € en facturation mensuelle) ; Pro avec messages IA illimités"
+    ],
+    "howTo_en": [
+      "Open thebricks.com and start for free.",
+      "Upload a spreadsheet or document and ask the AI to build a dashboard or analysis.",
+      "Upgrade to Premium or Pro for more AI messages and larger teams."
+    ],
+    "howTo_fr": [
+      "Ouvre thebricks.com et commence gratuitement.",
+      "Importe un tableur ou un document et demande à l’IA de construire un tableau de bord ou une analyse.",
+      "Passe à Premium ou Pro pour plus de messages IA et des équipes plus grandes."
+    ],
+    "pricing_en": "Free: 0 € per user per month, 20 AI messages per month, teams of up to 3. Premium: 22.92 € per seat per month, or 16.04 € per seat per month with the annual option (200 AI messages per month, teams of up to 200). Pro: 91.68 € per seat per month, or 64.18 € per seat per month with the annual option (unlimited AI messages). Enterprise is custom, for teams of 200 or more.",
+    "pricing_fr": "Gratuit : 0 € par utilisateur et par mois, 20 messages IA par mois, équipes jusqu’à 3 personnes. Premium : 22,92 € par siège et par mois, ou 16,04 € par siège et par mois avec l’option annuelle (200 messages IA par mois, équipes jusqu’à 200 personnes). Pro : 91,68 € par siège et par mois, ou 64,18 € par siège et par mois avec l’option annuelle (messages IA illimités). Enterprise est sur mesure, pour les équipes de 200 personnes ou plus.",
+    "pricing_usd_official": "Official prices in USD, thebricks.com/pricing and JSON-LD, checked 2026-12-01. Free $0 (20 AI messages/month, up to 3). Premium $25/seat/month, $17.5 with the annual toggle (Save 30%), 200 AI messages, up to 200. Pro $100/seat/month, $70 annual toggle, unlimited AI messages. Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [],
+    "logo_source_url": "https://www.thebricks.com/_next/static/media/webclip.e0734ed2.png",
+    "tags": [
+      "spreadsheets",
+      "dashboards",
+      "workspace",
+      "data"
+    ]
+  },
+  {
+    "slug": "preset",
+    "name": "Preset",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://preset.io/",
+    "official_url_final": "https://preset.io/",
+    "url": "https://preset.io/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Hosted Apache Superset in the cloud: a free plan for up to 5 users, then per-user Professional plans and embedded viewer licenses.",
+    "short_fr": "Apache Superset hébergé dans le cloud : une offre gratuite jusqu’à 5 utilisateurs, puis des offres Professional par utilisateur et des licences de lecteurs intégrés.",
+    "features_en": [
+      "Managed Apache Superset (Preset Cloud) with unlimited dashboards and charts and 50+ visualization types",
+      "Embedded dashboards for your own app, with Embedded Dashboard Viewer Licenses",
+      "14-day trial of the Professional plan",
+      "Free for up to 5 users; Professional at 18.34 € per user per month billed annually"
+    ],
+    "features_fr": [
+      "Apache Superset géré (Preset Cloud) avec tableaux de bord et graphiques illimités et plus de 50 types de visualisation",
+      "Tableaux de bord intégrés à ta propre application, avec des licences Embedded Dashboard Viewer",
+      "Essai de 14 jours de l’offre Professional",
+      "Gratuit jusqu’à 5 utilisateurs ; Professional à 18,34 € par utilisateur et par mois en facturation annuelle"
+    ],
+    "howTo_en": [
+      "Open preset.io and start on the free Starter plan.",
+      "Connect your data and build dashboards and charts.",
+      "Move to Professional, or add viewer licenses to embed dashboards in your app."
+    ],
+    "howTo_fr": [
+      "Ouvre preset.io et commence avec l’offre gratuite Starter.",
+      "Connecte tes données et construis des tableaux de bord et des graphiques.",
+      "Passe à Professional, ou ajoute des licences de lecteurs pour intégrer des tableaux de bord dans ton application."
+    ],
+    "pricing_en": "Starter: 0 € forever, for up to 5 users. Professional: 18.34 € per user per month billed annually, or 22.92 € per user per month billed monthly; 14-day trial. Prices exclude sales tax, which applies to customers in California from 1 January 2027. Embedded Dashboard Viewer Licenses start at 458.42 € per month for 50 viewers. Enterprise is custom.",
+    "pricing_fr": "Starter : 0 € pour toujours, jusqu’à 5 utilisateurs. Professional : 18,34 € par utilisateur et par mois en facturation annuelle, ou 22,92 € par utilisateur et par mois en facturation mensuelle ; essai de 14 jours. Les prix s’entendent hors taxe de vente, qui s’applique aux clients de Californie à partir du 1er janvier 2027. Les licences Embedded Dashboard Viewer démarrent à 458,42 € par mois pour 50 lecteurs. Enterprise est sur mesure.",
+    "pricing_usd_official": "Official prices in USD, preset.io/pricing and JSON-LD, checked 2026-12-01. Starter $0 forever up to 5 users. Professional $20/user/month billed annually, $25/user/month billed monthly (exclude sales tax; California sales tax from 2027-01-01). Embedded Dashboard Viewer Licenses from $500/month for 50. Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [],
+    "logo_source_url": "https://preset.io/icons/icon-512x512.png",
+    "tags": [
+      "bi",
+      "cloud",
+      "analytics",
+      "data"
+    ]
+  },
+  {
+    "slug": "compose-ai",
+    "name": "Compose AI",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique Writing & Content (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.compose.ai/",
+    "official_url_final": "https://www.compose.ai/",
+    "url": "https://www.compose.ai/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Browser extension that writes, rephrases and drafts email replies with AI, with a free Basic plan plus Premium and Ultimate.",
+    "short_fr": "Extension de navigateur qui écrit, reformule et rédige des réponses d’e-mail avec l’IA, avec une offre Basic gratuite plus Premium et Ultimate.",
+    "features_en": [
+      "AI writing in the browser: type // to tell the AI what to write",
+      "Rephrase, reword, shorten and expand your text",
+      "One-click drafts of full email replies and AI-assisted autocomplete",
+      "Free Basic plan (1,500 words a month); Premium at 9.16 € per month billed annually; 7-day trial of paid plans"
+    ],
+    "features_fr": [
+      "Écriture IA dans le navigateur : tape // pour dire à l’IA ce qu’elle doit écrire",
+      "Reformule, réécris, raccourcis et développe ton texte",
+      "Brouillons de réponses d’e-mail complètes en un clic et saisie semi-automatique assistée par l’IA",
+      "Offre Basic gratuite (1 500 mots par mois) ; Premium à 9,16 € par mois en facturation annuelle ; essai de 7 jours des offres payantes"
+    ],
+    "howTo_en": [
+      "Install the Compose AI extension from compose.ai and sign up for the free Basic plan.",
+      "Type // in any text field and describe what you want written, or select text to rephrase it.",
+      "Upgrade to Premium or Ultimate for more words and unlimited tools."
+    ],
+    "howTo_fr": [
+      "Installe l’extension Compose AI depuis compose.ai et inscris-toi à l’offre Basic gratuite.",
+      "Tape // dans n’importe quel champ de texte et décris ce que tu veux écrire, ou sélectionne du texte pour le reformuler.",
+      "Passe à Premium ou Ultimate pour plus de mots et des outils illimités."
+    ],
+    "pricing_en": "Basic: free, with 1,500 AI-generated words and 25 rephrase uses per month. Premium: 9.16 € per month, billed 109.91 € per year (25,000 words per month and unlimited rephrasing). Ultimate: 27.50 € per month, billed 329.95 € per year (unlimited words). A 7-day trial is offered on Premium and Ultimate. Monthly billing is also available.",
+    "pricing_fr": "Basic : gratuit, avec 1 500 mots générés par l’IA et 25 reformulations par mois. Premium : 9,16 € par mois, facturé 109,91 € par an (25 000 mots par mois et reformulation illimitée). Ultimate : 27,50 € par mois, facturé 329,95 € par an (mots illimités). Un essai de 7 jours est proposé sur Premium et Ultimate. La facturation mensuelle est aussi disponible.",
+    "pricing_usd_official": "Official prices in USD, compose.ai/pricing, rendered page checked 2026-12-01 (headless render; the static HTML is a shell). Basic free: 1,500 words/month, 25 rephrase/month. Premium $9.99/mo billed $119.88/year (25,000 words). Ultimate $29.99/mo billed $359.88/year (unlimited). Monthly-billing amounts ($14.99 / $44.99) exist only in the page's JavaScript, not on the rendered default view: not displayed. 7-day trial.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Verified on the rendered public page: annual amounts only displayed; monthly $14.99/$44.99 exist only in page JS, not displayed."
+    ],
+    "logo_source_url": "https://www.compose.ai/compose_logo_128.png",
+    "tags": [
+      "writing",
+      "browser-extension",
+      "email"
+    ]
+  },
+  {
+    "slug": "article-forge",
+    "name": "Article Forge",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique Writing & Content (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.articleforge.com/",
+    "official_url_final": "https://www.articleforge.com/",
+    "url": "https://www.articleforge.com/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI writer that generates complete SEO-oriented articles from a topic in one click, with a single Standard plan.",
+    "short_fr": "Rédacteur IA qui génère des articles complets orientés SEO à partir d’un sujet en un clic, avec une seule offre Standard.",
+    "features_en": [
+      "Generates articles of 1,500+ words from a topic",
+      "Bulk article generation, automatic posting to blogs and API access",
+      "Content that passes Copyscape",
+      "5-day free trial; Standard at 11.92 € per month billed annually or 24.75 € per month billed monthly"
+    ],
+    "features_fr": [
+      "Génère des articles de plus de 1 500 mots à partir d’un sujet",
+      "Génération d’articles en masse, publication automatique sur les blogs et accès API",
+      "Contenu qui passe Copyscape",
+      "Essai gratuit de 5 jours ; Standard à 11,92 € par mois en facturation annuelle ou 24,75 € par mois en facturation mensuelle"
+    ],
+    "howTo_en": [
+      "Open articleforge.com and start the 5-day free trial.",
+      "Enter a topic and keywords, then generate an article.",
+      "Review, edit and publish it, or connect your blog for automatic posting."
+    ],
+    "howTo_fr": [
+      "Ouvre articleforge.com et lance l’essai gratuit de 5 jours.",
+      "Saisis un sujet et des mots-clés, puis génère un article.",
+      "Relis, modifie et publie-le, ou connecte ton blog pour la publication automatique."
+    ],
+    "pricing_en": "5-day free trial; no lasting free plan is listed (Premium). Standard: 24.75 € per month billed monthly, or 11.92 € per month billed annually, with 25,000 words per month and 1 user. Business is custom (500,000+ words, custom users).",
+    "pricing_fr": "Essai gratuit de 5 jours ; aucune offre gratuite durable n’est indiquée (Premium). Standard : 24,75 € par mois en facturation mensuelle, ou 11,92 € par mois en facturation annuelle, avec 25 000 mots par mois et 1 utilisateur. Business est sur mesure (500 000 mots et plus, utilisateurs sur mesure).",
+    "pricing_usd_official": "Official prices in USD, articleforge.com/pricing, checked 2026-12-01. Standard $27/mo billed monthly, $13/mo billed annually, 25,000 words/month, 1 user. Business custom. 5-day free trial.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [],
+    "logo_source_url": "https://www.articleforge.com/ico/android-icon-192x192.png",
+    "tags": [
+      "writing",
+      "seo",
+      "content"
+    ]
+  },
+  {
+    "slug": "wordhero",
+    "name": "WordHero",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique Writing & Content (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://aivolut.com/wordhero",
+    "official_url_final": "https://aivolut.com/wordhero",
+    "url": "https://aivolut.com/wordhero",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI content writer for marketing and SEO that keeps project memory, brand voices and reusable canvases.",
+    "short_fr": "Rédacteur de contenu IA pour le marketing et le SEO, avec mémoire de projet, voix de marque et canevas réutilisables.",
+    "features_en": [
+      "Project memory and brand voices for ads, emails, social posts and SEO articles",
+      "Keyword research and image credits included each month",
+      "Three plans: Lite (1 project), Growth (3 projects) and Business (10 projects, up to 3 invited members)",
+      "7-day trial on paid plans; from 13.75 € per month with yearly billing"
+    ],
+    "features_fr": [
+      "Mémoire de projet et voix de marque pour publicités, e-mails, posts sociaux et articles SEO",
+      "Recherche de mots-clés et crédits d’image inclus chaque mois",
+      "Trois offres : Lite (1 projet), Growth (3 projets) et Business (10 projets, jusqu’à 3 membres invités)",
+      "Essai de 7 jours sur les offres payantes ; à partir de 13,75 € par mois avec facturation annuelle"
+    ],
+    "howTo_en": [
+      "Open aivolut.com/wordhero and start the 7-day trial on a plan.",
+      "Create a project, set a brand voice and generate your copy.",
+      "Pick Lite, Growth or Business when the trial ends."
+    ],
+    "howTo_fr": [
+      "Ouvre aivolut.com/wordhero et lance l’essai de 7 jours sur une offre.",
+      "Crée un projet, définis une voix de marque et génère tes textes.",
+      "Choisis Lite, Growth ou Business à la fin de l’essai."
+    ],
+    "pricing_en": "Every paid plan starts with a 7-day trial (a card is required; cancel before day 7 to avoid being charged). No lasting free plan is listed (Premium). With yearly billing: Lite 13.75 € per month (165.03 € billed yearly); Growth 26.59 € per month (319.06 € billed yearly); Business 54.09 € per month (649.12 € billed yearly).",
+    "pricing_fr": "Chaque offre payante commence par un essai de 7 jours (carte requise ; annule avant le 7e jour pour ne pas être débité). Aucune offre gratuite durable n’est indiquée (Premium). Avec facturation annuelle : Lite 13,75 € par mois (165,03 € facturés par an) ; Growth 26,59 € par mois (319,06 € facturés par an) ; Business 54,09 € par mois (649,12 € facturés par an).",
+    "pricing_usd_official": "Official prices in USD, aivolut.com/wordhero (WordHero product page), checked 2026-12-01. Yearly billing: Lite $15/month ($180 billed yearly), Growth $29/month ($348), Business $59/month ($708). The Monthly/Yearly toggle ('Save up to 25%') amounts for the other period were not isolated. Black Friday code BF30 (extra 30% off at checkout) is a promotion: not displayed. Lifetime plans linked but not priced.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [
+      "Black Friday code BF30 (extra -30% at checkout): not displayed as a price"
+    ],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Official URL aivolut.com/wordhero (wordhero.co redirects).",
+      "Logo: the mascot cropped from the official high-resolution horizontal logo PNG (favicon is 96 px)."
+    ],
+    "logo_source_url": "https://aivolut.com/wordhero/wordhero-horizontal-logo.png (mascot cropped)",
+    "tags": [
+      "writing",
+      "seo",
+      "marketing",
+      "content"
+    ]
+  },
+  {
+    "slug": "textbulker",
+    "name": "TextBulker",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique Writing & Content (CSV : Text).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://textbulker.com/",
+    "official_url_final": "https://textbulker.com/en/",
+    "url": "https://textbulker.com/en/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "French bulk writing tool that generates semantically optimized texts in batches, sold as one-time credit packs.",
+    "short_fr": "Outil français de rédaction en masse qui génère des textes optimisés sémantiquement par lots, vendu en packs de crédits à l’unité.",
+    "features_en": [
+      "Bulk generation of semantically optimized texts, about 1 credit per text",
+      "Site and credit packs in French and English",
+      "No subscription: you only pay for the credits you buy",
+      "Five packs of credits, from 79 € for 70 credits, excluding tax"
+    ],
+    "features_fr": [
+      "Génération en masse de textes optimisés sémantiquement, environ 1 crédit par texte",
+      "Site et packs de crédits en français et en anglais",
+      "Pas d’abonnement : tu paies uniquement les crédits que tu achètes",
+      "Cinq packs de crédits, à partir de 79 € pour 70 crédits, hors taxes"
+    ],
+    "howTo_en": [
+      "Open textbulker.com and choose a credit pack.",
+      "Enter your keywords and generate your texts in bulk.",
+      "Buy another pack when your credits run out."
+    ],
+    "howTo_fr": [
+      "Ouvre textbulker.com et choisis un pack de crédits.",
+      "Saisis tes mots-clés et génère tes textes en masse.",
+      "Rachète un pack quand tes crédits sont épuisés."
+    ],
+    "pricing_en": "One-time credit packs, no subscription (Premium), prices excluding tax: Starter 79 € for 70 credits (1.12 € per unit); Premium 199 € for 200 credits (0.99 € per unit); Editor 299 € for 320 credits (0.93 € per unit); Agency 999 € for 1,110 credits (0.90 € per unit); Guru 1,999 € for 2,300 credits (0.86 € per unit). Prices are in euros, as published by the vendor.",
+    "pricing_fr": "Packs de crédits à l’unité, sans abonnement (Premium), prix hors taxes : Starter 79 € pour 70 crédits (1,12 € l’unité) ; Premium 199 € pour 200 crédits (0,99 € l’unité) ; Editor 299 € pour 320 crédits (0,93 € l’unité) ; Agency 999 € pour 1 110 crédits (0,90 € l’unité) ; Guru 1 999 € pour 2 300 crédits (0,86 € l’unité). Prix en euros, tels que publiés par l’éditeur.",
+    "pricing_usd_official": "No USD: official prices are in euros (textbulker.com/en/, visible grid, checked 2026-12-01; '* price excl. tax'): Starter 79 EUR / 70 credits, Premium 199 / 200, Editor 299 / 320, Agency 999 / 1,110, Guru 1,999 / 2,300. The JSON-LD AggregateOffer (49-199, 3 offers) is stale and was ignored. Kept as published, no conversion.",
+    "hqCountry": "France",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Official EUR prices kept as published (no FX).",
+      "hqCountry France: legal notice (textbulker.com/en/mentions-legales) names the publisher ASF COLLECTOR, RCS Nice, 21 Avenue Thiers, 06000 Nice; French law applies exclusively. Chercheur had left it empty; PM/Nat asked to verify on a legal page.",
+      "Stale JSON-LD ignored."
+    ],
+    "logo_source_url": "https://textbulker.com/apple-icon.png?apple-icon.23e54790.png",
+    "tags": [
+      "writing",
+      "seo",
+      "france",
+      "content"
+    ]
+  },
+  {
+    "slug": "rightblogger",
+    "name": "RightBlogger",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique Writing & Content (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://rightblogger.com/",
+    "official_url_final": "https://rightblogger.com/",
+    "url": "https://rightblogger.com/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI blogging assistant that researches, writes, publishes and maintains blog posts, with a free plan and Solo, Pro and Agency plans.",
+    "short_fr": "Assistant de blogging IA qui recherche, rédige, publie et maintient des articles de blog, avec une offre gratuite et des offres Solo, Pro et Agency.",
+    "features_en": [
+      "Keyword research, AI article writing, autoblogging and CMS publishing",
+      "Site audits, SEO reports and social integrations on paid plans",
+      "Free plan with 2,000 AI words a month and 1 site, no card needed",
+      "Paid plans from 44.93 € per month billed annually or 54.09 € per month billed monthly; 7-day trial"
+    ],
+    "features_fr": [
+      "Recherche de mots-clés, rédaction d’articles par l’IA, blogging automatique et publication sur CMS",
+      "Audits de site, rapports SEO et intégrations sociales sur les offres payantes",
+      "Offre gratuite avec 2 000 mots IA par mois et 1 site, sans carte",
+      "Offres payantes à partir de 44,93 € par mois en facturation annuelle ou 54,09 € par mois en facturation mensuelle ; essai de 7 jours"
+    ],
+    "howTo_en": [
+      "Open rightblogger.com and create a free account.",
+      "Connect your site and generate or schedule posts.",
+      "Start the 7-day trial of Solo, Pro or Agency for unlimited AI words and automations."
+    ],
+    "howTo_fr": [
+      "Ouvre rightblogger.com et crée un compte gratuit.",
+      "Connecte ton site et génère ou planifie des articles.",
+      "Lance l’essai de 7 jours de Solo, Pro ou Agency pour des mots IA illimités et les automatisations."
+    ],
+    "pricing_en": "Free plan: 2,000 AI words a month, 1 site, no card. Solo: 44.93 € per month billed annually (539.10 € per year), or 54.09 € month to month (1 site). Pro: 63.26 € per month billed annually (759.15 € per year), or 81.60 € month to month (3 sites). Agency: 182.45 € per month billed annually (2,189.42 € per year), or 274.14 € month to month (10 sites). Each extra site costs 18.34 € per month on annual billing or 27.51 € on monthly billing. 7-day free trial on paid plans.",
+    "pricing_fr": "Offre gratuite : 2 000 mots IA par mois, 1 site, sans carte. Solo : 44,93 € par mois en facturation annuelle (539,10 € par an), ou 54,09 € au mois (1 site). Pro : 63,26 € par mois en facturation annuelle (759,15 € par an), ou 81,60 € au mois (3 sites). Agency : 182,45 € par mois en facturation annuelle (2 189,42 € par an), ou 274,14 € au mois (10 sites). Chaque site supplémentaire coûte 18,34 € par mois en facturation annuelle ou 27,51 € en facturation mensuelle. Essai gratuit de 7 jours sur les offres payantes.",
+    "pricing_usd_official": "Official prices in USD, rightblogger.com/pricing FAQ and JSON-LD, checked 2026-12-01. Solo $49/mo billed annually ($588/yr) or $59 month to month; Pro $69 ($828/yr) or $89; Agency $199 ($2,388/yr) or $299. Extra site $20/mo annual, $30/mo monthly. Free plan: 2,000 AI words/month, 1 site, no card. Promo code BF2026-50 (50% off annual; struck prices $24.50/$34.50/$99.50 per month) is a promotion: NOT displayed.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [
+      "Code BF2026-50 (-50% yearly): not displayed as a price"
+    ],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Freemium, not Premium as in Chercheur's CSV: the official FAQ and pricing page state a free plan (2,000 AI words/month, 1 site, no card). PM to confirm.",
+      "Month-to-month prices ($59/$89/$299) added from the official FAQ."
+    ],
+    "logo_source_url": "https://rightblogger.com/images/rightblogger-icon-square.png",
+    "tags": [
+      "blogging",
+      "seo",
+      "automation",
+      "writing"
+    ]
+  },
+  {
+    "slug": "mootion",
+    "name": "Mootion",
+    "category": "Video",
+    "category_note": "Catégorie publique Video (CSV : Video).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.mootion.com/",
+    "official_url_final": "https://www.mootion.com/",
+    "url": "https://www.mootion.com/",
+    "source_csv": "2026-12-01-lotB.csv",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI video studio that turns text, scripts, ideas or images into cinematic clips, with monthly and yearly credit plans and top-up packs.",
+    "short_fr": "Studio vidéo IA qui transforme du texte, des scripts, des idées ou des images en clips cinématographiques, avec des offres de crédits mensuelles et annuelles et des recharges.",
+    "features_en": [
+      "Text-to-video and image-to-video, with premium models listed on the pricing page",
+      "Scripts, AI image editing, realistic voiceovers and a character library",
+      "Six plans from 1,000 to 80,000 credits per month, including an EDU plan",
+      "Standard from 11.00 € per month billed yearly or 13.75 € per month billed monthly; top-ups from 4.58 € for 500 credits"
+    ],
+    "features_fr": [
+      "Texte vers vidéo et image vers vidéo, avec des modèles premium listés sur la page des tarifs",
+      "Scripts, retouche d’image par IA, voix off réalistes et bibliothèque de personnages",
+      "Six offres de 1 000 à 80 000 crédits par mois, dont une offre EDU",
+      "Standard à partir de 11,00 € par mois en facturation annuelle ou 13,75 € par mois en facturation mensuelle ; recharges à partir de 4,58 € les 500 crédits"
+    ],
+    "howTo_en": [
+      "Open mootion.com and pick a plan, monthly or yearly.",
+      "Enter a text, a script or an image and generate your video.",
+      "Buy a credit top-up if you run out mid-cycle."
+    ],
+    "howTo_fr": [
+      "Ouvre mootion.com et choisis une offre, mensuelle ou annuelle.",
+      "Saisis un texte, un script ou une image et génère ta vidéo.",
+      "Achète une recharge de crédits si tu en manques en cours de mois."
+    ],
+    "pricing_en": "Paid tool (Premium): no lasting free plan is listed. Per month billed monthly, or per month billed yearly: Standard 13.75 € or 11.00 € (1,500 credits per month); Plus 22.92 € or 18.34 € (3,000 credits); Pro 45.84 € or 36.67 € (8,000 credits); Max 183.37 € or 146.69 € (32,000 credits); Ultra 458.42 € or 366.74 € (80,000 credits); EDU 5.50 € or 4.58 € (1,000 credits). Credit top-ups start at 4.58 € for 500 credits for active paid users.",
+    "pricing_fr": "Outil payant (Premium) : aucune offre gratuite durable n’est indiquée. Par mois en facturation mensuelle, ou par mois en facturation annuelle : Standard 13,75 € ou 11,00 € (1 500 crédits par mois) ; Plus 22,92 € ou 18,34 € (3 000 crédits) ; Pro 45,84 € ou 36,67 € (8 000 crédits) ; Max 183,37 € ou 146,69 € (32 000 crédits) ; Ultra 458,42 € ou 366,74 € (80 000 crédits) ; EDU 5,50 € ou 4,58 € (1 000 crédits). Les recharges de crédits démarrent à 4,58 € les 500 crédits pour les utilisateurs payants actifs.",
+    "pricing_usd_official": "Official prices in USD, mootion.com/pricing, checked 2026-12-01. Monthly / yearly-billed per month: Standard $15 / $12 ($144/yr); Plus $25 / $20 ($240); Pro $50 / $40 ($480); Max $200 / $160 ($1,920); Ultra $500 / $400 ($4,800); EDU $6 / $5 ($60). Top-up add-ons from $5 for 500 credits.",
+    "hqCountry": "",
+    "tier_only": false,
+    "promos": [],
+    "fx": {
+      "ecb_date": "2026-12-01",
+      "usd_per_eur": "1.0907",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "flags": [
+      "Yearly totals not displayed (per-month prices only).",
+      "Logo: official 512 px organization logo PNG from the site's JSON-LD (favicon is 48 px only)."
+    ],
+    "logo_source_url": "https://media0.mootion.com/res/images/mootion-organization-logo.png",
+    "tags": [
+      "video",
+      "text-to-video",
+      "ai-video"
+    ]
+  }
+]

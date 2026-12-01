@@ -1,0 +1,82 @@
+{
+  "id": "preset",
+  "name": "Preset",
+  "url": "https://preset.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Hosted Apache Superset in the cloud: a free plan for up to 5 users, then per-user Professional plans and embedded viewer licenses.",
+  "description": "Hosted Apache Superset in the cloud: a free plan for up to 5 users, then per-user Professional plans and embedded viewer licenses.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "bi",
+    "cloud",
+    "analytics",
+    "data"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Starter: 0 € forever, for up to 5 users. Professional: 18.34 € per user per month billed annually, or 22.92 € per user per month billed monthly; 14-day trial. Prices exclude sales tax, which applies to customers in California from 1 January 2027. Embedded Dashboard Viewer Licenses start at 458.42 € per month for 50 viewers. Enterprise is custom.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/preset.png",
+  "image": "/screenshots/preset.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "Managed Apache Superset (Preset Cloud) with unlimited dashboards and charts and 50+ visualization types",
+    "Embedded dashboards for your own app, with Embedded Dashboard Viewer Licenses",
+    "14-day trial of the Professional plan",
+    "Free for up to 5 users; Professional at 18.34 € per user per month billed annually"
+  ],
+  "howToUse": [
+    {
+      "title": "Open preset.io and start on the free Starter plan.",
+      "description": "Open preset.io and start on the free Starter plan.",
+      "links": [
+        {
+          "label": "Preset",
+          "url": "https://preset.io/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your data and build dashboards and charts.",
+      "description": "Connect your data and build dashboards and charts."
+    },
+    {
+      "title": "Move to Professional, or add viewer licenses to embed dashboards in your app.",
+      "description": "Move to Professional, or add viewer licenses to embed dashboards in your app."
+    }
+  ],
+  "summary_fr": "Apache Superset hébergé dans le cloud : une offre gratuite jusqu’à 5 utilisateurs, puis des offres Professional par utilisateur et des licences de lecteurs intégrés.",
+  "description_fr": "Apache Superset hébergé dans le cloud : une offre gratuite jusqu’à 5 utilisateurs, puis des offres Professional par utilisateur et des licences de lecteurs intégrés.",
+  "features_fr": [
+    "Apache Superset géré (Preset Cloud) avec tableaux de bord et graphiques illimités et plus de 50 types de visualisation",
+    "Tableaux de bord intégrés à ta propre application, avec des licences Embedded Dashboard Viewer",
+    "Essai de 14 jours de l’offre Professional",
+    "Gratuit jusqu’à 5 utilisateurs ; Professional à 18,34 € par utilisateur et par mois en facturation annuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre preset.io et commence avec l’offre gratuite Starter.",
+      "description": "Ouvre preset.io et commence avec l’offre gratuite Starter.",
+      "links": [
+        {
+          "label": "Preset",
+          "url": "https://preset.io/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes données et construis des tableaux de bord et des graphiques.",
+      "description": "Connecte tes données et construis des tableaux de bord et des graphiques."
+    },
+    {
+      "title": "Passe à Professional, ou ajoute des licences de lecteurs pour intégrer des tableaux de...",
+      "description": "Passe à Professional, ou ajoute des licences de lecteurs pour intégrer des tableaux de bord dans ton application."
+    }
+  ]
+}

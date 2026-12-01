@@ -1,0 +1,81 @@
+{
+  "id": "compose-ai",
+  "name": "Compose AI",
+  "url": "https://www.compose.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Browser extension that writes, rephrases and drafts email replies with AI, with a free Basic plan plus Premium and Ultimate.",
+  "description": "Browser extension that writes, rephrases and drafts email replies with AI, with a free Basic plan plus Premium and Ultimate.",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "writing",
+    "browser-extension",
+    "email"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Basic: free, with 1,500 AI-generated words and 25 rephrase uses per month. Premium: 9.16 € per month, billed 109.91 € per year (25,000 words per month and unlimited rephrasing). Ultimate: 27.50 € per month, billed 329.95 € per year (unlimited words). A 7-day trial is offered on Premium and Ultimate. Monthly billing is also available.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/compose-ai.png",
+  "image": "/screenshots/compose-ai.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "AI writing in the browser: type // to tell the AI what to write",
+    "Rephrase, reword, shorten and expand your text",
+    "One-click drafts of full email replies and AI-assisted autocomplete",
+    "Free Basic plan (1,500 words a month); Premium at 9.16 € per month billed annually; 7-day trial of paid plans"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the Compose AI extension from compose.ai and sign up for the free Basic plan.",
+      "description": "Install the Compose AI extension from compose.ai and sign up for the free Basic plan.",
+      "links": [
+        {
+          "label": "Compose AI",
+          "url": "https://www.compose.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Type // in any text field and describe what you want written, or select text to rephrase...",
+      "description": "Type // in any text field and describe what you want written, or select text to rephrase it."
+    },
+    {
+      "title": "Upgrade to Premium or Ultimate for more words and unlimited tools.",
+      "description": "Upgrade to Premium or Ultimate for more words and unlimited tools."
+    }
+  ],
+  "summary_fr": "Extension de navigateur qui écrit, reformule et rédige des réponses d’e-mail avec l’IA, avec une offre Basic gratuite plus Premium et Ultimate.",
+  "description_fr": "Extension de navigateur qui écrit, reformule et rédige des réponses d’e-mail avec l’IA, avec une offre Basic gratuite plus Premium et Ultimate.",
+  "features_fr": [
+    "Écriture IA dans le navigateur : tape // pour dire à l’IA ce qu’elle doit écrire",
+    "Reformule, réécris, raccourcis et développe ton texte",
+    "Brouillons de réponses d’e-mail complètes en un clic et saisie semi-automatique assistée par l’IA",
+    "Offre Basic gratuite (1 500 mots par mois) ; Premium à 9,16 € par mois en facturation annuelle ; essai de 7 jours des offres payantes"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe l’extension Compose AI depuis compose.ai et inscris-toi à l’offre Basic gratuite.",
+      "description": "Installe l’extension Compose AI depuis compose.ai et inscris-toi à l’offre Basic gratuite.",
+      "links": [
+        {
+          "label": "Compose AI",
+          "url": "https://www.compose.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Tape // dans n’importe quel champ de texte et décris ce que tu veux écrire, ou...",
+      "description": "Tape // dans n’importe quel champ de texte et décris ce que tu veux écrire, ou sélectionne du texte pour le reformuler."
+    },
+    {
+      "title": "Passe à Premium ou Ultimate pour plus de mots et des outils illimités.",
+      "description": "Passe à Premium ou Ultimate pour plus de mots et des outils illimités."
+    }
+  ]
+}

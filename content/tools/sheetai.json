@@ -1,0 +1,81 @@
+{
+  "id": "sheetai",
+  "name": "SheetAI",
+  "url": "https://www.sheetai.app/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Google Sheets add-on that runs AI formulas in your spreadsheet, with your own API key or with hosted Starter and Pro plans.",
+  "description": "Google Sheets add-on that runs AI formulas in your spreadsheet, with your own API key or with hosted Starter and Pro plans.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "spreadsheets",
+    "data",
+    "productivity"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free: 0 € with your own API key, unlimited use; you pay your AI provider directly. Starter: 11.00 €/month, no key needed, up to 500 AI calls a month. Pro: 26.59 €/month, no key needed, for heavy daily use and bulk media workflows. One-off credit packs without a subscription: 26.59 €, 72.43 €, 127.44 € and 274.14 €.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/sheetai.png",
+  "image": "/screenshots/sheetai.webp",
+  "dateAdded": "2026-12-01",
+  "lastVerified": "2026-12-01",
+  "features": [
+    "AI functions inside Google Sheets, with models from several providers",
+    "Bring your own API key: unlimited use, you pay your provider directly",
+    "Hosted plans with no key to set up, for up to 500 AI calls a month or for heavy daily use and bulk media workflows",
+    "Starter at 11.00 €/month, Pro at 26.59 €/month; one-time credit packs from 26.59 €"
+  ],
+  "howToUse": [
+    {
+      "title": "Install SheetAI from sheetai.app in Google Sheets.",
+      "description": "Install SheetAI from sheetai.app in Google Sheets.",
+      "links": [
+        {
+          "label": "SheetAI",
+          "url": "https://www.sheetai.app/"
+        }
+      ]
+    },
+    {
+      "title": "Add your own API key to stay on the free plan, or subscribe to Starter or Pro.",
+      "description": "Add your own API key to stay on the free plan, or subscribe to Starter or Pro."
+    },
+    {
+      "title": "Use the SheetAI functions in your cells.",
+      "description": "Use the SheetAI functions in your cells."
+    }
+  ],
+  "summary_fr": "Module complémentaire de Google Sheets qui exécute des formules IA dans ton tableur, avec ta propre clé API ou avec des offres Starter et Pro hébergées.",
+  "description_fr": "Module complémentaire de Google Sheets qui exécute des formules IA dans ton tableur, avec ta propre clé API ou avec des offres Starter et Pro hébergées.",
+  "features_fr": [
+    "Fonctions IA dans Google Sheets, avec des modèles de plusieurs fournisseurs",
+    "Apporte ta propre clé API : usage illimité, tu paies directement ton fournisseur",
+    "Offres hébergées sans clé à configurer, jusqu’à 500 appels IA par mois ou pour un usage quotidien intensif et des traitements médias en masse",
+    "Starter à 11,00 €/mois, Pro à 26,59 €/mois ; packs de crédits à l’unité à partir de 26,59 €"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe SheetAI depuis sheetai.app dans Google Sheets.",
+      "description": "Installe SheetAI depuis sheetai.app dans Google Sheets.",
+      "links": [
+        {
+          "label": "SheetAI",
+          "url": "https://www.sheetai.app/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute ta propre clé API pour rester sur l’offre gratuite, ou prends Starter ou Pro.",
+      "description": "Ajoute ta propre clé API pour rester sur l’offre gratuite, ou prends Starter ou Pro."
+    },
+    {
+      "title": "Utilise les fonctions SheetAI dans tes cellules.",
+      "description": "Utilise les fonctions SheetAI dans tes cellules."
+    }
+  ]
+}
