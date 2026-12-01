@@ -1,9 +1,9 @@
 {
   "id": "remove-bg",
   "name": "Remove.bg",
-  "url": "https://www.remove.bg/",
+  "url": "https://www.canva.com/",
   "affiliateUrl": "",
-  "status": "active",
+  "status": "sunset",
   "summary": "Remove image backgrounds automatically in 5 seconds with just one click. Don't spend hours manually picking pixels. Upload your photo now & see the magic.",
   "description": "Remove image backgrounds automatically in 5 seconds with just one click. Don't spend hours manually picking pixels. Upload your photo now & see the magic. Instant background removal: Eliminate backgrounds from photos automatically. Batch processing: Remove backgrounds from multiple images at once. High-resolution output: Download images in high quality with transparent backgrounds. API integration: Automate background removal in your workflows.",
   "categories": [
@@ -21,7 +21,10 @@
   "logo": "/logos/remove-bg.png",
   "image": "/screenshots/remove-bg.webp",
   "dateAdded": "2020-10-05",
-  "lastVerified": null,
+  "lastVerified": "2026-12-01",
+  "statusNote": "Remove.bg is no longer available. It now redirects to Canva.",
+  "successorId": "canva-ai",
+  "statusNote_fr": "remove.bg n'est plus disponible. Le service redirige désormais vers Canva.",
   "features": [
     "Instant background removal: Eliminate backgrounds from photos automatically.",
     "Batch processing: Remove backgrounds from multiple images at once.",
@@ -31,11 +34,11 @@
   "howToUse": [
     {
       "title": "Go to Remove.bg",
-      "description": "Visit the Remove.bg website.",
+      "description": "remove.bg is no longer available; it redirects to Canva. Use the successor link above or visit Canva directly.",
       "links": [
         {
-          "label": "Remove.bg",
-          "url": "https://www.remove.bg/"
+          "label": "Canva",
+          "url": "https://www.canva.com/"
         }
       ]
     },
