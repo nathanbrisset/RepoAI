@@ -32,6 +32,71 @@ const dryRun = process.argv.includes("--dry-run")
 
 const FORBIDDEN_IDS = new Set(["softgen", "amie", "offiai"])
 
+/** CSV research tags that must not appear on visitor-facing fiches or related-tool cards. */
+const INTERNAL_IMPORT_TAGS = new Set(["new-not-in-catalogue", "established", "new-30d"])
+
+function isInternalImportTag(tag) {
+  const t = String(tag).trim().toLowerCase()
+  return INTERNAL_IMPORT_TAGS.has(t) || t.startsWith("promo-")
+}
+
+function publicTagsFromCsv(raw, toolName) {
+  const tags = (raw || "")
+    .split(",")
+    .map((t) => t.trim().toLowerCase().replace(/\s+/g, "-"))
+    .filter(Boolean)
+    .filter((t) => !isInternalImportTag(t))
+  if (!tags.length) throw new Error(`No public tags left for ${toolName} after stripping internal CSV tags`)
+  return tags
+}
+
+/** Strip import/process wording about unlisted or unconfirmed prices from visitor copy. */
+const VISITOR_COPY_TRIMS = [
+  [
+    /\. No amounts are given because the monthly figures are not fully confirmed\.?/gi,
+    ". List prices are on the official pricing page.",
+  ],
+  [
+    /\. No amounts are given because the monthly and yearly figures are not fully confirmed\.?/gi,
+    ". List prices are on the official pricing page.",
+  ],
+  [
+    /\. No amounts are given because the monthly and annual figures are not fully confirmed\.?/gi,
+    ". List prices are on the official pricing page.",
+  ],
+  [
+    /\. No amounts are given for Pro and Team because the page shows figures that do not match each other\.?/gi,
+    ". Pro and Team list prices are on the official pricing page.",
+  ],
+  [
+    /; no price is published for it, so none is given here\.?/gi,
+    "; see the official site for its pricing.",
+  ],
+  [/\. No amount is given here\.?$/i, ""],
+  [/\. Aucun montant n’est indiqué ici\.?$/i, ""],
+  [
+    /\. Aucun montant n’est indiqué car les tarifs mensuels ne sont pas entièrement confirmés\.?/i,
+    ". Les tarifs de liste sont sur la page des tarifs officielle.",
+  ],
+  [
+    /\. Aucun montant n’est indiqué car les tarifs mensuels et annuels ne sont pas entièrement confirmés\.?/i,
+    ". Les tarifs de liste sont sur la page des tarifs officielle.",
+  ],
+  [
+    /; aucun prix n’est publié pour lui, donc aucun n’est indiqué ici\.?/i,
+    "; consulte le site officiel pour ses tarifs.",
+  ],
+]
+
+function sanitizeVisitorCopy(text) {
+  let out = String(text ?? "").trim()
+  if (!out) return out
+  for (const [pattern, replacement] of VISITOR_COPY_TRIMS) {
+    out = out.replace(pattern, replacement)
+  }
+  return out.trim()
+}
+
 /** CSV category labels → public taxonomy ids (never legacy text / data-processing). */
 const CATEGORY_SLUG = {
   "LLM & Chatbots": "llm-chatbots",
@@ -604,11 +669,7 @@ function main() {
 
     const pricingRow = { ...row, pricing: (copy.pricing_label || row.pricing || "").trim() }
 
-    const tags = (row.tags || "")
-      .split(",")
-      .map((t) => t.trim().toLowerCase().replace(/\s+/g, "-"))
-      .filter(Boolean)
-    if (!tags.length) throw new Error(`No tags for ${name}`)
+    const tags = publicTagsFromCsv(row.tags || "", name)
 
     const summary = row.short_description.trim()
     let description = row.long_description.trim()
@@ -617,8 +678,8 @@ function main() {
 
     const shortFr = (copy.short_fr || row.short_description_fr || "").trim()
 
-    const pricingEn = (copy.pricing_en || "").trim()
-    const pricingFr = (copy.pricing_fr || "").trim()
+    const pricingEn = sanitizeVisitorCopy((copy.pricing_en || "").trim())
+    const pricingFr = sanitizeVisitorCopy((copy.pricing_fr || "").trim())
     if (pricingEn && CURRENCY_LEAK.test(pricingEn)) {
       throw new Error(`pricing_en must be EUR-only for ${id}`)
     }
@@ -626,8 +687,12 @@ function main() {
       throw new Error(`pricing_fr must be EUR-only for ${id}`)
     }
 
-    const features = featuresEnBySlug[deliverSlug].map((item) => String(item).trim()).filter(Boolean)
-    const featuresFr = featuresFrBySlug[deliverSlug].map((item) => String(item).trim()).filter(Boolean)
+    const features = featuresEnBySlug[deliverSlug]
+      .map((item) => sanitizeVisitorCopy(String(item).trim()))
+      .filter(Boolean)
+    const featuresFr = featuresFrBySlug[deliverSlug]
+      .map((item) => sanitizeVisitorCopy(String(item).trim()))
+      .filter(Boolean)
     if (featuresFr.some((line) => CURRENCY_LEAK.test(line))) {
       throw new Error(`features_fr must not include non-EUR currency for ${id}`)
     }
