@@ -173,6 +173,17 @@ function tagsFromCsvField(raw) {
   return tags
 }
 
+function tagsForTool(copy, row) {
+  if (Array.isArray(copy.tags) && copy.tags.length) {
+    const fromCopy = copy.tags
+      .map((t) => String(t).trim().toLowerCase().replace(/\s+/g, "-"))
+      .filter(Boolean)
+      .filter((t) => !isInternalCatalogueTag(t))
+    if (fromCopy.length) return fromCopy
+  }
+  return tagsFromCsvField(row.tags)
+}
+
 function writeJson(file, value) {
   if (dryRun) return
   fs.writeFileSync(file, `${JSON.stringify(value, null, 2)}\n`)
@@ -238,12 +249,12 @@ function pricingSource(source, url) {
   return urlsFrom(source).find((u) => /pricing|\/plans\b|\/price\b/i.test(u)) || undefined
 }
 
-function pricingFor(row, pricingEn) {
+function pricingFor(row, pricingEn, productUrl) {
   const label = (row.pricing || "").trim()
   if (!label) return { verified: false, uncertain: true }
-  const url = (row.official_url_final || row.official_url || "").trim()
+  const url = (row.official_url_final || row.official_url || productUrl || "").trim()
   const verified = /^\d{4}-\d{2}-\d{2}$/.test((row.pricing_verified_on || "").trim())
-  const sourceUrl = pricingSource(row.source || "", url)
+  const sourceUrl = pricingSource("", url)
   const base = {
     verified,
     ...(sourceUrl ? { sourceUrl } : {}),
@@ -619,7 +630,7 @@ function main() {
 
     const pricingRow = { ...row, pricing: (copy.pricing_label || row.pricing || "").trim() }
 
-    const tags = tagsFromCsvField(row.tags)
+    const tags = tagsForTool(copy, row)
     if (!tags.length) throw new Error(`No public tags for ${name} after stripping internal CSV tags`)
 
     const summary = row.short_description.trim()
@@ -656,7 +667,7 @@ function main() {
       description,
       categories: [categoryId],
       tags,
-      pricing: pricingFor(pricingRow, pricingEn || undefined),
+      pricing: pricingFor(pricingRow, pricingEn || undefined, url),
       logo: `/logos/${id}.png`,
       image: `/screenshots/${id}.webp`,
       dateAdded: VERIFIED,
@@ -665,9 +676,6 @@ function main() {
       ...(howToUse?.length ? { howToUse } : {}),
       ...parseHqCountry(copy.hqCountry || row.hqCountry),
     }
-
-    const sources = urlsFrom(row.source || "")
-    if (sources.length) tool.sources = sources
 
     if (shortFr) {
       tool.summary_fr = shortFr

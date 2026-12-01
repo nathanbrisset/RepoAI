@@ -46,11 +46,11 @@ Webless (« Start free » = 100 premiers chats), CatchMeet (le « Free » est un
 ## Prix : écarts avec les notes de Chercheur (page officielle revérifiée le 1er déc.)
 
 - **Scalekit** : le palier à 699 $/mois (640,87 €) est intitulé **Scale** sur la page officielle (confirmé par PM ; Chercheur l’avait noté « Enterprise »). Enterprise = sur mesure, sans prix public.
-- **RemNote** : la page affiche « 8 $ / mois » avec « 96 $ facturés à l’année » (idem 18 $ / 216 $) ; les deux chiffres sont repris tels quels (7,33 € et 88,02 € ; 16,50 € et 198,04 €), sans déduire de période de facturation.
+- **RemNote** (FR) : libellé « Pro avec IA » aligné sur Dev dans tous les champs FR ; `howTo_fr[2]` disait « Pro with AI » (seule incohérence, corrigée). La page affiche « 8 $ / mois » avec « 96 $ facturés à l’année » (idem 18 $ / 216 $) ; les deux chiffres sont repris tels quels (7,33 € et 88,02 € ; 16,50 € et 198,04 €), sans déduire de période de facturation.
 - **Webless** : seuls les montants facturés annuellement (page officielle) sont affichés ; les montants mensuels (script `Math.round(prix × 1,2)`) restent dans `pricing_usd_official`.
 - **CatchMeet** : montants avec décimales officielles (18,99 $, 24,99 $, 49,99 $ ; annuel 12,49 $, 16,67 $, 20,83 $), hors TVA du pays.
 - **fastn** : Scale 500 $/mois facturé une fois par an, ou 600 $/mois en mensuel (FAQ officielle).
-- **DronaHQ** : grille « utilisateurs illimités, cloud » ; les offres par utilisateur et la grille agents ne sont pas affichées. Recharge de tâches 0,002 $ = 0,00 € : non affichée.
+- **DronaHQ** : un bandeau Black Friday −5 % est visible sur le site (vu le 1er déc.) : **jamais affiché en prix** (aucun montant promo dans les champs affichés) et absent de la capture (recapturée sans bandeau). Grille « utilisateurs illimités, cloud » ; les offres par utilisateur et la grille agents ne sont pas affichées. Recharge de tâches 0,002 $ = 0,00 € : non affichée.
 - **Gmelius** : la page indique accepter l’€ et l’USD sans grille en € : conversion depuis l’USD.
 - **MyClaw** : limites « Loading Agent Engine limit… » non affichées.
 - **Clearbrief** : vérification des citations officiellement sans IA générative, décrite ainsi.
@@ -65,7 +65,7 @@ www.testsprite.com, www.webless.ai, www.dronahq.com (liste dans `_work/hidden-in
 
 ## Captures
 
-Contrôle visuel des 23 : aucune page de login, captcha ni popup. Réserves mineures (acceptables) : petite bulle de chat / bouton Support en bas à droite sur webless, paxton-ai, writeninja (recadrage calé à gauche, bulle réduite mais pas supprimée) ; widget flottant discret sur gmelius (hors recadrage) ; bandeaux d’annonce en haut (contenu de la page) sur rankhog, beacon, scalekit ; capture ScreenApp peu chargée mais correcte. Aucun retake nécessaire.
+Contrôle visuel des 23 : aucune page de login, captcha ni popup. Guidde, Rankhog et DronaHQ recapturés le 1er déc. (QA #75) : Guidde et Rankhog recadrés calés à gauche (wordmark et hero entiers) ; DronaHQ sans bandeau Black Friday ni cookie. Réserves mineures (acceptables) : petite bulle de chat / bouton Support en bas à droite sur webless, paxton-ai, writeninja (recadrage calé à gauche, bulle réduite mais pas supprimée) ; widget flottant discret sur gmelius (hors recadrage) ; bandeaux d’annonce en haut (contenu de la page) sur rankhog, beacon, scalekit ; capture ScreenApp peu chargée mais correcte. Aucun retake nécessaire.
 
 ## Logos
 
@@ -77,3 +77,11 @@ Sources officielles uniquement : icônes 180–512 px (TestSprite, Agenda Hero, 
 - Pas de $, £, USD, « dollars » ; tutoiement FR (aucun vous / votre / vos) ; catégories publiques ; md5 ; 128×128 / 1440×900.
 - Aucun montant ≥ 1 000 € dans les champs hors notes de prix (règle high-eur du garde-fou).
 - Description du site = court texte (long_description vide), comme les lots précédents.
+
+## Tags (QA #75)
+
+Tags internes (`established`, `new-not-in-catalogue`, `new-30d`, `promo-*`) retirés du CSV et de copy-23.json ; seuls des tags de catégorie / usage déjà présents dans le catalogue de PR #71 sont conservés (3 à 6 par outil). Les colonnes CSV `source` et `status` (notes de recherche, `new`) ne sont pas des tags et n’ont pas été modifiées.
+
+## Phrases internes retirées (QA #75)
+
+Voir CHANGELOG.md (4). Les paliers sans montant (TestSprite, Agenda Hero, SparrowDesk, WriteNinja, Beacon Pro/Team) n’affichent plus que le palier ; la raison (prix non confirmés ou contradictoires) est conservée ici seulement.
