@@ -1,0 +1,83 @@
+{
+  "id": "meetfolks",
+  "name": "MeetFolks",
+  "url": "https://meetfolks.app/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI note-taker for in-person meetings: everyone joins from their own phone or laptop, and the notes show who said what, with a summary and next steps.",
+  "description": "AI note-taker for in-person meetings: everyone joins from their own phone or laptop, and the notes show who said what, with a summary and next steps.",
+  "categories": [
+    "meetings"
+  ],
+  "tags": [
+    "meetings",
+    "meeting-notes",
+    "transcription",
+    "notes",
+    "ai"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium): the first month is free (new accounts get 120 credits), and there is no lasting free plan for the person who starts meetings. One credit equals one minute. Basic: 4.61 €/month (400 credits, about 6 h 40 min of meetings, 10 Ask AI questions per meeting). Plus: 9.21 €/month (900 credits, about 15 h, 25 questions). Pro: 18.42 €/month (2,000 credits, about 33 h 20 min, unlimited Ask AI, fair use). Extra credits carry over: 300 for 4.61 €, 600 for 9.21 €, 1,200 for 17.50 €. The currency is set at checkout.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/meetfolks.png",
+  "image": "/screenshots/meetfolks.webp",
+  "dateAdded": "2026-12-02",
+  "lastVerified": "2026-12-02",
+  "features": [
+    "Everyone joins from their own device, and the transcript names each speaker",
+    "Summary, action items and Ask AI questions on each meeting",
+    "Web, iPhone and Android; joining a meeting is always free, and the person who starts it pays",
+    "Basic at 4.61 €, Plus at 9.21 € and Pro at 18.42 € per month; first month free"
+  ],
+  "howToUse": [
+    {
+      "title": "Open meetfolks.app (web, iPhone or Android) and start a meeting.",
+      "description": "Open meetfolks.app (web, iPhone or Android) and start a meeting.",
+      "links": [
+        {
+          "label": "MeetFolks",
+          "url": "https://meetfolks.app/"
+        }
+      ]
+    },
+    {
+      "title": "Share the link so each person joins on their own device.",
+      "description": "Share the link so each person joins on their own device."
+    },
+    {
+      "title": "Read the named transcript, summary and action items, then pick Basic, Plus or Pro after...",
+      "description": "Read the named transcript, summary and action items, then pick Basic, Plus or Pro after the free first month."
+    }
+  ],
+  "summary_fr": "Preneur de notes IA pour les réunions en présentiel : chacun rejoint depuis son téléphone ou son ordinateur, et les notes indiquent qui a dit quoi, avec un résumé et les prochaines étapes.",
+  "description_fr": "Preneur de notes IA pour les réunions en présentiel : chacun rejoint depuis son téléphone ou son ordinateur, et les notes indiquent qui a dit quoi, avec un résumé et les prochaines étapes.",
+  "features_fr": [
+    "Chacun rejoint depuis son propre appareil, et la transcription nomme chaque intervenant",
+    "Résumé, actions à mener et questions à l’IA sur chaque réunion",
+    "Web, iPhone et Android ; rejoindre une réunion est toujours gratuit, et c’est la personne qui la lance qui paie",
+    "Basic à 4,61 €, Plus à 9,21 € et Pro à 18,42 € par mois ; premier mois offert"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre meetfolks.app (web, iPhone ou Android) et lance une réunion.",
+      "description": "Ouvre meetfolks.app (web, iPhone ou Android) et lance une réunion.",
+      "links": [
+        {
+          "label": "MeetFolks",
+          "url": "https://meetfolks.app/"
+        }
+      ]
+    },
+    {
+      "title": "Partage le lien pour que chacun rejoigne depuis son propre appareil.",
+      "description": "Partage le lien pour que chacun rejoigne depuis son propre appareil."
+    },
+    {
+      "title": "Lis la transcription nominative, le résumé et les actions à mener, puis choisis Basic...",
+      "description": "Lis la transcription nominative, le résumé et les actions à mener, puis choisis Basic, Plus ou Pro après le premier mois offert."
+    }
+  ]
+}

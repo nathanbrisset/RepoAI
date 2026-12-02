@@ -1,0 +1,83 @@
+{
+  "id": "partgenie",
+  "name": "PartGenie",
+  "url": "https://www.partgenie.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI workspace for hardware engineers: search electronic components, upload a BOM, ask datasheet-based questions and review alternatives and sourcing.",
+  "description": "AI workspace for hardware engineers: search electronic components, upload a BOM, ask datasheet-based questions and review alternatives and sourcing.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "sourcing",
+    "research",
+    "productivity",
+    "ai",
+    "data"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: the free plan costs 0 € (50 AI credits per month, about 20 part searches, 20 datasheet chats and 15 designs; 1 project with 30 BOM rows; 3 AI hardware designs per month). Pro: 26.71 €/month (14-day free trial; full alternatives, BOM health, export, more AI credits). Team: 137.25 €/month or 1,366.99 €/year (30-day trial; 5 seats included, each extra seat 26.71 €/month, 2,000 shared credits, shared library, supplier RFQs). Enterprise on request.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/partgenie.png",
+  "image": "/screenshots/partgenie.webp",
+  "dateAdded": "2026-12-02",
+  "lastVerified": "2026-12-02",
+  "features": [
+    "Component search with datasheet-grounded answers and alternatives",
+    "BOM upload with BOM health checks, exports on Pro and Team",
+    "Free plan with 50 AI credits per month and 3 AI hardware designs; Team adds 5 seats, a shared library, shared credits and supplier requests for quotes",
+    "Pro at 26.71 € per month; Team at 137.25 € per month, with each extra seat at 26.71 € per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open partgenie.ai and start free.",
+      "description": "Open partgenie.ai and start free.",
+      "links": [
+        {
+          "label": "PartGenie",
+          "url": "https://www.partgenie.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Search components or upload a BOM, then ask datasheet-grounded questions and review...",
+      "description": "Search components or upload a BOM, then ask datasheet-grounded questions and review alternatives."
+    },
+    {
+      "title": "Start the Pro or Team trial for exports and team sourcing.",
+      "description": "Start the Pro or Team trial for exports and team sourcing."
+    }
+  ],
+  "summary_fr": "Espace de travail IA pour les ingénieurs matériel : recherche de composants électroniques, import d’une nomenclature (BOM), questions fondées sur les datasheets, alternatives et approvisionnement.",
+  "description_fr": "Espace de travail IA pour les ingénieurs matériel : recherche de composants électroniques, import d’une nomenclature (BOM), questions fondées sur les datasheets, alternatives et approvisionnement.",
+  "features_fr": [
+    "Recherche de composants avec réponses fondées sur les datasheets et alternatives",
+    "Import de nomenclature (BOM) avec contrôle de santé de la BOM, exports avec Pro et Team",
+    "Offre gratuite avec 50 crédits IA par mois et 3 conceptions matérielles par IA ; Team ajoute 5 sièges, une bibliothèque partagée, des crédits partagés et des demandes de devis fournisseurs",
+    "Pro à 26,71 € par mois ; Team à 137,25 € par mois, avec chaque siège supplémentaire à 26,71 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre partgenie.ai et commence gratuitement.",
+      "description": "Ouvre partgenie.ai et commence gratuitement.",
+      "links": [
+        {
+          "label": "PartGenie",
+          "url": "https://www.partgenie.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Recherche des composants ou importe une BOM, puis pose des questions fondées sur les...",
+      "description": "Recherche des composants ou importe une BOM, puis pose des questions fondées sur les datasheets et passe en revue les alternatives."
+    },
+    {
+      "title": "Lance l’essai Pro ou Team pour les exports et l’approvisionnement en équipe.",
+      "description": "Lance l’essai Pro ou Team pour les exports et l’approvisionnement en équipe."
+    }
+  ]
+}

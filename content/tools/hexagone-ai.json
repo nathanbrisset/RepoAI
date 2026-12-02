@@ -1,0 +1,85 @@
+{
+  "id": "hexagone-ai",
+  "name": "Hexagone AI",
+  "url": "https://www.hexagone.ai/en",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Desktop software that detects and replaces personal data in your documents locally, so ChatGPT, Claude or other AI tools work on a protected copy.",
+  "description": "Desktop software that detects and replaces personal data in your documents locally, so ChatGPT, Claude or other AI tools work on a protected copy.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "privacy",
+    "security",
+    "desktop",
+    "legal",
+    "ai"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium): it starts with a free trial (1 week, no credit card), and there is no lasting free plan. Amounts are excl. tax, and French VAT is added on the invoice. Starter: 59 €/month, or 49 €/month billed annually (588 € per year, charged once); standard anonymization, all document formats, 100% local, but no anonymization inside the AI workspace. Pro: 99 €/month, or 79 €/month billed annually (948 € per year, charged once); unlimited pages and anonymization, including inside the AI workspace, priority updates and support. Enterprise pilot: 3 full Pro licences for 1 month at 99 € in total, no commitment. Enterprise (SSO, on-premise or air-gapped deployment) is arranged with the team.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/hexagone-ai.png",
+  "image": "/screenshots/hexagone-ai.webp",
+  "dateAdded": "2026-12-02",
+  "lastVerified": "2026-12-02",
+  "features": [
+    "Runs 100% on your Mac or PC: no cloud, no upload, and it handles PDF, Word, Excel and PowerPoint files",
+    "Keeps a protected copy of a folder that follows every change, and an overlay that catches sensitive values as you type in Claude, ChatGPT or Cursor",
+    "Starter covers standard document anonymization for solo practitioners; Pro adds unlimited anonymization, including inside the AI workspace, with priority updates and support",
+    "Starter at 59 € and Pro at 99 € excl. tax per month, or 49 € and 79 € excl. tax per month billed annually; free trial with no credit card"
+  ],
+  "howToUse": [
+    {
+      "title": "Open hexagone.ai and download the desktop app for Mac or Windows.",
+      "description": "Open hexagone.ai and download the desktop app for Mac or Windows.",
+      "links": [
+        {
+          "label": "Hexagone AI",
+          "url": "https://www.hexagone.ai/en"
+        }
+      ]
+    },
+    {
+      "title": "Start the free trial (no credit card) and point the app at a folder to create a protected...",
+      "description": "Start the free trial (no credit card) and point the app at a folder to create a protected copy of your files."
+    },
+    {
+      "title": "Use your usual AI tool on the protected copy, and subscribe to Starter or Pro on the...",
+      "description": "Use your usual AI tool on the protected copy, and subscribe to Starter or Pro on the pricing page when the trial ends."
+    }
+  ],
+  "hqCountry": "FR",
+  "hqCountrySource": "import",
+  "summary_fr": "Logiciel de bureau qui détecte et remplace les données personnelles de tes documents en local, pour que ChatGPT, Claude ou d’autres outils d’IA travaillent sur une copie protégée.",
+  "description_fr": "Logiciel de bureau qui détecte et remplace les données personnelles de tes documents en local, pour que ChatGPT, Claude ou d’autres outils d’IA travaillent sur une copie protégée.",
+  "features_fr": [
+    "Fonctionne à 100 % sur ton Mac ou ton PC : sans cloud, sans envoi, avec les fichiers PDF, Word, Excel et PowerPoint",
+    "Garde une copie protégée d’un dossier qui suit chaque modification, et une surcouche qui repère les valeurs sensibles pendant que tu écris dans Claude, ChatGPT ou Cursor",
+    "Starter couvre l’anonymisation standard des documents pour les professionnels indépendants ; Pro ajoute l’anonymisation illimitée, y compris dans l’espace de travail IA, avec mises à jour et support prioritaires",
+    "Starter à 59 € et Pro à 99 € HT par mois, ou 49 € et 79 € HT par mois en facturation annuelle ; essai gratuit sans carte bancaire"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre hexagone.ai et télécharge l’application de bureau pour Mac ou Windows.",
+      "description": "Ouvre hexagone.ai et télécharge l’application de bureau pour Mac ou Windows.",
+      "links": [
+        {
+          "label": "Hexagone AI",
+          "url": "https://www.hexagone.ai/en"
+        }
+      ]
+    },
+    {
+      "title": "Lance l’essai gratuit (sans carte bancaire) et indique un dossier à l’application pour...",
+      "description": "Lance l’essai gratuit (sans carte bancaire) et indique un dossier à l’application pour créer une copie protégée de tes fichiers."
+    },
+    {
+      "title": "Utilise ton outil d’IA habituel sur la copie protégée, puis abonne-toi à Starter ou Pro...",
+      "description": "Utilise ton outil d’IA habituel sur la copie protégée, puis abonne-toi à Starter ou Pro sur la page des tarifs à la fin de l’essai."
+    }
+  ]
+}
