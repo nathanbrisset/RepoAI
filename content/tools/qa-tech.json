@@ -1,0 +1,85 @@
+{
+  "id": "qa-tech",
+  "name": "QA.tech",
+  "url": "https://qa.tech/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI testing platform for web, mobile and APIs: QA agents explore your app, generate end-to-end and pull request tests, and an MCP server lets your coding agent check each change.",
+  "description": "AI testing platform for web, mobile and APIs: QA agents explore your app, generate end-to-end and pull request tests, and an MCP server lets your coding agent check each change.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "testing",
+    "qa",
+    "mcp",
+    "ai-agents",
+    "coding"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium): the free trial gives 10 credits and 1 application with web and pull request testing, and there is no lasting free plan. Starter: 81.98 €/month (50 credits per month, up to 5 users, standard models, up to 2 applications; web, exploratory and dynamic pull request testing). Growth (up to 50 users, mobile, API and voice testing) and Enterprise (fine-tuned model option, SLAs) are arranged with the sales team.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/qa-tech.png",
+  "image": "/screenshots/qa-tech.webp",
+  "dateAdded": "2026-12-02",
+  "lastVerified": "2026-12-02",
+  "features": [
+    "QA agents explore your web app and generate tests, including end-to-end and pull request testing",
+    "MCP server so your coding agent can check each change it makes",
+    "Free trial with 10 credits and 1 application; Starter adds 50 credits per month, up to 5 users and up to 2 applications",
+    "Starter at 81.98 € per month; larger setups (more users, mobile, API and voice testing) go through the sales team"
+  ],
+  "howToUse": [
+    {
+      "title": "Open qa.tech and start the free trial.",
+      "description": "Open qa.tech and start the free trial.",
+      "links": [
+        {
+          "label": "QA.tech",
+          "url": "https://qa.tech/"
+        }
+      ]
+    },
+    {
+      "title": "Add your web app and let the QA agents explore it and generate tests.",
+      "description": "Add your web app and let the QA agents explore it and generate tests."
+    },
+    {
+      "title": "Connect the MCP server so your coding agent checks each change, and move to Starter to...",
+      "description": "Connect the MCP server so your coding agent checks each change, and move to Starter to keep testing."
+    }
+  ],
+  "hqCountry": "SE",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme de test IA pour le web, le mobile et les API : des agents QA explorent ton application, génèrent des tests de bout en bout et de pull request, et un serveur MCP permet à ton agent de code de contrôler chaque changement.",
+  "description_fr": "Plateforme de test IA pour le web, le mobile et les API : des agents QA explorent ton application, génèrent des tests de bout en bout et de pull request, et un serveur MCP permet à ton agent de code de contrôler chaque changement.",
+  "features_fr": [
+    "Des agents QA explorent ton application web et génèrent des tests, dont des tests de bout en bout et de pull request",
+    "Serveur MCP pour que ton agent de code contrôle chaque changement qu’il effectue",
+    "Essai gratuit avec 10 crédits et 1 application ; Starter ajoute 50 crédits par mois, jusqu’à 5 utilisateurs et jusqu’à 2 applications",
+    "Starter à 81,98 € par mois ; les configurations plus larges (plus d’utilisateurs, tests mobile, API et voix) passent par l’équipe commerciale"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre qa.tech et lance l’essai gratuit.",
+      "description": "Ouvre qa.tech et lance l’essai gratuit.",
+      "links": [
+        {
+          "label": "QA.tech",
+          "url": "https://qa.tech/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute ton application web et laisse les agents QA l’explorer et générer des tests.",
+      "description": "Ajoute ton application web et laisse les agents QA l’explorer et générer des tests."
+    },
+    {
+      "title": "Connecte le serveur MCP pour que ton agent de code contrôle chaque changement, et passe à...",
+      "description": "Connecte le serveur MCP pour que ton agent de code contrôle chaque changement, et passe à Starter pour continuer à tester."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "upsolve-ai",
+  "name": "Upsolve AI",
+  "url": "https://upsolve.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Platform to build, deploy and evaluate grounded, governed data agents: an AI analyst that answers questions in plain language with SQL and charts.",
+  "description": "Platform to build, deploy and evaluate grounded, governed data agents: an AI analyst that answers questions in plain language with SQL and charts.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "analytics",
+    "data",
+    "dashboards",
+    "sql",
+    "ai-agents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: the free plan costs 0 € and includes 1,000 one-time credits (about 500 analytical questions), the AI analyst, dashboards, CLI and MCP. Team: 184.23 €/month, or 147.38 €/month billed annually (5,000 credits per month, unlimited members, row-level security, Slack and Teams reports). Embedded: 1,842.30 €/month, or 1,473.84 €/month billed annually (50,000 credits per month, white-label embedding, unlimited end users). Additional credits are billed beyond the included amount. There are no seat fees. Enterprise is custom.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/upsolve-ai.png",
+  "image": "/screenshots/upsolve-ai.webp",
+  "dateAdded": "2026-12-02",
+  "lastVerified": "2026-12-02",
+  "features": [
+    "AI analyst that turns plain-language questions into SQL, dashboards and charts you can review",
+    "CLI and MCP access, and bring-your-own-key through Upsolve Local",
+    "Paid plans add unlimited members, row-level security and Slack or Teams reports; Embedded adds white-label embedding with unlimited end users",
+    "Team at 184.23 € per month, or 147.38 € per month billed annually; Embedded plan for in-product analytics; no seat fees"
+  ],
+  "howToUse": [
+    {
+      "title": "Open upsolve.ai and start on the free plan.",
+      "description": "Open upsolve.ai and start on the free plan.",
+      "links": [
+        {
+          "label": "Upsolve AI",
+          "url": "https://upsolve.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connect a database or warehouse and ask questions in plain language.",
+      "description": "Connect a database or warehouse and ask questions in plain language."
+    },
+    {
+      "title": "Review the generated SQL and charts, then move to Team or Embedded for shared or...",
+      "description": "Review the generated SQL and charts, then move to Team or Embedded for shared or in-product analytics."
+    }
+  ],
+  "summary_fr": "Plateforme pour créer, déployer et évaluer des agents de données fiables et encadrés : un analyste IA qui répond en langage naturel avec du SQL et des graphiques.",
+  "description_fr": "Plateforme pour créer, déployer et évaluer des agents de données fiables et encadrés : un analyste IA qui répond en langage naturel avec du SQL et des graphiques.",
+  "features_fr": [
+    "Analyste IA qui transforme des questions en langage naturel en SQL, tableaux de bord et graphiques que tu peux relire",
+    "Accès CLI et MCP, et ta propre clé via Upsolve Local",
+    "Les offres payantes ajoutent des membres illimités, la sécurité au niveau des lignes et des rapports Slack ou Teams ; Embedded ajoute l’intégration en marque blanche avec un nombre illimité d’utilisateurs finaux",
+    "Team à 184,23 € par mois, ou 147,38 € par mois en facturation annuelle ; offre Embedded pour l’analytique intégrée à ton produit ; sans frais par siège"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre upsolve.ai et commence avec l’offre gratuite.",
+      "description": "Ouvre upsolve.ai et commence avec l’offre gratuite.",
+      "links": [
+        {
+          "label": "Upsolve AI",
+          "url": "https://upsolve.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte une base de données ou un entrepôt et pose tes questions en langage naturel.",
+      "description": "Connecte une base de données ou un entrepôt et pose tes questions en langage naturel."
+    },
+    {
+      "title": "Relis le SQL et les graphiques générés, puis passe à Team ou Embedded pour de...",
+      "description": "Relis le SQL et les graphiques générés, puis passe à Team ou Embedded pour de l’analytique partagée ou intégrée à ton produit."
+    }
+  ]
+}

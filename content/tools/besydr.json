@@ -1,0 +1,83 @@
+{
+  "id": "besydr",
+  "name": "Besydr",
+  "url": "https://besydr.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Supervision layer for coding agents like Claude Code and Codex: it learns rules from your corrections and checks finished work against your request.",
+  "description": "Supervision layer for coding agents like Claude Code and Codex: it learns rules from your corrections and checks finished work against your request.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding-agent",
+    "claude-code",
+    "developer-tools",
+    "code-review",
+    "coding"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium): one-time licences with a 14-day trial; the only free use is through the octomind client (model calls are billed through your OctoHub account). Personal: 110.54 € one-time (one person; Claude Code, Codex, OpenCode or pi; includes 12 months of releases; another year of updates 55.27 € one-time). Team: 184.23 € per seat one-time (2 to 250 people, self-hosted team server that shares learned rules; another year of updates 92.11 € per seat). The licence keeps working after the update year.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/besydr.png",
+  "image": "/screenshots/besydr.webp",
+  "dateAdded": "2026-12-02",
+  "lastVerified": "2026-12-02",
+  "features": [
+    "Learns rules from your corrections and brings them into related coding sessions",
+    "Checks finished work against your request in Claude Code and Codex",
+    "Team licence adds a self-hosted team server that shares the learned rules, for 2 to 250 people",
+    "Personal licence at 110.54 € one-time and Team licence at 184.23 € per seat one-time, with a 14-day trial"
+  ],
+  "howToUse": [
+    {
+      "title": "Install Besydr from besydr.com.",
+      "description": "Install Besydr from besydr.com.",
+      "links": [
+        {
+          "label": "Besydr",
+          "url": "https://besydr.com/"
+        }
+      ]
+    },
+    {
+      "title": "Run it alongside Claude Code or Codex during the 14-day trial, or use it free with the...",
+      "description": "Run it alongside Claude Code or Codex during the 14-day trial, or use it free with the octomind client."
+    },
+    {
+      "title": "Correct its findings so it learns your rules, then buy a Personal or Team licence.",
+      "description": "Correct its findings so it learns your rules, then buy a Personal or Team licence."
+    }
+  ],
+  "summary_fr": "Couche de supervision pour les agents de code comme Claude Code et Codex : elle apprend des règles à partir de tes corrections et vérifie le travail terminé par rapport à ta demande.",
+  "description_fr": "Couche de supervision pour les agents de code comme Claude Code et Codex : elle apprend des règles à partir de tes corrections et vérifie le travail terminé par rapport à ta demande.",
+  "features_fr": [
+    "Apprend des règles à partir de tes corrections et les réinjecte dans les sessions de code liées",
+    "Vérifie le travail terminé par rapport à ta demande dans Claude Code et Codex",
+    "La licence Team ajoute un serveur d’équipe auto-hébergé qui partage les règles apprises, pour 2 à 250 personnes",
+    "Licence Personal à 110,54 € en achat unique et licence Team à 184,23 € par siège en achat unique, avec un essai de 14 jours"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe Besydr depuis besydr.com.",
+      "description": "Installe Besydr depuis besydr.com.",
+      "links": [
+        {
+          "label": "Besydr",
+          "url": "https://besydr.com/"
+        }
+      ]
+    },
+    {
+      "title": "Lance-le avec Claude Code ou Codex pendant l’essai de 14 jours, ou utilise-le...",
+      "description": "Lance-le avec Claude Code ou Codex pendant l’essai de 14 jours, ou utilise-le gratuitement avec le client octomind."
+    },
+    {
+      "title": "Corrige ses constats pour qu’il apprenne tes règles, puis achète une licence Personal ou...",
+      "description": "Corrige ses constats pour qu’il apprenne tes règles, puis achète une licence Personal ou Team."
+    }
+  ]
+}

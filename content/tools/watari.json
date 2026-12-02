@@ -1,0 +1,85 @@
+{
+  "id": "watari",
+  "name": "Watari",
+  "url": "https://watari.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI tool that turns customer support tickets into bug reports mapped to the exact file and function, then drafts the fix as a pull request.",
+  "description": "AI tool that turns customer support tickets into bug reports mapped to the exact file and function, then drafts the fix as a pull request.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "developer-tools",
+    "github",
+    "support",
+    "ai-agents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: the free plan costs 0 € and includes 3 mapped issues per month, 1 report source and 1 repository, no card. Team: 138.17 €/month (20 mapped issues, extra on-demand issues 9.21 € each, 2 sources, 3 repositories, draft PRs, customer updates, Slack and Teams). Business: 460.57 €/month (80 mapped issues, extra on-demand issues 7.37 € each, unlimited sources, 10 repositories, several workspaces, priority support). Enterprise is on contract. The final billing currency is set at checkout.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/watari.png",
+  "image": "/screenshots/watari.webp",
+  "dateAdded": "2026-12-02",
+  "lastVerified": "2026-12-02",
+  "features": [
+    "Reads help desk or tracker reports (Zendesk, Intercom, Freshdesk, Jira, Linear, GitHub Issues, Azure Boards) and maps each bug to your code",
+    "Drafts the fix as a pull request that your own CI checks, and tells the customer when it ships",
+    "Free plan with 3 mapped issues per month, 1 report source and 1 repository; paid plans add on-demand issues, more sources and repositories, Slack or Teams and priority support",
+    "Team at 138.17 € and Business at 460.57 € per month; Enterprise by contract"
+  ],
+  "howToUse": [
+    {
+      "title": "Open watari.ai and start free.",
+      "description": "Open watari.ai and start free.",
+      "links": [
+        {
+          "label": "Watari",
+          "url": "https://watari.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connect one help desk or tracker and one repository.",
+      "description": "Connect one help desk or tracker and one repository."
+    },
+    {
+      "title": "Review the draft pull requests Watari opens for mapped bugs.",
+      "description": "Review the draft pull requests Watari opens for mapped bugs."
+    }
+  ],
+  "hqCountry": "IN",
+  "hqCountrySource": "import",
+  "summary_fr": "Outil IA qui transforme les tickets de support en rapports de bug rattachés au fichier et à la fonction exacts, puis prépare le correctif sous forme de pull request.",
+  "description_fr": "Outil IA qui transforme les tickets de support en rapports de bug rattachés au fichier et à la fonction exacts, puis prépare le correctif sous forme de pull request.",
+  "features_fr": [
+    "Lit les rapports de ton help desk ou de ton outil de suivi (Zendesk, Intercom, Freshdesk, Jira, Linear, GitHub Issues, Azure Boards) et rattache chaque bug à ton code",
+    "Prépare le correctif sous forme de pull request validée par ta propre CI, et prévient le client quand il est livré",
+    "Offre gratuite avec 3 tickets rattachés par mois, 1 source de rapports et 1 dépôt ; les offres payantes ajoutent des tickets à la demande, plus de sources et de dépôts, Slack ou Teams et un support prioritaire",
+    "Team à 138,17 € et Business à 460,57 € par mois ; Enterprise sur contrat"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre watari.ai et commence gratuitement.",
+      "description": "Ouvre watari.ai et commence gratuitement.",
+      "links": [
+        {
+          "label": "Watari",
+          "url": "https://watari.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte un help desk ou un outil de suivi et un dépôt.",
+      "description": "Connecte un help desk ou un outil de suivi et un dépôt."
+    },
+    {
+      "title": "Relis les pull requests préparées par Watari pour les bugs rattachés.",
+      "description": "Relis les pull requests préparées par Watari pour les bugs rattachés."
+    }
+  ]
+}
