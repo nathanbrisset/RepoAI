@@ -14,7 +14,7 @@
 3. **Rocket.new — catégorie** : remappée de Coding (CSV) vers **No-code & App Builders**, comme Lovable, Bolt, Base44 et Anything au catalogue. Alternative : Coding & Dev Tools.
 4. **hqCountry vide pour Rocket.new et Phot.AI** : les CGU nomment « Rocket USA Inc., a Delaware Corporation » (Rocket.new, avec un passé Dhiwise / Nextleaps) et « Phot.AI, Inc. » avec droit de Californie (Phot.AI, dont l’adresse postale publiée ressemble à un modèle) : pas d’adresse de siège officielle. À mettre sur US si PM accepte la constitution en société américaine comme source (mêmes règles qu’Upsolve AI et Nevermind au lot de 25, laissés vides).
 5. **ImgLarger — « Shut down » tiers** : un annuaire tiers (Latka) l’étiquette « Shut down » ; aucun avis officiel d’arrêt, la page tarifs officielle est active (grille du 2/12, bandeau du lancement de VideoUpscaler.com, mises à jour 2026). Gardé comme actif.
-6. **Hexagone AI** : prix officiels en € HT, gardés tels quels ; essai gratuit d’une semaine sans carte ; ne pas confondre avec Hexagone (IA comportementale, Strasbourg) racheté par Uniphore en février 2023 : ici HEXAGONE AI SAS (Boulogne-Billancourt, fondée le 08/07/2025).
+6. **Hexagone AI** : prix officiels en € HT, gardés tels quels ; l’offre « pilote entreprise » (3 licences Pro pendant 1 mois pour 99 € au total, offre « 3 pour 1 » de la page officielle) n’est plus affichée dans aucun champ (EN/FR : pricing, features, copy, howTo), décision PM après QA #78 : elle reste mentionnée ici seulement ; essai gratuit d’une semaine sans carte ; ne pas confondre avec Hexagone (IA comportementale, Strasbourg) racheté par Uniphore en février 2023 : ici HEXAGONE AI SAS (Boulogne-Billancourt, fondée le 08/07/2025).
 7. **Rocket.new** : Premium (le plan gratuit n’offre que 20 crédits uniques) ; la grille annuelle est un montant par mois, aucun total annuel calculé ni affiché.
 8. **Phot.AI** : seuls les totaux annuels officiels (490 / 1 490 / 2 490 $, vérifiés sur la page rendue) sont affichés ; les prix mensuels (49 / 149 / 249 $ de la passe de recherche, non vérifiables sur la page rendue) sont masqués dans tous les champs, décision PM ; packs de crédits ponctuels non affichés.
 
@@ -50,13 +50,13 @@ Voir `_work/hidden-instr.txt` (domaines uniquement, contenu non suivi et non cit
 - Logo : brand mark rendered at high resolution from the official site brand-mark style (blue #184bc5 rounded square, white scaling icon); the 48 px favicon was not used
 
 ### Hexagone AI (`hexagone-ai`)
-- Prix officiels : Official prices are in EUR excl. tax (no USD): hexagone.ai/en/tarifs and /fr/tarifs, checked 2026-12-02. Starter 59 EUR/month or 49 EUR/month billed annually (588 EUR/year); Pro 99 EUR/month or 79 EUR/month billed annually (948 EUR/year); enterprise pilot 99 EUR total. Kept as published, no conversion.
+- Prix officiels : Official prices are in EUR excl. tax (no USD): hexagone.ai/en/tarifs and /fr/tarifs, checked 2026-12-02. Starter 59 EUR/month or 49 EUR/month billed annually (588 EUR/year); Pro 99 EUR/month or 79 EUR/month billed annually (948 EUR/year). Kept as published, no conversion.
 - Official EUR prices (excl. tax) kept as published, no conversion.
 - Category Productivity & Workspace (CSV category Productivity), per PM decision.
 - HQ FR: official legal notice and JSON-LD (HEXAGONE AI SAS, Boulogne-Billancourt).
 - Not the same company as the behavioural-AI startup Hexagone (Strasbourg) acquired by Uniphore in February 2023: different entity (HEXAGONE AI SAS, founded 2025-07-08).
 - Home page says '1 week free trial, no credit card'.
-- Official 'Pilote entreprise' offer (3 Pro licences for 1 month, 99 EUR) is a permanent official Offer, displayed.
+- The official '3 for 1' enterprise pilot offer (3 Pro licences for 1 month, 99 EUR in total) is NOT displayed (promo-type offer, not a list price), per PM decision after QA #78.
 - Logo : official icon 512px
 
 ### Rocket.new (`rocket-new`)

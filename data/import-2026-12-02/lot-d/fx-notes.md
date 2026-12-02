@@ -1,10 +1,10 @@
 # Conversion des prix — lot D du 2 décembre 2026, 4 outils
 
-- **Source :** ECB eurofxref-daily (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), relevé le 02/12/2026 à 16:54 CET (Europe/Madrid).
+- **Source :** ECB eurofxref-daily (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), relevé le 02/12/2026 à 17:30 CET (Europe/Madrid).
 - **Taux utilisé :** 1 € = 1.0856 $ (taux de référence BCE du 02/12/2026)
 - **Méthode :** montant officiel en USD ÷ 1.0856, arrondi **à 2 décimales, half-up** (`ROUND_HALF_UP`), **jamais à l’euro entier** (ex. 9,99 $ → 9,20 €, 25 $ → 23,03 €). Format EN `22.92 €`, format FR `22,92 €` ; milliers EN `1,366.10 €` / FR `1 366,10 €`.
 - Les montants officiels en USD sont dans `pricing_usd_official` (référence, NE PAS afficher, ne pas importer dans content/tools).
-- **Prix officiel en € gardé tel quel (aucune conversion) :** Hexagone AI (Starter 59 € HT/mois ou 49 € HT/mois en annuel, soit 588 € HT par an ; Pro 99 € HT/mois ou 79 € HT/mois en annuel, soit 948 € HT par an ; pilote entreprise 99 € HT au total).
+- **Prix officiel en € gardé tel quel (aucune conversion) :** Hexagone AI (Starter 59 € HT/mois ou 49 € HT/mois en annuel, soit 588 € HT par an ; Pro 99 € HT/mois ou 79 € HT/mois en annuel, soit 948 € HT par an).
 - **Rocket.new :** la grille annuelle officielle affiche le montant PAR MOIS (20 / 40 / 200 $) ; aucun total annuel n’est calculé ni affiché.
 - **Phot.AI :** seuls les totaux annuels officiels 490 / 1 490 / 2 490 $ sont affichés, convertis au taux ci-dessus ; les prix mensuels sont masqués (décision PM) et absents de `pricing_usd_official`.
 - **Prix douteux ou incomplets = pas de montant :** offre « Lifetime » par codes d’ImgLarger (aucun prix public) ; Enterprise et offre clé en main de Phot.AI ; Enterprise d’Hexagone AI ; prix mensuels et packs de crédits ponctuels de Phot.AI (montants non affichés).

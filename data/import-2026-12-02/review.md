@@ -16,7 +16,7 @@
 4. **Watari — Free vs essai** : la page d’accueil annonce « 14 jours gratuits, sans carte » alors que la grille tarifaire montre un plan Free (3 tickets/mois). Le pack affiche le plan Free (Freemium), pas l’essai. Enterprise « à partir de 24 000 $/an » non affiché (décision PM : inchangé).
 5. **PartGenie — hqCountry vide** : les CGU nomment AuraLoom LLC (société américaine) alors que le pied de page montre une adresse à Shenzhen : ambigu, laissé vide. Catégorie Productivity & Workspace (CSV).
 6. **Catégories remappées par rapport au CSV** : Superrelay Productivity → Customer Support ; Arcangel Productivity → Legal ; QuickVOC Productivity → Sales & CRM ; iwantmy.app Coding → No-code & App Builders ; MeetFolks Audio → Meetings & Notes ; Transept AI Text → Writing & Content ; Upsolve AI Data Processing → Data & Analytics ; AdCtrl, Depost AI, Bifura, Parallel AI, Responsly AI, AEOsome, Adject restent en Marketing & SEO ; Flurra et RecPix en Video.
-7. **Recadrage Upsolve AI** : voir la section captures (bandeau noir collant de 42 px retiré par recadrage).
+7. **Upsolve AI et Contral — recaptures QA #78** : voir la section captures (éléments promo masqués avant capture).
 8. **Prix Transept AI** : prix officiels en € ET en $ ; les € sont affichés tels quels. **Monton** : prix officiels en €, affichés tels quels.
 9. **QA.tech** : seul Starter (89 $/mois) est self-serve ; Growth et Enterprise sont présentés comme passant par l’équipe commerciale, sans prix.
 
@@ -32,7 +32,7 @@
 | Responsly AI | Marketing & SEO (CSV : Marketing) | Premium | — | — | centre (x 102→1817, y 0→1072) |
 | AEOsome | Marketing & SEO (CSV : Marketing) | Freemium | AppSumo deal linked from the site: not used | Estonia | centre (x 102→1817, y 0→1072) |
 | QA.tech | Coding & Dev Tools (CSV : Coding) | Premium | — | Sweden | gauche (x 0→1715, y 0→1072) |
-| Contral | Coding & Dev Tools (CSV : Coding) | Freemium | Launch annual prices ($119.88 / $499.99) and AppSumo lifetime deal 'from $79': not displayed; Annual prices left empty (PM) | — | centre décalé à gauche (x 70→1785, y 0→1072) pour laisser la bulle de chat flottante hors champ |
+| Contral | Coding & Dev Tools (CSV : Coding) | Freemium | Launch annual prices ($119.88 / $499.99) and AppSumo lifetime deal 'from $79': not displayed; Annual prices left empty (PM) | — | centre (x 102→1817, y 0→1072), recapture QA #78 : promo masquée, bulle masquée |
 | Superrelay | Customer Support (CSV : Productivity) | Freemium | — | — | centre décalé à gauche (x 90→1805, y 0→1072) pour laisser la bulle de chat flottante hors champ |
 | Adject | Marketing & SEO (CSV : Marketing) | Freemium | — | Turkey | centre (x 102→1817, y 0→1072) |
 | Monton | Productivity & Workspace (CSV : Productivity) | Freemium | — | — | centre (x 102→1817, y 0→1072) |
@@ -45,7 +45,7 @@
 | RecPix | Video (CSV : Video) | Premium | — | — | centre (x 102→1817, y 0→1072) |
 | Woomool | Productivity & Workspace (CSV : Productivity) | Freemium | — | — | centre (x 102→1817, y 0→1072) |
 | PartGenie | Productivity & Workspace (CSV : Productivity) | Freemium | — | — | centre (x 102→1817, y 0→1072) |
-| Upsolve AI | Data & Analytics (CSV : Data Processing) | Freemium | — | — | centre sous le bandeau noir de 42 px (y 42→1072) (x 136→1784, y 42→1072) |
+| Upsolve AI | Data & Analytics (CSV : Data Processing) | Freemium | — | — | centre sous le liseré coloré de 3 px (x 105→1815, y 3→1072), recapture QA #78 |
 | Nevermind | Productivity & Workspace (CSV : Productivity) | Freemium | — | — | centre (x 102→1817, y 0→1072) |
 | iwantmy.app | No-code & App Builders (CSV : Coding) | Freemium | — | — | centre (x 102→1817, y 0→1072) |
 | MeetFolks | Meetings & Notes (CSV : Audio) | Premium | — | — | centre (x 102→1817, y 0→1072) |
@@ -53,10 +53,10 @@
 ## Captures
 
 - PNG source 1920×1072 pris par l’agent navigateur, puis convertis ici en WebP 1440×900 qualité 80 (recadrage 1,6:1). Contrôle visuel de chaque WebP (planches de contrôle) : aucun cookie, popup, modal ni bandeau, aucune page vide.
-- **upsolve-ai** : un bandeau noir collant « LAUNCH MONTH » restait en haut du PNG. Mesure au pixel : **42 px** de haut (lignes 0 à 41 : liseré coloré de 4 px puis fond noir ; la ligne 42 est le fond clair de la page). Recadrage sous le bandeau : y 42→1072 (1030 px), x 136→1784, puis redimensionné en 1440×900 (même méthode que Color Magic au lot B). Vérifié visuellement et au pixel : les premières lignes du WebP sont claires (moyenne ≈ 233/238/244), plus aucune ligne noire ; le logotype Upsolve AI, la navigation et le titre « Build analytics agents that know your business. » restent lisibles. La pastille bleue « NEW · LAUNCH MONTH » qui reste sous la navigation fait partie du hero de la page (pas un bandeau collant).
+- **upsolve-ai** (recapture du 2 déc. 17:37 après QA #78) : le bandeau noir « LAUNCH MONTH » et la pastille « NEW · LAUNCH MONTH · 30 SEPT TO 13 OCT » (périmée) ont été **masqués dans la page via la console (display:none), aucune autre modification** ; titre du hero complet « Build analytics agents that know your processes. » (animation terminée, sans curseur), panneau Analytics Agent complet et stable. Il reste un liseré coloré de 3 px en haut du PNG (lignes 0 à 2) : recadrage centré sous ce liseré, y 3→1072, x 105→1815, puis 1440×900. Contrôle pixel : premières lignes du WebP claires (≈ 234/238/244), aucune ligne noire ; logotype Upsolve AI, navigation et titre entiers ; aucune pastille ni bandeau promo.
 - **depost-ai** et **aeosome** : PNG pris après 45 px de défilement ; plus aucun bandeau promo ; la navigation et le titre du hero sont entiers (le bas de la page est simplement tronqué). Aeosome montre un petit badge Product Hunt dans le hero (élément de la page).
 - **transept-ai** : aucun décalage visible dans le PNG ni le WebP (les premières lignes de pixels sont uniformes, la navigation est complète) ; rien à signaler.
-- **contral** : une bulle de chat flottante en bas à droite (x 1806→1893 dans le PNG) coupait un coin ; recadrage centré décalé à gauche (x 70→1785), la bulle est hors champ ; le haut/hero et le logotype restent entiers.
+- **contral** (recapture du 2 déc. 17:33 après QA #78) : la pastille « Live on AppSumo · Lifetime deal from $79 », le lien « Lifetime deal » de la navigation et la bulle « Help » flottante ont été **masqués dans la page via la console (display:none), aucune autre modification**. Le bouton « Get lifetime access » (sans montant) reste dans le hero, comme sur la page. Recadrage centré x 102→1817, y 0→1072 ; wordmark « Contral » entier ; aucune bulle (zone en bas à droite uniforme), aucun montant. Un texte caché destiné aux agents IA existe sur contral.ai : ignoré, non suivi.
 - **superrelay** : bulle d’aide flottante en bas à droite (à partir de x 1821) ; recadrage x 90→1805, bulle hors champ.
 - **qa-tech** et **arcangel** : recadrage à gauche (le logotype est à moins de 100 px du bord gauche).
 - **flurra** : les blocs pixellisés en bas du hero sont un motif décoratif de la page.

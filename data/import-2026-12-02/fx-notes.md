@@ -1,6 +1,6 @@
 # Conversion des prix — lot hebdomadaire du 2 décembre 2026, 25 outils
 
-- **Source :** ECB eurofxref-daily (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), relevé le 02/12/2026 à 16:51 CET (Europe/Madrid).
+- **Source :** ECB eurofxref-daily (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), relevé le 02/12/2026 à 17:38 CET (Europe/Madrid).
 - **Taux utilisé :** 1 € = 1.0856 $ (taux de référence BCE du 02/12/2026)
 - **Méthode :** montant officiel en USD ÷ 1.0856, arrondi **à 2 décimales, half-up** (`ROUND_HALF_UP`), **jamais à l’euro entier** (ex. 19 $ → 17,50 €, 59 $ → 54,35 €). Format EN `17.42 €`, format FR `17,42 €` ; milliers EN `1,099.37 €` / FR `1 099,37 €`.
 - Les montants officiels en USD sont dans `pricing_usd_official` (référence, NE PAS afficher, ne pas importer dans content/tools).
