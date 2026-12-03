@@ -1,0 +1,82 @@
+{
+  "id": "detectvideo-ai",
+  "name": "DetectVideo AI",
+  "url": "https://detectvideo.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI video detector that checks whether a clip is AI-generated, a deepfake or otherwise manipulated, from an upload or a supported public link.",
+  "description": "AI video detector that checks whether a clip is AI-generated, a deepfake or otherwise manipulated, from an upload or a supported public link.",
+  "categories": [
+    "video"
+  ],
+  "tags": [
+    "video",
+    "ai-video",
+    "ai-detection",
+    "deepfake"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium). Plans: Starter 9 € one-time (20 video analyses, videos up to 30 minutes), Pro 29 € one-time (100 video analyses, videos up to 2 hours), Agency 99 € one-time (500 video analyses, videos up to 2 hours). No subscription; purchased credits remain until used.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/detectvideo-ai.png",
+  "image": "/screenshots/detectvideo-ai.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Detects AI-generated, deepfake and manipulated videos",
+    "Analyses visual, motion, audio, metadata and source signals",
+    "Checks uploaded files or supported public video links",
+    "Starter plan at 9 € one-time (20 video analyses, videos up to 30 minutes)"
+  ],
+  "howToUse": [
+    {
+      "title": "Open detectvideo.ai and upload a video or paste a supported link.",
+      "description": "Open detectvideo.ai and upload a video or paste a supported link.",
+      "links": [
+        {
+          "label": "DetectVideo AI",
+          "url": "https://detectvideo.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Review the AI likelihood and the detailed findings.",
+      "description": "Review the AI likelihood and the detailed findings."
+    },
+    {
+      "title": "Buy a scan pack if you need more analyses or larger files.",
+      "description": "Buy a scan pack if you need more analyses or larger files."
+    }
+  ],
+  "summary_fr": "Détecteur vidéo IA qui vérifie si une séquence est générée par IA, s’agit d’un deepfake ou a été manipulée, à partir d’un fichier ou d’un lien public pris en charge.",
+  "description_fr": "Détecteur vidéo IA qui vérifie si une séquence est générée par IA, s’agit d’un deepfake ou a été manipulée, à partir d’un fichier ou d’un lien public pris en charge.",
+  "features_fr": [
+    "Détecte les vidéos générées par IA, les deepfakes et les vidéos manipulées",
+    "Analyse les signaux visuels, de mouvement, audio, de métadonnées et de source",
+    "Vérifie des fichiers importés ou des liens vidéo publics pris en charge",
+    "Offre Starter à 9 € en paiement unique (20 analyses vidéo, vidéos jusqu’à 30 minutes)"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre detectvideo.ai et importe une vidéo ou colle un lien pris en charge.",
+      "description": "Ouvre detectvideo.ai et importe une vidéo ou colle un lien pris en charge.",
+      "links": [
+        {
+          "label": "DetectVideo AI",
+          "url": "https://detectvideo.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Consulte la probabilité d’IA et les résultats détaillés.",
+      "description": "Consulte la probabilité d’IA et les résultats détaillés."
+    },
+    {
+      "title": "Achète un pack d’analyses si tu as besoin de plus d’analyses ou de fichiers plus lourds.",
+      "description": "Achète un pack d’analyses si tu as besoin de plus d’analyses ou de fichiers plus lourds."
+    }
+  ]
+}
