@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "packs": [
+    {
+      "pack": "lot-e4",
+      "deliverSlugs": [
+        "landinghero-ai",
+        "videoideas-ai",
+        "detectvideo-ai",
+        "blabbyai",
+        "jupid",
+        "floor-plan-maker"
+      ],
+      "toolIds": [
+        "landinghero-ai",
+        "videoideas-ai",
+        "detectvideo-ai",
+        "blabbyai",
+        "jupid",
+        "floor-plan-maker"
+      ],
+      "idRenames": [],
+      "homonyms": [],
+      "howToTitleIssues": {}
+    }
+  ],
+  "toolIds": [
+    "landinghero-ai",
+    "videoideas-ai",
+    "detectvideo-ai",
+    "blabbyai",
+    "jupid",
+    "floor-plan-maker"
+  ],
+  "idRenames": [],
+  "toolsWritten": 6,
+  "toolFiles": 1585,
+  "md5Verified": true,
+  "catalogIndexRegenerated": true,
+  "forbiddenExcluded": [],
+  "categoryMappings": {
+    "Coding & Dev Tools": "coding",
+    "Video": "video",
+    "Voice & Speech": "voice",
+    "Productivity & Workspace": "productivity",
+    "Design & UI": "design"
+  },
+  "currencyLeakCheck": "pass",
+  "howToTitleIssues": {},
+  "howToTitleCheck": "pass",
+  "localLogosCheck": {
+    "lotIds": 6,
+    "missingFromLocalLogos": [],
+    "missingFromCatalogIndex": [],
+    "pass": true
+  },
+  "visitorCopyCheck": {
+    "pass": true,
+    "count": 0,
+    "hits": []
+  }
+}
