@@ -1,0 +1,83 @@
+{
+  "id": "zilliz-cloud",
+  "name": "Zilliz Cloud",
+  "url": "https://zilliz.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Fully managed vector database service built on Milvus for AI search and retrieval.",
+  "description": "Fully managed vector database service built on Milvus for AI search and retrieval.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "vector-database",
+    "vector-search",
+    "rag",
+    "cloud",
+    "embeddings"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: Free costs 0 € (5 GB of storage). Serverless clusters are billed by usage, and dedicated clusters start at 116.38 € or 181.95 € per month depending on the plan, with a 30-day free trial.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/zilliz-cloud.png",
+  "image": "/screenshots/zilliz-cloud.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Fully managed Milvus vector database",
+    "Real-time vector search across AWS, Google Cloud and Azure",
+    "Serverless or dedicated clusters",
+    "Free plan with 5 GB of storage; dedicated clusters from 116.38 € per month, with a 30-day free trial"
+  ],
+  "howToUse": [
+    {
+      "title": "Open zilliz.com and get started for free.",
+      "description": "Open zilliz.com and get started for free.",
+      "links": [
+        {
+          "label": "Zilliz Cloud",
+          "url": "https://zilliz.com/"
+        }
+      ]
+    },
+    {
+      "title": "Create a serverless or dedicated cluster and load your vectors.",
+      "description": "Create a serverless or dedicated cluster and load your vectors."
+    },
+    {
+      "title": "Query it from your app with the Milvus SDKs.",
+      "description": "Query it from your app with the Milvus SDKs."
+    }
+  ],
+  "summary_fr": "Service de base de données vectorielle entièrement géré, construit sur Milvus, pour la recherche et la récupération IA.",
+  "description_fr": "Service de base de données vectorielle entièrement géré, construit sur Milvus, pour la recherche et la récupération IA.",
+  "features_fr": [
+    "Base vectorielle Milvus entièrement gérée",
+    "Recherche vectorielle en temps réel sur AWS, Google Cloud et Azure",
+    "Clusters sans serveur ou dédiés",
+    "Offre gratuite avec 5 Go de stockage ; clusters dédiés dès 116,38 € par mois, avec un essai gratuit de 30 jours"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre zilliz.com et commence gratuitement.",
+      "description": "Ouvre zilliz.com et commence gratuitement.",
+      "links": [
+        {
+          "label": "Zilliz Cloud",
+          "url": "https://zilliz.com/"
+        }
+      ]
+    },
+    {
+      "title": "Crée un cluster sans serveur ou dédié et charge tes vecteurs.",
+      "description": "Crée un cluster sans serveur ou dédié et charge tes vecteurs."
+    },
+    {
+      "title": "Interroge-le depuis ton application avec les SDK Milvus.",
+      "description": "Interroge-le depuis ton application avec les SDK Milvus."
+    }
+  ]
+}

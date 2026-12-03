@@ -1,0 +1,83 @@
+{
+  "id": "promptlayer",
+  "name": "PromptLayer",
+  "url": "https://www.promptlayer.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Prompt management platform to version prompts, run LLM evals and monitor agents in production.",
+  "description": "Prompt management platform to version prompts, run LLM evals and monitor agents in production.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "prompt",
+    "evals",
+    "observability",
+    "llm",
+    "tracing"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: Free costs 0 € per month (5 users, 2,500 requests per month). Pro costs 45.26 € per month and Team 461.81 € per month, each with usage billed per request. Enterprise is custom.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/promptlayer.png",
+  "image": "/screenshots/promptlayer.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Versions and manages prompts outside your code",
+    "Runs LLM evals and regression sets",
+    "Monitors agents in production with tracing and logs",
+    "Free plan for 5 users; Pro at 45.26 € and Team at 461.81 € per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open promptlayer.com and create a free account.",
+      "description": "Open promptlayer.com and create a free account.",
+      "links": [
+        {
+          "label": "PromptLayer",
+          "url": "https://www.promptlayer.com/"
+        }
+      ]
+    },
+    {
+      "title": "Add the SDK and move your prompts into the registry.",
+      "description": "Add the SDK and move your prompts into the registry."
+    },
+    {
+      "title": "Track requests, run evals and compare prompt versions.",
+      "description": "Track requests, run evals and compare prompt versions."
+    }
+  ],
+  "summary_fr": "Plateforme de gestion de prompts pour versionner les prompts, lancer des évaluations LLM et surveiller les agents en production.",
+  "description_fr": "Plateforme de gestion de prompts pour versionner les prompts, lancer des évaluations LLM et surveiller les agents en production.",
+  "features_fr": [
+    "Versionne et gère les prompts hors de ton code",
+    "Lance des évaluations LLM et des jeux de régression",
+    "Surveille les agents en production avec traces et logs",
+    "Offre gratuite pour 5 utilisateurs ; Pro à 45,26 € et Team à 461,81 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre promptlayer.com et crée un compte gratuit.",
+      "description": "Ouvre promptlayer.com et crée un compte gratuit.",
+      "links": [
+        {
+          "label": "PromptLayer",
+          "url": "https://www.promptlayer.com/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute le SDK et déplace tes prompts dans le registre.",
+      "description": "Ajoute le SDK et déplace tes prompts dans le registre."
+    },
+    {
+      "title": "Suis les requêtes, lance des évaluations et compare les versions de prompts.",
+      "description": "Suis les requêtes, lance des évaluations et compare les versions de prompts."
+    }
+  ]
+}

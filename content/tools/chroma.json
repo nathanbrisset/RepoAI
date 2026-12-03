@@ -1,0 +1,83 @@
+{
+  "id": "chroma",
+  "name": "Chroma",
+  "url": "https://www.trychroma.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Open-source search and retrieval infrastructure for AI, with a usage-based cloud.",
+  "description": "Open-source search and retrieval infrastructure for AI, with a usage-based cloud.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "vector-database",
+    "open-source",
+    "embeddings",
+    "rag",
+    "vector-search"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: Chroma Cloud Starter is free and includes 4.62 € of credits. Usage is then billed: writes 2.31 € per GiB, storage 0.30 € per GiB per month and network 0.08 € per GiB. The open-source version is free to self-host.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/chroma.png",
+  "image": "/screenshots/chroma.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Open-source vector database for embeddings and retrieval",
+    "Chroma Cloud, serverless and usage-based",
+    "Simple APIs for Python and JavaScript AI apps",
+    "Free Starter plan with 4.62 € of credits, then usage-based pricing"
+  ],
+  "howToUse": [
+    {
+      "title": "Install Chroma from trychroma.com or create a Chroma Cloud account.",
+      "description": "Install Chroma from trychroma.com or create a Chroma Cloud account.",
+      "links": [
+        {
+          "label": "Chroma",
+          "url": "https://www.trychroma.com/"
+        }
+      ]
+    },
+    {
+      "title": "Create a collection and add your documents or embeddings.",
+      "description": "Create a collection and add your documents or embeddings."
+    },
+    {
+      "title": "Query the collection from your AI app.",
+      "description": "Query the collection from your AI app."
+    }
+  ],
+  "summary_fr": "Infrastructure open source de recherche et de récupération pour l’IA, avec un cloud facturé à l’usage.",
+  "description_fr": "Infrastructure open source de recherche et de récupération pour l’IA, avec un cloud facturé à l’usage.",
+  "features_fr": [
+    "Base vectorielle open source pour embeddings et récupération",
+    "Chroma Cloud, sans serveur et facturé à l’usage",
+    "API simples pour applications IA en Python et JavaScript",
+    "Offre Starter gratuite avec 4,62 € de crédits, puis tarification à l’usage"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe Chroma depuis trychroma.com ou crée un compte Chroma Cloud.",
+      "description": "Installe Chroma depuis trychroma.com ou crée un compte Chroma Cloud.",
+      "links": [
+        {
+          "label": "Chroma",
+          "url": "https://www.trychroma.com/"
+        }
+      ]
+    },
+    {
+      "title": "Crée une collection et ajoute tes documents ou embeddings.",
+      "description": "Crée une collection et ajoute tes documents ou embeddings."
+    },
+    {
+      "title": "Interroge la collection depuis ton application IA.",
+      "description": "Interroge la collection depuis ton application IA."
+    }
+  ]
+}

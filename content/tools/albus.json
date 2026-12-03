@@ -1,0 +1,83 @@
+{
+  "id": "albus",
+  "name": "Albus",
+  "url": "https://albus.org/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI cloud workspace that auto-organises documents and lets you chat with your files and knowledge bases.",
+  "description": "AI cloud workspace that auto-organises documents and lets you chat with your files and knowledge bases.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "workspace",
+    "documents",
+    "knowledge-base",
+    "chatbot",
+    "productivity"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: a free starter plan is available. Albus Pro costs 18.47 € per month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/albus.png",
+  "image": "/screenshots/albus.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Indexes your documents and organises folders automatically",
+    "Chat with your files, with web access",
+    "Semantic library backed by a vector database",
+    "Free starter plan, and Albus Pro at 18.47 € per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open albus.org and create a free account.",
+      "description": "Open albus.org and create a free account.",
+      "links": [
+        {
+          "label": "Albus",
+          "url": "https://albus.org/"
+        }
+      ]
+    },
+    {
+      "title": "Upload or connect your documents.",
+      "description": "Upload or connect your documents."
+    },
+    {
+      "title": "Ask questions about your files and let Albus organise them.",
+      "description": "Ask questions about your files and let Albus organise them."
+    }
+  ],
+  "summary_fr": "Espace de travail cloud par IA qui range tes documents automatiquement et te permet de discuter avec tes fichiers et bases de connaissances.",
+  "description_fr": "Espace de travail cloud par IA qui range tes documents automatiquement et te permet de discuter avec tes fichiers et bases de connaissances.",
+  "features_fr": [
+    "Indexe tes documents et range les dossiers automatiquement",
+    "Discussion avec tes fichiers, avec accès au web",
+    "Bibliothèque sémantique appuyée sur une base vectorielle",
+    "Offre de départ gratuite, et Albus Pro à 18,47 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre albus.org et crée un compte gratuit.",
+      "description": "Ouvre albus.org et crée un compte gratuit.",
+      "links": [
+        {
+          "label": "Albus",
+          "url": "https://albus.org/"
+        }
+      ]
+    },
+    {
+      "title": "Envoie ou connecte tes documents.",
+      "description": "Envoie ou connecte tes documents."
+    },
+    {
+      "title": "Pose des questions sur tes fichiers et laisse Albus les ranger.",
+      "description": "Pose des questions sur tes fichiers et laisse Albus les ranger."
+    }
+  ]
+}

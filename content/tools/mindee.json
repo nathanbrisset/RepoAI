@@ -1,0 +1,83 @@
+{
+  "id": "mindee",
+  "name": "Mindee",
+  "url": "https://www.mindee.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI document data extraction APIs for invoices, receipts, IDs and custom documents.",
+  "description": "AI document data extraction APIs for invoices, receipts, IDs and custom documents.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "ocr",
+    "document-ai",
+    "data-extraction",
+    "api",
+    "invoices"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium): a 14-day free trial, then paid plans with additional credits available.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/mindee.png",
+  "image": "/screenshots/mindee.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Extracts data from invoices, receipts, IDs and other documents",
+    "Custom models for your own document types",
+    "APIs and SDKs to plug extraction into your systems",
+    "14-day free trial"
+  ],
+  "howToUse": [
+    {
+      "title": "Open mindee.com and start the 14-day free trial.",
+      "description": "Open mindee.com and start the 14-day free trial.",
+      "links": [
+        {
+          "label": "Mindee",
+          "url": "https://www.mindee.com/"
+        }
+      ]
+    },
+    {
+      "title": "Pick a ready-made model or create one for your documents.",
+      "description": "Pick a ready-made model or create one for your documents."
+    },
+    {
+      "title": "Send documents through the API and get structured data back.",
+      "description": "Send documents through the API and get structured data back."
+    }
+  ],
+  "summary_fr": "API d’extraction de données de documents par IA pour factures, reçus, pièces d’identité et documents sur mesure.",
+  "description_fr": "API d’extraction de données de documents par IA pour factures, reçus, pièces d’identité et documents sur mesure.",
+  "features_fr": [
+    "Extrait les données des factures, reçus, pièces d’identité et autres documents",
+    "Modèles sur mesure pour tes propres types de documents",
+    "API et SDK pour brancher l’extraction sur tes systèmes",
+    "Essai gratuit de 14 jours"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre mindee.com et lance l’essai gratuit de 14 jours.",
+      "description": "Ouvre mindee.com et lance l’essai gratuit de 14 jours.",
+      "links": [
+        {
+          "label": "Mindee",
+          "url": "https://www.mindee.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis un modèle prêt à l’emploi ou crée-en un pour tes documents.",
+      "description": "Choisis un modèle prêt à l’emploi ou crée-en un pour tes documents."
+    },
+    {
+      "title": "Envoie tes documents via l’API et récupère des données structurées.",
+      "description": "Envoie tes documents via l’API et récupère des données structurées."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "gptexcel",
+  "name": "GPTExcel",
+  "url": "https://gptexcel.uk/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Excel and CSV AI assistant that writes formulas, pivot tables, charts and summaries from plain English.",
+  "description": "Excel and CSV AI assistant that writes formulas, pivot tables, charts and summaries from plain English.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "spreadsheets",
+    "excel",
+    "data-analysis",
+    "formulas",
+    "sql"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: Free costs 0 € (50 credits a month, 5 free tool runs every day). Plus costs 17.55 € per month (1,000 credits a month) and Pro 36.02 € per month (2,500 credits a month). Credits refresh monthly and do not roll over.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/gptexcel.png",
+  "image": "/screenshots/gptexcel.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Writes and explains formulas for Excel, Google Sheets, LibreOffice and Airtable",
+    "Analyses uploaded Excel or CSV files into pivot tables, charts and summaries",
+    "Generates VBA, Apps Script, SQL and Python scripts",
+    "Free plan with 50 credits a month; Plus at 17.55 € and Pro at 36.02 € per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open gptexcel.uk and start free, no card needed.",
+      "description": "Open gptexcel.uk and start free, no card needed.",
+      "links": [
+        {
+          "label": "GPTExcel",
+          "url": "https://gptexcel.uk/"
+        }
+      ]
+    },
+    {
+      "title": "Upload an Excel or CSV file, or describe the formula you need.",
+      "description": "Upload an Excel or CSV file, or describe the formula you need."
+    },
+    {
+      "title": "Copy the formula, script or chart into your spreadsheet.",
+      "description": "Copy the formula, script or chart into your spreadsheet."
+    }
+  ],
+  "summary_fr": "Assistant IA pour Excel et CSV qui produit formules, tableaux croisés, graphiques et synthèses à partir de langage courant.",
+  "description_fr": "Assistant IA pour Excel et CSV qui produit formules, tableaux croisés, graphiques et synthèses à partir de langage courant.",
+  "features_fr": [
+    "Écrit et explique des formules pour Excel, Google Sheets, LibreOffice et Airtable",
+    "Analyse tes fichiers Excel ou CSV en tableaux croisés, graphiques et synthèses",
+    "Génère des scripts VBA, Apps Script, SQL et Python",
+    "Offre gratuite avec 50 crédits par mois ; Plus à 17,55 € et Pro à 36,02 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre gptexcel.uk et commence gratuitement, sans carte.",
+      "description": "Ouvre gptexcel.uk et commence gratuitement, sans carte.",
+      "links": [
+        {
+          "label": "GPTExcel",
+          "url": "https://gptexcel.uk/"
+        }
+      ]
+    },
+    {
+      "title": "Envoie un fichier Excel ou CSV, ou décris la formule voulue.",
+      "description": "Envoie un fichier Excel ou CSV, ou décris la formule voulue."
+    },
+    {
+      "title": "Copie la formule, le script ou le graphique dans ton tableur.",
+      "description": "Copie la formule, le script ou le graphique dans ton tableur."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "scribeberry",
+  "name": "Scribeberry",
+  "url": "https://scribeberry.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI medical scribe for Canadian clinicians, with ambient notes, dictation and forms integrated with EMRs.",
+  "description": "AI medical scribe for Canadian clinicians, with ambient notes, dictation and forms integrated with EMRs.",
+  "categories": [
+    "health"
+  ],
+  "tags": [
+    "health",
+    "ambient-scribe",
+    "clinical-notes",
+    "ehr",
+    "privacy"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: a free trial mode with 20 uses per month, plus a paid Pro plan for unlimited notes and team plans.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/scribeberry.png",
+  "image": "/screenshots/scribeberry.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Ambient AI notes from patient visits",
+    "Dictation and form filling",
+    "Data stored in Canada and works with your EMR",
+    "Free trial mode with 20 uses per month, plus Pro and team plans"
+  ],
+  "howToUse": [
+    {
+      "title": "Open scribeberry.com and sign up for trial mode.",
+      "description": "Open scribeberry.com and sign up for trial mode.",
+      "links": [
+        {
+          "label": "Scribeberry",
+          "url": "https://scribeberry.com/"
+        }
+      ]
+    },
+    {
+      "title": "Record or dictate during the patient visit.",
+      "description": "Record or dictate during the patient visit."
+    },
+    {
+      "title": "Review the note and copy it into your EMR.",
+      "description": "Review the note and copy it into your EMR."
+    }
+  ],
+  "summary_fr": "Scribe médical IA pour les soignants canadiens, avec notes ambiantes, dictée et formulaires intégrés aux dossiers patients.",
+  "description_fr": "Scribe médical IA pour les soignants canadiens, avec notes ambiantes, dictée et formulaires intégrés aux dossiers patients.",
+  "features_fr": [
+    "Notes IA ambiantes à partir des consultations",
+    "Dictée et remplissage de formulaires",
+    "Données hébergées au Canada et compatibles avec ton logiciel de dossier patient",
+    "Mode d’essai gratuit avec 20 utilisations par mois, plus des offres Pro et équipe"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre scribeberry.com et inscris-toi au mode d’essai.",
+      "description": "Ouvre scribeberry.com et inscris-toi au mode d’essai.",
+      "links": [
+        {
+          "label": "Scribeberry",
+          "url": "https://scribeberry.com/"
+        }
+      ]
+    },
+    {
+      "title": "Enregistre ou dicte pendant la consultation.",
+      "description": "Enregistre ou dicte pendant la consultation."
+    },
+    {
+      "title": "Relis la note et copie-la dans ton logiciel de dossier patient.",
+      "description": "Relis la note et copie-la dans ton logiciel de dossier patient."
+    }
+  ]
+}

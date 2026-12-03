@@ -1,0 +1,83 @@
+{
+  "id": "qdrant",
+  "name": "Qdrant",
+  "url": "https://qdrant.tech/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Open-source vector search engine written in Rust, with a managed cloud offer.",
+  "description": "Open-source vector search engine written in Rust, with a managed cloud offer.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "vector-database",
+    "open-source",
+    "vector-search",
+    "rag",
+    "self-hosted"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: the managed cloud Free Tier is free with no time limit, for testing and prototypes. Paid cloud usage is billed by resources.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/qdrant.png",
+  "image": "/screenshots/qdrant.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Open-source vector similarity search engine written in Rust",
+    "Filtering, hybrid search and scalable deployments",
+    "Managed Qdrant Cloud or self-hosted",
+    "Free cloud tier for testing and prototypes"
+  ],
+  "howToUse": [
+    {
+      "title": "Open qdrant.tech and create a free cloud cluster, or run the open-source version.",
+      "description": "Open qdrant.tech and create a free cloud cluster, or run the open-source version.",
+      "links": [
+        {
+          "label": "Qdrant",
+          "url": "https://qdrant.tech/"
+        }
+      ]
+    },
+    {
+      "title": "Create a collection and upload your vectors.",
+      "description": "Create a collection and upload your vectors."
+    },
+    {
+      "title": "Query it from your app through the API or client libraries.",
+      "description": "Query it from your app through the API or client libraries."
+    }
+  ],
+  "summary_fr": "Moteur de recherche vectorielle open source écrit en Rust, avec une offre cloud gérée.",
+  "description_fr": "Moteur de recherche vectorielle open source écrit en Rust, avec une offre cloud gérée.",
+  "features_fr": [
+    "Moteur de recherche par similarité vectorielle open source écrit en Rust",
+    "Filtres, recherche hybride et déploiements évolutifs",
+    "Qdrant Cloud géré ou auto-hébergé",
+    "Offre cloud gratuite pour les tests et les prototypes"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre qdrant.tech et crée un cluster cloud gratuit, ou lance la version open source.",
+      "description": "Ouvre qdrant.tech et crée un cluster cloud gratuit, ou lance la version open source.",
+      "links": [
+        {
+          "label": "Qdrant",
+          "url": "https://qdrant.tech/"
+        }
+      ]
+    },
+    {
+      "title": "Crée une collection et charge tes vecteurs.",
+      "description": "Crée une collection et charge tes vecteurs."
+    },
+    {
+      "title": "Interroge-la depuis ton application via l’API ou les bibliothèques clientes.",
+      "description": "Interroge-la depuis ton application via l’API ou les bibliothèques clientes."
+    }
+  ]
+}

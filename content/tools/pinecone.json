@@ -1,0 +1,83 @@
+{
+  "id": "pinecone",
+  "name": "Pinecone",
+  "url": "https://www.pinecone.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Managed vector database and AI knowledge platform for retrieval and semantic search.",
+  "description": "Managed vector database and AI knowledge platform for retrieval and semantic search.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "vector-database",
+    "rag",
+    "embeddings",
+    "vector-search",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: a free plan is available. Builder costs 18.47 € per month flat. Standard has a 46.18 € monthly minimum, then pay-as-you-go, with a 3-week trial including 277.09 € of credits. Enterprise has a 461.81 € monthly minimum. Storage costs 0.30 € per GB per month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/pinecone.png",
+  "image": "/screenshots/pinecone.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Managed vector database for semantic search and retrieval",
+    "Knowledge platform for accurate, low-latency AI apps",
+    "Pay-as-you-go usage above each plan minimum",
+    "Free plan; Builder at 18.47 € per month flat and Standard with a 46.18 € monthly minimum"
+  ],
+  "howToUse": [
+    {
+      "title": "Open pinecone.io and start for free.",
+      "description": "Open pinecone.io and start for free.",
+      "links": [
+        {
+          "label": "Pinecone",
+          "url": "https://www.pinecone.io/"
+        }
+      ]
+    },
+    {
+      "title": "Create an index and load your embeddings.",
+      "description": "Create an index and load your embeddings."
+    },
+    {
+      "title": "Query the index from your AI app through the API.",
+      "description": "Query the index from your AI app through the API."
+    }
+  ],
+  "summary_fr": "Base de données vectorielle gérée et plateforme de connaissances IA pour la recherche sémantique et la récupération.",
+  "description_fr": "Base de données vectorielle gérée et plateforme de connaissances IA pour la recherche sémantique et la récupération.",
+  "features_fr": [
+    "Base de données vectorielle gérée pour la recherche sémantique et la récupération",
+    "Plateforme de connaissances pour des applications IA précises et rapides",
+    "Paiement à l’usage au-delà du minimum de chaque offre",
+    "Offre gratuite ; Builder à 18,47 € par mois forfaitaires et Standard avec un minimum de 46,18 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre pinecone.io et commence gratuitement.",
+      "description": "Ouvre pinecone.io et commence gratuitement.",
+      "links": [
+        {
+          "label": "Pinecone",
+          "url": "https://www.pinecone.io/"
+        }
+      ]
+    },
+    {
+      "title": "Crée un index et charge tes embeddings.",
+      "description": "Crée un index et charge tes embeddings."
+    },
+    {
+      "title": "Interroge l’index depuis ton application IA via l’API.",
+      "description": "Interroge l’index depuis ton application IA via l’API."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "corgea",
+  "name": "Corgea",
+  "url": "https://corgea.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI application-security tool that finds, triages and auto-fixes vulnerabilities in code and dependencies.",
+  "description": "AI application-security tool that finds, triages and auto-fixes vulnerabilities in code and dependencies.",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "security",
+    "sast",
+    "appsec",
+    "developer-tools",
+    "code-review"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: Free costs 0 € for individual developers. Growth costs 36.02 € and Scale 45.26 € per developer per month, with a 14-day trial.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/corgea.png",
+  "image": "/screenshots/corgea.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Finds vulnerabilities across code, packages, infrastructure and containers",
+    "Triages findings to cut false positives",
+    "Suggests and applies AI fixes in pull requests",
+    "Free for individual developers; Growth at 36.02 € and Scale at 45.26 € per developer per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open corgea.com and sign up for free.",
+      "description": "Open corgea.com and sign up for free.",
+      "links": [
+        {
+          "label": "Corgea",
+          "url": "https://corgea.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your repositories.",
+      "description": "Connect your repositories."
+    },
+    {
+      "title": "Review the triaged findings and merge the proposed fixes.",
+      "description": "Review the triaged findings and merge the proposed fixes."
+    }
+  ],
+  "summary_fr": "Outil de sécurité applicative par IA qui détecte, trie et corrige automatiquement les vulnérabilités du code et des dépendances.",
+  "description_fr": "Outil de sécurité applicative par IA qui détecte, trie et corrige automatiquement les vulnérabilités du code et des dépendances.",
+  "features_fr": [
+    "Détecte les vulnérabilités dans le code, les paquets, l’infrastructure et les conteneurs",
+    "Trie les résultats pour réduire les faux positifs",
+    "Propose et applique des correctifs IA dans les pull requests",
+    "Gratuit pour les développeurs individuels ; Growth à 36,02 € et Scale à 45,26 € par développeur et par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre corgea.com et inscris-toi gratuitement.",
+      "description": "Ouvre corgea.com et inscris-toi gratuitement.",
+      "links": [
+        {
+          "label": "Corgea",
+          "url": "https://corgea.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes dépôts de code.",
+      "description": "Connecte tes dépôts de code."
+    },
+    {
+      "title": "Analyse les résultats triés et fusionne les correctifs proposés.",
+      "description": "Analyse les résultats triés et fusionne les correctifs proposés."
+    }
+  ]
+}

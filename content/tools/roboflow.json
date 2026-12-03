@@ -1,0 +1,84 @@
+{
+  "id": "roboflow",
+  "name": "Roboflow",
+  "url": "https://roboflow.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Computer-vision AI platform to label data, train and deploy models on images, video and streams.",
+  "description": "Computer-vision AI platform to label data, train and deploy models on images, video and streams.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "machine-learning",
+    "image",
+    "video",
+    "detection",
+    "developer-tools",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: the Free tier costs 0 €. Core costs 36.02 € per month billed monthly (20 credits in total), with larger monthly credit levels available.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/roboflow.png",
+  "image": "/screenshots/roboflow.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Labels images and video with AI-assisted annotation",
+    "Trains and deploys computer-vision models",
+    "Runs models on images, video and live streams",
+    "Free tier, and Core at 36.02 € per month with 20 credits"
+  ],
+  "howToUse": [
+    {
+      "title": "Open roboflow.com and create a free account.",
+      "description": "Open roboflow.com and create a free account.",
+      "links": [
+        {
+          "label": "Roboflow",
+          "url": "https://roboflow.com/"
+        }
+      ]
+    },
+    {
+      "title": "Upload images or video and label them.",
+      "description": "Upload images or video and label them."
+    },
+    {
+      "title": "Train a model and deploy it through the API or on your device.",
+      "description": "Train a model and deploy it through the API or on your device."
+    }
+  ],
+  "summary_fr": "Plateforme d’IA de vision par ordinateur pour annoter des données, entraîner et déployer des modèles sur images, vidéos et flux.",
+  "description_fr": "Plateforme d’IA de vision par ordinateur pour annoter des données, entraîner et déployer des modèles sur images, vidéos et flux.",
+  "features_fr": [
+    "Annote images et vidéos avec une annotation assistée par IA",
+    "Entraîne et déploie des modèles de vision par ordinateur",
+    "Exécute les modèles sur images, vidéos et flux en direct",
+    "Offre gratuite, et Core à 36,02 € par mois avec 20 crédits"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre roboflow.com et crée un compte gratuit.",
+      "description": "Ouvre roboflow.com et crée un compte gratuit.",
+      "links": [
+        {
+          "label": "Roboflow",
+          "url": "https://roboflow.com/"
+        }
+      ]
+    },
+    {
+      "title": "Envoie des images ou des vidéos et annote-les.",
+      "description": "Envoie des images ou des vidéos et annote-les."
+    },
+    {
+      "title": "Entraîne un modèle et déploie-le via l’API ou sur ton appareil.",
+      "description": "Entraîne un modèle et déploie-le via l’API ou sur ton appareil."
+    }
+  ]
+}
