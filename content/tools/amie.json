@@ -1,0 +1,83 @@
+{
+  "id": "amie",
+  "name": "Amie",
+  "url": "https://amie.so/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI personal assistant that turns meeting notes into summaries, to-dos and automated workflows alongside your calendar.",
+  "description": "AI personal assistant that turns meeting notes into summaries, to-dos and automated workflows alongside your calendar.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "calendar",
+    "meeting-notes",
+    "productivity",
+    "scheduling",
+    "ai-assistant"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: you can start free. Monthly billing: Pro 25 € and Business 50 € per user per month. Annual billing is also offered.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/amie.png",
+  "image": "/screenshots/amie.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "AI note taker that turns meetings into summaries and to-dos",
+    "Calendar and tasks in the same app",
+    "Automated workflows after each meeting",
+    "Free to start; Pro at 25 € and Business at 50 € per user per month on monthly billing"
+  ],
+  "howToUse": [
+    {
+      "title": "Open amie.so and start free.",
+      "description": "Open amie.so and start free.",
+      "links": [
+        {
+          "label": "Amie",
+          "url": "https://amie.so/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your calendar and let Amie join your meetings.",
+      "description": "Connect your calendar and let Amie join your meetings."
+    },
+    {
+      "title": "Review summaries and to-dos, and set up workflows.",
+      "description": "Review summaries and to-dos, and set up workflows."
+    }
+  ],
+  "summary_fr": "Assistant personnel IA qui transforme tes notes de réunion en résumés, tâches et automatisations, à côté de ton agenda.",
+  "description_fr": "Assistant personnel IA qui transforme tes notes de réunion en résumés, tâches et automatisations, à côté de ton agenda.",
+  "features_fr": [
+    "Preneur de notes IA qui transforme les réunions en résumés et en tâches",
+    "Agenda et tâches dans la même application",
+    "Automatisations après chaque réunion",
+    "Gratuit pour commencer ; Pro à 25 € et Business à 50 € par utilisateur et par mois en facturation mensuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre amie.so et commence gratuitement.",
+      "description": "Ouvre amie.so et commence gratuitement.",
+      "links": [
+        {
+          "label": "Amie",
+          "url": "https://amie.so/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte ton agenda et laisse Amie rejoindre tes réunions.",
+      "description": "Connecte ton agenda et laisse Amie rejoindre tes réunions."
+    },
+    {
+      "title": "Relis les résumés et les tâches, puis configure tes automatisations.",
+      "description": "Relis les résumés et les tâches, puis configure tes automatisations."
+    }
+  ]
+}

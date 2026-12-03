@@ -1,0 +1,83 @@
+{
+  "id": "lyrebird-health",
+  "name": "Lyrebird Health",
+  "url": "https://www.lyrebirdhealth.com/au",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI medical scribe for clinicians that captures consults and writes notes, letters and care plans back to the EMR.",
+  "description": "AI medical scribe for clinicians that captures consults and writes notes, letters and care plans back to the EMR.",
+  "categories": [
+    "health"
+  ],
+  "tags": [
+    "health",
+    "ambient-scribe",
+    "clinical-notes",
+    "ehr",
+    "clinicians"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: a free plan with 50 transcribe actions per month, plus paid Pro and clinic plans.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/lyrebird-health.png",
+  "image": "/screenshots/lyrebird-health.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Captures consultations and drafts clinical notes",
+    "Writes letters and care plans back to your EMR",
+    "Builds one patient record shared across clinicians",
+    "Free plan with 50 transcribe actions per month, plus Pro and clinic plans"
+  ],
+  "howToUse": [
+    {
+      "title": "Open lyrebirdhealth.com and create a free account.",
+      "description": "Open lyrebirdhealth.com and create a free account.",
+      "links": [
+        {
+          "label": "Lyrebird Health",
+          "url": "https://www.lyrebirdhealth.com/au"
+        }
+      ]
+    },
+    {
+      "title": "Start Lyrebird during a consultation.",
+      "description": "Start Lyrebird during a consultation."
+    },
+    {
+      "title": "Review the generated note and send it to your EMR.",
+      "description": "Review the generated note and send it to your EMR."
+    }
+  ],
+  "summary_fr": "Scribe médical IA pour les soignants qui capte les consultations et rédige notes, courriers et plans de soins dans le dossier patient.",
+  "description_fr": "Scribe médical IA pour les soignants qui capte les consultations et rédige notes, courriers et plans de soins dans le dossier patient.",
+  "features_fr": [
+    "Capte les consultations et rédige les notes cliniques",
+    "Écrit courriers et plans de soins dans ton logiciel de dossier patient",
+    "Construit un dossier patient unique partagé entre soignants",
+    "Offre gratuite avec 50 transcriptions par mois, plus des offres Pro et cabinet"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre lyrebirdhealth.com et crée un compte gratuit.",
+      "description": "Ouvre lyrebirdhealth.com et crée un compte gratuit.",
+      "links": [
+        {
+          "label": "Lyrebird Health",
+          "url": "https://www.lyrebirdhealth.com/au"
+        }
+      ]
+    },
+    {
+      "title": "Lance Lyrebird pendant une consultation.",
+      "description": "Lance Lyrebird pendant une consultation."
+    },
+    {
+      "title": "Relis la note générée et envoie-la dans ton logiciel de dossier patient.",
+      "description": "Relis la note générée et envoie-la dans ton logiciel de dossier patient."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "komo",
+  "name": "Komo",
+  "url": "https://komo.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI search engine that answers questions from the web with sources.",
+  "description": "AI search engine that answers questions from the web with sources.",
+  "categories": [
+    "search"
+  ],
+  "tags": [
+    "search",
+    "ai-search",
+    "research",
+    "answer-engines"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: the free plan costs 0 € with no time limit and gives free credits every day (sign-in required). Paid credit plans are available for heavier use.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/komo.png",
+  "image": "/screenshots/komo.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Answers questions with a summary built from web results",
+    "Shows the sources behind each answer",
+    "Follow-up questions to dig deeper into a topic",
+    "Free plan with free credits every day"
+  ],
+  "howToUse": [
+    {
+      "title": "Open komo.ai and sign in.",
+      "description": "Open komo.ai and sign in.",
+      "links": [
+        {
+          "label": "Komo",
+          "url": "https://komo.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Ask your question in plain language.",
+      "description": "Ask your question in plain language."
+    },
+    {
+      "title": "Read the answer, open the sources and ask follow-up questions.",
+      "description": "Read the answer, open the sources and ask follow-up questions."
+    }
+  ],
+  "summary_fr": "Moteur de recherche IA qui répond à tes questions à partir du web, avec les sources.",
+  "description_fr": "Moteur de recherche IA qui répond à tes questions à partir du web, avec les sources.",
+  "features_fr": [
+    "Répond aux questions avec une synthèse tirée des résultats du web",
+    "Affiche les sources de chaque réponse",
+    "Questions de suivi pour creuser un sujet",
+    "Offre gratuite avec des crédits gratuits chaque jour"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre komo.ai et connecte-toi.",
+      "description": "Ouvre komo.ai et connecte-toi.",
+      "links": [
+        {
+          "label": "Komo",
+          "url": "https://komo.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Pose ta question en langage courant.",
+      "description": "Pose ta question en langage courant."
+    },
+    {
+      "title": "Lis la réponse, ouvre les sources et pose des questions de suivi.",
+      "description": "Lis la réponse, ouvre les sources et pose des questions de suivi."
+    }
+  ]
+}

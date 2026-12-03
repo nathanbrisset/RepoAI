@@ -1,0 +1,82 @@
+{
+  "id": "pixian-ai",
+  "name": "Pixian.AI",
+  "url": "https://pixian.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI image background removal sold as pay-as-you-go credits, without subscription.",
+  "description": "AI image background removal sold as pay-as-you-go credits, without subscription.",
+  "categories": [
+    "image"
+  ],
+  "tags": [
+    "image",
+    "background-removal",
+    "api",
+    "image-editing"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: limited free use on the website (up to 0.25 megapixel). Pay-as-you-go credit packs, no subscription.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/pixian-ai.png",
+  "image": "/screenshots/pixian-ai.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Removes image backgrounds with high-quality cutouts",
+    "Free limited use on the website, no sign-up needed",
+    "API for automated background removal",
+    "Pay-as-you-go credit packs, with no subscription"
+  ],
+  "howToUse": [
+    {
+      "title": "Open pixian.ai and drop an image on the page.",
+      "description": "Open pixian.ai and drop an image on the page.",
+      "links": [
+        {
+          "label": "Pixian.AI",
+          "url": "https://pixian.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Download the free result at reduced resolution, or buy credits for full resolution.",
+      "description": "Download the free result at reduced resolution, or buy credits for full resolution."
+    },
+    {
+      "title": "Connect the API to process images automatically.",
+      "description": "Connect the API to process images automatically."
+    }
+  ],
+  "summary_fr": "Détourage d’images par IA vendu en crédits à l’usage, sans abonnement.",
+  "description_fr": "Détourage d’images par IA vendu en crédits à l’usage, sans abonnement.",
+  "features_fr": [
+    "Supprime l’arrière-plan des images avec des détourages de qualité",
+    "Usage gratuit limité sur le site, sans inscription",
+    "API pour automatiser le détourage",
+    "Packs de crédits à l’usage, sans abonnement"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre pixian.ai et dépose une image sur la page.",
+      "description": "Ouvre pixian.ai et dépose une image sur la page.",
+      "links": [
+        {
+          "label": "Pixian.AI",
+          "url": "https://pixian.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Télécharge le résultat gratuit en résolution réduite, ou achète des crédits pour la...",
+      "description": "Télécharge le résultat gratuit en résolution réduite, ou achète des crédits pour la pleine résolution."
+    },
+    {
+      "title": "Connecte l’API pour traiter tes images automatiquement.",
+      "description": "Connecte l’API pour traiter tes images automatiquement."
+    }
+  ]
+}

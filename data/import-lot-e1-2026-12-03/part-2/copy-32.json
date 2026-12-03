@@ -1,0 +1,1947 @@
+[
+  {
+    "slug": "diffbot",
+    "name": "Diffbot",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.diffbot.com/",
+    "official_url_final": "https://www.diffbot.com/",
+    "url": "https://www.diffbot.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI web data extraction APIs and knowledge graph that turn web pages into structured data.",
+    "short_fr": "API d’extraction de données web et graphe de connaissances par IA qui transforment les pages web en données structurées.",
+    "features_en": [
+      "Extracts structured data from any web page with AI",
+      "Crawls whole sites and structures natural language",
+      "Knowledge Graph and web search APIs",
+      "Free plan with 10,000 credits per month; Startup at 276.16 € and Plus at 830.33 € per month"
+    ],
+    "features_fr": [
+      "Extrait des données structurées de n’importe quelle page web grâce à l’IA",
+      "Explore des sites entiers et structure le langage naturel",
+      "API de graphe de connaissances et de recherche web",
+      "Offre gratuite avec 10 000 crédits par mois ; Startup à 276,16 € et Plus à 830,33 € par mois"
+    ],
+    "howTo_en": [
+      "Open diffbot.com and create a free account, no card needed.",
+      "Call the Extract, Crawl or Knowledge Graph API with your token.",
+      "Use the structured JSON in your app or data pipeline."
+    ],
+    "howTo_fr": [
+      "Ouvre diffbot.com et crée un compte gratuit, sans carte.",
+      "Appelle l’API Extract, Crawl ou Knowledge Graph avec ton jeton.",
+      "Utilise le JSON structuré dans ton application ou ton pipeline de données."
+    ],
+    "pricing_en": "Freemium: Free costs 0 € per month (10,000 credits per month, no card). Startup costs 276.16 € per month (250,000 credits) and Plus 830.33 € per month. Enterprise is quoted on request.",
+    "pricing_fr": "Freemium : l’offre gratuite coûte 0 € par mois (10 000 crédits par mois, sans carte). Startup coûte 276,16 € par mois (250 000 crédits) et Plus 830,33 € par mois. Enterprise est sur devis.",
+    "pricing_usd_official": "Official USD (diffbot.com/pricing): Free $0/month; Startup $299/month (overage $0.001/credit, not displayed); Plus $899/month.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "data-extraction",
+      "web-scraping",
+      "api",
+      "knowledge",
+      "search-api"
+    ],
+    "source": "Official pages: diffbot.com/pricing and diffbot.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.diffbot.com/favicon.svg"
+  },
+  {
+    "slug": "mindee",
+    "name": "Mindee",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.mindee.com/",
+    "official_url_final": "https://www.mindee.com/",
+    "url": "https://www.mindee.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI document data extraction APIs for invoices, receipts, IDs and custom documents.",
+    "short_fr": "API d’extraction de données de documents par IA pour factures, reçus, pièces d’identité et documents sur mesure.",
+    "features_en": [
+      "Extracts data from invoices, receipts, IDs and other documents",
+      "Custom models for your own document types",
+      "APIs and SDKs to plug extraction into your systems",
+      "14-day free trial"
+    ],
+    "features_fr": [
+      "Extrait les données des factures, reçus, pièces d’identité et autres documents",
+      "Modèles sur mesure pour tes propres types de documents",
+      "API et SDK pour brancher l’extraction sur tes systèmes",
+      "Essai gratuit de 14 jours"
+    ],
+    "howTo_en": [
+      "Open mindee.com and start the 14-day free trial.",
+      "Pick a ready-made model or create one for your documents.",
+      "Send documents through the API and get structured data back."
+    ],
+    "howTo_fr": [
+      "Ouvre mindee.com et lance l’essai gratuit de 14 jours.",
+      "Choisis un modèle prêt à l’emploi ou crée-en un pour tes documents.",
+      "Envoie tes documents via l’API et récupère des données structurées."
+    ],
+    "pricing_en": "Paid tool (Premium): a 14-day free trial, then paid plans with additional credits available.",
+    "pricing_fr": "Outil payant (Premium) : un essai gratuit de 14 jours, puis des offres payantes avec des crédits supplémentaires disponibles.",
+    "pricing_usd_official": "Plan amounts render without a currency symbol in static HTML; 'additional credits from $0.05' (unit unclear). No amount displayed.",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "ocr",
+      "document-ai",
+      "data-extraction",
+      "api",
+      "invoices"
+    ],
+    "source": "Official pages: mindee.com/pricing and mindee.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/67e9eeb19d0cc4c32feb7410/67ef7c4440d0a33a439059f1_webclip-mindee.png"
+  },
+  {
+    "slug": "unstructured",
+    "name": "Unstructured",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://unstructured.io/",
+    "official_url_final": "https://unstructured.io/",
+    "url": "https://unstructured.io/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Turns PDFs, scans, spreadsheets and 50+ file types into clean structured data for RAG and AI agents.",
+    "short_fr": "Transforme PDF, scans, tableurs et plus de 50 types de fichiers en données propres et structurées pour le RAG et les agents IA.",
+    "features_en": [
+      "Parses PDFs, scans, spreadsheets and 50+ file types",
+      "Outputs clean, structured data ready for RAG and AI agents",
+      "Available through an API, MCP and connectors",
+      "Personal plan with 138.54 € of one-time free credit, then usage-based pricing per page"
+    ],
+    "features_fr": [
+      "Analyse PDF, scans, tableurs et plus de 50 types de fichiers",
+      "Produit des données propres et structurées, prêtes pour le RAG et les agents IA",
+      "Disponible via API, MCP et connecteurs",
+      "Offre Personal avec 138,54 € de crédit gratuit unique, puis tarification à l’usage par page"
+    ],
+    "howTo_en": [
+      "Open unstructured.io and start free, no card needed.",
+      "Upload documents or connect a source through the API or MCP.",
+      "Send the structured output to your vector database or AI agent."
+    ],
+    "howTo_fr": [
+      "Ouvre unstructured.io et commence gratuitement, sans carte.",
+      "Envoie tes documents ou connecte une source via l’API ou MCP.",
+      "Envoie le résultat structuré vers ta base vectorielle ou ton agent IA."
+    ],
+    "pricing_en": "Freemium: the Personal plan includes 138.54 € of one-time free credit, no card needed, then usage is billed per page. The Team plan works with a prepaid balance from 46.18 €.",
+    "pricing_fr": "Freemium : l’offre Personal comprend 138,54 € de crédit gratuit unique, sans carte, puis l’usage est facturé à la page. L’offre Team fonctionne avec un solde prépayé dès 46,18 €.",
+    "pricing_usd_official": "Official USD (unstructured.io/pricing): Personal $150 one-time free credit; $0.010/page (Balanced), $0.015/page (Best); Team $0.01/page with balance from $50. Per-page rates not displayed (sub-cent amounts).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "data-extraction",
+      "etl",
+      "rag",
+      "pdf",
+      "api"
+    ],
+    "source": "Official pages: unstructured.io/pricing and unstructured.io",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://unstructured.io/favicon.svg?v=20260223"
+  },
+  {
+    "slug": "looppanel",
+    "name": "Looppanel",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.looppanel.com/",
+    "official_url_final": "https://www.looppanel.com/",
+    "url": "https://www.looppanel.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI UX-research tool that transcribes interviews, writes notes and builds a searchable insights repository.",
+    "short_fr": "Outil de recherche UX par IA qui transcrit les entretiens, prend des notes et construit un référentiel d’insights consultable.",
+    "features_en": [
+      "High-quality transcripts and automatic notes for user interviews",
+      "AI analysis that clusters qualitative data into themes",
+      "Searchable research repository and shareable video clips",
+      "Solo at 45.26 € per month or 498.75 € per year, with a 15-day free trial"
+    ],
+    "features_fr": [
+      "Transcriptions de qualité et notes automatiques pour les entretiens utilisateurs",
+      "Analyse IA qui regroupe les données qualitatives par thèmes",
+      "Référentiel de recherche consultable et extraits vidéo partageables",
+      "Solo à 45,26 € par mois ou 498,75 € par an, avec un essai gratuit de 15 jours"
+    ],
+    "howTo_en": [
+      "Open looppanel.com and start the 15-day free trial.",
+      "Upload or record your user interviews.",
+      "Review notes and themes, then share insights with your team."
+    ],
+    "howTo_fr": [
+      "Ouvre looppanel.com et lance l’essai gratuit de 15 jours.",
+      "Envoie ou enregistre tes entretiens utilisateurs.",
+      "Relis les notes et les thèmes, puis partage les insights avec ton équipe."
+    ],
+    "pricing_en": "Paid tool (Premium) with a 15-day free trial. Solo costs 45.26 € per month or 498.75 € per year. Pro costs 364.83 € per month or 3,879.19 € per year.",
+    "pricing_fr": "Outil payant (Premium) avec un essai gratuit de 15 jours. Solo coûte 45,26 € par mois ou 498,75 € par an. Pro coûte 364,83 € par mois ou 3 879,19 € par an.",
+    "pricing_usd_official": "Official USD (looppanel.com/pricing, regular amounts): Solo $49/month or $540/year; Pro $395/month or $4,200/year. 25%-off coupon display ignored.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "user-research",
+      "interviews",
+      "transcription",
+      "research",
+      "analytics"
+    ],
+    "source": "Official pages: looppanel.com/pricing and looppanel.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/66a58912224ea07260d99254/66a6a25450dc9af6976eb69d_webclip-looppannel.png"
+  },
+  {
+    "slug": "dovetail",
+    "name": "Dovetail",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://dovetail.com/",
+    "official_url_final": "https://dovetail.com/",
+    "url": "https://dovetail.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Customer-insights platform that ingests and analyses feedback with AI and serves cited context to teams and agents.",
+    "short_fr": "Plateforme d’insights clients qui collecte et analyse les retours avec l’IA et fournit un contexte sourcé aux équipes et aux agents.",
+    "features_en": [
+      "Ingests customer feedback, interviews and support data",
+      "AI analysis that organises themes and insights",
+      "Serves cited customer context to every team and AI agent",
+      "Bronze plan for the platform and 5 users, plus usage credits"
+    ],
+    "features_fr": [
+      "Collecte les retours clients, entretiens et données de support",
+      "Analyse IA qui organise thèmes et insights",
+      "Fournit un contexte client sourcé à chaque équipe et agent IA",
+      "Offre Bronze pour la plateforme et 5 utilisateurs, plus des crédits d’usage"
+    ],
+    "howTo_en": [
+      "Open dovetail.com and pick a plan or start the Gold trial.",
+      "Connect your feedback sources or upload interviews.",
+      "Explore the themes and share cited insights with your team."
+    ],
+    "howTo_fr": [
+      "Ouvre dovetail.com et choisis une offre ou lance l’essai Gold.",
+      "Connecte tes sources de retours ou envoie des entretiens.",
+      "Explore les thèmes et partage des insights sourcés avec ton équipe."
+    ],
+    "pricing_en": "Paid tool (Premium): Bronze costs 4,433.36 € per year for the platform and 5 users, plus credits at 0.14 € each. Gold includes a 30-day free trial.",
+    "pricing_fr": "Outil payant (Premium) : Bronze coûte 4 433,36 € par an pour la plateforme et 5 utilisateurs, plus des crédits à 0,14 € l’unité. Gold comprend un essai gratuit de 30 jours.",
+    "pricing_usd_official": "Official USD (dovetail.com/pricing): Bronze $4,800/year (platform + 5 users), credits 15c each; Gold 30-day free trial.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "customer-feedback",
+      "research",
+      "user-research",
+      "analytics",
+      "feedback"
+    ],
+    "source": "Official pages: dovetail.com/pricing and dovetail.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://dovetail.com/favicon.svg"
+  },
+  {
+    "slug": "tonic-ai",
+    "name": "Tonic.ai",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.tonic.ai/",
+    "official_url_final": "https://www.tonic.ai/",
+    "url": "https://www.tonic.ai/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Synthetic and de-identified data platform for safe AI training and realistic test data.",
+    "short_fr": "Plateforme de données synthétiques et anonymisées pour entraîner l’IA en sécurité et produire des données de test réalistes.",
+    "features_en": [
+      "De-identifies sensitive data while keeping its value",
+      "Generates realistic synthetic data for testing and AI training",
+      "Covers databases, text and unstructured files",
+      "Free plan with 9.24 € of monthly credits; Plus at 26.78 € per month"
+    ],
+    "features_fr": [
+      "Anonymise les données sensibles sans perdre leur valeur",
+      "Génère des données synthétiques réalistes pour les tests et l’entraînement de l’IA",
+      "Couvre bases de données, textes et fichiers non structurés",
+      "Offre gratuite avec 9,24 € de crédits mensuels ; Plus à 26,78 € par mois"
+    ],
+    "howTo_en": [
+      "Open tonic.ai and sign up with your work email.",
+      "Connect a data source or upload files.",
+      "Generate safe synthetic or de-identified data and use it in tests or training."
+    ],
+    "howTo_fr": [
+      "Ouvre tonic.ai et inscris-toi avec ton e-mail professionnel.",
+      "Connecte une source de données ou envoie des fichiers.",
+      "Génère des données synthétiques ou anonymisées et utilise-les pour tes tests ou ton entraînement."
+    ],
+    "pricing_en": "Freemium: Free costs 0 € per month with 9.24 € of monthly credits (work email required). Plus costs 26.78 € per month with 23.09 € of monthly credits. Enterprise is arranged with sales.",
+    "pricing_fr": "Freemium : l’offre gratuite coûte 0 € par mois avec 9,24 € de crédits mensuels (e-mail professionnel requis). Plus coûte 26,78 € par mois avec 23,09 € de crédits mensuels. Enterprise se met en place avec l’équipe commerciale.",
+    "pricing_usd_official": "Official USD (tonic.ai/pricing): Free $0/month ($10 monthly credits); Plus $29/month ($25 monthly credits).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "privacy",
+      "data",
+      "testing",
+      "machine-learning",
+      "compliance"
+    ],
+    "source": "Official pages: tonic.ai/pricing and tonic.ai",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/62e28cf08913e81176ba2c39/62e28cf08913e8a4baba2dff_webclip-tonic.png"
+  },
+  {
+    "slug": "roboflow",
+    "name": "Roboflow",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://roboflow.com/",
+    "official_url_final": "https://roboflow.com/",
+    "url": "https://roboflow.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Computer-vision AI platform to label data, train and deploy models on images, video and streams.",
+    "short_fr": "Plateforme d’IA de vision par ordinateur pour annoter des données, entraîner et déployer des modèles sur images, vidéos et flux.",
+    "features_en": [
+      "Labels images and video with AI-assisted annotation",
+      "Trains and deploys computer-vision models",
+      "Runs models on images, video and live streams",
+      "Free tier, and Core at 36.02 € per month with 20 credits"
+    ],
+    "features_fr": [
+      "Annote images et vidéos avec une annotation assistée par IA",
+      "Entraîne et déploie des modèles de vision par ordinateur",
+      "Exécute les modèles sur images, vidéos et flux en direct",
+      "Offre gratuite, et Core à 36,02 € par mois avec 20 crédits"
+    ],
+    "howTo_en": [
+      "Open roboflow.com and create a free account.",
+      "Upload images or video and label them.",
+      "Train a model and deploy it through the API or on your device."
+    ],
+    "howTo_fr": [
+      "Ouvre roboflow.com et crée un compte gratuit.",
+      "Envoie des images ou des vidéos et annote-les.",
+      "Entraîne un modèle et déploie-le via l’API ou sur ton appareil."
+    ],
+    "pricing_en": "Freemium: the Free tier costs 0 €. Core costs 36.02 € per month billed monthly (20 credits in total), with larger monthly credit levels available.",
+    "pricing_fr": "Freemium : l’offre gratuite coûte 0 €. Core coûte 36,02 € par mois en facturation mensuelle (20 crédits au total), avec des niveaux de crédits mensuels plus élevés.",
+    "pricing_usd_official": "Official USD (roboflow.com/pricing): Free $0; Core $39/month (20 credits total); add-on levels $89, $139, $229 ... a month (not displayed).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "machine-learning",
+      "image",
+      "video",
+      "detection",
+      "developer-tools",
+      "api"
+    ],
+    "source": "Official pages: roboflow.com/pricing and roboflow.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://roboflow.com/icon.svg?icon.12-jcjja7c4ph.svg"
+  },
+  {
+    "slug": "kadoa",
+    "name": "Kadoa",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.kadoa.com/",
+    "official_url_final": "https://www.kadoa.com/",
+    "url": "https://www.kadoa.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI agents that build and maintain web data pipelines producing verified datasets for finance.",
+    "short_fr": "Agents IA qui construisent et maintiennent des pipelines de données web produisant des jeux de données vérifiés pour la finance.",
+    "features_en": [
+      "AI agents that build web data pipelines without manual scrapers",
+      "Monitors and maintains pipelines when websites change",
+      "Delivers verified datasets for investors and analysts",
+      "Free trial, then consumption-based pricing"
+    ],
+    "features_fr": [
+      "Agents IA qui construisent des pipelines de données web sans scrapers manuels",
+      "Surveille et maintient les pipelines quand les sites changent",
+      "Livre des jeux de données vérifiés pour investisseurs et analystes",
+      "Essai gratuit, puis tarification à la consommation"
+    ],
+    "howTo_en": [
+      "Open kadoa.com and start the free trial.",
+      "Describe the web data you need and let the agents build the pipeline.",
+      "Receive the verified dataset in your tools or data warehouse."
+    ],
+    "howTo_fr": [
+      "Ouvre kadoa.com et lance l’essai gratuit.",
+      "Décris les données web voulues et laisse les agents construire le pipeline.",
+      "Reçois le jeu de données vérifié dans tes outils ou ton entrepôt de données."
+    ],
+    "pricing_en": "Paid tool (Premium): a free trial, then consumption-based pricing with a tailored quote.",
+    "pricing_fr": "Outil payant (Premium) : un essai gratuit, puis une tarification à la consommation sur devis.",
+    "pricing_usd_official": "No amount published (free trial; consumption-based tailored quote).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "web-scraping",
+      "data-extraction",
+      "finance",
+      "ai-agents"
+    ],
+    "source": "Official pages: kadoa.com/pricing and kadoa.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.kadoa.com/favicon/favicon.svg?light"
+  },
+  {
+    "slug": "marvin",
+    "name": "Marvin",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://heymarvin.com/",
+    "official_url_final": "https://heymarvin.com/",
+    "url": "https://heymarvin.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI research repository that runs AI-moderated interviews and synthesises customer and market research.",
+    "short_fr": "Référentiel de recherche par IA qui mène des entretiens modérés par IA et synthétise la recherche client et marché.",
+    "features_en": [
+      "Centralises customer, brand and market research",
+      "Runs AI-moderated interviews",
+      "Synthesises findings into cited insights for every team",
+      "Free plan with core features, no card needed"
+    ],
+    "features_fr": [
+      "Centralise la recherche client, marque et marché",
+      "Mène des entretiens modérés par IA",
+      "Synthétise les résultats en insights sourcés pour chaque équipe",
+      "Offre gratuite avec les fonctions de base, sans carte"
+    ],
+    "howTo_en": [
+      "Open heymarvin.com and sign up for free.",
+      "Upload research or launch an AI-moderated interview.",
+      "Review the synthesis and share cited insights."
+    ],
+    "howTo_fr": [
+      "Ouvre heymarvin.com et inscris-toi gratuitement.",
+      "Envoie tes recherches ou lance un entretien modéré par IA.",
+      "Relis la synthèse et partage les insights sourcés."
+    ],
+    "pricing_en": "Freemium: a free plan with core features and no card, plus paid plans for teams.",
+    "pricing_fr": "Freemium : une offre gratuite avec les fonctions de base et sans carte, plus des offres payantes pour les équipes.",
+    "pricing_usd_official": "No paid amount isolated in static HTML (free plan with core features).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "user-research",
+      "interviews",
+      "research",
+      "ai-interviewer"
+    ],
+    "source": "Official pages: heymarvin.com/pricing and heymarvin.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/68da44ebcb056cd80ed515c2/68da68f7224ae03a0c451f21_8c2712b9eb4831f059e1b250d9ffe210_heymarvin256%2A256.png"
+  },
+  {
+    "slug": "eraser",
+    "name": "Eraser",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.eraser.io/",
+    "official_url_final": "https://www.eraser.io/",
+    "url": "https://www.eraser.io/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI-native architecture diagramming and documentation platform grounded in your cloud, code and docs.",
+    "short_fr": "Plateforme de diagrammes et de documentation d’architecture par IA, appuyée sur ton cloud, ton code et ta documentation.",
+    "features_en": [
+      "Generates architecture diagrams from prompts, code and cloud data",
+      "Keeps models and maps grounded in your cloud, code and docs",
+      "Docs and diagrams in one collaborative workspace",
+      "Free plan; Business at 41.56 € per member per month billed annually, or 55.42 € monthly"
+    ],
+    "features_fr": [
+      "Génère des diagrammes d’architecture à partir de prompts, de code et de données cloud",
+      "Garde modèles et cartes alignés sur ton cloud, ton code et ta documentation",
+      "Documentation et diagrammes dans un même espace collaboratif",
+      "Offre gratuite ; Business à 41,56 € par membre et par mois en facturation annuelle, ou 55,42 € en mensuel"
+    ],
+    "howTo_en": [
+      "Open eraser.io and create a free account.",
+      "Describe your system or connect your code and cloud.",
+      "Edit the generated diagram and share it with your team."
+    ],
+    "howTo_fr": [
+      "Ouvre eraser.io et crée un compte gratuit.",
+      "Décris ton système ou connecte ton code et ton cloud.",
+      "Modifie le diagramme généré et partage-le avec ton équipe."
+    ],
+    "pricing_en": "Freemium: Free costs 0 € per member per month. Business costs 41.56 € per member per month billed annually, or 55.42 € billed monthly. Business Plus costs 38.79 € per member per month (minimum 10 seats, billed annually).",
+    "pricing_fr": "Freemium : l’offre gratuite coûte 0 € par membre et par mois. Business coûte 41,56 € par membre et par mois en facturation annuelle, ou 55,42 € en facturation mensuelle. Business Plus coûte 38,79 € par membre et par mois (10 sièges minimum, facturation annuelle).",
+    "pricing_usd_official": "Official USD (eraser.io/pricing): Free $0; Business $45/member/month billed annually or $60 monthly; Business Plus $42/member/month (min. 10 seats, annual).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "diagrams",
+      "architecture",
+      "docs",
+      "developer-tools",
+      "documentation"
+    ],
+    "source": "Official pages: eraser.io/pricing and eraser.io",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.eraser.io/assets/icons/apple-touch-icon.png"
+  },
+  {
+    "slug": "braintrust",
+    "name": "Braintrust",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.braintrust.dev/",
+    "official_url_final": "https://www.braintrust.dev/",
+    "url": "https://www.braintrust.dev/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Observability and evaluation platform for AI apps that turns traces and logs into evals.",
+    "short_fr": "Plateforme d’observabilité et d’évaluation pour applications IA qui transforme traces et logs en évaluations.",
+    "features_en": [
+      "Traces and logs for AI apps and agents",
+      "Turns issues found in production into evals",
+      "Prompt playground and experiments for AI teams",
+      "Starter is free; Pro costs 229.98 € per month"
+    ],
+    "features_fr": [
+      "Traces et logs pour applications et agents IA",
+      "Transforme les problèmes vus en production en évaluations",
+      "Bac à sable de prompts et expériences pour les équipes IA",
+      "Starter est gratuit ; Pro coûte 229,98 € par mois"
+    ],
+    "howTo_en": [
+      "Open braintrust.dev and create a free account.",
+      "Add the SDK to your AI app to send traces.",
+      "Review traces, build evals and compare experiments."
+    ],
+    "howTo_fr": [
+      "Ouvre braintrust.dev et crée un compte gratuit.",
+      "Ajoute le SDK à ton application IA pour envoyer les traces.",
+      "Analyse les traces, crée des évaluations et compare les expériences."
+    ],
+    "pricing_en": "Freemium: Starter is free (10 credits, 1 GB of processed data, then 3.69 € per GB). Pro costs 229.98 € per month (100 credits, 5 GB, then 2.77 € per GB). Enterprise is custom.",
+    "pricing_fr": "Freemium : Starter est gratuit (10 crédits, 1 Go de données traitées, puis 3,69 € par Go). Pro coûte 229,98 € par mois (100 crédits, 5 Go, puis 2,77 € par Go). Enterprise est sur mesure.",
+    "pricing_usd_official": "Official USD (braintrust.dev/pricing): Starter $0/month (then $4/GB); Pro $249/month (then $3/GB).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "observability",
+      "evals",
+      "llm",
+      "tracing",
+      "developer-tools"
+    ],
+    "source": "Official pages: braintrust.dev/pricing and braintrust.dev",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.braintrust.dev/favicon.svg"
+  },
+  {
+    "slug": "arize-ax",
+    "name": "Arize AX",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://arize.com/",
+    "official_url_final": "https://arize.com/",
+    "url": "https://arize.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Agent observability, evaluation, tracing and experimentation platform for AI teams.",
+    "short_fr": "Plateforme d’observabilité, d’évaluation, de traçage et d’expérimentation des agents pour les équipes IA.",
+    "features_en": [
+      "Observability and tracing for AI agents and LLM apps",
+      "Evaluations and experiments to improve agents over time",
+      "Monitoring dashboards for production AI",
+      "AX Free, and AX Pro at 46.18 € per month"
+    ],
+    "features_fr": [
+      "Observabilité et traçage pour agents IA et applications LLM",
+      "Évaluations et expériences pour améliorer les agents dans la durée",
+      "Tableaux de bord de suivi pour l’IA en production",
+      "AX Free, et AX Pro à 46,18 € par mois"
+    ],
+    "howTo_en": [
+      "Open arize.com and sign up for AX Free.",
+      "Instrument your agent or LLM app to send traces.",
+      "Run evaluations and experiments from the dashboard."
+    ],
+    "howTo_fr": [
+      "Ouvre arize.com et inscris-toi à AX Free.",
+      "Instrumente ton agent ou ton application LLM pour envoyer les traces.",
+      "Lance des évaluations et des expériences depuis le tableau de bord."
+    ],
+    "pricing_en": "Freemium: AX Free costs 0 €. AX Pro costs 46.18 € per month. Enterprise is arranged with sales.",
+    "pricing_fr": "Freemium : AX Free coûte 0 €. AX Pro coûte 46,18 € par mois. Enterprise se met en place avec l’équipe commerciale.",
+    "pricing_usd_official": "Official USD (arize.com/pricing): AX Free $0; AX Pro $50/month.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "observability",
+      "evals",
+      "tracing",
+      "agents",
+      "llm"
+    ],
+    "source": "Official pages: arize.com/pricing and arize.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://arize.com/wp-content/uploads/2021/10/logo2.svg"
+  },
+  {
+    "slug": "promptlayer",
+    "name": "PromptLayer",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.promptlayer.com/",
+    "official_url_final": "https://www.promptlayer.com/",
+    "url": "https://www.promptlayer.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Prompt management platform to version prompts, run LLM evals and monitor agents in production.",
+    "short_fr": "Plateforme de gestion de prompts pour versionner les prompts, lancer des évaluations LLM et surveiller les agents en production.",
+    "features_en": [
+      "Versions and manages prompts outside your code",
+      "Runs LLM evals and regression sets",
+      "Monitors agents in production with tracing and logs",
+      "Free plan for 5 users; Pro at 45.26 € and Team at 461.81 € per month"
+    ],
+    "features_fr": [
+      "Versionne et gère les prompts hors de ton code",
+      "Lance des évaluations LLM et des jeux de régression",
+      "Surveille les agents en production avec traces et logs",
+      "Offre gratuite pour 5 utilisateurs ; Pro à 45,26 € et Team à 461,81 € par mois"
+    ],
+    "howTo_en": [
+      "Open promptlayer.com and create a free account.",
+      "Add the SDK and move your prompts into the registry.",
+      "Track requests, run evals and compare prompt versions."
+    ],
+    "howTo_fr": [
+      "Ouvre promptlayer.com et crée un compte gratuit.",
+      "Ajoute le SDK et déplace tes prompts dans le registre.",
+      "Suis les requêtes, lance des évaluations et compare les versions de prompts."
+    ],
+    "pricing_en": "Freemium: Free costs 0 € per month (5 users, 2,500 requests per month). Pro costs 45.26 € per month and Team 461.81 € per month, each with usage billed per request. Enterprise is custom.",
+    "pricing_fr": "Freemium : l’offre gratuite coûte 0 € par mois (5 utilisateurs, 2 500 requêtes par mois). Pro coûte 45,26 € par mois et Team 461,81 € par mois, avec l’usage facturé à la requête. Enterprise est sur mesure.",
+    "pricing_usd_official": "Official USD (promptlayer.com/pricing): Free $0; Pro $49/month (+$0.003/txn); Team $500/month (+$0.002/txn). Per-transaction rates not displayed.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "prompt",
+      "evals",
+      "observability",
+      "llm",
+      "tracing"
+    ],
+    "source": "Official pages: promptlayer.com/pricing and promptlayer.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.promptlayer.com/icon.png?80871ce988069a1d"
+  },
+  {
+    "slug": "pinecone",
+    "name": "Pinecone",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.pinecone.io/",
+    "official_url_final": "https://www.pinecone.io/",
+    "url": "https://www.pinecone.io/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Managed vector database and AI knowledge platform for retrieval and semantic search.",
+    "short_fr": "Base de données vectorielle gérée et plateforme de connaissances IA pour la recherche sémantique et la récupération.",
+    "features_en": [
+      "Managed vector database for semantic search and retrieval",
+      "Knowledge platform for accurate, low-latency AI apps",
+      "Pay-as-you-go usage above each plan minimum",
+      "Free plan; Builder at 18.47 € per month flat and Standard with a 46.18 € monthly minimum"
+    ],
+    "features_fr": [
+      "Base de données vectorielle gérée pour la recherche sémantique et la récupération",
+      "Plateforme de connaissances pour des applications IA précises et rapides",
+      "Paiement à l’usage au-delà du minimum de chaque offre",
+      "Offre gratuite ; Builder à 18,47 € par mois forfaitaires et Standard avec un minimum de 46,18 € par mois"
+    ],
+    "howTo_en": [
+      "Open pinecone.io and start for free.",
+      "Create an index and load your embeddings.",
+      "Query the index from your AI app through the API."
+    ],
+    "howTo_fr": [
+      "Ouvre pinecone.io et commence gratuitement.",
+      "Crée un index et charge tes embeddings.",
+      "Interroge l’index depuis ton application IA via l’API."
+    ],
+    "pricing_en": "Freemium: a free plan is available. Builder costs 18.47 € per month flat. Standard has a 46.18 € monthly minimum, then pay-as-you-go, with a 3-week trial including 277.09 € of credits. Enterprise has a 461.81 € monthly minimum. Storage costs 0.30 € per GB per month.",
+    "pricing_fr": "Freemium : une offre gratuite est proposée. Builder coûte 18,47 € par mois forfaitaires. Standard a un minimum de 46,18 € par mois, puis paiement à l’usage, avec un essai de 3 semaines incluant 277,09 € de crédits. Enterprise a un minimum de 461,81 € par mois. Le stockage coûte 0,30 € par Go et par mois.",
+    "pricing_usd_official": "Official USD (pinecone.io/pricing): Free plan; Builder $20/month flat; Standard $50/month minimum (3-week trial with $300 credits); Enterprise $500/month minimum; storage $0.33/GB/month.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "vector-database",
+      "rag",
+      "embeddings",
+      "vector-search",
+      "api"
+    ],
+    "source": "Official pages: pinecone.io/pricing and pinecone.io",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.pinecone.io/images/brand/pinecone-icon-black-on-white-512.png"
+  },
+  {
+    "slug": "qdrant",
+    "name": "Qdrant",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://qdrant.tech/",
+    "official_url_final": "https://qdrant.tech/",
+    "url": "https://qdrant.tech/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Open-source vector search engine written in Rust, with a managed cloud offer.",
+    "short_fr": "Moteur de recherche vectorielle open source écrit en Rust, avec une offre cloud gérée.",
+    "features_en": [
+      "Open-source vector similarity search engine written in Rust",
+      "Filtering, hybrid search and scalable deployments",
+      "Managed Qdrant Cloud or self-hosted",
+      "Free cloud tier for testing and prototypes"
+    ],
+    "features_fr": [
+      "Moteur de recherche par similarité vectorielle open source écrit en Rust",
+      "Filtres, recherche hybride et déploiements évolutifs",
+      "Qdrant Cloud géré ou auto-hébergé",
+      "Offre cloud gratuite pour les tests et les prototypes"
+    ],
+    "howTo_en": [
+      "Open qdrant.tech and create a free cloud cluster, or run the open-source version.",
+      "Create a collection and upload your vectors.",
+      "Query it from your app through the API or client libraries."
+    ],
+    "howTo_fr": [
+      "Ouvre qdrant.tech et crée un cluster cloud gratuit, ou lance la version open source.",
+      "Crée une collection et charge tes vecteurs.",
+      "Interroge-la depuis ton application via l’API ou les bibliothèques clientes."
+    ],
+    "pricing_en": "Freemium: the managed cloud Free Tier is free with no time limit, for testing and prototypes. Paid cloud usage is billed by resources.",
+    "pricing_fr": "Freemium : l’offre cloud gratuite n’a pas de limite de durée et sert aux tests et aux prototypes. L’usage cloud payant est facturé selon les ressources.",
+    "pricing_usd_official": "Official Free Tier 'free forever'; paid usage-based amounts not isolated.",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "vector-database",
+      "open-source",
+      "vector-search",
+      "rag",
+      "self-hosted"
+    ],
+    "source": "Official pages: qdrant.tech/pricing and qdrant.tech",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://qdrant.tech/android-chrome-512x512.png"
+  },
+  {
+    "slug": "chroma",
+    "name": "Chroma",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.trychroma.com/",
+    "official_url_final": "https://www.trychroma.com/",
+    "url": "https://www.trychroma.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Open-source search and retrieval infrastructure for AI, with a usage-based cloud.",
+    "short_fr": "Infrastructure open source de recherche et de récupération pour l’IA, avec un cloud facturé à l’usage.",
+    "features_en": [
+      "Open-source vector database for embeddings and retrieval",
+      "Chroma Cloud, serverless and usage-based",
+      "Simple APIs for Python and JavaScript AI apps",
+      "Free Starter plan with 4.62 € of credits, then usage-based pricing"
+    ],
+    "features_fr": [
+      "Base vectorielle open source pour embeddings et récupération",
+      "Chroma Cloud, sans serveur et facturé à l’usage",
+      "API simples pour applications IA en Python et JavaScript",
+      "Offre Starter gratuite avec 4,62 € de crédits, puis tarification à l’usage"
+    ],
+    "howTo_en": [
+      "Install Chroma from trychroma.com or create a Chroma Cloud account.",
+      "Create a collection and add your documents or embeddings.",
+      "Query the collection from your AI app."
+    ],
+    "howTo_fr": [
+      "Installe Chroma depuis trychroma.com ou crée un compte Chroma Cloud.",
+      "Crée une collection et ajoute tes documents ou embeddings.",
+      "Interroge la collection depuis ton application IA."
+    ],
+    "pricing_en": "Freemium: Chroma Cloud Starter is free and includes 4.62 € of credits. Usage is then billed: writes 2.31 € per GiB, storage 0.30 € per GiB per month and network 0.08 € per GiB. The open-source version is free to self-host.",
+    "pricing_fr": "Freemium : Chroma Cloud Starter est gratuit et comprend 4,62 € de crédits. L’usage est ensuite facturé : écritures 2,31 € par Gio, stockage 0,30 € par Gio et par mois, réseau 0,08 € par Gio. La version open source peut être auto-hébergée gratuitement.",
+    "pricing_usd_official": "Official USD (trychroma.com/pricing): Starter $0/month + $5 free credits; writes $2.50/GiB; storage $0.33/GiB/month; queries $0.0075/TiB (not displayed); network $0.09/GiB.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "vector-database",
+      "open-source",
+      "embeddings",
+      "rag",
+      "vector-search"
+    ],
+    "source": "Official pages: trychroma.com/pricing and trychroma.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.trychroma.com/img/favicon.ico"
+  },
+  {
+    "slug": "zilliz-cloud",
+    "name": "Zilliz Cloud",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://zilliz.com/",
+    "official_url_final": "https://zilliz.com/",
+    "url": "https://zilliz.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Fully managed vector database service built on Milvus for AI search and retrieval.",
+    "short_fr": "Service de base de données vectorielle entièrement géré, construit sur Milvus, pour la recherche et la récupération IA.",
+    "features_en": [
+      "Fully managed Milvus vector database",
+      "Real-time vector search across AWS, Google Cloud and Azure",
+      "Serverless or dedicated clusters",
+      "Free plan with 5 GB of storage; dedicated clusters from 116.38 € per month, with a 30-day free trial"
+    ],
+    "features_fr": [
+      "Base vectorielle Milvus entièrement gérée",
+      "Recherche vectorielle en temps réel sur AWS, Google Cloud et Azure",
+      "Clusters sans serveur ou dédiés",
+      "Offre gratuite avec 5 Go de stockage ; clusters dédiés dès 116,38 € par mois, avec un essai gratuit de 30 jours"
+    ],
+    "howTo_en": [
+      "Open zilliz.com and get started for free.",
+      "Create a serverless or dedicated cluster and load your vectors.",
+      "Query it from your app with the Milvus SDKs."
+    ],
+    "howTo_fr": [
+      "Ouvre zilliz.com et commence gratuitement.",
+      "Crée un cluster sans serveur ou dédié et charge tes vecteurs.",
+      "Interroge-le depuis ton application avec les SDK Milvus."
+    ],
+    "pricing_en": "Freemium: Free costs 0 € (5 GB of storage). Serverless clusters are billed by usage, and dedicated clusters start at 116.38 € or 181.95 € per month depending on the plan, with a 30-day free trial.",
+    "pricing_fr": "Freemium : l’offre gratuite coûte 0 € (5 Go de stockage). Les clusters sans serveur sont facturés à l’usage, et les clusters dédiés commencent à 116,38 € ou 181,95 € par mois selon l’offre, avec un essai gratuit de 30 jours.",
+    "pricing_usd_official": "Official USD (zilliz.com/pricing): Free $0 (5 GB); from $0/month serverless; from $126/month dedicated; from $197/month dedicated (higher plan); 30-day free trial.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "vector-database",
+      "vector-search",
+      "rag",
+      "cloud",
+      "embeddings"
+    ],
+    "source": "Official pages: zilliz.com/pricing and zilliz.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://zilliz.com/favicon.svg"
+  },
+  {
+    "slug": "mendable",
+    "name": "Mendable",
+    "category": "Customer Support",
+    "category_note": "Catégorie publique : Customer Support.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.mendable.ai/",
+    "official_url_final": "https://www.mendable.ai/",
+    "url": "https://www.mendable.ai/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Build AI chat assistants over your docs and content, deployable with one line of code.",
+    "short_fr": "Crée des assistants de discussion IA à partir de ta documentation et de tes contenus, déployables en une ligne de code.",
+    "features_en": [
+      "Ingests your docs, knowledge base and content",
+      "Answers customer and employee questions with AI",
+      "Deploys anywhere with one line of code",
+      "Free plan with 500 message credits per month"
+    ],
+    "features_fr": [
+      "Ingère ta documentation, ta base de connaissances et tes contenus",
+      "Répond aux questions des clients et des employés grâce à l’IA",
+      "Se déploie partout en une ligne de code",
+      "Offre gratuite avec 500 crédits de messages par mois"
+    ],
+    "howTo_en": [
+      "Open mendable.ai and sign up for free.",
+      "Connect your documentation and other sources.",
+      "Customise the assistant and embed it in your site or product."
+    ],
+    "howTo_fr": [
+      "Ouvre mendable.ai et inscris-toi gratuitement.",
+      "Connecte ta documentation et tes autres sources.",
+      "Personnalise l’assistant et intègre-le à ton site ou ton produit."
+    ],
+    "pricing_en": "Freemium: the free plan costs 0 € per month with 500 message credits per month. Paid plans are tailored on request.",
+    "pricing_fr": "Freemium : l’offre gratuite coûte 0 € par mois avec 500 crédits de messages par mois. Les offres payantes sont sur mesure, sur demande.",
+    "pricing_usd_official": "Official free plan $0/month (500 message credits); paid plans custom.",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "chatbot",
+      "customer-support",
+      "docs",
+      "knowledge-base"
+    ],
+    "source": "Official pages: mendable.ai/pricing and mendable.ai",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.mendable.ai/android-chrome-512x512.png"
+  },
+  {
+    "slug": "macaly",
+    "name": "Macaly",
+    "category": "No-code & App Builders",
+    "category_note": "Catégorie publique : No-code & App Builders.",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://www.macaly.com/",
+    "official_url_final": "https://www.macaly.com/",
+    "url": "https://www.macaly.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI builder that turns a prompt into a live website or web app for founders and small businesses.",
+    "short_fr": "Créateur IA qui transforme un prompt en site web ou application web en ligne, pour fondateurs et petites entreprises.",
+    "features_en": [
+      "Turns a prompt into a live website or web app in minutes",
+      "Hosting, custom domains and editing in one platform",
+      "Built for founders and small businesses",
+      "Free plan; Starter at 9 €, Pro at 27 € and Max at 81 € per month"
+    ],
+    "features_fr": [
+      "Transforme un prompt en site web ou application web en ligne en quelques minutes",
+      "Hébergement, domaines personnalisés et édition sur une même plateforme",
+      "Pensé pour les fondateurs et les petites entreprises",
+      "Offre gratuite ; Starter à 9 €, Pro à 27 € et Max à 81 € par mois"
+    ],
+    "howTo_en": [
+      "Open macaly.com and describe the site or app you want.",
+      "Refine the result by chatting with the builder.",
+      "Publish it on your own domain and pick a plan when you need more."
+    ],
+    "howTo_fr": [
+      "Ouvre macaly.com et décris le site ou l’application voulue.",
+      "Affine le résultat en discutant avec le créateur.",
+      "Publie-le sur ton propre domaine et choisis une offre quand tu as besoin de plus."
+    ],
+    "pricing_en": "Freemium: Free costs 0 € per month. Individual plans: Starter 9 €/month, Pro 27 €/month and Max 81 €/month. Team plans start at 135 €/month.",
+    "pricing_fr": "Freemium : l’offre gratuite coûte 0 € par mois. Offres individuelles : Starter 9 €/mois, Pro 27 €/mois et Max 81 €/mois. Les offres d’équipe commencent à 135 €/mois.",
+    "pricing_usd_official": "Official prices in EUR (macaly.com/pricing, currency selector USD/EUR/CZK, EUR shown): Free €0; Starter €9; Pro €27; Max €81; Royal €162; Team €135; Agency €315; Scale €675 per month. USD equivalents also published ($10 / $30 / $90 / $180 / $150 / $350 / $750). Kept as published.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "app-builder",
+      "website-builder",
+      "no-code",
+      "web-apps",
+      "vibe-coding"
+    ],
+    "source": "Official pages: macaly.com/pricing and macaly.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.macaly.com/favicon.svg"
+  },
+  {
+    "slug": "kapa-ai",
+    "name": "Kapa.ai",
+    "category": "Customer Support",
+    "category_note": "Catégorie publique : Customer Support.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.kapa.ai/",
+    "official_url_final": "https://www.kapa.ai/",
+    "url": "https://www.kapa.ai/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI support agent that answers technical questions from your docs, manuals and past tickets.",
+    "short_fr": "Agent de support IA qui répond aux questions techniques à partir de ta documentation, de tes manuels et de tes anciens tickets.",
+    "features_en": [
+      "Accurate answers from your docs, manuals and past tickets",
+      "Built for software and hardware companies",
+      "Deploys in your docs, support site, Slack or Discord",
+      "Free trial before a paid plan"
+    ],
+    "features_fr": [
+      "Réponses précises tirées de ta documentation, de tes manuels et de tes anciens tickets",
+      "Pensé pour les entreprises de logiciels et de matériel",
+      "Se déploie dans ta documentation, ton site de support, Slack ou Discord",
+      "Essai gratuit avant une offre payante"
+    ],
+    "howTo_en": [
+      "Open kapa.ai and start the free trial.",
+      "Connect your documentation, manuals and ticket history.",
+      "Deploy the assistant where your users ask questions."
+    ],
+    "howTo_fr": [
+      "Ouvre kapa.ai et lance l’essai gratuit.",
+      "Connecte ta documentation, tes manuels et ton historique de tickets.",
+      "Déploie l’assistant là où tes utilisateurs posent leurs questions."
+    ],
+    "pricing_en": "Paid tool (Premium): a free trial, then plans arranged with the sales team.",
+    "pricing_fr": "Outil payant (Premium) : un essai gratuit, puis des offres définies avec l’équipe commerciale.",
+    "pricing_usd_official": "No amount published ('Start free trial'; plans via sales).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "customer-support",
+      "chatbot",
+      "docs",
+      "knowledge-base",
+      "developer-tools"
+    ],
+    "source": "Official pages: kapa.ai/pricing and kapa.ai",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://framerusercontent.com/images/wwdLEXafMLvRsEMuP7hE9H1vM.png"
+  },
+  {
+    "slug": "softgen",
+    "name": "Softgen",
+    "category": "No-code & App Builders",
+    "category_note": "Catégorie publique : No-code & App Builders.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://softgen.ai/",
+    "official_url_final": "https://softgen.ai/",
+    "url": "https://softgen.ai/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI app builder that turns a described idea into a full-stack web app without code.",
+    "short_fr": "Créateur d’applications IA qui transforme une idée décrite en application web complète, sans code.",
+    "features_en": [
+      "Builds full-stack web apps from a description",
+      "Iterates on the app through chat instructions",
+      "Hosting and deployment included",
+      "Starter at 23.09 € and Pro at 45.26 € per month, plus credit packs from 4.62 €"
+    ],
+    "features_fr": [
+      "Construit des applications web complètes à partir d’une description",
+      "Fait évoluer l’application par instructions dans la discussion",
+      "Hébergement et déploiement inclus",
+      "Starter à 23,09 € et Pro à 45,26 € par mois, plus des packs de crédits dès 4,62 €"
+    ],
+    "howTo_en": [
+      "Open softgen.ai and start the free trial, no card needed.",
+      "Describe the app you want to build.",
+      "Refine it with instructions and deploy it."
+    ],
+    "howTo_fr": [
+      "Ouvre softgen.ai et lance l’essai gratuit, sans carte.",
+      "Décris l’application à construire.",
+      "Affine-la avec des instructions et déploie-la."
+    ],
+    "pricing_en": "Paid tool (Premium): the free trial includes credits, no card needed. Starter costs 23.09 € per month (500 credits per month) and Pro 45.26 € per month (1,500 credits per month). Credit packs: 500 credits 4.62 €, 1,000 credits 9.24 €, 2,500 credits 23.09 €.",
+    "pricing_fr": "Outil payant (Premium) : l’essai gratuit comprend des crédits, sans carte. Starter coûte 23,09 € par mois (500 crédits par mois) et Pro 45,26 € par mois (1 500 crédits par mois). Packs de crédits : 500 crédits 4,62 €, 1 000 crédits 9,24 €, 2 500 crédits 23,09 €.",
+    "pricing_usd_official": "Official USD (softgen.ai/builder, browser pass 2026-12-02): Starter $25/mo; Pro $49/mo; packs 500=$5, 1,000=$10, 2,500=$25. Comparison table 'Price per year $468' for Pro not displayed (no separate annual plan).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "app-builder",
+      "no-code",
+      "web-apps",
+      "vibe-coding"
+    ],
+    "source": "Official pages: softgen.ai/builder and softgen.ai",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://softgen.ai/icon.svg?b5baf24267589904"
+  },
+  {
+    "slug": "corgea",
+    "name": "Corgea",
+    "category": "Security",
+    "category_note": "Catégorie publique : Security.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://corgea.com/",
+    "official_url_final": "https://corgea.com/",
+    "url": "https://corgea.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI application-security tool that finds, triages and auto-fixes vulnerabilities in code and dependencies.",
+    "short_fr": "Outil de sécurité applicative par IA qui détecte, trie et corrige automatiquement les vulnérabilités du code et des dépendances.",
+    "features_en": [
+      "Finds vulnerabilities across code, packages, infrastructure and containers",
+      "Triages findings to cut false positives",
+      "Suggests and applies AI fixes in pull requests",
+      "Free for individual developers; Growth at 36.02 € and Scale at 45.26 € per developer per month"
+    ],
+    "features_fr": [
+      "Détecte les vulnérabilités dans le code, les paquets, l’infrastructure et les conteneurs",
+      "Trie les résultats pour réduire les faux positifs",
+      "Propose et applique des correctifs IA dans les pull requests",
+      "Gratuit pour les développeurs individuels ; Growth à 36,02 € et Scale à 45,26 € par développeur et par mois"
+    ],
+    "howTo_en": [
+      "Open corgea.com and sign up for free.",
+      "Connect your repositories.",
+      "Review the triaged findings and merge the proposed fixes."
+    ],
+    "howTo_fr": [
+      "Ouvre corgea.com et inscris-toi gratuitement.",
+      "Connecte tes dépôts de code.",
+      "Analyse les résultats triés et fusionne les correctifs proposés."
+    ],
+    "pricing_en": "Freemium: Free costs 0 € for individual developers. Growth costs 36.02 € and Scale 45.26 € per developer per month, with a 14-day trial.",
+    "pricing_fr": "Freemium : l’offre gratuite coûte 0 € pour les développeurs individuels. Growth coûte 36,02 € et Scale 45,26 € par développeur et par mois, avec un essai de 14 jours.",
+    "pricing_usd_official": "Official USD (corgea.com/pricing): Free $0; Growth $39/dev/month; Scale $49/dev/month; 14-day trial.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "security",
+      "sast",
+      "appsec",
+      "developer-tools",
+      "code-review"
+    ],
+    "source": "Official pages: corgea.com/pricing and corgea.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://corgea.com/favicon.png"
+  },
+  {
+    "slug": "customgpt-ai",
+    "name": "CustomGPT.ai",
+    "category": "Customer Support",
+    "category_note": "Catégorie publique : Customer Support.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://customgpt.ai/",
+    "official_url_final": "https://customgpt.ai/",
+    "url": "https://customgpt.ai/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "No-code AI agents built from your own content for customer support and internal knowledge.",
+    "short_fr": "Agents IA sans code construits à partir de tes propres contenus pour le support client et la connaissance interne.",
+    "features_en": [
+      "Builds AI agents from your website, documents and files",
+      "Answers customers and employees with citations from your content",
+      "Embeds on your site or connects to your tools without code",
+      "Standard at 91.44 € and Premium at 460.88 € per month, with a 7-day free trial"
+    ],
+    "features_fr": [
+      "Crée des agents IA à partir de ton site, de tes documents et de tes fichiers",
+      "Répond aux clients et aux employés en citant tes contenus",
+      "S’intègre à ton site ou se connecte à tes outils sans code",
+      "Standard à 91,44 € et Premium à 460,88 € par mois, avec un essai gratuit de 7 jours"
+    ],
+    "howTo_en": [
+      "Open customgpt.ai and start the 7-day free trial.",
+      "Add your website, documents or files as sources.",
+      "Test the agent and embed it on your site or in your tools."
+    ],
+    "howTo_fr": [
+      "Ouvre customgpt.ai et lance l’essai gratuit de 7 jours.",
+      "Ajoute ton site, tes documents ou tes fichiers comme sources.",
+      "Teste l’agent et intègre-le à ton site ou à tes outils."
+    ],
+    "pricing_en": "Paid tool (Premium) with a 7-day free trial on every plan. Standard costs 91.44 € per month and Premium 460.88 € per month. Yearly billing is also offered. Enterprise is custom.",
+    "pricing_fr": "Outil payant (Premium) avec un essai gratuit de 7 jours sur chaque offre. Standard coûte 91,44 € par mois et Premium 460,88 € par mois. Une facturation annuelle est aussi proposée. Enterprise est sur mesure.",
+    "pricing_usd_official": "Official USD (customgpt.ai/pricing): Standard $99/month, Premium $499/month; yearly billing 'saves 10%' ($120 / $600 a year saved; savings, not prices, not displayed).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "chatbot",
+      "customer-support",
+      "knowledge-base",
+      "no-code",
+      "ai-agents"
+    ],
+    "source": "Official pages: customgpt.ai/pricing and customgpt.ai",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://customgpt.ai/wp-content/uploads/2026/09/cropped-favicon-192x192.png"
+  },
+  {
+    "slug": "alli-ai",
+    "name": "Alli AI",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.alliai.com/",
+    "official_url_final": "https://www.alliai.com/",
+    "url": "https://www.alliai.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI SEO platform that deploys titles, schema and internal links site-wide for search engines and AI crawlers.",
+    "short_fr": "Plateforme SEO par IA qui déploie titres, données structurées et liens internes sur tout le site pour les moteurs et les robots IA.",
+    "features_en": [
+      "Optimises titles, schema and internal links across whole sites",
+      "Makes pages readable for search engines and AI crawlers",
+      "Deploys changes without waiting on engineering",
+      "10-day free trial on all plans"
+    ],
+    "features_fr": [
+      "Optimise titres, données structurées et liens internes sur des sites entiers",
+      "Rend les pages lisibles pour les moteurs de recherche et les robots IA",
+      "Déploie les changements sans attendre l’équipe technique",
+      "Essai gratuit de 10 jours sur toutes les offres"
+    ],
+    "howTo_en": [
+      "Open alliai.com and start the 10-day free trial.",
+      "Add your site and let Alli AI audit it.",
+      "Approve the optimisations and deploy them site-wide."
+    ],
+    "howTo_fr": [
+      "Ouvre alliai.com et lance l’essai gratuit de 10 jours.",
+      "Ajoute ton site et laisse Alli AI l’auditer.",
+      "Valide les optimisations et déploie-les sur tout le site."
+    ],
+    "pricing_en": "Paid tool (Premium): a 10-day free trial on all plans, then a paid subscription.",
+    "pricing_fr": "Outil payant (Premium) : un essai gratuit de 10 jours sur toutes les offres, puis un abonnement payant.",
+    "pricing_usd_official": "10-day free trial; plan amounts not isolated with their billing period in static HTML.",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "seo",
+      "marketing",
+      "automation",
+      "website-audit"
+    ],
+    "source": "Official pages: alliai.com/pricing and alliai.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.alliai.com/wp-content/uploads/2022/08/cropped-Alli-Ai-icon-final-01-192x192.png"
+  },
+  {
+    "slug": "arvow",
+    "name": "Arvow",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://arvow.com/",
+    "official_url_final": "https://arvow.com/",
+    "url": "https://arvow.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI SEO automation tool that researches keywords and writes and publishes articles automatically.",
+    "short_fr": "Outil d’automatisation SEO par IA qui recherche des mots-clés, rédige et publie des articles automatiquement.",
+    "features_en": [
+      "Researches keywords and plans articles",
+      "Writes and publishes SEO articles to your site automatically",
+      "Builds backlinks and fixes technical SEO issues",
+      "Solo at 36.02 €, Business at 63.73 € and Ultimate at 229.98 € per month on yearly billing"
+    ],
+    "features_fr": [
+      "Recherche des mots-clés et planifie les articles",
+      "Rédige et publie automatiquement des articles SEO sur ton site",
+      "Crée des backlinks et corrige les problèmes techniques de SEO",
+      "Solo à 36,02 €, Business à 63,73 € et Ultimate à 229,98 € par mois en facturation annuelle"
+    ],
+    "howTo_en": [
+      "Open arvow.com and create an account.",
+      "Connect your site and choose your topics and keywords.",
+      "Review the articles or let Arvow publish them automatically."
+    ],
+    "howTo_fr": [
+      "Ouvre arvow.com et crée un compte.",
+      "Connecte ton site et choisis tes sujets et mots-clés.",
+      "Relis les articles ou laisse Arvow les publier automatiquement."
+    ],
+    "pricing_en": "Paid tool (Premium), yearly billing: Solo 36.02 €/month, Business 63.73 €/month and Ultimate 229.98 €/month, billed yearly. Monthly billing is also offered.",
+    "pricing_fr": "Outil payant (Premium), facturation annuelle : Solo 36,02 €/mois, Business 63,73 €/mois et Ultimate 229,98 €/mois, facturés à l’année. Une facturation mensuelle est aussi proposée.",
+    "pricing_usd_official": "Official USD (arvow.com/pricing, yearly-billing view): Solo $39/mo, Business $69/mo, Ultimate $249/mo billed yearly. Managed SEO service from $2,000/mo (service, not displayed).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "seo",
+      "content",
+      "marketing",
+      "blogging"
+    ],
+    "source": "Official pages: arvow.com/pricing and arvow.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://arvow.com/img/favicons/apple-touch-icon.png"
+  },
+  {
+    "slug": "seowind",
+    "name": "SEOwind",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://seowind.io/",
+    "official_url_final": "https://seowind.io/",
+    "url": "https://seowind.io/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI SEO content platform that researches, briefs and writes long-form articles.",
+    "short_fr": "Plateforme de contenu SEO par IA qui recherche, prépare des briefs et rédige des articles longs.",
+    "features_en": [
+      "Researches top-ranking content and builds content briefs",
+      "Writes long-form SEO articles from the brief",
+      "Also offers white-label article production for agencies",
+      "Platform at 174.56 € per month billed annually, with a 3-day free trial"
+    ],
+    "features_fr": [
+      "Analyse les contenus les mieux classés et construit des briefs",
+      "Rédige des articles SEO longs à partir du brief",
+      "Propose aussi une production d’articles en marque blanche pour les agences",
+      "Platform à 174,56 € par mois en facturation annuelle, avec un essai gratuit de 3 jours"
+    ],
+    "howTo_en": [
+      "Open seowind.io and start the 3-day free trial.",
+      "Enter a keyword and let SEOwind research and build the brief.",
+      "Generate the article, edit it and publish it."
+    ],
+    "howTo_fr": [
+      "Ouvre seowind.io et lance l’essai gratuit de 3 jours.",
+      "Saisis un mot-clé et laisse SEOwind faire la recherche et le brief.",
+      "Génère l’article, modifie-le et publie-le."
+    ],
+    "pricing_en": "Paid tool (Premium): Platform costs 174.56 € per month billed annually, with a 3-day free trial.",
+    "pricing_fr": "Outil payant (Premium) : Platform coûte 174,56 € par mois en facturation annuelle, avec un essai gratuit de 3 jours.",
+    "pricing_usd_official": "Official USD (seowind.io/pricing): Platform $189/mo billed annually; 3-day free trial; SEO services from $3,000/mo (service, not displayed).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "seo",
+      "content",
+      "marketing",
+      "writing"
+    ],
+    "source": "Official pages: seowind.io/pricing and seowind.io",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "seowind.io home page SVG logo"
+  },
+  {
+    "slug": "keyword-insights",
+    "name": "Keyword Insights",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.keywordinsights.ai/",
+    "official_url_final": "https://www.keywordinsights.ai/",
+    "url": "https://www.keywordinsights.ai/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI keyword clustering, search-intent and content-brief platform with an AI writer.",
+    "short_fr": "Plateforme IA de regroupement de mots-clés, d’intention de recherche et de briefs, avec un rédacteur IA.",
+    "features_en": [
+      "Clusters keywords into topics by search intent",
+      "Builds content briefs and drafts with an AI writer",
+      "Finds Reddit, Quora and YouTube opportunities",
+      "Basic at 53.57 € and Professional at 91.44 € per month"
+    ],
+    "features_fr": [
+      "Regroupe les mots-clés en thèmes selon l’intention de recherche",
+      "Construit des briefs et des brouillons avec un rédacteur IA",
+      "Repère des opportunités sur Reddit, Quora et YouTube",
+      "Basic à 53,57 € et Professional à 91,44 € par mois"
+    ],
+    "howTo_en": [
+      "Open keywordinsights.ai and choose a plan.",
+      "Upload or enter your keywords and run a clustering job.",
+      "Turn clusters into briefs and articles."
+    ],
+    "howTo_fr": [
+      "Ouvre keywordinsights.ai et choisis une offre.",
+      "Envoie ou saisis tes mots-clés et lance un regroupement.",
+      "Transforme les groupes en briefs et en articles."
+    ],
+    "pricing_en": "Paid tool (Premium): Basic costs 53.57 € per month (10,000 credits) and Professional 91.44 € per month (20,000 credits).",
+    "pricing_fr": "Outil payant (Premium) : Basic coûte 53,57 € par mois (10 000 crédits) et Professional 91,44 € par mois (20 000 crédits).",
+    "pricing_usd_official": "Official USD (keywordinsights.ai/pricing): Basic $58/month; Professional $99/month. A $1 trial for 7 days is a promotion and is not displayed.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "seo",
+      "keywords",
+      "content",
+      "marketing"
+    ],
+    "source": "Official pages: keywordinsights.ai/pricing and keywordinsights.ai",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.keywordinsights.ai/logo.svg"
+  },
+  {
+    "slug": "storychief",
+    "name": "StoryChief",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO.",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://www.storychief.io/",
+    "official_url_final": "https://www.storychief.io/",
+    "url": "https://www.storychief.io/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI content marketing platform to plan campaigns, write SEO content, get approvals and publish across channels.",
+    "short_fr": "Plateforme de marketing de contenu par IA pour planifier les campagnes, rédiger du contenu SEO, faire valider et publier sur tous les canaux.",
+    "features_en": [
+      "Plans campaigns in a shared content calendar",
+      "Writes SEO content with AI and collects approvals",
+      "Publishes across blogs, social networks and newsletters",
+      "Starter at 59 € per month, or 49 € per month billed yearly; free trial"
+    ],
+    "features_fr": [
+      "Planifie les campagnes dans un calendrier de contenu partagé",
+      "Rédige du contenu SEO avec l’IA et recueille les validations",
+      "Publie sur blogs, réseaux sociaux et newsletters",
+      "Starter à 59 € par mois, ou 49 € par mois en facturation annuelle ; essai gratuit"
+    ],
+    "howTo_en": [
+      "Open storychief.io and start your free trial.",
+      "Plan a campaign and write content with the AI assistant.",
+      "Send it for approval and publish it on your channels."
+    ],
+    "howTo_fr": [
+      "Ouvre storychief.io et lance ton essai gratuit.",
+      "Planifie une campagne et rédige le contenu avec l’assistant IA.",
+      "Envoie-le en validation et publie-le sur tes canaux."
+    ],
+    "pricing_en": "Paid tool (Premium) with a free trial. Starter costs 59 € per month, or 49 € per month billed yearly (588 € per year). Growth costs 299 € per month, or 249 € per month billed yearly (2,988 € per year). Scale costs 479 € per month, or 399 € per month billed yearly (4,788 € per year). Agency costs 95 € per month per workspace.",
+    "pricing_fr": "Outil payant (Premium) avec essai gratuit. Starter coûte 59 € par mois, ou 49 € par mois en facturation annuelle (588 € par an). Growth coûte 299 € par mois, ou 249 € par mois en facturation annuelle (2 988 € par an). Scale coûte 479 € par mois, ou 399 € par mois en facturation annuelle (4 788 € par an). Agency coûte 95 € par mois et par espace de travail.",
+    "pricing_usd_official": "Official prices in EUR (storychief.io/pricing, browser pass 2026-12-02): Starter €59/mo or €49/mo yearly (€588); Growth €299 or €249 (€2,988/yr); Scale €479 or €399 (€4,788/yr); Agency €95/mo per workspace. Kept as published.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "content",
+      "seo",
+      "marketing",
+      "content-marketing",
+      "collaboration"
+    ],
+    "source": "Official pages: storychief.io/pricing and storychief.io",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "storychief.io home page SVG"
+  },
+  {
+    "slug": "assessfirst",
+    "name": "AssessFirst",
+    "category": "HR & Recruiting",
+    "category_note": "Catégorie publique : HR & Recruiting.",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://www.assessfirst.com/",
+    "official_url_final": "https://www.assessfirst.com/en",
+    "url": "https://www.assessfirst.com/en",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Predictive AI recruitment and assessment platform to match candidates and reduce turnover.",
+    "short_fr": "Plateforme de recrutement et d’évaluation prédictive par IA pour bien faire correspondre les candidats et réduire le turnover.",
+    "features_en": [
+      "Predicts candidate fit and performance with AI",
+      "Science-based assessments of personality, motivation and reasoning",
+      "Helps reduce turnover and speed up hiring",
+      "Single subscription with unlimited licences, from 409 € per month"
+    ],
+    "features_fr": [
+      "Prédit l’adéquation et la performance des candidats grâce à l’IA",
+      "Évaluations scientifiques de la personnalité, de la motivation et du raisonnement",
+      "Aide à réduire le turnover et à accélérer les recrutements",
+      "Abonnement unique avec licences illimitées, à partir de 409 € par mois"
+    ],
+    "howTo_en": [
+      "Open assessfirst.com and request access or a demo.",
+      "Invite candidates to take the assessments.",
+      "Compare their predicted fit and use it in your hiring decisions."
+    ],
+    "howTo_fr": [
+      "Ouvre assessfirst.com et demande un accès ou une démo.",
+      "Invite les candidats à passer les évaluations.",
+      "Compare leur adéquation prédite et utilise-la dans tes décisions de recrutement."
+    ],
+    "pricing_en": "Paid tool (Premium): a single subscription with unlimited licences, from 409 € per month.",
+    "pricing_fr": "Outil payant (Premium) : un abonnement unique avec licences illimitées, à partir de 409 € par mois.",
+    "pricing_usd_official": "Official price in EUR (assessfirst.com/en/pricing): 'From €409 /month', unlimited licences. Kept as published.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "hr",
+      "recruiting",
+      "assessments",
+      "talent",
+      "hiring"
+    ],
+    "source": "Official pages: assessfirst.com/pricing and assessfirst.com/en",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/68c17e270993fcea3eb51458/68c7d7754c0ae0a6173ab570_Webclip.png"
+  },
+  {
+    "slug": "legalsifter",
+    "name": "LegalSifter",
+    "category": "Legal",
+    "category_note": "Catégorie publique : Legal.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.legalsifter.com/",
+    "official_url_final": "https://www.legalsifter.com/",
+    "url": "https://www.legalsifter.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI contract review and redlining inside Microsoft Word.",
+    "short_fr": "Revue et annotation de contrats par IA directement dans Microsoft Word.",
+    "features_en": [
+      "Reviews contracts with AI inside Microsoft Word",
+      "Suggests professional-quality redlines",
+      "Can be combined with contract management as a service",
+      "Free trial with no credit card"
+    ],
+    "features_fr": [
+      "Analyse les contrats par IA directement dans Microsoft Word",
+      "Propose des modifications de qualité professionnelle",
+      "Peut s’associer à une gestion des contrats en tant que service",
+      "Essai gratuit sans carte bancaire"
+    ],
+    "howTo_en": [
+      "Open legalsifter.com and start the free trial.",
+      "Install the Word add-in and open a contract.",
+      "Review the suggested redlines and accept or edit them."
+    ],
+    "howTo_fr": [
+      "Ouvre legalsifter.com et lance l’essai gratuit.",
+      "Installe le complément Word et ouvre un contrat.",
+      "Relis les modifications proposées et accepte-les ou ajuste-les."
+    ],
+    "pricing_en": "Paid tool (Premium): a free trial with no credit card, then a paid plan.",
+    "pricing_fr": "Outil payant (Premium) : un essai gratuit sans carte bancaire, puis une offre payante.",
+    "pricing_usd_official": "No amount published ('Start Free Trial, No Credit Card Required').",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "legal",
+      "contracts",
+      "word-add-in",
+      "redlining",
+      "legal-ai"
+    ],
+    "source": "Official pages: legalsifter.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.legalsifter.com/wp-content/uploads/2026/07/Copy20of20LegalSifter-Logo-PURPLE_15.png"
+  },
+  {
+    "slug": "jimini",
+    "name": "Jimini",
+    "category": "Legal",
+    "category_note": "Catégorie publique : Legal.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.jimini.ai/",
+    "official_url_final": "https://www.jimini.ai/",
+    "url": "https://www.jimini.ai/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Sovereign AI legal assistant for research, document analysis and drafting, hosted in France.",
+    "short_fr": "Assistant juridique IA souverain pour la recherche, l’analyse de documents et la rédaction, hébergé en France.",
+    "features_en": [
+      "Legal research designed for civil-law systems",
+      "Document analysis and drafting assistance",
+      "Sovereign platform hosted in France",
+      "2-week free trial on the individual plan"
+    ],
+    "features_fr": [
+      "Recherche juridique pensée pour le droit continental",
+      "Analyse de documents et aide à la rédaction",
+      "Plateforme souveraine hébergée en France",
+      "Essai gratuit de 2 semaines sur l’offre individuelle"
+    ],
+    "howTo_en": [
+      "Open jimini.ai and start the 2-week free trial.",
+      "Ask a legal question or upload a document.",
+      "Use the cited research, analysis or draft in your work."
+    ],
+    "howTo_fr": [
+      "Ouvre jimini.ai et lance l’essai gratuit de 2 semaines.",
+      "Pose une question juridique ou envoie un document.",
+      "Utilise la recherche sourcée, l’analyse ou le projet dans ton travail."
+    ],
+    "pricing_en": "Paid tool (Premium): the individual plan starts with a 2-week free trial; the organisation plan is arranged with the sales team.",
+    "pricing_fr": "Outil payant (Premium) : l’offre individuelle commence par un essai gratuit de 2 semaines ; l’offre organisation se met en place avec l’équipe commerciale.",
+    "pricing_usd_official": "No amount published (individual plan: 2-week free trial; organisation plan via sales).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "legal",
+      "legal-research",
+      "contracts",
+      "french",
+      "legal-ai"
+    ],
+    "source": "Official pages: jimini.ai/tarifs and jimini.ai",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.jimini.ai/favicon.svg"
+  },
+  {
+    "slug": "writefull",
+    "name": "Writefull",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique : Writing & Content.",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.writefull.com/",
+    "official_url_final": "https://www.writefull.com/",
+    "url": "https://www.writefull.com/",
+    "source_csv": "2026-12-03-lotE1.csv",
+    "pricing_verified_on": "2026-12-02",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI writing and proofreading for academic texts, in Word and Overleaf.",
+    "short_fr": "Rédaction et relecture par IA pour les textes académiques, dans Word et Overleaf.",
+    "features_en": [
+      "Language feedback trained on academic writing",
+      "Works in Microsoft Word and Overleaf",
+      "Paraphrasing, title and abstract generation tools",
+      "A free plan, plus paid Premium, Group and Institution plans"
+    ],
+    "features_fr": [
+      "Corrections de langue entraînées sur l’écriture académique",
+      "Fonctionne dans Microsoft Word et Overleaf",
+      "Outils de reformulation et de génération de titres et de résumés",
+      "Une offre gratuite, plus des offres payantes Premium, Group et Institution"
+    ],
+    "howTo_en": [
+      "Open writefull.com and try it for free.",
+      "Install the add-in for Word or Overleaf.",
+      "Accept the suggested corrections as you write."
+    ],
+    "howTo_fr": [
+      "Ouvre writefull.com et essaie-le gratuitement.",
+      "Installe le complément pour Word ou Overleaf.",
+      "Accepte les corrections proposées pendant que tu écris."
+    ],
+    "pricing_en": "Freemium: a free plan is available, plus paid Premium and Group plans. Institution plans are arranged with sales.",
+    "pricing_fr": "Freemium : une offre gratuite est disponible, plus des offres payantes Premium et Group. Les offres Institution se mettent en place avec l’équipe commerciale.",
+    "pricing_usd_official": "Official EUR prices are geolocated and therefore treated as doubtful: no amount displayed.",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "writing",
+      "academic",
+      "proofreading",
+      "academic-writing",
+      "grammar"
+    ],
+    "source": "Official pages: my.writefull.com/plans and writefull.com",
+    "fx": {
+      "ecb_date": "2026-12-03",
+      "usd_per_eur": "1.0827",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "writefull.com home page <img alt=\"Writefull Logo\">"
+  }
+]

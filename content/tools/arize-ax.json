@@ -1,0 +1,83 @@
+{
+  "id": "arize-ax",
+  "name": "Arize AX",
+  "url": "https://arize.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Agent observability, evaluation, tracing and experimentation platform for AI teams.",
+  "description": "Agent observability, evaluation, tracing and experimentation platform for AI teams.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "observability",
+    "evals",
+    "tracing",
+    "agents",
+    "llm"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: AX Free costs 0 €. AX Pro costs 46.18 € per month. Enterprise is arranged with sales.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/arize-ax.png",
+  "image": "/screenshots/arize-ax.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Observability and tracing for AI agents and LLM apps",
+    "Evaluations and experiments to improve agents over time",
+    "Monitoring dashboards for production AI",
+    "AX Free, and AX Pro at 46.18 € per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open arize.com and sign up for AX Free.",
+      "description": "Open arize.com and sign up for AX Free.",
+      "links": [
+        {
+          "label": "Arize AX",
+          "url": "https://arize.com/"
+        }
+      ]
+    },
+    {
+      "title": "Instrument your agent or LLM app to send traces.",
+      "description": "Instrument your agent or LLM app to send traces."
+    },
+    {
+      "title": "Run evaluations and experiments from the dashboard.",
+      "description": "Run evaluations and experiments from the dashboard."
+    }
+  ],
+  "summary_fr": "Plateforme d’observabilité, d’évaluation, de traçage et d’expérimentation des agents pour les équipes IA.",
+  "description_fr": "Plateforme d’observabilité, d’évaluation, de traçage et d’expérimentation des agents pour les équipes IA.",
+  "features_fr": [
+    "Observabilité et traçage pour agents IA et applications LLM",
+    "Évaluations et expériences pour améliorer les agents dans la durée",
+    "Tableaux de bord de suivi pour l’IA en production",
+    "AX Free, et AX Pro à 46,18 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre arize.com et inscris-toi à AX Free.",
+      "description": "Ouvre arize.com et inscris-toi à AX Free.",
+      "links": [
+        {
+          "label": "Arize AX",
+          "url": "https://arize.com/"
+        }
+      ]
+    },
+    {
+      "title": "Instrumente ton agent ou ton application LLM pour envoyer les traces.",
+      "description": "Instrumente ton agent ou ton application LLM pour envoyer les traces."
+    },
+    {
+      "title": "Lance des évaluations et des expériences depuis le tableau de bord.",
+      "description": "Lance des évaluations et des expériences depuis le tableau de bord."
+    }
+  ]
+}

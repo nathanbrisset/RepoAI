@@ -1,0 +1,83 @@
+{
+  "id": "unstructured",
+  "name": "Unstructured",
+  "url": "https://unstructured.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Turns PDFs, scans, spreadsheets and 50+ file types into clean structured data for RAG and AI agents.",
+  "description": "Turns PDFs, scans, spreadsheets and 50+ file types into clean structured data for RAG and AI agents.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data-extraction",
+    "etl",
+    "rag",
+    "pdf",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: the Personal plan includes 138.54 € of one-time free credit, no card needed, then usage is billed per page. The Team plan works with a prepaid balance from 46.18 €.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/unstructured.png",
+  "image": "/screenshots/unstructured.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Parses PDFs, scans, spreadsheets and 50+ file types",
+    "Outputs clean, structured data ready for RAG and AI agents",
+    "Available through an API, MCP and connectors",
+    "Personal plan with 138.54 € of one-time free credit, then usage-based pricing per page"
+  ],
+  "howToUse": [
+    {
+      "title": "Open unstructured.io and start free, no card needed.",
+      "description": "Open unstructured.io and start free, no card needed.",
+      "links": [
+        {
+          "label": "Unstructured",
+          "url": "https://unstructured.io/"
+        }
+      ]
+    },
+    {
+      "title": "Upload documents or connect a source through the API or MCP.",
+      "description": "Upload documents or connect a source through the API or MCP."
+    },
+    {
+      "title": "Send the structured output to your vector database or AI agent.",
+      "description": "Send the structured output to your vector database or AI agent."
+    }
+  ],
+  "summary_fr": "Transforme PDF, scans, tableurs et plus de 50 types de fichiers en données propres et structurées pour le RAG et les agents IA.",
+  "description_fr": "Transforme PDF, scans, tableurs et plus de 50 types de fichiers en données propres et structurées pour le RAG et les agents IA.",
+  "features_fr": [
+    "Analyse PDF, scans, tableurs et plus de 50 types de fichiers",
+    "Produit des données propres et structurées, prêtes pour le RAG et les agents IA",
+    "Disponible via API, MCP et connecteurs",
+    "Offre Personal avec 138,54 € de crédit gratuit unique, puis tarification à l’usage par page"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre unstructured.io et commence gratuitement, sans carte.",
+      "description": "Ouvre unstructured.io et commence gratuitement, sans carte.",
+      "links": [
+        {
+          "label": "Unstructured",
+          "url": "https://unstructured.io/"
+        }
+      ]
+    },
+    {
+      "title": "Envoie tes documents ou connecte une source via l’API ou MCP.",
+      "description": "Envoie tes documents ou connecte une source via l’API ou MCP."
+    },
+    {
+      "title": "Envoie le résultat structuré vers ta base vectorielle ou ton agent IA.",
+      "description": "Envoie le résultat structuré vers ta base vectorielle ou ton agent IA."
+    }
+  ]
+}

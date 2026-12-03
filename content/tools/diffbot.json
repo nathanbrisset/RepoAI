@@ -1,0 +1,83 @@
+{
+  "id": "diffbot",
+  "name": "Diffbot",
+  "url": "https://www.diffbot.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI web data extraction APIs and knowledge graph that turn web pages into structured data.",
+  "description": "AI web data extraction APIs and knowledge graph that turn web pages into structured data.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data-extraction",
+    "web-scraping",
+    "api",
+    "knowledge",
+    "search-api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: Free costs 0 € per month (10,000 credits per month, no card). Startup costs 276.16 € per month (250,000 credits) and Plus 830.33 € per month. Enterprise is quoted on request.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/diffbot.png",
+  "image": "/screenshots/diffbot.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Extracts structured data from any web page with AI",
+    "Crawls whole sites and structures natural language",
+    "Knowledge Graph and web search APIs",
+    "Free plan with 10,000 credits per month; Startup at 276.16 € and Plus at 830.33 € per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open diffbot.com and create a free account, no card needed.",
+      "description": "Open diffbot.com and create a free account, no card needed.",
+      "links": [
+        {
+          "label": "Diffbot",
+          "url": "https://www.diffbot.com/"
+        }
+      ]
+    },
+    {
+      "title": "Call the Extract, Crawl or Knowledge Graph API with your token.",
+      "description": "Call the Extract, Crawl or Knowledge Graph API with your token."
+    },
+    {
+      "title": "Use the structured JSON in your app or data pipeline.",
+      "description": "Use the structured JSON in your app or data pipeline."
+    }
+  ],
+  "summary_fr": "API d’extraction de données web et graphe de connaissances par IA qui transforment les pages web en données structurées.",
+  "description_fr": "API d’extraction de données web et graphe de connaissances par IA qui transforment les pages web en données structurées.",
+  "features_fr": [
+    "Extrait des données structurées de n’importe quelle page web grâce à l’IA",
+    "Explore des sites entiers et structure le langage naturel",
+    "API de graphe de connaissances et de recherche web",
+    "Offre gratuite avec 10 000 crédits par mois ; Startup à 276,16 € et Plus à 830,33 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre diffbot.com et crée un compte gratuit, sans carte.",
+      "description": "Ouvre diffbot.com et crée un compte gratuit, sans carte.",
+      "links": [
+        {
+          "label": "Diffbot",
+          "url": "https://www.diffbot.com/"
+        }
+      ]
+    },
+    {
+      "title": "Appelle l’API Extract, Crawl ou Knowledge Graph avec ton jeton.",
+      "description": "Appelle l’API Extract, Crawl ou Knowledge Graph avec ton jeton."
+    },
+    {
+      "title": "Utilise le JSON structuré dans ton application ou ton pipeline de données.",
+      "description": "Utilise le JSON structuré dans ton application ou ton pipeline de données."
+    }
+  ]
+}

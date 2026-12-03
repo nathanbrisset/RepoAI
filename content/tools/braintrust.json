@@ -1,0 +1,83 @@
+{
+  "id": "braintrust",
+  "name": "Braintrust",
+  "url": "https://www.braintrust.dev/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Observability and evaluation platform for AI apps that turns traces and logs into evals.",
+  "description": "Observability and evaluation platform for AI apps that turns traces and logs into evals.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "observability",
+    "evals",
+    "llm",
+    "tracing",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium: Starter is free (10 credits, 1 GB of processed data, then 3.69 € per GB). Pro costs 229.98 € per month (100 credits, 5 GB, then 2.77 € per GB). Enterprise is custom.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/braintrust.png",
+  "image": "/screenshots/braintrust.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Traces and logs for AI apps and agents",
+    "Turns issues found in production into evals",
+    "Prompt playground and experiments for AI teams",
+    "Starter is free; Pro costs 229.98 € per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open braintrust.dev and create a free account.",
+      "description": "Open braintrust.dev and create a free account.",
+      "links": [
+        {
+          "label": "Braintrust",
+          "url": "https://www.braintrust.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Add the SDK to your AI app to send traces.",
+      "description": "Add the SDK to your AI app to send traces."
+    },
+    {
+      "title": "Review traces, build evals and compare experiments.",
+      "description": "Review traces, build evals and compare experiments."
+    }
+  ],
+  "summary_fr": "Plateforme d’observabilité et d’évaluation pour applications IA qui transforme traces et logs en évaluations.",
+  "description_fr": "Plateforme d’observabilité et d’évaluation pour applications IA qui transforme traces et logs en évaluations.",
+  "features_fr": [
+    "Traces et logs pour applications et agents IA",
+    "Transforme les problèmes vus en production en évaluations",
+    "Bac à sable de prompts et expériences pour les équipes IA",
+    "Starter est gratuit ; Pro coûte 229,98 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre braintrust.dev et crée un compte gratuit.",
+      "description": "Ouvre braintrust.dev et crée un compte gratuit.",
+      "links": [
+        {
+          "label": "Braintrust",
+          "url": "https://www.braintrust.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute le SDK à ton application IA pour envoyer les traces.",
+      "description": "Ajoute le SDK à ton application IA pour envoyer les traces."
+    },
+    {
+      "title": "Analyse les traces, crée des évaluations et compare les expériences.",
+      "description": "Analyse les traces, crée des évaluations et compare les expériences."
+    }
+  ]
+}
