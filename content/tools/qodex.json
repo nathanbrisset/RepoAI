@@ -1,0 +1,83 @@
+{
+  "id": "qodex",
+  "name": "Qodex",
+  "url": "https://qodex.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI agent that reviews, tests and security-checks every pull request with API and UI tests.",
+  "description": "AI agent that reviews, tests and security-checks every pull request with API and UI tests.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "testing",
+    "code-review",
+    "security",
+    "pull-requests",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. The Individual plan is free. Plans: Startup 1,199.78 € per project per month (starting price), Scale 2,309.04 € per project per month (starting price).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/qodex.png",
+  "image": "/screenshots/qodex.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Reviews every pull request with an AI agent",
+    "Generates API and UI tests",
+    "Security checks before merge",
+    "Free Individual plan"
+  ],
+  "howToUse": [
+    {
+      "title": "Open qodex.ai and sign up for free.",
+      "description": "Open qodex.ai and sign up for free.",
+      "links": [
+        {
+          "label": "Qodex",
+          "url": "https://qodex.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your repository.",
+      "description": "Connect your repository."
+    },
+    {
+      "title": "Open a pull request and read the review and test results.",
+      "description": "Open a pull request and read the review and test results."
+    }
+  ],
+  "summary_fr": "Agent IA qui relit, teste et vérifie la sécurité de chaque pull request avec des tests API et UI.",
+  "description_fr": "Agent IA qui relit, teste et vérifie la sécurité de chaque pull request avec des tests API et UI.",
+  "features_fr": [
+    "Analyse chaque pull request avec un agent IA",
+    "Génère des tests d’API et d’interface",
+    "Contrôles de sécurité avant fusion",
+    "Offre Individual gratuite"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre qodex.ai et inscris-toi gratuitement.",
+      "description": "Ouvre qodex.ai et inscris-toi gratuitement.",
+      "links": [
+        {
+          "label": "Qodex",
+          "url": "https://qodex.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte ton dépôt.",
+      "description": "Connecte ton dépôt."
+    },
+    {
+      "title": "Ouvre une pull request et consulte la revue et les résultats de tests.",
+      "description": "Ouvre une pull request et consulte la revue et les résultats de tests."
+    }
+  ]
+}

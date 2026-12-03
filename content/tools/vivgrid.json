@@ -1,0 +1,85 @@
+{
+  "id": "vivgrid",
+  "name": "Vivgrid",
+  "url": "https://vivgrid.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI agent infrastructure for observability, debugging, evaluation and guardrails, with managed model access.",
+  "description": "AI agent infrastructure for observability, debugging, evaluation and guardrails, with managed model access.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "observability",
+    "evals",
+    "ai-agents",
+    "guardrails",
+    "llm"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Free to start, with pay-as-you-go model usage. Plans: Growth 23.09 € per month (23.09 € of token credits included). Enterprise on request.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/vivgrid.png",
+  "image": "/screenshots/vivgrid.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Observability and debugging for AI agents",
+    "Evaluation and guardrails",
+    "Managed access to AI models",
+    "Growth plan at 23.09 € per month (23.09 € of token credits included)"
+  ],
+  "howToUse": [
+    {
+      "title": "Open vivgrid.com and sign up for free.",
+      "description": "Open vivgrid.com and sign up for free.",
+      "links": [
+        {
+          "label": "Vivgrid",
+          "url": "https://vivgrid.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your agent to the platform.",
+      "description": "Connect your agent to the platform."
+    },
+    {
+      "title": "Trace runs, evaluate them and set guardrails.",
+      "description": "Trace runs, evaluate them and set guardrails."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme pour agents IA : observabilité, débogage, évaluation et garde-fous, avec accès géré aux modèles.",
+  "description_fr": "Plateforme pour agents IA : observabilité, débogage, évaluation et garde-fous, avec accès géré aux modèles.",
+  "features_fr": [
+    "Observabilité et débogage pour les agents IA",
+    "Évaluation et garde-fous",
+    "Accès géré aux modèles IA",
+    "Offre Growth à 23,09 € par mois (23,09 € de crédits de jetons inclus)"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre vivgrid.com et inscris-toi gratuitement.",
+      "description": "Ouvre vivgrid.com et inscris-toi gratuitement.",
+      "links": [
+        {
+          "label": "Vivgrid",
+          "url": "https://vivgrid.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte ton agent à la plateforme.",
+      "description": "Connecte ton agent à la plateforme."
+    },
+    {
+      "title": "Trace les exécutions, évalue-les et définis des garde-fous.",
+      "description": "Trace les exécutions, évalue-les et définis des garde-fous."
+    }
+  ]
+}

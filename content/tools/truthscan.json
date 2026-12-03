@@ -1,0 +1,83 @@
+{
+  "id": "truthscan",
+  "name": "TruthScan",
+  "url": "https://truthscan.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI detector that checks images, documents, audio and video for AI generation or tampering with confidence scores.",
+  "description": "AI detector that checks images, documents, audio and video for AI generation or tampering with confidence scores.",
+  "categories": [
+    "ai-detection"
+  ],
+  "tags": [
+    "ai-detection",
+    "detection",
+    "security",
+    "image",
+    "documents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. A free plan includes 25 results per month. Plans: Starter 22.17 € per month or 267.85 € per year, Professional 76.66 € per month or 914.38 € per year.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/truthscan.png",
+  "image": "/screenshots/truthscan.webp",
+  "dateAdded": "2026-12-03",
+  "lastVerified": "2026-12-03",
+  "features": [
+    "Detects AI-generated or edited images",
+    "Also checks documents, audio and video",
+    "Results with confidence scores",
+    "Starter plan at 22.17 € per month or 267.85 € per year"
+  ],
+  "howToUse": [
+    {
+      "title": "Open truthscan.com and sign up for free.",
+      "description": "Open truthscan.com and sign up for free.",
+      "links": [
+        {
+          "label": "TruthScan",
+          "url": "https://truthscan.com/"
+        }
+      ]
+    },
+    {
+      "title": "Upload the file to check.",
+      "description": "Upload the file to check."
+    },
+    {
+      "title": "Read the verdict and confidence score.",
+      "description": "Read the verdict and confidence score."
+    }
+  ],
+  "summary_fr": "Détecteur IA qui vérifie images, documents, audio et vidéo pour repérer génération par IA ou falsification, avec scores de confiance.",
+  "description_fr": "Détecteur IA qui vérifie images, documents, audio et vidéo pour repérer génération par IA ou falsification, avec scores de confiance.",
+  "features_fr": [
+    "Détecte les images générées ou retouchées par IA",
+    "Analyse aussi les documents, l’audio et la vidéo",
+    "Résultats avec scores de confiance",
+    "Offre Starter à 22,17 € par mois ou 267,85 € par an"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre truthscan.com et inscris-toi gratuitement.",
+      "description": "Ouvre truthscan.com et inscris-toi gratuitement.",
+      "links": [
+        {
+          "label": "TruthScan",
+          "url": "https://truthscan.com/"
+        }
+      ]
+    },
+    {
+      "title": "Importe le fichier à analyser.",
+      "description": "Importe le fichier à analyser."
+    },
+    {
+      "title": "Consulte le verdict et le score de confiance.",
+      "description": "Consulte le verdict et le score de confiance."
+    }
+  ]
+}
