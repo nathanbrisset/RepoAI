@@ -1,16 +1,23 @@
 # Revue du lot E1 du 3 décembre 2026 — sous-pack 2/2 (32 outils)
 
-Construit le 03/12/2026 à 16:26 (Madrid). Lot complet : 64 outils étudiés, 64 publiables côté fiche, 0 hold proposé, 0 doublon avec le catalogue (PR #78, 1 432 fiches) ni avec les CSV de recherche. Aucune URL morte (kavout.com/pricing en 404, prix lu sur l’accueil).
+Construit le 03/12/2026 à 17:12 (Madrid). Lot complet : 64 outils étudiés, 64 publiables côté fiche, 0 hold proposé, 0 doublon avec le catalogue (PR #78, 1 432 fiches) ni avec les CSV de recherche. Aucune URL morte (kavout.com/pricing en 404, prix lu sur l’accueil).
 Aucun commit, rien livré à Dev ni à PM.
 
 
 
 
+## Correctifs QA #79 (3 décembre 2026, 17:05 Madrid)
+
+- **Macaly : € officiels tels quels (plus de conversion).** La page officielle propose un sélecteur de devise USD / EUR / CZK ; les montants en € publiés par le site (Free 0 €, Starter 9 €, Pro 27 €, Max 81 €, Royal 162 €, Team 135 €, Agency 315 €, Scale 675 €) remplacent les anciens montants convertis (9,24 / 27,71 / 83,13 € et Team 138,54 €). Affichés : Starter 9 €, Pro 27 €, Max 81 € et « offres d’équipe à partir de 135 € » dans le prix et dans les fonctionnalités, EN et FR. Palier inchangé (Freemium). `official_currency` = EUR, `converted_from_usd` = false ; Macaly passe de « converti » à « € officiels tels quels » dans fx-notes.md. Le montant de 162 € est celui de l’offre Royal, pas de l’offre Team (Team = 135 €).
+- **Keyword Insights : point résolu (capture).** Capture refaite sans la promo « $1 trial » (PNG md5 bb24918773b1aa097712f6d45ee1edc1) ; webp 1440×900 régénéré et contrôlé (logo entier, aucun « $1 »).
+- **Keyword Insights : essai à 1 $ retiré des champs visiteur (décision PM, correctif final QA #79).** L’essai de 7 jours à 1 $ (0,92 €) est une promo, donc plus aucun montant d’essai dans pricing, features ni howTo. Les prix réguliers restent affichés (Basic 53,57 € et Professional 91,44 € par mois). Palier inchangé (Premium). `pricing_usd_official` conserve une note que l’essai à 1 $ est une promo non affichée. Le premier pas du howTo ne renvoie plus vers l’essai promo (« choisis une offre »).
+- **Clueso « 0 € par mois » et Komo « 0 € » : plans gratuits réels**, conservés tels quels.
+
 ## Décisions PM appliquées (3 décembre 2026)
 
 1. **Classification Freemium / Premium des 12 outils en palier seul** : Freemium seulement si un plan gratuit durable (permanent) figure sur la page officielle de l’éditeur. Un essai gratuit, une démo, des crédits d’essai ou un « free trial » sans plan gratuit permanent → Premium. En cas de doute, Premium. Détail et preuves : section dédiée ci-dessous. **Pinecone reste Freemium (validé PM)** : la grille officielle montre une offre gratuite à côté des offres payantes.
 2. **Slazzer, Erase.bg, Pixian.AI et Writefull** : prix en € géolocalisés donc douteux → **palier seul, aucun montant** (champs de prix vides, pas de montant dans les fonctionnalités ni ailleurs). **Validé PM.**
-3. **Attention Insight, Amie, StoryChief, AssessFirst** : prix officiels en € gardés tels quels. **Validé PM.**
+3. **Attention Insight, Amie, StoryChief, AssessFirst** : prix officiels en € gardés tels quels. **Validé PM.** **Macaly** les rejoint (correctif QA #79, voir ci-dessous).
 4. **Autres outils déjà en palier seul (prix douteux)** : Lyrebird Health et Scribeberry (« $ » sans devise précise) ; Mentalyc (prix « Now: » avec mentions « Save USD ») ; Mindee (montants sans symbole de devise) ; Watermark Remover (promo jusqu’au 7 déc. sur tous les montants) ; Clueso (Solo/Business affichés en « Full price… now… ») ; Trupeer et Alli AI (montants non isolés avec leur période de facturation). **Validé PM.**
 5. **Taux BCE** : 1.0827 $ pour 1 €, du 03/12/2026 (jour du lot).
 6. **Prix lus seulement par la passe navigateur du lot D (page rendue côté client)** : RecCloud (Pro hebdo 10,8 $ ; annuel 3,75 $/mois ; Business 139 $ non affiché, période ambiguë). Writefull figurait aussi dans cette liste : ses € géolocalisés ne sont plus affichés (point 2).
@@ -23,7 +30,7 @@ Aucun commit, rien livré à Dev ni à PM.
 13. **Logos pris hors du site principal** (aucune icône ≥ 128 px sur le site) : RecCloud et Kavout (avatar du compte X officiel), Amie (avatar GitHub de l’organisation officielle amieso) ; LegalSifter : logotype complet réduit dans le carré (aucune icône seule ≥ 128 px ; l’avatar X date de 2017 avec l’ancien logo). Aucun favicon agrandi. **Validé PM.**
 14. **Instructions cachées pour IA, domaines concernés** (jamais suivies, contenu non cité) : trupeer.ai, scribeberry.com, kavout.com, taxgpt.com, looppanel.com, tonic.ai, arize.com, qdrant.tech, storychief.io, assessfirst.com. Dans ce sous-pack : looppanel.com, tonic.ai, arize.com, qdrant.tech, storychief.io, assessfirst.com. **Aucun hold proposé** : ces instructions ne changent ni l’existence du produit ni ses prix.
 15. **Komo et Diffbot : captures acceptées (validé PM).** Komo : komo.ai charge directement l’application, sans page marketing ; la capture montre l’interface de recherche avec le logo et un bouton « Sign in ». Diffbot : la démo du hero tape en boucle (une ligne en cours de frappe) ; capture tolérée.
-16. **Promos non affichées comme tarif normal** : Amie, Media.io, Watermark Remover (jusqu’au 7 déc.), GPTExcel, Looppanel, Clueso, Kavout, plus AudioPen (bandeau Black Friday / Cyber Week), Macaly (2× crédits le 1er mois) et Attention Insight (code AT40).
+16. **Promos non affichées comme tarif normal** : Amie, Media.io, Watermark Remover (jusqu’au 7 déc.), GPTExcel, Looppanel, Clueso, Kavout, plus AudioPen (bandeau Black Friday / Cyber Week), Macaly (2× crédits le 1er mois), Attention Insight (code AT40) et Keyword Insights (essai de 7 jours à 1 $, non affiché).
 
 ## Classification Freemium/Premium des 12
 
@@ -216,9 +223,10 @@ Slazzer, Erase.bg, Pixian.AI, Watermark Remover, RecCloud, Media.io, Amie, Softg
 - Logo : official site icon 512px
 
 ### Macaly (`macaly`)
-- Prix officiels : Official USD (macaly.com/pricing; selector also offers CZK/EUR): Free $0; Starter $10/mo; Pro $30/mo; Max $90/mo; Royal $180; Team $150/mo; Agency $350; Scale $750.
+- Prix officiels : Official prices in EUR (macaly.com/pricing, currency selector USD/EUR/CZK, EUR shown): Free €0; Starter €9; Pro €27; Max €81; Royal €162; Team €135; Agency €315; Scale €675 per month. USD equivalents also published ($10 / $30 / $90 / $180 / $150 / $350 / $750). Kept as published.
 - Promo (non affichée) : Black Friday: 2x credits in the first month: not displayed (regular credits displayed)
 - Category remapped from Coding (CSV) to No-code & App Builders, like Lovable and Rocket.new.
+- QA #79: the official page has a USD/EUR/CZK currency selector; the euro amounts published by the site are kept as is (no conversion).
 - Logo : official site icon (SVG)
 
 ### Kapa.ai (`kapa-ai`)
@@ -255,7 +263,9 @@ Slazzer, Erase.bg, Pixian.AI, Watermark Remover, RecCloud, Media.io, Amie, Softg
 - Logo : mark cropped from the official SVG logo
 
 ### Keyword Insights (`keyword-insights`)
-- Prix officiels : Official USD (keywordinsights.ai/pricing): Basic $58/month; Professional $99/month; $1 trial for 7 days.
+- Prix officiels : Official USD (keywordinsights.ai/pricing): Basic $58/month; Professional $99/month. A $1 trial for 7 days is a promotion and is not displayed.
+- Promo (non affichée) : 7-day $1 trial: promotion, not displayed.
+- QA #79 final: the $1 / 7-day trial is a promotion; no trial amount in visitor fields.
 - Logo : mark cropped from the official SVG logo
 
 ### StoryChief (`storychief`)
