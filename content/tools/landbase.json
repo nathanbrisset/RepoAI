@@ -1,0 +1,85 @@
+{
+  "id": "landbase",
+  "name": "Landbase",
+  "url": "https://www.landbase.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Business data platform built for AI agents: structured data on 800M+ people and 40M+ companies, searchable, qualifiable and enrichable from Claude, Codex or any MCP agent.",
+  "description": "Business data platform built for AI agents: structured data on 800M+ people and 40M+ companies, searchable, qualifiable and enrichable from Claude, Codex or any MCP agent.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "b2b-data",
+    "enrichment",
+    "ai-agents",
+    "mcp",
+    "sales"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium). Plans: Personal 45.04 € per month (1,000 credits per month), Business 458.64 € per month (15,000 credits per month). Enterprise plan on request.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/landbase.png",
+  "image": "/screenshots/landbase.webp",
+  "dateAdded": "2026-12-09",
+  "lastVerified": "2026-12-09",
+  "features": [
+    "Structured data on 800M+ people and 40M+ companies",
+    "Search, qualify and enrich companies and contacts from your AI agent",
+    "Works with Claude, Codex or any MCP agent, and through a CLI",
+    "Personal plan at 45.04 € per month (1,000 credits per month)"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Landbase account.",
+      "description": "Create a Landbase account.",
+      "links": [
+        {
+          "label": "Landbase",
+          "url": "https://www.landbase.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connect Landbase to your agent through MCP or the CLI.",
+      "description": "Connect Landbase to your agent through MCP or the CLI."
+    },
+    {
+      "title": "Ask it to search, qualify and enrich companies and contacts.",
+      "description": "Ask it to search, qualify and enrich companies and contacts."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme de données d’entreprises conçue pour les agents IA : données structurées sur plus de 800 millions de personnes et 40 millions d’entreprises, à rechercher, qualifier et enrichir depuis Claude, Codex ou tout agent MCP.",
+  "description_fr": "Plateforme de données d’entreprises conçue pour les agents IA : données structurées sur plus de 800 millions de personnes et 40 millions d’entreprises, à rechercher, qualifier et enrichir depuis Claude, Codex ou tout agent MCP.",
+  "features_fr": [
+    "Données structurées sur plus de 800 millions de personnes et 40 millions d’entreprises",
+    "Recherche, qualifie et enrichis des entreprises et des contacts depuis ton agent IA",
+    "Fonctionne avec Claude, Codex ou tout agent MCP, et via une CLI",
+    "Offre Personal à 45,04 € par mois (1 000 crédits par mois)"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte Landbase.",
+      "description": "Crée un compte Landbase.",
+      "links": [
+        {
+          "label": "Landbase",
+          "url": "https://www.landbase.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte Landbase à ton agent via MCP ou la CLI.",
+      "description": "Connecte Landbase à ton agent via MCP ou la CLI."
+    },
+    {
+      "title": "Demande-lui de rechercher, qualifier et enrichir des entreprises et des contacts.",
+      "description": "Demande-lui de rechercher, qualifier et enrichir des entreprises et des contacts."
+    }
+  ]
+}

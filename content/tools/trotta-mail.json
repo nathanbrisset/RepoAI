@@ -1,0 +1,85 @@
+{
+  "id": "trotta-mail",
+  "name": "Trotta Mail",
+  "url": "https://trotta.email/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Secure email for AI agents: every message is screened before an agent can read it (hidden instructions, phishing, malware), with agent inboxes via API, MCP and SDKs and a browser mailbox for humans.",
+  "description": "Secure email for AI agents: every message is screened before an agent can read it (hidden instructions, phishing, malware), with agent inboxes via API, MCP and SDKs and a browser mailbox for humans.",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "email",
+    "security",
+    "ai-agents",
+    "api",
+    "mcp"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. A free plan includes 3 agent inboxes and 3,000 agent emails per month. Plans: Developer 18.38 € per month or 176.47 € per year, Startup 183.82 € per month or 1,764.71 € per year. Enterprise plan on request.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/trotta-mail.png",
+  "image": "/screenshots/trotta-mail.webp",
+  "dateAdded": "2026-12-09",
+  "lastVerified": "2026-12-09",
+  "features": [
+    "Screens every message before an agent can read it",
+    "Agent inboxes through API, MCP server and SDKs",
+    "Browser mailbox for the humans on your team",
+    "Developer plan at 18.38 € per month or 176.47 € per year"
+  ],
+  "howToUse": [
+    {
+      "title": "Open trotta.email and sign up for free.",
+      "description": "Open trotta.email and sign up for free.",
+      "links": [
+        {
+          "label": "Trotta Mail",
+          "url": "https://trotta.email/"
+        }
+      ]
+    },
+    {
+      "title": "Create an agent inbox with one API call, or connect it through the MCP server or an SDK.",
+      "description": "Create an agent inbox with one API call, or connect it through the MCP server or an SDK."
+    },
+    {
+      "title": "Let Trotta screen incoming and outgoing mail, then review held messages.",
+      "description": "Let Trotta screen incoming and outgoing mail, then review held messages."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Messagerie sécurisée pour agents IA : chaque message est analysé avant qu’un agent puisse le lire (instructions cachées, hameçonnage, programmes malveillants), avec des boîtes d’agent via API, MCP et SDK et une boîte web pour les humains.",
+  "description_fr": "Messagerie sécurisée pour agents IA : chaque message est analysé avant qu’un agent puisse le lire (instructions cachées, hameçonnage, programmes malveillants), avec des boîtes d’agent via API, MCP et SDK et une boîte web pour les humains.",
+  "features_fr": [
+    "Analyse chaque message avant qu’un agent puisse le lire",
+    "Boîtes pour agents via API, serveur MCP et SDK",
+    "Boîte web pour les humains de ton équipe",
+    "Offre Developer à 18,38 € par mois ou 176,47 € par an"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre trotta.email et inscris-toi gratuitement.",
+      "description": "Ouvre trotta.email et inscris-toi gratuitement.",
+      "links": [
+        {
+          "label": "Trotta Mail",
+          "url": "https://trotta.email/"
+        }
+      ]
+    },
+    {
+      "title": "Crée une boîte d’agent en un appel d’API, ou connecte-la via le serveur MCP ou un SDK.",
+      "description": "Crée une boîte d’agent en un appel d’API, ou connecte-la via le serveur MCP ou un SDK."
+    },
+    {
+      "title": "Laisse Trotta filtrer le courrier, puis examine les messages en attente.",
+      "description": "Laisse Trotta analyser le courrier entrant et sortant, puis examine les messages mis en attente."
+    }
+  ]
+}
