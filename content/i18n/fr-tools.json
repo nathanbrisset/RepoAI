@@ -993,6 +993,37 @@
     ],
     "pricingNote_fr": "Freemium : l’offre gratuite coûte 0 € (10 produits, 3 questions d’acheteurs par produit, 1 moteur IA, revérifications mensuelles, 3 correctifs principaux). Starter : 35,92 €/mois ou 359,25 €/an (85 produits, 2 moteurs IA, revérifications hebdomadaires, tous les correctifs générés, fichiers de flux ChatGPT et Google). Growth : 91,19 €/mois ou 911,94 €/an (210 produits, flux hébergés, exports, 5 sièges). Scale : 229,37 €/mois ou 2 293,66 €/an (530 produits, 10 sièges). Agency : 459,65 €/mois ou 4 596,54 €/an (1 075 produits mutualisés sur 10 espaces de travail, 20 sièges)."
   },
+  "aera": {
+    "summary_fr": "Un agent Manager qui constitue une équipe d’agents IA pour ton travail récurrent, fixe leurs plannings et leurs déclencheurs, et te rend compte des résultats et de ce qui demande ton accord.",
+    "description_fr": "Un agent Manager qui constitue une équipe d’agents IA pour ton travail récurrent, fixe leurs plannings et leurs déclencheurs, et te rend compte des résultats et de ce qui demande ton accord.",
+    "features_fr": [
+      "Un agent Manager constitue une équipe d’agents IA pour chaque tâche",
+      "Les tâches planifiées et les déclencheurs tournent en arrière-plan",
+      "Travaille dans tes propres comptes connectés, sur ton ordinateur",
+      "Offre Pro à 18,38 € par mois ou 202,21 € par an"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Télécharge Aera sur getaera.app.",
+        "description": "Télécharge Aera sur getaera.app.",
+        "links": [
+          {
+            "label": "Aera",
+            "url": "https://getaera.app/"
+          }
+        ]
+      },
+      {
+        "title": "Décris ton travail récurrent au Manager.",
+        "description": "Décris ton travail récurrent au Manager."
+      },
+      {
+        "title": "Laisse-le créer et planifier les agents, puis valide les résultats qu’il te rapporte.",
+        "description": "Laisse-le créer et planifier les agents, puis valide les résultats qu’il te rapporte."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite pour utiliser Aera avec ton propre modèle connecté. Offres : Pro 18,38 € par mois ou 202,21 € par an ; Ultra 183,82 € par mois ou 2 022,06 € par an (11 fois l’usage de Pro)."
+  },
   "aeterna": {
     "summary_fr": "Enregistre ta voix, tes histoires et tes souvenirs pour que ta famille puisse continuer à t’entendre, en commençant par une offre gratuite.",
     "description_fr": "Enregistre ta voix, tes histoires et tes souvenirs pour que ta famille puisse continuer à t’entendre, en commençant par une offre gratuite.",
@@ -1240,6 +1271,37 @@
       "agno"
     ],
     "pricingNote_fr": "Open source ; l'hébergement ou les services cloud peuvent être payants selon ton déploiement."
+  },
+  "agnost-ai": {
+    "summary_fr": "Évaluations clé en main pour agents IA, construites à partir des traces de production : transforme les vraies conversations en jeux de données, rédige des juges LLM et des vérifications à partir des échecs, et met les évaluations à jour quand le trafic évolue.",
+    "description_fr": "Évaluations clé en main pour agents IA, construites à partir des traces de production : transforme les vraies conversations en jeux de données, rédige des juges LLM et des vérifications à partir des échecs, et met les évaluations à jour quand le trafic évolue.",
+    "features_fr": [
+      "Transforme les vraies conversations de production en jeux de données d’évaluation",
+      "Rédige des juges LLM et des vérifications à partir des échecs",
+      "Met les évaluations à jour quand le trafic évolue",
+      "Offre Pro à 458,64 € par mois (5 000 000 d’événements par mois)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un espace de travail Agnost AI.",
+        "description": "Crée un espace de travail Agnost AI.",
+        "links": [
+          {
+            "label": "Agnost AI",
+            "url": "https://agnost.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte les traces de ton agent via OpenTelemetry ou MCP.",
+        "description": "Connecte les traces de ton agent via OpenTelemetry ou MCP."
+      },
+      {
+        "title": "Relis et calibre les juges, puis compare prompts et modèles depuis le SDK, la CLI ou la...",
+        "description": "Relis et calibre les juges, puis compare prompts et modèles depuis le SDK, la CLI ou la CI."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite avec 100 000 événements par mois et 30 jours d’historique. Offres : Pro 458,64 € par mois (5 000 000 d’événements par mois). Offre Enterprise sur contrat annuel. Chaque nouvel espace de travail démarre avec 14 jours de Pro."
   },
   "ahrefs": {
     "summary_fr": "Suite SEO : backlinks, mots-clés, audit de site et contenus assistés par IA.",
@@ -2114,6 +2176,37 @@
     ],
     "pricingNote_fr": "Freemium : une offre de départ gratuite est proposée. Albus Pro coûte 18,47 € par mois."
   },
+  "alesia": {
+    "summary_fr": "Pare-feu IA local pour les agents, les données et le shadow AI : bloque les commandes dangereuses des agents de code, masque les secrets avant qu’ils quittent l’appareil et repère le shadow AI chez plus de 100 fournisseurs d’IA.",
+    "description_fr": "Pare-feu IA local pour les agents, les données et le shadow AI : bloque les commandes dangereuses des agents de code, masque les secrets avant qu’ils quittent l’appareil et repère le shadow AI chez plus de 100 fournisseurs d’IA.",
+    "features_fr": [
+      "Bloque les commandes dangereuses lancées par les agents de code",
+      "Masque les secrets sur l’appareil avant qu’ils atteignent les fournisseurs d’IA",
+      "Repère le shadow AI chez plus de 100 fournisseurs d’IA",
+      "Offre Pro à 5 € par siège et par mois ou 60 € par siège et par an"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre getalesia.com et inscris-toi gratuitement.",
+        "description": "Ouvre getalesia.com et inscris-toi gratuitement.",
+        "links": [
+          {
+            "label": "Alesia",
+            "url": "https://getalesia.com/en"
+          }
+        ]
+      },
+      {
+        "title": "Installe Alesia sur ton navigateur, ton ordinateur, ton IDE ou ta CLI.",
+        "description": "Installe Alesia sur ton navigateur, ton ordinateur, ton IDE ou ta CLI."
+      },
+      {
+        "title": "Définis tes règles de sortie, d’envoi de fichiers et de données, puis laisse-le bloquer...",
+        "description": "Définis tes règles de sortie, d’envoi de fichiers et de données, puis laisse-le bloquer et masquer en local."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite jusqu’à 10 utilisateurs, sans limite de durée. Offres : Pro 5 € par siège et par mois ou 60 € par siège et par an ; Business 8 € par siège et par mois ou 96 € par siège et par an. Les prix annuels sont facturés d’avance. Offre Enterprise sur demande."
+  },
   "alexlegal": {
     "summary_fr": "Conseiller juridique en ligne gratuit avec IA, pour le droit espagnol.",
     "description_fr": "Alex AI est un assistant juridique en ligne gratuit proposé par Legálitas Innovation. Tu poses ta question par chat (ou à la voix quand c'est disponible) et tu obtiens une réponse claire en quelques secondes, fondée sur la législation espagnole en vigueur et sur l'expérience de cas réels. Il couvre le travail, le logement, la famille, les contrats et la consommation. Les réponses s'appuient sur l'expertise Legálitas ; tu peux aussi demander à être mis en relation avec un avocat pour la suite. Alex ne remplace pas un avocat devant un tribunal, mais il t'aide à comprendre tes droits avant d'aller plus loin.",
@@ -2936,6 +3029,37 @@
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
   },
+  "ante": {
+    "summary_fr": "Base de connaissances pour les équipes et les outils IA : une source unique de contexte projet que Claude, ChatGPT ou tout client MCP peut lire et mettre à jour, avec pages, tableaux blancs, bases de données et Ante AI intégré.",
+    "description_fr": "Base de connaissances pour les équipes et les outils IA : une source unique de contexte projet que Claude, ChatGPT ou tout client MCP peut lire et mettre à jour, avec pages, tableaux blancs, bases de données et Ante AI intégré.",
+    "features_fr": [
+      "Pages, tableaux blancs et bases de données dans un seul espace",
+      "Claude, ChatGPT ou tout client MCP peut lire et mettre à jour ton contenu",
+      "Import depuis Confluence, Notion ou Word",
+      "Offre Standard à 1,84 € par utilisateur et par mois"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un espace de travail Ante sur ante.io.",
+        "description": "Crée un espace de travail Ante sur ante.io.",
+        "links": [
+          {
+            "label": "Ante",
+            "url": "https://ante.io/"
+          }
+        ]
+      },
+      {
+        "title": "Importe ton contenu depuis Confluence, Notion ou Word.",
+        "description": "Importe ton contenu depuis Confluence, Notion ou Word."
+      },
+      {
+        "title": "Connecte Claude ou ChatGPT via MCP, puis essaie Ante AI avec une offre payante.",
+        "description": "Connecte Claude ou ChatGPT via MCP, puis essaie Ante AI avec une offre payante."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite jusqu’à 10 utilisateurs. Offres : Standard 1,84 € par utilisateur et par mois ; Premium 4,60 € par utilisateur et par mois."
+  },
   "antelog": {
     "summary_fr": "Couche de sécurité pour agents de code IA: consigne chaque action prévue, la vérifie, et bloque les commandes dangereuses avant qu’elles ne s’exécutent. Installation gratuite sur ta machine.",
     "description_fr": "Couche de sécurité pour agents de code IA: consigne chaque action prévue, la vérifie, et bloque les commandes dangereuses avant qu’elles ne s’exécutent. Installation gratuite sur ta machine.",
@@ -3446,6 +3570,37 @@
       }
     ],
     "pricingNote_fr": "Outil payant (Premium) : les crédits coûtent 9,21 € pièce, les nouveaux comptes démarrent avec 5 crédits, et discuter avec Halo est gratuit. Exemples : pré-analyse 1 crédit ; recherche d’antériorité de brevet, recherche de similarité de marque et génération de schémas 5 crédits chacune ; réponse à une objection de l’office 25 crédits ; gestion de portefeuille 20 crédits par mois. Frais de dépôt : brevet provisoire 138,17 € en autonomie ou 368,46 € relu par un avocat ; brevet non provisoire 921,15 € en autonomie ou 4 605,75 € relu par un avocat ; frais de plateforme pour une marque 184,23 € pour la première classe plus 138,17 € par classe supplémentaire. Les frais officiels (USPTO) sont en plus. Arcangel précise qu’il n’est pas un cabinet d’avocats."
+  },
+  "arcdemo": {
+    "summary_fr": "Transforme ton produit en démo interactive que les prospects parcourent eux-mêmes : capture des parcours HTML ou des enregistrements, ajoute points d’intérêt, infobulles et formulaires, partage ou intègre, et vois qui a regardé et où il s’est arrêté.",
+    "description_fr": "Transforme ton produit en démo interactive que les prospects parcourent eux-mêmes : capture des parcours HTML ou des enregistrements, ajoute points d’intérêt, infobulles et formulaires, partage ou intègre, et vois qui a regardé et où il s’est arrêté.",
+    "features_fr": [
+      "Capture des parcours HTML ou des enregistrements et les transforme en démos interactives",
+      "Points d’intérêt, infobulles et formulaires de capture de prospects",
+      "Montre qui a regardé ta démo et où il s’est arrêté",
+      "Offre Pro à 26,65 € par éditeur et par mois ou 22,06 € par éditeur et par mois en facturation annuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre arcdemo.io et inscris-toi gratuitement.",
+        "description": "Ouvre arcdemo.io et inscris-toi gratuitement.",
+        "links": [
+          {
+            "label": "ArcDemo",
+            "url": "https://arcdemo.io/"
+          }
+        ]
+      },
+      {
+        "title": "Capture un parcours produit avec l’extension Chrome, ou importe un enregistrement.",
+        "description": "Capture un parcours produit avec l’extension Chrome, ou importe un enregistrement."
+      },
+      {
+        "title": "Modifie les textes, ajoute des points d’intérêt et un formulaire, puis partage ou intègre...",
+        "description": "Modifie les textes, ajoute des points d’intérêt et un formulaire, puis partage ou intègre la démo."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite avec 5 démos et 300 crédits IA par mois. Offres : Pro 26,65 € par éditeur et par mois ou 22,06 € par éditeur et par mois en facturation annuelle ; Team 274,82 € par mois ou 219,67 € par mois en facturation annuelle (5 éditeurs inclus, puis 45,04 € par éditeur supplémentaire). Les lecteurs sont toujours gratuits. Essai gratuit de 14 jours de l’offre Team, sans carte."
   },
   "arena": {
     "summary_fr": "Classement public des modèles d’IA (ex-LMArena) : tu confrontes deux modèles à l’aveugle et tu votes, gratuitement ; les évaluations entreprise se font sur devis.",
@@ -8217,6 +8372,37 @@
     ],
     "pricingNote_fr": "Freemium : Chroma Cloud Starter est gratuit et comprend 4,62 € de crédits. L’usage est ensuite facturé : écritures 2,31 € par Gio, stockage 0,30 € par Gio et par mois, réseau 0,08 € par Gio. La version open source peut être auto-hébergée gratuitement."
   },
+  "chui": {
+    "summary_fr": "Notes de réunion par IA sans bot dans l’appel : enregistre directement ou envoie Chui, avec sous-titres en direct, traduction, suivi du script et clavier vocal.",
+    "description_fr": "Notes de réunion par IA sans bot dans l’appel : enregistre directement ou envoie Chui, avec sous-titres en direct, traduction, suivi du script et clavier vocal.",
+    "features_fr": [
+      "Notes de réunion sans bot dans l’appel",
+      "Sous-titres en direct et traduction pendant la réunion",
+      "Clavier vocal pour dicter dans n’importe quelle application",
+      "Une offre gratuite comprend 10 réunions par mois et 30 jours d’historique"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre chui.io et inscris-toi gratuitement.",
+        "description": "Ouvre chui.io et inscris-toi gratuitement.",
+        "links": [
+          {
+            "label": "Chui",
+            "url": "https://chui.io/"
+          }
+        ]
+      },
+      {
+        "title": "Enregistre une réunion directement, ou envoie Chui la rejoindre.",
+        "description": "Enregistre une réunion directement, ou envoie Chui la rejoindre."
+      },
+      {
+        "title": "Lis les notes et partage-les avec ton équipe.",
+        "description": "Lis les notes et partage-les avec ton équipe."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite comprend 10 réunions par mois et 30 jours d’historique. Chui Pro ajoute des réunions et un historique illimités. Une offre entreprise est facturée par collègue."
+  },
   "circleback": {
     "summary_fr": "Notes de réunion détaillées et actions automatiques après chaque appel.",
     "description_fr": "Circleback rejoint ou enregistre les réunions pour produire des notes structurées, la liste des actions et leurs responsables. Il peut ensuite déclencher des automatisations, comme mettre à jour le CRM ou envoyer un récapitulatif.",
@@ -9256,6 +9442,37 @@
       "clipfly"
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
+  },
+  "clipzo": {
+    "summary_fr": "Studio vidéo IA qui transforme une phrase en vidéo animée en 3D : il écrit les plans, choisit et double les personnages, ajoute musique et sous-titres, et peut programmer la publication sur YouTube.",
+    "description_fr": "Studio vidéo IA qui transforme une phrase en vidéo animée en 3D : il écrit les plans, choisit et double les personnages, ajoute musique et sous-titres, et peut programmer la publication sur YouTube.",
+    "features_fr": [
+      "Transforme une phrase en vidéo animée en 3D",
+      "Écrit les plans, choisit et double les personnages",
+      "Ajoute musique et sous-titres, et programme les publications sur YouTube avec Pro et Max",
+      "Offre Creator à 18,38 € par mois ou 202,21 € par an (20 minutes de vidéo par mois)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre clipzo.studio et lance l’essai gratuit.",
+        "description": "Ouvre clipzo.studio et lance l’essai gratuit.",
+        "links": [
+          {
+            "label": "CLIPZO",
+            "url": "https://clipzo.studio/"
+          }
+        ]
+      },
+      {
+        "title": "Décris ta vidéo en une phrase.",
+        "description": "Décris ta vidéo en une phrase."
+      },
+      {
+        "title": "Relis le plan des prises, demande des changements avec tes propres mots, puis génère et...",
+        "description": "Relis le plan des prises, demande des changements avec tes propres mots, puis génère et télécharge."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium). Offres : Creator 18,38 € par mois ou 202,21 € par an (20 minutes de vidéo par mois) ; Pro 91,91 € par mois ou 1 011,03 € par an (120 minutes par mois) ; Max 183,82 € par mois ou 2 022,06 € par an (250 minutes par mois). Minutes supplémentaires avec Pro et Max : 9,19 € les 10 minutes. Essai gratuit de 7 jours de Pro, sans carte."
   },
   "clockk": {
     "summary_fr": "Suivi du temps par IA qui enregistre automatiquement le temps passé par projet et par client, sans chronomètre.",
@@ -14814,6 +15031,37 @@
         "description": "Approve it before anything is sent."
       }
     ]
+  },
+  "encoded-brands": {
+    "summary_fr": "Transforme la voix, les valeurs, les allégations et les visuels de ta marque en un fichier approuvé unique que chaque IA ou agent connecté lit en premier, pour des contenus fidèles à ta marque dans Claude, ChatGPT et les autres outils.",
+    "description_fr": "Transforme la voix, les valeurs, les allégations et les visuels de ta marque en un fichier approuvé unique que chaque IA ou agent connecté lit en premier, pour des contenus fidèles à ta marque dans Claude, ChatGPT et les autres outils.",
+    "features_fr": [
+      "Un fichier de marque approuvé que chaque IA connectée lit en premier",
+      "Garde les contenus fidèles à ta marque dans Claude, ChatGPT et les autres outils",
+      "Tu relis et tu approuves le fichier avant toute publication",
+      "Offre Registry Certified à 550,55 € par marque et par mois ou 458,64 € par marque et par mois en facturation annuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre encodedbrands.ai et lance un encodage gratuit.",
+        "description": "Ouvre encodedbrands.ai et lance un encodage gratuit.",
+        "links": [
+          {
+            "label": "Encoded Brands",
+            "url": "https://encodedbrands.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Lance un encodage gratuit avec ton domaine et tes documents de marque.",
+        "description": "Lance un encodage gratuit avec ton domaine et tes documents de marque."
+      },
+      {
+        "title": "Relis et approuve le fichier de marque, puis connecte Claude, ChatGPT ou d’autres outils.",
+        "description": "Relis et approuve le fichier de marque, puis connecte Claude, ChatGPT ou d’autres outils."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite avec une marque et un encodage complet. Offres : Registry Certified 550,55 € par marque et par mois ou 458,64 € par marque et par mois en facturation annuelle. Offre Enterprise avec un tarif sur mesure."
   },
   "entire": {
     "summary_fr": "Forge Git pour la collaboration agents-humains avec Trails, mémoire continue et stockage des sessions d'agents.",
@@ -20804,6 +21052,37 @@
     ],
     "pricingNote_fr": "Offre payante ; consulte la page tarifs pour les formules en vigueur."
   },
+  "helprange": {
+    "summary_fr": "Data room virtuelle à prix fixe pour les conseils sur les petites opérations, avec assistants IA invités : les acheteurs connectent leur propre Claude, ChatGPT ou client MCP pour rechercher et lire uniquement ce qu’ils sont autorisés à ouvrir.",
+    "description_fr": "Data room virtuelle à prix fixe pour les conseils sur les petites opérations, avec assistants IA invités : les acheteurs connectent leur propre Claude, ChatGPT ou client MCP pour rechercher et lire uniquement ce qu’ils sont autorisés à ouvrir.",
+    "features_fr": [
+      "Data rooms virtuelles à prix fixe par équipe",
+      "Les invités connectent leur propre Claude, ChatGPT ou client MCP, en lecture seule",
+      "NDA, permissions et historique de qui a ouvert quoi",
+      "Offre Pro à 45,04 € par équipe et par mois ou 35,85 € par équipe et par mois en facturation annuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un compte HelpRange et une data room.",
+        "description": "Crée un compte HelpRange et une data room.",
+        "links": [
+          {
+            "label": "HelpRange",
+            "url": "https://www.helprange.com/"
+          }
+        ]
+      },
+      {
+        "title": "Importe tes documents et règle le NDA et les permissions.",
+        "description": "Importe tes documents et règle le NDA et les permissions."
+      },
+      {
+        "title": "Invite les acheteurs, puis active l’assistant IA invité si tu le souhaites.",
+        "description": "Invite les acheteurs, puis active l’assistant IA invité si tu le souhaites."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite avec 100 vues par mois. Offres : Pro 45,04 € par équipe et par mois ou 35,85 € par équipe et par mois en facturation annuelle ; Deal 79,96 € par équipe et par mois ou 63,42 € par équipe et par mois en facturation annuelle ; Firm 159,93 € par équipe et par mois ou 127,76 € par équipe et par mois en facturation annuelle. Deal Room Pass : 274,82 € en paiement unique pour 90 jours."
+  },
   "hemingway-app": {
     "summary_fr": "Hemingway Editor rend ton écriture directe et claire.",
     "description_fr": "Hemingway Editor rend ton écriture directe et claire. Analyse de lisibilité : met en évidence les phrases complexes et suggère des simplifications. Structure des phrases : repère les phrases longues ou difficiles à lire. Détection de la voix passive : signale les tournures passives à réviser. Surlignage des adverbes : signale l'usage excessif d'adverbes afin de resserrer le texte.",
@@ -26027,6 +26306,37 @@
     ],
     "pricingNote_fr": "Détails tarifaires sur lalals.com : consulte la page officielle."
   },
+  "landbase": {
+    "summary_fr": "Plateforme de données d’entreprises conçue pour les agents IA : données structurées sur plus de 800 millions de personnes et 40 millions d’entreprises, à rechercher, qualifier et enrichir depuis Claude, Codex ou tout agent MCP.",
+    "description_fr": "Plateforme de données d’entreprises conçue pour les agents IA : données structurées sur plus de 800 millions de personnes et 40 millions d’entreprises, à rechercher, qualifier et enrichir depuis Claude, Codex ou tout agent MCP.",
+    "features_fr": [
+      "Données structurées sur plus de 800 millions de personnes et 40 millions d’entreprises",
+      "Recherche, qualifie et enrichis des entreprises et des contacts depuis ton agent IA",
+      "Fonctionne avec Claude, Codex ou tout agent MCP, et via une CLI",
+      "Offre Personal à 45,04 € par mois (1 000 crédits par mois)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un compte Landbase.",
+        "description": "Crée un compte Landbase.",
+        "links": [
+          {
+            "label": "Landbase",
+            "url": "https://www.landbase.com/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte Landbase à ton agent via MCP ou la CLI.",
+        "description": "Connecte Landbase à ton agent via MCP ou la CLI."
+      },
+      {
+        "title": "Demande-lui de rechercher, qualifier et enrichir des entreprises et des contacts.",
+        "description": "Demande-lui de rechercher, qualifier et enrichir des entreprises et des contacts."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium). Offres : Personal 45,04 € par mois (1 000 crédits par mois) ; Business 458,64 € par mois (15 000 crédits par mois). Offre Enterprise sur demande. Chaque nouveau compte reçoit 1 000 crédits offerts pour démarrer, sans carte."
+  },
   "landbot": {
     "summary_fr": "Constructeur no-code d’agents et de chatbots IA pour le site web et WhatsApp, avec une offre gratuite durable pour lancer un premier agent.",
     "description_fr": "Constructeur no-code d’agents et de chatbots IA pour le site web et WhatsApp, avec une offre gratuite durable pour lancer un premier agent.",
@@ -28091,6 +28401,37 @@
       }
     ],
     "pricingNote_fr": "Outil payant (Premium). Offres : Starter 4,61 € par mois ou 44,32 € par an ; Basic 9,24 € par mois ou 88,67 € par an ; Creator 18,46 € par mois ou 177,33 € par an ; Studio 36,94 € par mois ou 354,66 € par an."
+  },
+  "localhero-ai": {
+    "summary_fr": "Gestion des traductions par IA pour les équipes produit : les chaînes nouvelles ou modifiées de ton application sont traduites dans la même pull request, en t’appuyant sur tes traductions existantes, ton glossaire et ton guide de style.",
+    "description_fr": "Gestion des traductions par IA pour les équipes produit : les chaînes nouvelles ou modifiées de ton application sont traduites dans la même pull request, en t’appuyant sur tes traductions existantes, ton glossaire et ton guide de style.",
+    "features_fr": [
+      "Traduit les chaînes nouvelles ou modifiées de l’application dans la même pull request",
+      "S’appuie sur tes traductions existantes, ton glossaire et ton guide de style",
+      "Intégration GitHub Actions et CLI pour le développement local",
+      "Offre Starter à 26,65 € par mois ou 266,54 € par an"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre localhero.ai et inscris-toi gratuitement.",
+        "description": "Ouvre localhero.ai et inscris-toi gratuitement.",
+        "links": [
+          {
+            "label": "Localhero.ai",
+            "url": "https://localhero.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte ton dépôt GitHub.",
+        "description": "Connecte ton dépôt GitHub."
+      },
+      {
+        "title": "Ajoute ou modifie des chaînes, puis relis les traductions IA dans l’interface web et...",
+        "description": "Ajoute ou modifie des chaînes, puis relis les traductions IA dans l’interface web et fusionne."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Gratuit sans limite de durée pour les projets open source et les projets perso (1 projet, 250 crédits par mois). Offres : Starter 26,65 € par mois ou 266,54 € par an ; Growth 72,61 € par mois ou 726,10 € par an ; Professional 321,69 € par mois ou 3 216,91 € par an. Pack de recharge : 500 crédits pour 17,46 €."
   },
   "locofy": {
     "summary_fr": "Transforme des maquettes Figma en code front-end prêt à l'emploi.",
@@ -31997,6 +32338,37 @@
     ],
     "pricingNote_fr": "Open source ; l'hébergement ou les services cloud peuvent être payants selon ton déploiement."
   },
+  "morrow": {
+    "summary_fr": "Cerveau et système d’exploitation d’entreprise où collaborateurs et agents IA partagent une même mémoire : les agents travaillent dans plus de 1 000 outils, rien n’est envoyé sans validation, et la performance des deux est suivie.",
+    "description_fr": "Cerveau et système d’exploitation d’entreprise où collaborateurs et agents IA partagent une même mémoire : les agents travaillent dans plus de 1 000 outils, rien n’est envoyé sans validation, et la performance des deux est suivie.",
+    "features_fr": [
+      "Une mémoire partagée entre les personnes et les agents IA",
+      "Les agents travaillent dans plus de 1 000 outils, avec validation avant tout envoi",
+      "Suit la performance des personnes comme des agents",
+      "Offre Business Pro à 182,90 € par mois (5 sièges inclus)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Démarre Morrow gratuitement avec deux sièges.",
+        "description": "Démarre Morrow gratuitement avec deux sièges.",
+        "links": [
+          {
+            "label": "Morrow",
+            "url": "https://www.morrowos.com/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte tes outils et place les personnes et les agents sur un même organigramme.",
+        "description": "Connecte tes outils et place les personnes et les agents sur un même organigramme."
+      },
+      {
+        "title": "Confie des tâches aux agents et valide leur travail avant qu’il parte.",
+        "description": "Confie des tâches aux agents et valide leur travail avant qu’il parte."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite pour 2 sièges. Offres : Business Pro 182,90 € par mois (5 sièges inclus) ; Business Ultra 458,64 € par mois (15 sièges inclus) ; Business Max 918,20 € par mois (30 sièges inclus). Offre Enterprise sur demande."
+  },
   "motiff": {
     "features_fr": [
       "Conception d'interfaces collaborative",
@@ -34168,6 +34540,37 @@
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
   },
+  "ofintech-desk": {
+    "summary_fr": "Espace de travail comptable IA open source où le code calcule chaque chiffre à partir de tes livres et le relie aux écritures correspondantes, avec rapprochement, clôture mensuelle et prévisions.",
+    "description_fr": "Espace de travail comptable IA open source où le code calcule chaque chiffre à partir de tes livres et le relie aux écritures correspondantes, avec rapprochement, clôture mensuelle et prévisions.",
+    "features_fr": [
+      "Le code calcule chaque chiffre à partir de tes livres",
+      "Clique sur un chiffre pour voir son calcul et les écritures qui le justifient",
+      "Rapprochement, clôture mensuelle et prévisions",
+      "Offre Team à 90,99 € par mois (3 espaces de travail, 10 membres)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un compte OfinTech Desk, ou installe-le sur ton propre serveur.",
+        "description": "Crée un compte OfinTech Desk, ou installe-le sur ton propre serveur.",
+        "links": [
+          {
+            "label": "OfinTech Desk",
+            "url": "https://ofintech.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte les données de ton ERP, de ta comptabilité ou de ta banque.",
+        "description": "Connecte les données de ton ERP, de ta comptabilité ou de ta banque."
+      },
+      {
+        "title": "Pose tes questions financières et clique sur un chiffre pour contrôler d’où il vient.",
+        "description": "Pose tes questions financières et clique sur un chiffre pour contrôler d’où il vient."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite avec 1 espace de travail et 1 membre ; l’auto-hébergement est gratuit. Offres : Team 90,99 € par mois (3 espaces de travail, 10 membres) ; Business 228,86 € par mois (5 espaces de travail, 25 membres) ; Firm 22,98 € par espace de travail et par mois (pour les cabinets comptables, à partir de 10 espaces de travail). Offre Enterprise sur accord."
+  },
   "ollama": {
     "summary_fr": "Outil pour exécuter des modèles ouverts localement ou dans le cloud d'Ollama sur macOS, Windows et Linux.",
     "description_fr": "Ollama permet aux développeurs de télécharger et d'exécuter localement des modèles à poids ouvert via un outil de ligne de commande, une application de bureau et une API locale. Il propose également des modèles hébergés dans le cloud pour les charges de travail plus importantes et indique que les invites ne sont pas stockées ni utilisées pour la formation. L'outil local est gratuit. Les forfaits cloud payants commencent par Pro à 18 € par mois et Max à 90 € par mois, qui incluent une utilisation accrue.",
@@ -35214,6 +35617,37 @@
       "flux automatisation",
       "lifetime deal"
     ]
+  },
+  "pagent": {
+    "summary_fr": "Ingénieur d’expérimentation IA qui pilote les tests A/B de l’idée au gagnant mis en ligne : il fait la recherche, construit et vérifie les variantes sur ton site, lance le test et prépare le suivant.",
+    "description_fr": "Ingénieur d’expérimentation IA qui pilote les tests A/B de l’idée au gagnant mis en ligne : il fait la recherche, construit et vérifie les variantes sur ton site, lance le test et prépare le suivant.",
+    "features_fr": [
+      "IA qui recherche, construit et vérifie les variantes de test sur ton site en production",
+      "Lance le test A/B et met le gagnant en ligne",
+      "Personnalisation pour tes audiences grâce au ciblage comportemental",
+      "Offre Basic à 79 € par mois ou 63 € par mois en facturation annuelle (jusqu’à 10 000 visiteurs par mois)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre pagent.ai et lance l’essai gratuit.",
+        "description": "Ouvre pagent.ai et lance l’essai gratuit.",
+        "links": [
+          {
+            "label": "pagent",
+            "url": "https://www.pagent.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Ajoute la balise script de pagent à ton site et décris un objectif.",
+        "description": "Ajoute la balise script de pagent à ton site et décris un objectif."
+      },
+      {
+        "title": "Valide les variantes proposées par l’IA, puis laisse pagent lancer le test.",
+        "description": "Valide les variantes proposées par l’IA, puis laisse pagent lancer le test."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium). Offres : Basic 79 € par mois ou 63 € par mois en facturation annuelle (jusqu’à 10 000 visiteurs par mois) ; Growth 199 € par mois ou 159 € par mois en facturation annuelle (jusqu’à 50 000 visiteurs par mois) ; Scale 499 € par mois ou 399 € par mois en facturation annuelle (jusqu’à 100 000 visiteurs par mois). Offre Team à partir de 599 € par mois, facturée sur facture. Essai gratuit de 7 jours, sans carte. Prix hors TVA."
   },
   "palette-fm": {
     "summary_fr": "Coloriseur IA qui transforme des photos noir et blanc en couleurs réalistes, avec plus de 21 filtres réglables.",
@@ -44171,6 +44605,37 @@
       "enterprise"
     ]
   },
+  "signal-by-vouch": {
+    "summary_fr": "Transforme une conversation client enregistrée en campagne complète d’étude de cas : Signal rédige l’étude de cas, découpe les clips vidéo et prépare des posts sociaux fidèles à ta marque, que tu valides.",
+    "description_fr": "Transforme une conversation client enregistrée en campagne complète d’étude de cas : Signal rédige l’étude de cas, découpe les clips vidéo et prépare des posts sociaux fidèles à ta marque, que tu valides.",
+    "features_fr": [
+      "Rédige une étude de cas à partir d’une seule conversation client enregistrée",
+      "Découpe des clips vidéo et prépare des posts sociaux fidèles à la marque",
+      "Tu relis et valides tout avant la mise en ligne",
+      "Offre Signal Lite à 45,04 € par mois ou 403,49 € par an (1 siège)"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre signal.vouchfor.com et lance l’essai gratuit.",
+        "description": "Ouvre signal.vouchfor.com et lance l’essai gratuit.",
+        "links": [
+          {
+            "label": "Signal by Vouch",
+            "url": "https://signal.vouchfor.com/"
+          }
+        ]
+      },
+      {
+        "title": "Enregistre une conversation client dans Signal, ou importe-en une.",
+        "description": "Enregistre une conversation client dans Signal, ou importe-en une."
+      },
+      {
+        "title": "Laisse Signal rédiger l’étude de cas, découper les clips et préparer les posts, puis...",
+        "description": "Laisse Signal rédiger l’étude de cas, découper les clips et préparer les posts, puis valide et partage."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium). Offres : Signal Lite 45,04 € par mois ou 403,49 € par an (1 siège) ; Signal 182,90 € par mois ou 1 653,49 € par an (3 sièges). Offre Enterprise sur demande. Essai gratuit de 14 jours sur chaque offre."
+  },
   "similarweb": {
     "summary_fr": "Analyse du trafic et de l'audience de n'importe quel site.",
     "description_fr": "Similarweb estime le trafic, les sources d'audience, les mots-clés et les performances des sites et applications concurrents. Ses fonctions IA résument les tendances d'un marché et mesurent le trafic venant des assistants IA.",
@@ -50555,6 +51020,37 @@
       "api"
     ]
   },
+  "trotta-mail": {
+    "summary_fr": "Messagerie sécurisée pour agents IA : chaque message est analysé avant qu’un agent puisse le lire (instructions cachées, hameçonnage, programmes malveillants), avec des boîtes d’agent via API, MCP et SDK et une boîte web pour les humains.",
+    "description_fr": "Messagerie sécurisée pour agents IA : chaque message est analysé avant qu’un agent puisse le lire (instructions cachées, hameçonnage, programmes malveillants), avec des boîtes d’agent via API, MCP et SDK et une boîte web pour les humains.",
+    "features_fr": [
+      "Analyse chaque message avant qu’un agent puisse le lire",
+      "Boîtes pour agents via API, serveur MCP et SDK",
+      "Boîte web pour les humains de ton équipe",
+      "Offre Developer à 18,38 € par mois ou 176,47 € par an"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre trotta.email et inscris-toi gratuitement.",
+        "description": "Ouvre trotta.email et inscris-toi gratuitement.",
+        "links": [
+          {
+            "label": "Trotta Mail",
+            "url": "https://trotta.email/"
+          }
+        ]
+      },
+      {
+        "title": "Crée une boîte d’agent en un appel d’API, ou connecte-la via le serveur MCP ou un SDK.",
+        "description": "Crée une boîte d’agent en un appel d’API, ou connecte-la via le serveur MCP ou un SDK."
+      },
+      {
+        "title": "Laisse Trotta analyser le courrier entrant et sortant, puis examine les messages mis en...",
+        "description": "Laisse Trotta analyser le courrier entrant et sortant, puis examine les messages mis en attente."
+      }
+    ],
+    "pricingNote_fr": "Freemium. Une offre gratuite comprend 3 boîtes d’agent et 3 000 e-mails d’agent par mois. Offres : Developer 18,38 € par mois ou 176,47 € par an ; Startup 183,82 € par mois ou 1 764,71 € par an. Offre Enterprise sur demande."
+  },
   "trupeer": {
     "summary_fr": "Outil d’enregistrement d’écran par IA qui transforme des captures brutes en vidéos produit soignées et en guides pas à pas.",
     "description_fr": "Outil d’enregistrement d’écran par IA qui transforme des captures brutes en vidéos produit soignées et en guides pas à pas.",
@@ -53969,6 +54465,37 @@
       "français"
     ],
     "pricingNote_fr": "Consulte waalaxy.com pour les formules et limites actuelles."
+  },
+  "wafflenote": {
+    "summary_fr": "Prise de notes de réunion pour Windows et Mac : enregistre n’importe quel appel sans bot et rédige notes, décisions et tâches, sur ton PC ou dans le cloud, avec un brief avant chaque réunion et une recherche dans toutes tes réunions.",
+    "description_fr": "Prise de notes de réunion pour Windows et Mac : enregistre n’importe quel appel sans bot et rédige notes, décisions et tâches, sur ton PC ou dans le cloud, avec un brief avant chaque réunion et une recherche dans toutes tes réunions.",
+    "features_fr": [
+      "Enregistre n’importe quel appel sans bot dans la réunion",
+      "Rédige notes, décisions et tâches sur ton PC ou dans le cloud",
+      "Brief avant chaque réunion et recherche dans toutes tes réunions",
+      "Offre Pro à 13,79 € par personne et par mois ou 11,03 € par personne et par mois en facturation annuelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Télécharge Wafflenote pour Windows ou Mac.",
+        "description": "Télécharge Wafflenote pour Windows ou Mac.",
+        "links": [
+          {
+            "label": "Wafflenote",
+            "url": "https://www.wafflenote.com/"
+          }
+        ]
+      },
+      {
+        "title": "Laisse-le repérer tes appels Zoom, Teams, Meet ou Slack.",
+        "description": "Laisse-le repérer tes appels Zoom, Teams, Meet ou Slack."
+      },
+      {
+        "title": "Relis les notes, les décisions et les tâches après chaque appel.",
+        "description": "Relis les notes, les décisions et les tâches après chaque appel."
+      }
+    ],
+    "pricingNote_fr": "Outil payant (Premium). Offres : Pro 13,79 € par personne et par mois ou 11,03 € par personne et par mois en facturation annuelle. Tes 3 premières réunions sont gratuites, sans carte."
   },
   "wan": {
     "summary_fr": "Modèles et outils vidéo open d'Alibaba (Wan) pour la génération et l'édition.",

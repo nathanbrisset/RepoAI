@@ -1,0 +1,84 @@
+{
+  "id": "agnost-ai",
+  "name": "Agnost AI",
+  "url": "https://agnost.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Managed evals for AI agents built from production traces: turns real conversations into datasets, writes LLM judges and checks from failures, and keeps evals updated as traffic changes.",
+  "description": "Managed evals for AI agents built from production traces: turns real conversations into datasets, writes LLM judges and checks from failures, and keeps evals updated as traffic changes.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "evals",
+    "observability",
+    "ai-agents",
+    "devtools",
+    "mcp",
+    "llm"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. A free plan with 100,000 events per month and 30 days of history. Plans: Pro 458.64 € per month (5,000,000 events per month). Enterprise plan on annual contract. Every new workspace starts with 14 days of Pro.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/agnost-ai.png",
+  "image": "/screenshots/agnost-ai.webp",
+  "dateAdded": "2026-12-09",
+  "lastVerified": "2026-12-09",
+  "features": [
+    "Turns real production conversations into evaluation datasets",
+    "Writes LLM judges and checks from failures",
+    "Keeps evals up to date as traffic changes",
+    "Pro plan at 458.64 € per month (5,000,000 events per month)"
+  ],
+  "howToUse": [
+    {
+      "title": "Create an Agnost AI workspace.",
+      "description": "Create an Agnost AI workspace.",
+      "links": [
+        {
+          "label": "Agnost AI",
+          "url": "https://agnost.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your agent’s traces through OpenTelemetry or MCP.",
+      "description": "Connect your agent’s traces through OpenTelemetry or MCP."
+    },
+    {
+      "title": "Review and calibrate the judges, then compare prompts and models from the SDK, CLI or CI.",
+      "description": "Review and calibrate the judges, then compare prompts and models from the SDK, CLI or CI."
+    }
+  ],
+  "summary_fr": "Évaluations clé en main pour agents IA, construites à partir des traces de production : transforme les vraies conversations en jeux de données, rédige des juges LLM et des vérifications à partir des échecs, et met les évaluations à jour quand le trafic évolue.",
+  "description_fr": "Évaluations clé en main pour agents IA, construites à partir des traces de production : transforme les vraies conversations en jeux de données, rédige des juges LLM et des vérifications à partir des échecs, et met les évaluations à jour quand le trafic évolue.",
+  "features_fr": [
+    "Transforme les vraies conversations de production en jeux de données d’évaluation",
+    "Rédige des juges LLM et des vérifications à partir des échecs",
+    "Met les évaluations à jour quand le trafic évolue",
+    "Offre Pro à 458,64 € par mois (5 000 000 d’événements par mois)"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un espace de travail Agnost AI.",
+      "description": "Crée un espace de travail Agnost AI.",
+      "links": [
+        {
+          "label": "Agnost AI",
+          "url": "https://agnost.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte les traces de ton agent via OpenTelemetry ou MCP.",
+      "description": "Connecte les traces de ton agent via OpenTelemetry ou MCP."
+    },
+    {
+      "title": "Relis et calibre les juges, puis compare prompts et modèles depuis le SDK, la CLI ou la...",
+      "description": "Relis et calibre les juges, puis compare prompts et modèles depuis le SDK, la CLI ou la CI."
+    }
+  ]
+}

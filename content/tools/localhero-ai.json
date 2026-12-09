@@ -1,0 +1,85 @@
+{
+  "id": "localhero-ai",
+  "name": "Localhero.ai",
+  "url": "https://localhero.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI translation management for product teams: new or changed app strings are translated in the same pull request, using your existing translations, glossary and style guide.",
+  "description": "AI translation management for product teams: new or changed app strings are translated in the same pull request, using your existing translations, glossary and style guide.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "localization",
+    "translation",
+    "github",
+    "devtools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Free forever for open source and side projects (1 project, 250 credits per month). Plans: Starter 26.65 € per month or 266.54 € per year, Growth 72.61 € per month or 726.10 € per year, Professional 321.69 € per month or 3,216.91 € per year. Top-up pack: 500 credits for 17.46 €.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/localhero-ai.png",
+  "image": "/screenshots/localhero-ai.webp",
+  "dateAdded": "2026-12-09",
+  "lastVerified": "2026-12-09",
+  "features": [
+    "Translates new or changed app strings in the same pull request",
+    "Uses your existing translations, glossary and style guide",
+    "GitHub Actions integration and CLI for local development",
+    "Starter plan at 26.65 € per month or 266.54 € per year"
+  ],
+  "howToUse": [
+    {
+      "title": "Open localhero.ai and sign up for free.",
+      "description": "Open localhero.ai and sign up for free.",
+      "links": [
+        {
+          "label": "Localhero.ai",
+          "url": "https://localhero.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your GitHub repository.",
+      "description": "Connect your GitHub repository."
+    },
+    {
+      "title": "Add or change strings, then review the AI translations in the web interface and merge.",
+      "description": "Add or change strings, then review the AI translations in the web interface and merge."
+    }
+  ],
+  "hqCountry": "SE",
+  "hqCountrySource": "import",
+  "summary_fr": "Gestion des traductions par IA pour les équipes produit : les chaînes nouvelles ou modifiées de ton application sont traduites dans la même pull request, en t’appuyant sur tes traductions existantes, ton glossaire et ton guide de style.",
+  "description_fr": "Gestion des traductions par IA pour les équipes produit : les chaînes nouvelles ou modifiées de ton application sont traduites dans la même pull request, en t’appuyant sur tes traductions existantes, ton glossaire et ton guide de style.",
+  "features_fr": [
+    "Traduit les chaînes nouvelles ou modifiées de l’application dans la même pull request",
+    "S’appuie sur tes traductions existantes, ton glossaire et ton guide de style",
+    "Intégration GitHub Actions et CLI pour le développement local",
+    "Offre Starter à 26,65 € par mois ou 266,54 € par an"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre localhero.ai et inscris-toi gratuitement.",
+      "description": "Ouvre localhero.ai et inscris-toi gratuitement.",
+      "links": [
+        {
+          "label": "Localhero.ai",
+          "url": "https://localhero.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte ton dépôt GitHub.",
+      "description": "Connecte ton dépôt GitHub."
+    },
+    {
+      "title": "Ajoute ou modifie des chaînes, puis relis les traductions IA dans l’interface web et...",
+      "description": "Ajoute ou modifie des chaînes, puis relis les traductions IA dans l’interface web et fusionne."
+    }
+  ]
+}

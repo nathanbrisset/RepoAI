@@ -1,0 +1,85 @@
+{
+  "id": "pagent",
+  "name": "pagent",
+  "url": "https://www.pagent.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI Experiment Engineer that runs A/B testing from idea to shipped winner: it researches, builds and checks variants on your live site, runs the test and plans the next one.",
+  "description": "AI Experiment Engineer that runs A/B testing from idea to shipped winner: it researches, builds and checks variants on your live site, runs the test and plans the next one.",
+  "categories": [
+    "marketing"
+  ],
+  "tags": [
+    "marketing",
+    "ab-testing",
+    "cro",
+    "experimentation",
+    "ai-agents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid tool (Premium). Plans: Basic 79 € per month or 63 € per month billed yearly (up to 10,000 visitors per month), Growth 199 € per month or 159 € per month billed yearly (up to 50,000 visitors per month), Scale 499 € per month or 399 € per month billed yearly (up to 100,000 visitors per month). Team plan from 599 € per month, billed by invoice. 7-day free trial, no card needed. Prices excluding VAT.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/pagent.png",
+  "image": "/screenshots/pagent.webp",
+  "dateAdded": "2026-12-09",
+  "lastVerified": "2026-12-09",
+  "features": [
+    "AI that researches, builds and checks test variants on your live site",
+    "Runs the A/B test and ships the winner",
+    "Personalisation for your audiences with behavioural targeting",
+    "Basic plan at 79 € per month or 63 € per month billed yearly (up to 10,000 visitors per month)"
+  ],
+  "howToUse": [
+    {
+      "title": "Open pagent.ai and start the free trial.",
+      "description": "Open pagent.ai and start the free trial.",
+      "links": [
+        {
+          "label": "pagent",
+          "url": "https://www.pagent.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Add the pagent script tag to your site and describe a goal.",
+      "description": "Add the pagent script tag to your site and describe a goal."
+    },
+    {
+      "title": "Approve the variants the AI proposes, then let pagent run the test.",
+      "description": "Approve the variants the AI proposes, then let pagent run the test."
+    }
+  ],
+  "hqCountry": "DE",
+  "hqCountrySource": "import",
+  "summary_fr": "Ingénieur d’expérimentation IA qui pilote les tests A/B de l’idée au gagnant mis en ligne : il fait la recherche, construit et vérifie les variantes sur ton site, lance le test et prépare le suivant.",
+  "description_fr": "Ingénieur d’expérimentation IA qui pilote les tests A/B de l’idée au gagnant mis en ligne : il fait la recherche, construit et vérifie les variantes sur ton site, lance le test et prépare le suivant.",
+  "features_fr": [
+    "IA qui recherche, construit et vérifie les variantes de test sur ton site en production",
+    "Lance le test A/B et met le gagnant en ligne",
+    "Personnalisation pour tes audiences grâce au ciblage comportemental",
+    "Offre Basic à 79 € par mois ou 63 € par mois en facturation annuelle (jusqu’à 10 000 visiteurs par mois)"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre pagent.ai et lance l’essai gratuit.",
+      "description": "Ouvre pagent.ai et lance l’essai gratuit.",
+      "links": [
+        {
+          "label": "pagent",
+          "url": "https://www.pagent.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute la balise script de pagent à ton site et décris un objectif.",
+      "description": "Ajoute la balise script de pagent à ton site et décris un objectif."
+    },
+    {
+      "title": "Valide les variantes proposées par l’IA, puis laisse pagent lancer le test.",
+      "description": "Valide les variantes proposées par l’IA, puis laisse pagent lancer le test."
+    }
+  ]
+}

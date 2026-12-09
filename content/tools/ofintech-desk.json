@@ -1,0 +1,83 @@
+{
+  "id": "ofintech-desk",
+  "name": "OfinTech Desk",
+  "url": "https://ofintech.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Open-source AI accounting workspace where code computes every figure from your books and links it to the ledger entries behind it, with reconciliation, month-end close and forecasts.",
+  "description": "Open-source AI accounting workspace where code computes every figure from your books and links it to the ledger entries behind it, with reconciliation, month-end close and forecasts.",
+  "categories": [
+    "finance"
+  ],
+  "tags": [
+    "accounting",
+    "finance",
+    "open-source",
+    "ai-agents",
+    "automation"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. A free plan with 1 workspace and 1 member; self-hosting is free. Plans: Team 90.99 € per month (3 workspaces, 10 members), Business 228.86 € per month (5 workspaces, 25 members), Firm 22.98 € per workspace per month (for accounting firms, from 10 workspaces). Enterprise plan by agreement.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/ofintech-desk.png",
+  "image": "/screenshots/ofintech-desk.webp",
+  "dateAdded": "2026-12-09",
+  "lastVerified": "2026-12-09",
+  "features": [
+    "Code computes every figure from your books",
+    "Click any figure to see its calculation and the ledger entries behind it",
+    "Reconciliation, month-end close and forecasts",
+    "Team plan at 90.99 € per month (3 workspaces, 10 members)"
+  ],
+  "howToUse": [
+    {
+      "title": "Create an OfinTech Desk account, or self-host it.",
+      "description": "Create an OfinTech Desk account, or self-host it.",
+      "links": [
+        {
+          "label": "OfinTech Desk",
+          "url": "https://ofintech.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your ERP, accounting or bank data.",
+      "description": "Connect your ERP, accounting or bank data."
+    },
+    {
+      "title": "Ask your finance questions and click any figure to check where it comes from.",
+      "description": "Ask your finance questions and click any figure to check where it comes from."
+    }
+  ],
+  "summary_fr": "Espace de travail comptable IA open source où le code calcule chaque chiffre à partir de tes livres et le relie aux écritures correspondantes, avec rapprochement, clôture mensuelle et prévisions.",
+  "description_fr": "Espace de travail comptable IA open source où le code calcule chaque chiffre à partir de tes livres et le relie aux écritures correspondantes, avec rapprochement, clôture mensuelle et prévisions.",
+  "features_fr": [
+    "Le code calcule chaque chiffre à partir de tes livres",
+    "Clique sur un chiffre pour voir son calcul et les écritures qui le justifient",
+    "Rapprochement, clôture mensuelle et prévisions",
+    "Offre Team à 90,99 € par mois (3 espaces de travail, 10 membres)"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte OfinTech Desk, ou installe-le sur ton propre serveur.",
+      "description": "Crée un compte OfinTech Desk, ou installe-le sur ton propre serveur.",
+      "links": [
+        {
+          "label": "OfinTech Desk",
+          "url": "https://ofintech.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte les données de ton ERP, de ta comptabilité ou de ta banque.",
+      "description": "Connecte les données de ton ERP, de ta comptabilité ou de ta banque."
+    },
+    {
+      "title": "Pose tes questions financières et clique sur un chiffre pour contrôler d’où il vient.",
+      "description": "Pose tes questions financières et clique sur un chiffre pour contrôler d’où il vient."
+    }
+  ]
+}
