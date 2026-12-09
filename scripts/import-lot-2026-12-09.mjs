@@ -464,11 +464,19 @@ function howToTitleCheck(tool) {
   return issues
 }
 
-function howToStepsFromStrings(steps, name, url) {
+function howToStepsFromStrings(steps, name, url, titleOverrides) {
   if (!steps?.length) return undefined
+  const overrides = Array.isArray(titleOverrides) ? titleOverrides : []
   const out = steps.map((text, index) => {
     const trimmed = String(text).trim()
-    const title = howToStepTitle(trimmed)
+    const override = String(overrides[index] ?? "").trim()
+    let title = override || howToStepTitle(trimmed)
+    if (title.includes("…") || title.includes("...")) {
+      throw new Error(`How-to title must not end with ellipsis for ${name} step ${index + 1}`)
+    }
+    if (title.length > HOWTO_TITLE_MAX) {
+      throw new Error(`How-to title exceeds ${HOWTO_TITLE_MAX} chars for ${name} step ${index + 1}`)
+    }
     const step = { title, description: trimmed }
     if (index === 0 && url) {
       step.links = [{ label: name, url }]
@@ -720,8 +728,8 @@ function importPack(pack, state) {
     if (featuresFr.some((line) => CURRENCY_LEAK.test(line))) {
       throw new Error(`features_fr must not include non-EUR currency for ${id}`)
     }
-    const howToUse = howToStepsFromStrings(copy.howTo_en, name, url)
-    const howToUseFr = howToStepsFromStrings(copy.howTo_fr, name, url)
+    const howToUse = howToStepsFromStrings(copy.howTo_en, name, url, copy.howToTitle_en)
+    const howToUseFr = howToStepsFromStrings(copy.howTo_fr, name, url, copy.howToTitle_fr)
 
     const tool = {
       id,

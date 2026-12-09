@@ -18,7 +18,7 @@
   ],
   "pricing": {
     "verified": true,
-    "details": "Freemium. A free plan for up to 10 users, free forever. Plans: Pro 5 € per seat per month or 60 € per seat per year, Business 8 € per seat per month or 96 € per seat per year. Yearly prices are billed upfront. Enterprise plan on request.",
+    "details": "Freemium. A free plan for up to 10 users, free forever. Plans: Pro 5 € per seat per month billed yearly or 60 € per seat per year (6 € per active user per month billed monthly), Business 8 € per seat per month billed yearly or 96 € per seat per year (10 € per active user per month billed monthly). Yearly prices are billed upfront. Enterprise plan on request.",
     "model": "freemium",
     "label": "Freemium"
   },
@@ -30,7 +30,7 @@
     "Blocks dangerous commands run by coding agents",
     "Masks secrets on the device before they reach AI providers",
     "Discovers shadow AI across 100+ AI providers",
-    "Pro plan at 5 € per seat per month or 60 € per seat per year"
+    "Pro plan at 5 € per seat per month billed yearly or 60 € per seat per year (6 € per active user per month billed monthly)"
   ],
   "howToUse": [
     {
@@ -58,7 +58,7 @@
     "Bloque les commandes dangereuses lancées par les agents de code",
     "Masque les secrets sur l’appareil avant qu’ils atteignent les fournisseurs d’IA",
     "Repère le shadow AI chez plus de 100 fournisseurs d’IA",
-    "Offre Pro à 5 € par siège et par mois ou 60 € par siège et par an"
+    "Offre Pro à 5 € par siège et par mois en facturation annuelle ou 60 € par siège et par an (6 € par utilisateur actif et par mois en facturation mensuelle)"
   ],
   "howToUse_fr": [
     {
@@ -76,7 +76,7 @@
       "description": "Installe Alesia sur ton navigateur, ton ordinateur, ton IDE ou ta CLI."
     },
     {
-      "title": "Définis tes règles de sortie, d’envoi de fichiers et de données, puis laisse-le bloquer...",
+      "title": "Définis tes règles de données et de sortie, puis laisse Alesia bloquer en local.",
       "description": "Définis tes règles de sortie, d’envoi de fichiers et de données, puis laisse-le bloquer et masquer en local."
     }
   ]

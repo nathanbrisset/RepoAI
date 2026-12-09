@@ -1,6 +1,6 @@
 # Revue — lot hebdo du 9 décembre 2026 (17 outils)
 
-Construit le 09/12/2026 à 16:43 (Paris). 17 outils étudiés (CSV `2026-12-09-lot.csv`), **17 publiables côté fiche, 0 hold**. Les pages d’accueil et de prix ont été relues le 09/12/2026. Aucun commit, rien livré à Dev ni à PM. Taux : 1 € = 1.0880 $ (taux de référence BCE du 09/12/2026, source eurofxref-daily) — taux du jour du lot. Compteur attendu après ce pack : 1 504 + 17 = **1521** (aucun fichier de compteur trouvé dans l’outillage, donc rien à aligner).
+Construit le 09/12/2026 à 17:14 (Paris). 17 outils étudiés (CSV `2026-12-09-lot.csv`), **17 publiables côté fiche, 0 hold**. Les pages d’accueil et de prix ont été relues le 09/12/2026. Aucun commit, rien livré à Dev ni à PM. Taux : 1 € = 1.0880 $ (taux de référence BCE du 09/12/2026, source eurofxref-daily) — taux du jour du lot. Compteur attendu après ce pack : 1 504 + 17 = **1521** (aucun fichier de compteur trouvé dans l’outillage, donc rien à aligner).
 
 ## État par outil
 
@@ -28,7 +28,7 @@ Construit le 09/12/2026 à 16:43 (Paris). 17 outils étudiés (CSV `2026-12-09-l
 
 1. **Taux BCE du 09/12/2026 appliqué (build final).** eurofxref-daily est daté du 09/12/2026 : 1 € = 1.0880 $. Tous les prix convertis depuis l'USD ont été recalculés (2 décimales, half-up). Les € officiels de pagent et Alesia restent tels quels ; Chui reste en palier seul.
 2. **Chui : palier seul (Freemium), aucun montant.** La page tarifs affiche des € pour un visiteur européen et des $ pour un visiteur américain (« Store prices can differ »), donc la devise officielle n’est pas fiable. Plan gratuit durable lu (10 réunions par mois, 30 jours d’historique) → Freemium ; Chui Pro et l’offre entreprise sont décrits sans montant. Les montants de référence restent dans `pricing_usd_official`.
-3. **Premium maintenu (pas de plan gratuit durable) :** Wafflenote (3 premières réunions gratuites = essai), pagent (essai de 7 jours), CLIPZO (essai de 7 jours de Pro), Landbase (1 000 crédits offerts pour démarrer), Signal by Vouch (essai de 14 jours).
+3. **Premium maintenu (pas de plan gratuit durable) :** Wafflenote (3 premières réunions gratuites = essai), pagent (essai de 7 jours), CLIPZO (essai de 7 jours de Pro), Landbase (aucun plan gratuit durable), Signal by Vouch (essai de 14 jours).
 4. **Freemium confirmé :** Trotta Mail, Localhero.ai (gratuit sans limite de durée pour l’open source et les projets perso), Alesia (gratuit jusqu’à 10 utilisateurs), Ante, ArcDemo, OfinTech Desk (offre gratuite et auto-hébergement gratuit), Agnost AI, Morrow (2 sièges), Encoded Brands, HelpRange, Aera (gratuit avec son propre modèle connecté).
 5. **Prix officiels en € gardés tels quels (aucune conversion) :** pagent (hors TVA, mensuel et annuel affiché par mois) et Alesia (par siège ; prix annuels facturés d’avance). Comme le précédent de QA #80 (€ affichés par un sélecteur de devise), ils sont conservés tels que publiés.
 6. **Signal by Vouch :** totaux annuels exacts affichés (439 $ et 1 799 $) ; les équivalents mensuels arrondis de la page (37 $ et 149 $) ne sont pas utilisés.
@@ -38,6 +38,13 @@ Construit le 09/12/2026 à 16:43 (Paris). 17 outils étudiés (CSV `2026-12-09-l
 10. **Slug de Localhero.ai :** `localhero-ai` (décision confirmée). Le PNG de l’agent de capture s’appelle `localheroai.png` ; l’alias le lit et le webp est produit sous `localhero-ai.webp` (logo et webp = id de la fiche).
 11. **Instructions cachées pour agents IA** (jamais suivies, texte non cité, aucun hold proposé) : les domaines **trotta.email**, **localhero.ai**, **getalesia.com**, **helprange.com** et **pagent.ai** en contenaient (pagent.ai publie aussi un `llms.txt`, fichier public non ouvert). Aucun autre domaine à signaler. Elles ne changent ni l’existence des produits ni leurs prix.
 12. **Holds :** aucun.
+
+## Delta QA #82 (09/12/2026, 17:14)
+
+- **M3 — Alesia :** 5 € et 8 € par siège et par mois sont les tarifs en **facturation annuelle** (sélecteur Annual, défaut de la page) ; le sélecteur Monthly affiche **6 €** (Pro) et **10 €** (Business) par utilisateur actif et par mois. Vérifié le 09/12 sur getalesia.com/en/pricing : la capture de la QA (`pr82-official-alesia-monthly.png`) montre le sélecteur Monthly avec 6 € et 10 € ; le HTML statique de la page (état Annual) et les données de traduction du site confirment les libellés « per seat / month », « per active user / month » et « billed monthly in arrears for active users ». Le texte affiché précise maintenant « en facturation annuelle » et ajoute les tarifs mensuels (prix officiels en €, non convertis).
+- **M4 — ArcDemo :** une source officielle donne bien le prix annuel de l’éditeur supplémentaire : le bundle JavaScript du site (`arcdemo.io/assets/index-*.js`, objet de tarifs `Ko.team.seatPrice = {month: 49, year: 39}`) et le texte généré « then $49 per extra editor ($239 and $39 billed annually) ». 39 $ ÷ 1,0880 = **35,85 €** (half-up). Le texte affiché précise donc « 45,04 € en facturation mensuelle ou 35,85 € en facturation annuelle ».
+- **M5 — Landbase :** « 1 000 crédits offerts pour démarrer » retiré du texte affiché (EN et FR). Capture `screenshots/landbase.webp` regardée : aucune mention de crédits offerts, de promo, de popup, de bannière cookies ni de chat (le bouton « Start for free » est un simple appel à l’action).
+
 
 ## Logos
 
@@ -112,7 +119,7 @@ Voir `fx-notes.md`.
 - Capture : centre (x 102→1817, y 0→1072)
 
 ### Alesia (`alesia`)
-- Prix officiels : Official pricing (EUR, getalesia.com/en/pricing, 2026-12-09), kept as published: Free EUR 0 (up to 10 users, free forever); Pro EUR 5 per seat per month or EUR 60 per seat per year billed upfront; Business EUR 8 per seat per month or EUR 96 per seat per year billed upfront; Enterprise custom.
+- Prix officiels : Official pricing (EUR, getalesia.com/en/pricing, 2026-12-09), kept as published: Free EUR 0 (up to 10 users, free forever); Pro EUR 5 per seat per month billed annually (annual billing) or EUR 60 per seat per year billed upfront, EUR 6 per active user per month billed monthly; Business EUR 8 per seat per month billed annually or EUR 96 per seat per year billed upfront, EUR 10 per active user per month billed monthly; Enterprise custom.
 - Category from the CSV (Coding) mapped to the public category Security; alternative Coding & Dev Tools.
 - hqCountry vide
 - Logo : official site icon (SVG, rendered at 128 px)
@@ -132,7 +139,7 @@ Voir `fx-notes.md`.
 - Capture : centre (x 102→1817, y 0→1072)
 
 ### ArcDemo (`arcdemo`)
-- Prix officiels : Official pricing (USD, arcdemo.io/pricing, 2026-12-09): Free $0 (5 demos, 300 AI credits per month); Pro $29 per editor per month, $24 per editor per month billed annually; Team $299 per month (5 editors included, then $49 each), $239 per month billed annually; 14-day Team trial, no card. Annual totals not displayed.
+- Prix officiels : Official pricing (USD, arcdemo.io/pricing, 2026-12-09): Free $0 (5 demos, 300 AI credits per month); Pro $29 per editor per month, $24 per editor per month billed annually; Team $299 per month (5 editors included, then $49 per extra editor billed monthly), $239 per month billed annually (then $39 per extra editor billed annually, from the site's pricing data in its JavaScript bundle); 14-day Team trial, no card. Annual totals not displayed.
 - Annual prices are only given as per-month equivalents (Pro 24, Team 239); no annual total shown, nothing calculated.
 - hqCountry vide
 - Logo : official site icon 180px (touch icon declared in the page, reduced to 128 px, never enlarged)
@@ -141,7 +148,7 @@ Voir `fx-notes.md`.
 ### Landbase (`landbase`)
 - Prix officiels : Official pricing (USD, landbase.com/pricing, 2026-12-09): Personal $49 per month (1,000 credits); Business $499 per month (15,000 credits); Enterprise custom; 1,000 free credits to start (one-time starting offer, not a free plan); monthly plans only.
 - Category from the CSV (Data Processing) mapped to Data & Analytics; alternative Sales & CRM.
-- The 1,000 free credits are a one-time starting offer, not a free plan: Premium.
+- Premium: no durable free plan. The one-time starting offer of free credits was removed from the displayed text (QA #82, M5).
 - hqCountry US : adresse américaine dans le pied de page de la page tarifs (Palo Alto, CA)
 - Logo : official site icon 256px (touch icon declared in the page, reduced to 128 px, never enlarged)
 - Capture : centre (x 102→1817, y 0→1072)

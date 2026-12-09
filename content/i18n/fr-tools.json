@@ -1297,7 +1297,7 @@
         "description": "Connecte les traces de ton agent via OpenTelemetry ou MCP."
       },
       {
-        "title": "Relis et calibre les juges, puis compare prompts et modèles depuis le SDK, la CLI ou la...",
+        "title": "Calibre les juges, puis compare prompts et modèles via SDK, CLI ou CI.",
         "description": "Relis et calibre les juges, puis compare prompts et modèles depuis le SDK, la CLI ou la CI."
       }
     ],
@@ -2183,7 +2183,7 @@
       "Bloque les commandes dangereuses lancées par les agents de code",
       "Masque les secrets sur l’appareil avant qu’ils atteignent les fournisseurs d’IA",
       "Repère le shadow AI chez plus de 100 fournisseurs d’IA",
-      "Offre Pro à 5 € par siège et par mois ou 60 € par siège et par an"
+      "Offre Pro à 5 € par siège et par mois en facturation annuelle ou 60 € par siège et par an (6 € par utilisateur actif et par mois en facturation mensuelle)"
     ],
     "howToUse_fr": [
       {
@@ -2201,11 +2201,11 @@
         "description": "Installe Alesia sur ton navigateur, ton ordinateur, ton IDE ou ta CLI."
       },
       {
-        "title": "Définis tes règles de sortie, d’envoi de fichiers et de données, puis laisse-le bloquer...",
+        "title": "Définis tes règles de données et de sortie, puis laisse Alesia bloquer en local.",
         "description": "Définis tes règles de sortie, d’envoi de fichiers et de données, puis laisse-le bloquer et masquer en local."
       }
     ],
-    "pricingNote_fr": "Freemium. Une offre gratuite jusqu’à 10 utilisateurs, sans limite de durée. Offres : Pro 5 € par siège et par mois ou 60 € par siège et par an ; Business 8 € par siège et par mois ou 96 € par siège et par an. Les prix annuels sont facturés d’avance. Offre Enterprise sur demande."
+    "pricingNote_fr": "Freemium. Une offre gratuite jusqu’à 10 utilisateurs, sans limite de durée. Offres : Pro 5 € par siège et par mois en facturation annuelle ou 60 € par siège et par an (6 € par utilisateur actif et par mois en facturation mensuelle) ; Business 8 € par siège et par mois en facturation annuelle ou 96 € par siège et par an (10 € par utilisateur actif et par mois en facturation mensuelle). Les prix annuels sont facturés d’avance. Offre Enterprise sur demande."
   },
   "alexlegal": {
     "summary_fr": "Conseiller juridique en ligne gratuit avec IA, pour le droit espagnol.",
@@ -3596,11 +3596,11 @@
         "description": "Capture un parcours produit avec l’extension Chrome, ou importe un enregistrement."
       },
       {
-        "title": "Modifie les textes, ajoute des points d’intérêt et un formulaire, puis partage ou intègre...",
+        "title": "Modifie la démo, ajoute hotspots et formulaire, puis partage ou intègre.",
         "description": "Modifie les textes, ajoute des points d’intérêt et un formulaire, puis partage ou intègre la démo."
       }
     ],
-    "pricingNote_fr": "Freemium. Une offre gratuite avec 5 démos et 300 crédits IA par mois. Offres : Pro 26,65 € par éditeur et par mois ou 22,06 € par éditeur et par mois en facturation annuelle ; Team 274,82 € par mois ou 219,67 € par mois en facturation annuelle (5 éditeurs inclus, puis 45,04 € par éditeur supplémentaire). Les lecteurs sont toujours gratuits. Essai gratuit de 14 jours de l’offre Team, sans carte."
+    "pricingNote_fr": "Freemium. Une offre gratuite avec 5 démos et 300 crédits IA par mois. Offres : Pro 26,65 € par éditeur et par mois ou 22,06 € par éditeur et par mois en facturation annuelle ; Team 274,82 € par mois ou 219,67 € par mois en facturation annuelle (5 éditeurs inclus, puis 45,04 € par éditeur supplémentaire en facturation mensuelle ou 35,85 € en facturation annuelle). Les lecteurs sont toujours gratuits. Essai gratuit de 14 jours de l’offre Team, sans carte."
   },
   "arena": {
     "summary_fr": "Classement public des modèles d’IA (ex-LMArena) : tu confrontes deux modèles à l’aveugle et tu votes, gratuitement ; les évaluations entreprise se font sur devis.",
@@ -9468,7 +9468,7 @@
         "description": "Décris ta vidéo en une phrase."
       },
       {
-        "title": "Relis le plan des prises, demande des changements avec tes propres mots, puis génère et...",
+        "title": "Relis le plan des prises, ajuste-le, puis génère et télécharge la vidéo.",
         "description": "Relis le plan des prises, demande des changements avec tes propres mots, puis génère et télécharge."
       }
     ],
@@ -26335,7 +26335,7 @@
         "description": "Demande-lui de rechercher, qualifier et enrichir des entreprises et des contacts."
       }
     ],
-    "pricingNote_fr": "Outil payant (Premium). Offres : Personal 45,04 € par mois (1 000 crédits par mois) ; Business 458,64 € par mois (15 000 crédits par mois). Offre Enterprise sur demande. Chaque nouveau compte reçoit 1 000 crédits offerts pour démarrer, sans carte."
+    "pricingNote_fr": "Outil payant (Premium). Offres : Personal 45,04 € par mois (1 000 crédits par mois) ; Business 458,64 € par mois (15 000 crédits par mois). Offre Enterprise sur demande."
   },
   "landbot": {
     "summary_fr": "Constructeur no-code d’agents et de chatbots IA pour le site web et WhatsApp, avec une offre gratuite durable pour lancer un premier agent.",
@@ -28427,7 +28427,7 @@
         "description": "Connecte ton dépôt GitHub."
       },
       {
-        "title": "Ajoute ou modifie des chaînes, puis relis les traductions IA dans l’interface web et...",
+        "title": "Ajoute ou modifie des chaînes, relis les traductions IA et fusionne.",
         "description": "Ajoute ou modifie des chaînes, puis relis les traductions IA dans l’interface web et fusionne."
       }
     ],
@@ -44630,7 +44630,7 @@
         "description": "Enregistre une conversation client dans Signal, ou importe-en une."
       },
       {
-        "title": "Laisse Signal rédiger l’étude de cas, découper les clips et préparer les posts, puis...",
+        "title": "Laisse Signal préparer l’étude de cas et les posts, puis valide et partage.",
         "description": "Laisse Signal rédiger l’étude de cas, découper les clips et préparer les posts, puis valide et partage."
       }
     ],
@@ -51045,7 +51045,7 @@
         "description": "Crée une boîte d’agent en un appel d’API, ou connecte-la via le serveur MCP ou un SDK."
       },
       {
-        "title": "Laisse Trotta analyser le courrier entrant et sortant, puis examine les messages mis en...",
+        "title": "Laisse Trotta filtrer le courrier, puis examine les messages en attente.",
         "description": "Laisse Trotta analyser le courrier entrant et sortant, puis examine les messages mis en attente."
       }
     ],
