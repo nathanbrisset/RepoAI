@@ -1,0 +1,85 @@
+{
+  "id": "statsraven",
+  "name": "StatsRaven",
+  "url": "https://statsraven.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Self-hosted analytics that collects server logs, web visits, product events and agent traces on your own server and answers questions in chat and over MCP.",
+  "description": "Self-hosted analytics that collects server logs, web visits, product events and agent traces on your own server and answers questions in chat and over MCP.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "analytics",
+    "self-hosted",
+    "mcp",
+    "chat",
+    "observability"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Free for one project, with no event quota. Plans: Core 45.78 € one-time. Core covers 3 projects and includes 1 year of updates. Add-ons: project pack 27.09 €, alerts 27.09 €, sharing 17.75 €. Updates after the first year 17.75 € per year, plus 4.67 € for each project pack. 30-day free trial of everything, no card. Plus VAT.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/statsraven.png",
+  "image": "/screenshots/statsraven.webp",
+  "dateAdded": "2026-12-16",
+  "lastVerified": "2026-12-16",
+  "features": [
+    "Collects server logs, web visits, product events and agent traces on your own server",
+    "Answers questions in chat and over MCP",
+    "One-time license, with no monthly bill and no event quota",
+    "Core plan at 45.78 € one-time"
+  ],
+  "howToUse": [
+    {
+      "title": "Open statsraven.com and install StatsRaven on your server by following the docs.",
+      "description": "Open statsraven.com and install StatsRaven on your server by following the docs.",
+      "links": [
+        {
+          "label": "StatsRaven",
+          "url": "https://statsraven.com/"
+        }
+      ]
+    },
+    {
+      "title": "Point your site, logs or product events to it.",
+      "description": "Point your site, logs or product events to it."
+    },
+    {
+      "title": "Ask questions in plain words in the chat, or from Claude or Cursor through MCP.",
+      "description": "Ask questions in plain words in the chat, or from Claude or Cursor through MCP."
+    }
+  ],
+  "hqCountry": "ES",
+  "hqCountrySource": "import",
+  "summary_fr": "Analytique auto-hébergée qui collecte journaux serveur, visites web, événements produit et traces d’agents sur ton propre serveur et répond aux questions en chat et via MCP.",
+  "description_fr": "Analytique auto-hébergée qui collecte journaux serveur, visites web, événements produit et traces d’agents sur ton propre serveur et répond aux questions en chat et via MCP.",
+  "features_fr": [
+    "Collecte journaux serveur, visites web, événements produit et traces d’agents sur ton propre serveur",
+    "Répond aux questions en chat et via MCP",
+    "Licence en paiement unique, sans facture mensuelle ni quota d’événements",
+    "Offre Core à 45,78 € en paiement unique"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre statsraven.com et installe StatsRaven sur ton serveur en suivant la documentation.",
+      "description": "Ouvre statsraven.com et installe StatsRaven sur ton serveur en suivant la documentation.",
+      "links": [
+        {
+          "label": "StatsRaven",
+          "url": "https://statsraven.com/"
+        }
+      ]
+    },
+    {
+      "title": "Dirige ton site, tes journaux ou tes événements produit vers lui.",
+      "description": "Dirige ton site, tes journaux ou tes événements produit vers lui."
+    },
+    {
+      "title": "Pose tes questions avec tes mots dans le chat, ou depuis Claude ou Cursor via MCP.",
+      "description": "Pose tes questions avec tes mots dans le chat, ou depuis Claude ou Cursor via MCP."
+    }
+  ]
+}

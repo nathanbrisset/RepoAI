@@ -13,7 +13,6 @@ const fieldAllowPath = path.join(root, "scripts/prebuild/pricing-amount-sanity-f
 
 /** `${slug}:${field}:${normalizedAmountOrMarker}:${rule}` → reason (amount-level only; no sub-1000 high-eur). */
 const DEFAULT_AMOUNT_EXEMPTIONS = {
-  "kleos:pricingNote_fr:45241:high-eur": "Enterprise annual list in Contenu note",
   "twenty:pricingNote_fr:45241:high-eur": "Enterprise annual list in Contenu note",
   "amboss:pricingNote_fr:1085:high-eur": "Student Life list in Contenu note",
   "adside:features_fr[2]:2280:high-eur": "Managed tier list 2280 €/mo in note",
