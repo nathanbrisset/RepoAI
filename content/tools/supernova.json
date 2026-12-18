@@ -1,0 +1,83 @@
+{
+  "id": "supernova",
+  "name": "Supernova",
+  "url": "https://www.supernova.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Design system management and AI code-generation platform turning Figma tokens and components into production frontend code.",
+  "description": "Design system management and AI code-generation platform turning Figma tokens and components into production frontend code.",
+  "categories": [
+    "design"
+  ],
+  "tags": [
+    "design-system",
+    "design",
+    "figma",
+    "code-generation",
+    "documentation"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Team plans starting from 185.91 €/month; custom Enterprise pricing.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/supernova.png",
+  "image": "/screenshots/supernova.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "End-to-end design system platform syncing Figma tokens and components directly to code",
+    "Automated multi-platform code pipelines generating React, CSS, Swift, and Flutter outputs",
+    "Customizable interactive documentation portals with live component sandboxes",
+    "AI-assisted design system governance and agent-ready token delivery"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your Figma design libraries and Git repositories to Supernova.",
+      "description": "Connect your Figma design libraries and Git repositories to Supernova.",
+      "links": [
+        {
+          "label": "Supernova",
+          "url": "https://www.supernova.io/"
+        }
+      ]
+    },
+    {
+      "title": "Configure token exporters and documentation pages for your components.",
+      "description": "Configure token exporters and documentation pages for your components."
+    },
+    {
+      "title": "Automate pull requests whenever design tokens or components are updated.",
+      "description": "Automate pull requests whenever design tokens or components are updated."
+    }
+  ],
+  "summary_fr": "Plateforme de gestion de design systems et génération de code IA transformant tokens et composants Figma en code frontend.",
+  "description_fr": "Plateforme de gestion de design systems et génération de code IA transformant tokens et composants Figma en code frontend.",
+  "features_fr": [
+    "Plateforme complète de design system synchronisant tokens et composants Figma directement vers le code",
+    "Pipelines de code automatisés générant des sorties React, CSS, Swift et Flutter",
+    "Portails de documentation interactifs personnalisables avec bacs à sable de composants",
+    "Gouvernance de design system assistée par IA et diffusion de tokens prête pour les agents"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte tes bibliothèques Figma et tes dépôts Git à Supernova.",
+      "description": "Connecte tes bibliothèques Figma et tes dépôts Git à Supernova.",
+      "links": [
+        {
+          "label": "Supernova",
+          "url": "https://www.supernova.io/"
+        }
+      ]
+    },
+    {
+      "title": "Configure les exportateurs de tokens et les pages de documentation de tes composants.",
+      "description": "Configure les exportateurs de tokens et les pages de documentation de tes composants."
+    },
+    {
+      "title": "Automatise les pull requests dès qu'un token ou un composant évolue.",
+      "description": "Automatise les pull requests dès qu'un token ou un composant évolue."
+    }
+  ]
+}

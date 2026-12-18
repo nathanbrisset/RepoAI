@@ -1,0 +1,85 @@
+{
+  "id": "fivetran",
+  "name": "Fivetran",
+  "url": "https://www.fivetran.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Automated ELT data movement platform syncing 500+ SaaS and database sources into cloud warehouses for BI and AI pipelines.",
+  "description": "Automated ELT data movement platform syncing 500+ SaaS and database sources into cloud warehouses for BI and AI pipelines.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data",
+    "etl",
+    "automation",
+    "analytics",
+    "cloud"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €, up to 500K monthly active rows); free trial available; usage-based paid plans starting around 14.84 € to 20.61 €/unit.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/fivetran.png",
+  "image": "/screenshots/fivetran.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Automated ELT data pipelines with over 500 pre-built SaaS, database, and event connectors",
+    "Automatic schema drift handling and incremental syncs into Snowflake, BigQuery, and Databricks",
+    "Built-in dbt transformations and data governance controls for enterprise teams",
+    "High-reliability change data capture with alerting and lineage visibility"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your destination data warehouse or lakehouse in the Fivetran dashboard.",
+      "description": "Connect your destination data warehouse or lakehouse in the Fivetran dashboard.",
+      "links": [
+        {
+          "label": "Fivetran",
+          "url": "https://www.fivetran.com/"
+        }
+      ]
+    },
+    {
+      "title": "Select your source apps or databases and authorize secure read access.",
+      "description": "Select your source apps or databases and authorize secure read access."
+    },
+    {
+      "title": "Set the sync frequency and let Fivetran maintain normalized tables automatically.",
+      "description": "Set the sync frequency and let Fivetran maintain normalized tables automatically."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme ELT automatisée synchronisant plus de 500 sources SaaS et bases de données vers tes entrepôts cloud pour BI et IA.",
+  "description_fr": "Plateforme ELT automatisée synchronisant plus de 500 sources SaaS et bases de données vers tes entrepôts cloud pour BI et IA.",
+  "features_fr": [
+    "Pipelines ELT automatisés dotés de plus de 500 connecteurs SaaS, bases de données et événements",
+    "Gestion automatique des évolutions de schéma et synchronisations incrémentales vers Snowflake, BigQuery et Databricks",
+    "Transformations dbt intégrées et contrôles de gouvernance des données pour les équipes",
+    "Capture de données modifiées (CDC) fiable avec alertes et visibilité sur le lignage"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte ton entrepôt de données ou lakehouse cible dans le tableau de bord Fivetran.",
+      "description": "Connecte ton entrepôt de données ou lakehouse cible dans le tableau de bord Fivetran.",
+      "links": [
+        {
+          "label": "Fivetran",
+          "url": "https://www.fivetran.com/"
+        }
+      ]
+    },
+    {
+      "title": "Sélectionne tes applications ou bases sources et autorise l'accès en lecture sécurisé.",
+      "description": "Sélectionne tes applications ou bases sources et autorise l'accès en lecture sécurisé."
+    },
+    {
+      "title": "Définis la fréquence de synchro et laisse Fivetran maintenir des tables propres.",
+      "description": "Définis la fréquence de synchro et laisse Fivetran maintenir des tables propres."
+    }
+  ]
+}

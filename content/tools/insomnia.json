@@ -1,0 +1,85 @@
+{
+  "id": "insomnia",
+  "name": "Insomnia",
+  "url": "https://insomnia.rest/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Collaborative API design, debugging, and testing client by Kong supporting REST, GraphQL, gRPC, and AI-assisted API workflows.",
+  "description": "Collaborative API design, debugging, and testing client by Kong supporting REST, GraphQL, gRPC, and AI-assisted API workflows.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "api",
+    "developer-tools",
+    "testing",
+    "coding",
+    "collaboration"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Hobby Free forever (0 €); Pro 11.21 €/user/month billed monthly (9.34 €/user/month billed annually); Enterprise 42.04 €/user/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/insomnia.png",
+  "image": "/screenshots/insomnia.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Desktop API client supporting REST, GraphQL, gRPC, WebSockets, and Server-Sent Events",
+    "OpenAPI specification design, linting, and automated mock server generation",
+    "Git-synced collections, local scratch pad, and secure end-to-end encrypted cloud sync",
+    "AI-assisted test generation and native Kong Gateway integration"
+  ],
+  "howToUse": [
+    {
+      "title": "Download Insomnia and import an OpenAPI spec, cURL command, or Postman collection.",
+      "description": "Download Insomnia and import an OpenAPI spec, cURL command, or Postman collection.",
+      "links": [
+        {
+          "label": "Insomnia",
+          "url": "https://insomnia.rest/"
+        }
+      ]
+    },
+    {
+      "title": "Configure environment variables and send test requests across your API endpoints.",
+      "description": "Configure environment variables and send test requests across your API endpoints."
+    },
+    {
+      "title": "Add automated assertions and sync collections with your team via Git or cloud.",
+      "description": "Add automated assertions and sync collections with your team via Git or cloud."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Client collaboratif de conception, débogage et test d’API (REST, GraphQL, gRPC) par Kong avec assistance IA.",
+  "description_fr": "Client collaboratif de conception, débogage et test d’API (REST, GraphQL, gRPC) par Kong avec assistance IA.",
+  "features_fr": [
+    "Client API de bureau prenant en charge REST, GraphQL, gRPC, WebSockets et SSE",
+    "Conception de spécifications OpenAPI, vérification syntaxique et génération de serveurs mock",
+    "Collections synchronisées via Git, mode local et synchronisation cloud chiffrée",
+    "Génération de tests assistée par IA et intégration native avec Kong Gateway"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Télécharge Insomnia et importe une spec OpenAPI, une commande cURL ou une collection.",
+      "description": "Télécharge Insomnia et importe une spec OpenAPI, une commande cURL ou une collection.",
+      "links": [
+        {
+          "label": "Insomnia",
+          "url": "https://insomnia.rest/"
+        }
+      ]
+    },
+    {
+      "title": "Configure tes variables d'environnement et envoie des requêtes de test vers tes endpoints.",
+      "description": "Configure tes variables d'environnement et envoie des requêtes de test vers tes endpoints."
+    },
+    {
+      "title": "Ajoute des assertions automatisées et synchronise tes collections via Git ou le cloud.",
+      "description": "Ajoute des assertions automatisées et synchronise tes collections via Git ou le cloud."
+    }
+  ]
+}

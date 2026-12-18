@@ -1,0 +1,83 @@
+{
+  "id": "sketch",
+  "name": "Sketch",
+  "url": "https://www.sketch.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Native macOS UI/UX vector design platform with collaborative cloud handoff, prototyping, and AI design workflow plugins.",
+  "description": "Native macOS UI/UX vector design platform with collaborative cloud handoff, prototyping, and AI design workflow plugins.",
+  "categories": [
+    "design"
+  ],
+  "tags": [
+    "design",
+    "ui",
+    "prototyping",
+    "design-system",
+    "collaboration"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Standard 11.21 €/editor/month billed monthly (112.11 €/year); Business 22.42 €/editor/month; Enterprise 41.11 €/editor/month.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/sketch.png",
+  "image": "/screenshots/sketch.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Native macOS vector UI design and interactive prototyping application",
+    "Real-time multi-user collaboration, shared component libraries, and design tokens",
+    "Browser-based workspace for developer handoff, CSS inspection, and stakeholder comments",
+    "Offline-capable local files paired with a rich ecosystem of design plugins"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the Sketch macOS app and create a new artboard or import a UI library.",
+      "description": "Install the Sketch macOS app and create a new artboard or import a UI library.",
+      "links": [
+        {
+          "label": "Sketch",
+          "url": "https://www.sketch.com/"
+        }
+      ]
+    },
+    {
+      "title": "Design screens with reusable symbols, styles, and interactive prototype links.",
+      "description": "Design screens with reusable symbols, styles, and interactive prototype links."
+    },
+    {
+      "title": "Sync to your Sketch workspace so developers can inspect specs and export assets.",
+      "description": "Sync to your Sketch workspace so developers can inspect specs and export assets."
+    }
+  ],
+  "summary_fr": "Plateforme native macOS de design vectoriel UI/UX avec prototypage, partage cloud et plugins de workflows IA.",
+  "description_fr": "Plateforme native macOS de design vectoriel UI/UX avec prototypage, partage cloud et plugins de workflows IA.",
+  "features_fr": [
+    "Application native macOS de design d'interface vectoriel et de prototypage interactif",
+    "Collaboration multi-utilisateurs en temps réel, bibliothèques de composants et design tokens partagés",
+    "Espace web pour le handoff développeur, l'inspection CSS et les commentaires d'équipe",
+    "Fichiers locaux utilisables hors ligne enrichis par un vaste écosystème de plugins"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe Sketch sur macOS et crée un artboard ou importe une bibliothèque UI.",
+      "description": "Installe Sketch sur macOS et crée un artboard ou importe une bibliothèque UI.",
+      "links": [
+        {
+          "label": "Sketch",
+          "url": "https://www.sketch.com/"
+        }
+      ]
+    },
+    {
+      "title": "Conçois tes écrans avec des symboles réutilisables, des styles et des liens de prototype.",
+      "description": "Conçois tes écrans avec des symboles réutilisables, des styles et des liens de prototype."
+    },
+    {
+      "title": "Synchronise vers Sketch pour que les devs inspectent les specs et exportent les assets.",
+      "description": "Synchronise vers Sketch pour que les devs inspectent les specs et exportent les assets."
+    }
+  ]
+}

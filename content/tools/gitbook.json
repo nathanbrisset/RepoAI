@@ -1,0 +1,83 @@
+{
+  "id": "gitbook",
+  "name": "GitBook",
+  "url": "https://www.gitbook.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Technical documentation platform with GitBook AI Assistant for instant semantic answers, content drafting, and Git sync.",
+  "description": "Technical documentation platform with GitBook AI Assistant for instant semantic answers, content drafting, and Git sync.",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "documentation",
+    "knowledge-base",
+    "developer-tools",
+    "api",
+    "collaboration"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €); Premium 60.72 €/site/month (plus 11.21 €/user/month); Ultimate 232.62 €/site/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/gitbook.png",
+  "image": "/screenshots/gitbook.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Modern technical documentation platform with block-based editing and clean public portals",
+    "Bidirectional GitHub and GitLab Git Sync for docs-as-code engineering workflows",
+    "Built-in OpenAPI interactive API reference blocks and AI-powered documentation search",
+    "Change requests, live multiplayer editing, custom domains, and reader feedback analytics"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a GitBook space and optionally link a GitHub or GitLab repository for Git Sync.",
+      "description": "Create a GitBook space and optionally link a GitHub or GitLab repository for Git Sync.",
+      "links": [
+        {
+          "label": "GitBook",
+          "url": "https://www.gitbook.com/"
+        }
+      ]
+    },
+    {
+      "title": "Author guides, embed OpenAPI specs, and review updates through change requests.",
+      "description": "Author guides, embed OpenAPI specs, and review updates through change requests."
+    },
+    {
+      "title": "Publish your branded documentation site with AI search enabled for users.",
+      "description": "Publish your branded documentation site with AI search enabled for users."
+    }
+  ],
+  "summary_fr": "Plateforme de documentation technique avec GitBook AI Assistant pour réponses sémantiques, rédaction et synchronisation Git.",
+  "description_fr": "Plateforme de documentation technique avec GitBook AI Assistant pour réponses sémantiques, rédaction et synchronisation Git.",
+  "features_fr": [
+    "Plateforme moderne de documentation technique avec éditeur par blocs et portails publics soignés",
+    "Synchronisation bidirectionnelle GitHub et GitLab pour les workflows docs-as-code",
+    "Blocs de référence API OpenAPI interactifs et recherche documentaire assistée par IA",
+    "Demandes de modification, édition collaborative en direct, domaines personnalisés et analytique"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un espace GitBook et connecte éventuellement un dépôt GitHub ou GitLab en Git Sync.",
+      "description": "Crée un espace GitBook et connecte éventuellement un dépôt GitHub ou GitLab en Git Sync.",
+      "links": [
+        {
+          "label": "GitBook",
+          "url": "https://www.gitbook.com/"
+        }
+      ]
+    },
+    {
+      "title": "Rédige tes guides, intègre tes specs OpenAPI et valide via change requests.",
+      "description": "Rédige tes guides, intègre tes specs OpenAPI et valide via change requests."
+    },
+    {
+      "title": "Publie ton site de documentation personnalisé avec la recherche IA activée.",
+      "description": "Publie ton site de documentation personnalisé avec la recherche IA activée."
+    }
+  ]
+}

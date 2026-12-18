@@ -1,0 +1,83 @@
+{
+  "id": "mux",
+  "name": "Mux",
+  "url": "https://www.mux.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Developer video streaming API and analytics infrastructure with AI auto-generated captions, chapters, and video-to-LLM workflows.",
+  "description": "Developer video streaming API and analytics infrastructure with AI auto-generated captions, chapters, and video-to-LLM workflows.",
+  "categories": [
+    "video"
+  ],
+  "tags": [
+    "video",
+    "api",
+    "streaming",
+    "developer-tools",
+    "analytics"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Starter 18.68 €/month (usage tiers from 93.42 €/month; Media and Enterprise plans 467.12 € to 934.23 €/month).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/mux.png",
+  "image": "/screenshots/mux.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Developer-first Video API for on-demand streaming, live broadcasting, and instant transcoding",
+    "Automatic adaptive bitrate HLS delivery, thumbnail generation, and AI auto-captions",
+    "Mux Data real-time QoE monitoring tracking startup time, rebuffering, and playback errors",
+    "Drop-in Mux Player components for React, web, iOS, and Android apps"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Mux API token and ingest a video asset or configure a live RTMP stream.",
+      "description": "Create a Mux API token and ingest a video asset or configure a live RTMP stream.",
+      "links": [
+        {
+          "label": "Mux",
+          "url": "https://www.mux.com/"
+        }
+      ]
+    },
+    {
+      "title": "Embed Mux Player in your frontend using the returned playback ID.",
+      "description": "Embed Mux Player in your frontend using the returned playback ID."
+    },
+    {
+      "title": "Track viewer playback quality and engagement metrics inside Mux Data.",
+      "description": "Track viewer playback quality and engagement metrics inside Mux Data."
+    }
+  ],
+  "summary_fr": "API vidéo et analytique pour développeurs intégrant sous-titres IA automatiques, chapitrage et workflows vidéo-LLM.",
+  "description_fr": "API vidéo et analytique pour développeurs intégrant sous-titres IA automatiques, chapitrage et workflows vidéo-LLM.",
+  "features_fr": [
+    "API vidéo orientée développeurs pour le streaming à la demande, le direct et le transcodage instantané",
+    "Diffusion HLS à débit adaptatif, génération de miniatures et sous-titres automatiques par IA",
+    "Supervision QoE temps réel Mux Data mesurant temps de démarrage, mise en mémoire tampon et erreurs",
+    "Lecteur Mux Player prêt à intégrer dans tes applications React, web, iOS et Android"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un jeton API Mux et ingère une vidéo ou configure un flux live RTMP.",
+      "description": "Crée un jeton API Mux et ingère une vidéo ou configure un flux live RTMP.",
+      "links": [
+        {
+          "label": "Mux",
+          "url": "https://www.mux.com/"
+        }
+      ]
+    },
+    {
+      "title": "Intègre Mux Player dans ton frontend à l'aide de l'identifiant de lecture renvoyé.",
+      "description": "Intègre Mux Player dans ton frontend à l'aide de l'identifiant de lecture renvoyé."
+    },
+    {
+      "title": "Suis la qualité de lecture et l'engagement des spectateurs dans Mux Data.",
+      "description": "Suis la qualité de lecture et l'engagement des spectateurs dans Mux Data."
+    }
+  ]
+}

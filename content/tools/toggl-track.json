@@ -1,0 +1,85 @@
+{
+  "id": "toggl-track",
+  "name": "Toggl Track",
+  "url": "https://toggl.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Time tracking and profitability analytics platform with AI timesheet suggestions, project forecasting, and billing reports.",
+  "description": "Time tracking and profitability analytics platform with AI timesheet suggestions, project forecasting, and billing reports.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "scheduling",
+    "productivity",
+    "reporting",
+    "teams",
+    "analytics"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €); free trial available; Starter 8.41 €/user/month; Premium 14.95 € to 16.82 €/user/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/toggl-track.png",
+  "image": "/screenshots/toggl-track.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "One-click time tracking across web, desktop, mobile apps, and browser extensions",
+    "Automated background timeline tracking, idle detection, and calendar integrations",
+    "Project profitability reports, billable rates, and team capacity forecasting",
+    "100+ native integrations with Jira, Asana, Notion, Linear, and accounting tools"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Toggl Track workspace and set up your clients, projects, and billable rates.",
+      "description": "Create a Toggl Track workspace and set up your clients, projects, and billable rates.",
+      "links": [
+        {
+          "label": "Toggl Track",
+          "url": "https://toggl.com/"
+        }
+      ]
+    },
+    {
+      "title": "Start timers with one click from the web app, desktop widget, or browser extension.",
+      "description": "Start timers with one click from the web app, desktop widget, or browser extension."
+    },
+    {
+      "title": "Export clean timesheet and profitability reports for billing and capacity planning.",
+      "description": "Export clean timesheet and profitability reports for billing and capacity planning."
+    }
+  ],
+  "hqCountry": "EE",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme de suivi du temps et rentabilité intégrant suggestions IA de feuilles de temps, prévisions et rapports de facturation.",
+  "description_fr": "Plateforme de suivi du temps et rentabilité intégrant suggestions IA de feuilles de temps, prévisions et rapports de facturation.",
+  "features_fr": [
+    "Suivi du temps en un clic sur le web, bureau, mobile et extensions navigateur",
+    "Chronologie automatique en arrière-plan, détection d'inactivité et synchronisation calendrier",
+    "Rapports de rentabilité projet, taux facturables et prévision de charge d'équipe",
+    "Plus de 100 intégrations natives avec Jira, Asana, Notion, Linear et outils comptables"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un espace Toggl Track et configure tes clients, projets et taux facturables.",
+      "description": "Crée un espace Toggl Track et configure tes clients, projets et taux facturables.",
+      "links": [
+        {
+          "label": "Toggl Track",
+          "url": "https://toggl.com/"
+        }
+      ]
+    },
+    {
+      "title": "Démarre un chrono en un clic depuis l'app web, le bureau ou l'extension navigateur.",
+      "description": "Démarre un chrono en un clic depuis l'app web, le bureau ou l'extension navigateur."
+    },
+    {
+      "title": "Exporte tes feuilles de temps et rapports de rentabilité pour la facturation.",
+      "description": "Exporte tes feuilles de temps et rapports de rentabilité pour la facturation."
+    }
+  ]
+}

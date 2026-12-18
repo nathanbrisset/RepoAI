@@ -1,0 +1,85 @@
+{
+  "id": "uploadcare",
+  "name": "Uploadcare",
+  "url": "https://uploadcare.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "End-to-end file and image pipeline API featuring AI object recognition, smart cropping, and automated CDN delivery.",
+  "description": "End-to-end file and image pipeline API featuring AI object recognition, smart cropping, and automated CDN delivery.",
+  "categories": [
+    "image"
+  ],
+  "tags": [
+    "image",
+    "api",
+    "cloud",
+    "developer-tools",
+    "automation"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free tier (0 €); Pro 73.80 €/month billed monthly (61.66 €/month billed annually); Business 155.08 €/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/uploadcare.png",
+  "image": "/screenshots/uploadcare.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "End-to-end file uploading, media processing, and global CDN delivery infrastructure",
+    "Customizable file uploader widget supporting drag-and-drop, camera, and cloud sources",
+    "On-the-fly image optimization, adaptive delivery, background removal, and virus scanning",
+    "Developer-friendly REST APIs, webhooks, and framework integrations for React, Vue, and Next.js"
+  ],
+  "howToUse": [
+    {
+      "title": "Create an Uploadcare project and drop the file uploader widget into your frontend.",
+      "description": "Create an Uploadcare project and drop the file uploader widget into your frontend.",
+      "links": [
+        {
+          "label": "Uploadcare",
+          "url": "https://uploadcare.com/"
+        }
+      ]
+    },
+    {
+      "title": "Enable automatic image optimization, smart cropping, or malware scanning rules.",
+      "description": "Enable automatic image optimization, smart cropping, or malware scanning rules."
+    },
+    {
+      "title": "Deliver processed files globally using Uploadcare CDN URLs in your app.",
+      "description": "Deliver processed files globally using Uploadcare CDN URLs in your app."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "API complète de gestion et transformation d’images offrant reconnaissance d’objets IA, recadrage intelligent et CDN.",
+  "description_fr": "API complète de gestion et transformation d’images offrant reconnaissance d’objets IA, recadrage intelligent et CDN.",
+  "features_fr": [
+    "Infrastructure complète d'upload de fichiers, traitement média et diffusion CDN mondiale",
+    "Widget d'import personnalisable gérant glisser-déposer, caméra et sources cloud",
+    "Optimisation d'images à la volée, livraison adaptative, détourage et analyse antivirus",
+    "API REST, webhooks et intégrations prêtes pour React, Vue et Next.js"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un projet Uploadcare et intègre le widget d'upload dans ton frontend.",
+      "description": "Crée un projet Uploadcare et intègre le widget d'upload dans ton frontend.",
+      "links": [
+        {
+          "label": "Uploadcare",
+          "url": "https://uploadcare.com/"
+        }
+      ]
+    },
+    {
+      "title": "Active l'optimisation automatique d'images, le recadrage intelligent ou le scan antivirus.",
+      "description": "Active l'optimisation automatique d'images, le recadrage intelligent ou le scan antivirus."
+    },
+    {
+      "title": "Diffuse tes fichiers traités partout dans le monde via les URL CDN Uploadcare.",
+      "description": "Diffuse tes fichiers traités partout dans le monde via les URL CDN Uploadcare."
+    }
+  ]
+}
