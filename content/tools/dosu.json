@@ -1,0 +1,84 @@
+{
+  "id": "dosu",
+  "name": "Dosu",
+  "url": "https://dosu.dev/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI engineering teammate that triages GitHub issues, answers codebase questions, and keeps technical docs up to date.",
+  "description": "AI engineering teammate that triages GitHub issues, answers codebase questions, and keeps technical docs up to date.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "documentation",
+    "ai-agents",
+    "devtools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Free tier for public repositories; Pro 14.95 € per month (179.37 € per year billed annually).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/dosu.png",
+  "image": "/screenshots/dosu.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Agent productivity platform for developers",
+    "Helps maintain documentation and answer questions on GitHub",
+    "Free tier for public repositories",
+    "Pro at 14.95 € per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open dosu.dev and connect your GitHub repository.",
+      "description": "Open dosu.dev and connect your GitHub repository.",
+      "links": [
+        {
+          "label": "Dosu",
+          "url": "https://dosu.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Let Dosu index your code and docs.",
+      "description": "Let Dosu index your code and docs."
+    },
+    {
+      "title": "Use Dosu to answer issues and keep documentation up to date.",
+      "description": "Use Dosu to answer issues and keep documentation up to date."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Coéquipier IA pour équipes techniques qui trie les issues GitHub, répond aux questions sur le code et maintient la documentation.",
+  "description_fr": "Coéquipier IA pour équipes techniques qui trie les issues GitHub, répond aux questions sur le code et maintient la documentation.",
+  "features_fr": [
+    "Plateforme de productivité agentique pour les développeurs",
+    "Aide à maintenir la documentation et à répondre aux questions sur GitHub",
+    "Offre gratuite pour les dépôts publics",
+    "Pro à 14,95 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre dosu.dev et connecte ton dépôt GitHub.",
+      "description": "Ouvre dosu.dev et connecte ton dépôt GitHub.",
+      "links": [
+        {
+          "label": "Dosu",
+          "url": "https://dosu.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Laisse Dosu indexer ton code et ta documentation.",
+      "description": "Laisse Dosu indexer ton code et ta documentation."
+    },
+    {
+      "title": "Utilise Dosu pour répondre aux issues et garder la documentation à jour.",
+      "description": "Utilise Dosu pour répondre aux issues et garder la documentation à jour."
+    }
+  ]
+}

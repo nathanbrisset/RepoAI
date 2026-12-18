@@ -1,0 +1,82 @@
+{
+  "id": "reducto",
+  "name": "Reducto",
+  "url": "https://reducto.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "High-accuracy AI document parsing API converting complex PDFs, tables, and scanned files into LLM-ready structured JSON.",
+  "description": "High-accuracy AI document parsing API converting complex PDFs, tables, and scanned files into LLM-ready structured JSON.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data-processing",
+    "document-ai",
+    "ocr",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Free starter usage worth 140.13 € (pay-as-you-go Parse, Extract, and Edit APIs); Growth and Enterprise plans for higher volumes.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/reducto.png",
+  "image": "/screenshots/reducto.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Converts complex PDFs, tables, and scanned files into structured data",
+    "High-accuracy document parsing API for LLM pipelines",
+    "Free starter usage worth 140.13 €",
+    "Growth and Enterprise plans for higher volumes"
+  ],
+  "howToUse": [
+    {
+      "title": "Open reducto.ai and create an account to get an API key.",
+      "description": "Open reducto.ai and create an account to get an API key.",
+      "links": [
+        {
+          "label": "Reducto",
+          "url": "https://reducto.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Send a document to the Parse or Extract API.",
+      "description": "Send a document to the Parse or Extract API."
+    },
+    {
+      "title": "Use the structured output in your application.",
+      "description": "Use the structured output in your application."
+    }
+  ],
+  "summary_fr": "API IA de parsing documentaire haute précision convertissant PDF complexes, tableaux et scans en JSON structuré pour LLM.",
+  "description_fr": "API IA de parsing documentaire haute précision convertissant PDF complexes, tableaux et scans en JSON structuré pour LLM.",
+  "features_fr": [
+    "Convertit des PDF complexes, des tableaux et des fichiers scannés en données structurées",
+    "API de parsing documentaire haute précision pour les pipelines LLM",
+    "Usage de départ gratuit d’une valeur de 140,13 €",
+    "Offres Growth et Enterprise pour les volumes plus élevés"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre reducto.ai et crée un compte pour obtenir une clé API.",
+      "description": "Ouvre reducto.ai et crée un compte pour obtenir une clé API.",
+      "links": [
+        {
+          "label": "Reducto",
+          "url": "https://reducto.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Envoie un document à l’API Parse ou Extract.",
+      "description": "Envoie un document à l’API Parse ou Extract."
+    },
+    {
+      "title": "Utilise la sortie structurée dans ton application.",
+      "description": "Utilise la sortie structurée dans ton application."
+    }
+  ]
+}
