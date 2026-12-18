@@ -1,0 +1,83 @@
+{
+  "id": "kaeso",
+  "name": "Kaeso",
+  "url": "https://kaeso.app/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "MIT-licensed open-source self-hosted AI gateway that routes application requests across multiple LLM providers with cost forecasting.",
+  "description": "MIT-licensed open-source self-hosted AI gateway that routes application requests across multiple LLM providers with cost forecasting.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "open-source",
+    "llm",
+    "api",
+    "devtools",
+    "self-hosted"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free (0 € per month). MIT-licensed open-source self-hosted AI gateway with no paid edition, no seat count, and no per-token markup.",
+    "model": "free",
+    "label": "Free"
+  },
+  "logo": "/logos/kaeso.png",
+  "image": "/screenshots/kaeso.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Self-hosted MIT-licensed open-source AI gateway for routing LLM requests",
+    "Unified API across multiple model providers with cost forecasting",
+    "Runs on your own servers with full data control",
+    "100% free at 0 € per month with no per-token markup or seat fees"
+  ],
+  "howToUse": [
+    {
+      "title": "Open kaeso.app and deploy the open-source gateway on your own server.",
+      "description": "Open kaeso.app and deploy the open-source gateway on your own server.",
+      "links": [
+        {
+          "label": "Kaeso",
+          "url": "https://kaeso.app/"
+        }
+      ]
+    },
+    {
+      "title": "Configure your upstream LLM provider keys and routing rules.",
+      "description": "Configure your upstream LLM provider keys and routing rules."
+    },
+    {
+      "title": "Point your applications to the Kaeso endpoint and track token spend.",
+      "description": "Point your applications to the Kaeso endpoint and track token spend."
+    }
+  ],
+  "summary_fr": "Passerelle IA open source auto-hébergée sous licence MIT qui route les requêtes applicatives entre plusieurs fournisseurs LLM avec suivi des coûts.",
+  "description_fr": "Passerelle IA open source auto-hébergée sous licence MIT qui route les requêtes applicatives entre plusieurs fournisseurs LLM avec suivi des coûts.",
+  "features_fr": [
+    "Passerelle IA open source auto-hébergée sous licence MIT pour router tes appels LLM",
+    "API unifiée couvrant plusieurs fournisseurs avec prévision des coûts",
+    "S’exécute sur tes propres serveurs avec maîtrise complète des données",
+    "100 % gratuit à 0 € par mois sans frais par utilisateur ni marge par jeton"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre kaeso.app et déploie la passerelle open source sur ton serveur.",
+      "description": "Ouvre kaeso.app et déploie la passerelle open source sur ton serveur.",
+      "links": [
+        {
+          "label": "Kaeso",
+          "url": "https://kaeso.app/"
+        }
+      ]
+    },
+    {
+      "title": "Configure les clés API de tes fournisseurs LLM et tes règles de routage.",
+      "description": "Configure les clés API de tes fournisseurs LLM et tes règles de routage."
+    },
+    {
+      "title": "Branche tes applications sur l’endpoint Kaeso et suis tes coûts.",
+      "description": "Branche tes applications sur l’endpoint Kaeso et suis tes coûts."
+    }
+  ]
+}

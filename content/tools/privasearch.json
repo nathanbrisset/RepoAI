@@ -1,0 +1,82 @@
+{
+  "id": "privasearch",
+  "name": "PrivaSearch",
+  "url": "https://privasearch.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Privacy-first AI gateway that pseudonymizes sensitive documents so teams can safely use ChatGPT, Claude, Mistral, or Copilot.",
+  "description": "Privacy-first AI gateway that pseudonymizes sensitive documents so teams can safely use ChatGPT, Claude, Mistral, or Copilot.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "privacy",
+    "security",
+    "productivity",
+    "compliance"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium (per organization, excl. VAT). Up to 15 employees at 175 € per month; up to 30 employees at 350 € per month; larger organizations on request.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/privasearch.png",
+  "image": "/screenshots/privasearch.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Pseudonymizes sensitive client files before sending prompts to external AI models",
+    "Works with ChatGPT, Claude, Mistral, and Copilot without exposing personal data",
+    "Built for European privacy and GDPR-sensitive professional teams",
+    "Organization plans at 175 € per month (up to 15 staff) and 350 € per month (up to 30 staff)"
+  ],
+  "howToUse": [
+    {
+      "title": "Open privasearch.ai and request access for your organization.",
+      "description": "Open privasearch.ai and request access for your organization.",
+      "links": [
+        {
+          "label": "PrivaSearch",
+          "url": "https://privasearch.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Upload sensitive client documents for automatic pseudonymization.",
+      "description": "Upload sensitive client documents for automatic pseudonymization."
+    },
+    {
+      "title": "Query ChatGPT, Claude, or Mistral safely while keeping personal data private.",
+      "description": "Query ChatGPT, Claude, or Mistral safely while keeping personal data private."
+    }
+  ],
+  "summary_fr": "Passerelle IA orientée confidentialité qui pseudonymise les dossiers sensibles afin d’utiliser ChatGPT, Claude, Mistral ou Copilot en conformité RGPD.",
+  "description_fr": "Passerelle IA orientée confidentialité qui pseudonymise les dossiers sensibles afin d’utiliser ChatGPT, Claude, Mistral ou Copilot en conformité RGPD.",
+  "features_fr": [
+    "Pseudonymise les dossiers sensibles avant d’envoyer tes prompts aux modèles IA",
+    "Compatible avec ChatGPT, Claude, Mistral et Copilot sans exposer de données personnelles",
+    "Pensé pour les équipes européennes soumises à des exigences RGPD strictes",
+    "Offres par organisation à 175 € par mois (jusqu’à 15 personnes) et 350 € par mois (jusqu’à 30)"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre privasearch.ai et configure un accès pour ton organisation.",
+      "description": "Ouvre privasearch.ai et configure un accès pour ton organisation.",
+      "links": [
+        {
+          "label": "PrivaSearch",
+          "url": "https://privasearch.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Importe tes dossiers clients sensibles pour une pseudonymisation automatique.",
+      "description": "Importe tes dossiers clients sensibles pour une pseudonymisation automatique."
+    },
+    {
+      "title": "Interroge ChatGPT, Claude ou Mistral sereinement sans exposer les données personnelles.",
+      "description": "Interroge ChatGPT, Claude ou Mistral sereinement sans exposer les données personnelles."
+    }
+  ]
+}

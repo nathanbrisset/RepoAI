@@ -1,0 +1,85 @@
+{
+  "id": "xinity",
+  "name": "Xinity",
+  "url": "https://xinity.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Sovereign on-premise AI platform for running models on your own servers with GDPR compliance and multi-team access governance.",
+  "description": "Sovereign on-premise AI platform for running models on your own servers with GDPR compliance and multi-team access governance.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "self-hosted",
+    "privacy",
+    "llm",
+    "security",
+    "devtools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. SME plan at 999 € per month billed annually (11,988 € per year). Larger enterprise deployments are quoted on request.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/xinity.png",
+  "image": "/screenshots/xinity.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Sovereign on-premise AI platform deployed on your own European servers",
+    "Provides GDPR compliance, multi-team access governance, and audit controls",
+    "Runs open-weight models behind an OpenAI-compatible private API",
+    "SME plan at 999 € per month billed annually"
+  ],
+  "howToUse": [
+    {
+      "title": "Open xinity.ai and select your sovereign on-premise deployment profile.",
+      "description": "Open xinity.ai and select your sovereign on-premise deployment profile.",
+      "links": [
+        {
+          "label": "Xinity",
+          "url": "https://xinity.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Deploy the open-weight model stack onto your dedicated infrastructure.",
+      "description": "Deploy the open-weight model stack onto your dedicated infrastructure."
+    },
+    {
+      "title": "Configure team permissions and connect internal apps via the private API.",
+      "description": "Configure team permissions and connect internal apps via the private API."
+    }
+  ],
+  "hqCountry": "AT",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme IA souveraine sur site permettant d’exécuter des modèles sur tes propres serveurs avec conformité RGPD et gouvernance multi-équipes.",
+  "description_fr": "Plateforme IA souveraine sur site permettant d’exécuter des modèles sur tes propres serveurs avec conformité RGPD et gouvernance multi-équipes.",
+  "features_fr": [
+    "Plateforme IA souveraine déployée sur tes propres serveurs européens",
+    "Assure conformité RGPD, gouvernance d’accès multi-équipes et pistes d’audit",
+    "Exécute des modèles open-weight derrière une API privée compatible OpenAI",
+    "Offre SME à 999 € par mois en facturation annuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre xinity.ai et sélectionne le profil de déploiement souverain sur site.",
+      "description": "Ouvre xinity.ai et sélectionne le profil de déploiement souverain sur site.",
+      "links": [
+        {
+          "label": "Xinity",
+          "url": "https://xinity.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Déploie la pile de modèles open-weight sur ta propre infrastructure.",
+      "description": "Déploie la pile de modèles open-weight sur ta propre infrastructure."
+    },
+    {
+      "title": "Configure les droits des équipes et branche tes applications via l’API privée.",
+      "description": "Configure les droits des équipes et branche tes applications via l’API privée."
+    }
+  ]
+}

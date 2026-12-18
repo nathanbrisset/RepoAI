@@ -1,0 +1,82 @@
+{
+  "id": "cosupport-ai",
+  "name": "CoSupport AI",
+  "url": "https://cosupport.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI customer support platform that connects to existing helpdesks to resolve repetitive tickets autonomously and draft agent replies.",
+  "description": "AI customer support platform that connects to existing helpdesks to resolve repetitive tickets autonomously and draft agent replies.",
+  "categories": [
+    "support"
+  ],
+  "tags": [
+    "customer-support",
+    "helpdesk",
+    "automation",
+    "ai-agents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium, usage-based. Starts with 1,000 free AI responses, then 0.47 € per AI-resolved ticket.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/cosupport-ai.png",
+  "image": "/screenshots/cosupport-ai.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Connects to existing helpdesks to resolve repetitive support tickets autonomously",
+    "Drafts contextual agent replies grounded in your knowledge base",
+    "Includes 1,000 free AI responses to get started",
+    "Pay-per-resolution pricing at 0.47 € per AI-resolved ticket"
+  ],
+  "howToUse": [
+    {
+      "title": "Open cosupport.ai and connect your helpdesk and knowledge base.",
+      "description": "Open cosupport.ai and connect your helpdesk and knowledge base.",
+      "links": [
+        {
+          "label": "CoSupport AI",
+          "url": "https://cosupport.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Configure automation rules for autonomous resolution versus agent drafts.",
+      "description": "Configure automation rules for autonomous resolution versus agent drafts."
+    },
+    {
+      "title": "Monitor resolved tickets and pay per ticket closed by AI.",
+      "description": "Monitor resolved tickets and pay per ticket closed by AI."
+    }
+  ],
+  "summary_fr": "Logiciel IA de support client qui se connecte au helpdesk pour résoudre automatiquement les tickets répétitifs et préparer les réponses.",
+  "description_fr": "Logiciel IA de support client qui se connecte au helpdesk pour résoudre automatiquement les tickets répétitifs et préparer les réponses.",
+  "features_fr": [
+    "Se connecte à ton helpdesk existant pour résoudre seul les tickets répétitifs",
+    "Rédige des brouillons de réponses contextualisés depuis ta base de connaissances",
+    "Inclut 1 000 réponses IA gratuites pour démarrer",
+    "Tarification à la résolution à 0,47 € par ticket résolu par l’IA"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre cosupport.ai et connecte ton helpdesk ainsi que ta base documentaire.",
+      "description": "Ouvre cosupport.ai et connecte ton helpdesk ainsi que ta base documentaire.",
+      "links": [
+        {
+          "label": "CoSupport AI",
+          "url": "https://cosupport.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Définis les règles entre résolution autonome et brouillons pour tes agents.",
+      "description": "Définis les règles entre résolution autonome et brouillons pour tes agents."
+    },
+    {
+      "title": "Suis les tickets résolus et paie uniquement à la résolution IA.",
+      "description": "Suis les tickets résolus et paie uniquement à la résolution IA."
+    }
+  ]
+}

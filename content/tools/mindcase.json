@@ -1,0 +1,82 @@
+{
+  "id": "mindcase",
+  "name": "Mindcase",
+  "url": "https://mindcase.co/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Pay-as-you-go web data API hub giving AI agents structured access to 250+ sources including LinkedIn, Google Maps, and Amazon.",
+  "description": "Pay-as-you-go web data API hub giving AI agents structured access to 250+ sources including LinkedIn, Google Maps, and Amazon.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "api",
+    "web-scraping",
+    "data",
+    "ai-agents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium, pay-as-you-go one-time non-expiring top-ups: 18.68 € or 93.41 €.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/mindcase.png",
+  "image": "/screenshots/mindcase.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Structured web data API hub built for AI agents and automated pipelines",
+    "Covers 250+ sources including LinkedIn, Google Maps, and Amazon",
+    "Pay-as-you-go model with non-expiring top-up credits",
+    "One-time top-up packs at 18.68 € and 93.41 €"
+  ],
+  "howToUse": [
+    {
+      "title": "Open mindcase.co and generate an API key after topping up credits.",
+      "description": "Open mindcase.co and generate an API key after topping up credits.",
+      "links": [
+        {
+          "label": "Mindcase",
+          "url": "https://mindcase.co/"
+        }
+      ]
+    },
+    {
+      "title": "Select the target data source endpoint from the 250+ catalog.",
+      "description": "Select the target data source endpoint from the 250+ catalog."
+    },
+    {
+      "title": "Call the REST API from your AI agent to retrieve structured JSON data.",
+      "description": "Call the REST API from your AI agent to retrieve structured JSON data."
+    }
+  ],
+  "summary_fr": "Catalogue d’API de données web à la demande offrant aux agents IA un accès structuré à plus de 250 sources (LinkedIn, Google Maps, Amazon).",
+  "description_fr": "Catalogue d’API de données web à la demande offrant aux agents IA un accès structuré à plus de 250 sources (LinkedIn, Google Maps, Amazon).",
+  "features_fr": [
+    "Hub d’API de données web structurées conçu pour les agents IA et pipelines",
+    "Couvre plus de 250 sources dont LinkedIn, Google Maps et Amazon",
+    "Modèle à la consommation avec crédits sans date d’expiration",
+    "Recharges ponctuelles à 18,68 € et 93,41 €"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre mindcase.co et génère une clé API après avoir crédité ton compte.",
+      "description": "Ouvre mindcase.co et génère une clé API après avoir crédité ton compte.",
+      "links": [
+        {
+          "label": "Mindcase",
+          "url": "https://mindcase.co/"
+        }
+      ]
+    },
+    {
+      "title": "Sélectionne l’endpoint de données souhaité parmi plus de 250 sources.",
+      "description": "Sélectionne l’endpoint de données souhaité parmi plus de 250 sources."
+    },
+    {
+      "title": "Appelle l’API REST depuis ton agent IA pour récupérer du JSON structuré.",
+      "description": "Appelle l’API REST depuis ton agent IA pour récupérer du JSON structuré."
+    }
+  ]
+}

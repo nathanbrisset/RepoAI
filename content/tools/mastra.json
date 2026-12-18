@@ -1,0 +1,82 @@
+{
+  "id": "mastra",
+  "name": "Mastra",
+  "url": "https://mastra.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "TypeScript AI agent framework and managed cloud with built-in memory, workflows, tool calling, and observability.",
+  "description": "TypeScript AI agent framework and managed cloud with built-in memory, workflows, tool calling, and observability.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "devtools",
+    "ai-agents",
+    "workflows"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium (per workspace per month). Free plan at 0 € per month; Starter at 23.36 € per month (1 project); Team at 233.56 € per month (3 projects, SOC 2 report).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/mastra.png",
+  "image": "/screenshots/mastra.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "TypeScript framework and managed cloud for building production AI agents",
+    "Includes built-in memory, workflows, tool calling, and observability",
+    "Free workspace tier at 0 € per month",
+    "Starter at 23.36 € per month (1 project) and Team at 233.56 € per month (3 projects)"
+  ],
+  "howToUse": [
+    {
+      "title": "Open mastra.ai and scaffold a new TypeScript agent project.",
+      "description": "Open mastra.ai and scaffold a new TypeScript agent project.",
+      "links": [
+        {
+          "label": "Mastra",
+          "url": "https://mastra.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Define agent memory, tool calls, and workflow steps in code.",
+      "description": "Define agent memory, tool calls, and workflow steps in code."
+    },
+    {
+      "title": "Deploy to Mastra Cloud on the free tier and trace runs live.",
+      "description": "Deploy to Mastra Cloud on the free tier and trace runs live."
+    }
+  ],
+  "summary_fr": "Framework TypeScript et cloud managé pour créer des agents IA dotés de mémoire, workflows, appels d’outils et observabilité.",
+  "description_fr": "Framework TypeScript et cloud managé pour créer des agents IA dotés de mémoire, workflows, appels d’outils et observabilité.",
+  "features_fr": [
+    "Framework TypeScript et cloud managé pour construire des agents IA en production",
+    "Intègre mémoire, workflows, appels d’outils et observabilité native",
+    "Espace de travail gratuit à 0 € par mois",
+    "Starter à 23,36 € par mois (1 projet) et Team à 233,56 € par mois (3 projets)"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre mastra.ai et initialise un nouveau projet d’agent en TypeScript.",
+      "description": "Ouvre mastra.ai et initialise un nouveau projet d’agent en TypeScript.",
+      "links": [
+        {
+          "label": "Mastra",
+          "url": "https://mastra.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Définis la mémoire, les appels d’outils et les étapes de workflow dans le code.",
+      "description": "Définis la mémoire, les appels d’outils et les étapes de workflow dans le code."
+    },
+    {
+      "title": "Déploie sur Mastra Cloud avec l’offre gratuite et observe tes exécutions.",
+      "description": "Déploie sur Mastra Cloud avec l’offre gratuite et observe tes exécutions."
+    }
+  ]
+}
