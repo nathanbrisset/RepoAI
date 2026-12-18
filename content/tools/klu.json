@@ -1,0 +1,82 @@
+{
+  "id": "klu",
+  "name": "Klu",
+  "url": "https://klu.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI evaluation platform that automatically benchmarks frontier models on your team’s real workflows and prompts.",
+  "description": "AI evaluation platform that automatically benchmarks frontier models on your team’s real workflows and prompts.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "evaluation",
+    "llm",
+    "devtools",
+    "coding"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. Monthly plans: Pro at 46.71 € per month, Team at 186.85 € per month, Advisory from 934.23 €.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/klu.png",
+  "image": "/screenshots/klu.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Benchmarks frontier AI models automatically on your team’s real workflows",
+    "Compares accuracy, latency, and cost across prompts and production tasks",
+    "Monthly plans: Pro at 46.71 € per month and Team at 186.85 € per month",
+    "Advisory option available for custom enterprise evaluation setups"
+  ],
+  "howToUse": [
+    {
+      "title": "Open klu.ai and connect your evaluation prompts or real workflow traces.",
+      "description": "Open klu.ai and connect your evaluation prompts or real workflow traces.",
+      "links": [
+        {
+          "label": "Klu",
+          "url": "https://klu.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Select the frontier models you want to benchmark side by side.",
+      "description": "Select the frontier models you want to benchmark side by side."
+    },
+    {
+      "title": "Review accuracy and cost charts to pick the best model for production.",
+      "description": "Review accuracy and cost charts to pick the best model for production."
+    }
+  ],
+  "summary_fr": "Plateforme d’évaluation IA qui compare automatiquement les modèles de pointe sur tes propres workflows et prompts.",
+  "description_fr": "Plateforme d’évaluation IA qui compare automatiquement les modèles de pointe sur tes propres workflows et prompts.",
+  "features_fr": [
+    "Évalue automatiquement les modèles IA de pointe sur les vrais flux de ton équipe",
+    "Compare précision, latence et coût sur tes propres prompts et tâches",
+    "Offres mensuelles : Pro à 46,71 € par mois et Team à 186,85 € par mois",
+    "Accompagnement Advisory disponible pour des évaluations sur mesure"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre klu.ai et importe tes prompts de test ou tes traces de production.",
+      "description": "Ouvre klu.ai et importe tes prompts de test ou tes traces de production.",
+      "links": [
+        {
+          "label": "Klu",
+          "url": "https://klu.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Sélectionne les modèles de pointe à comparer côte à côte.",
+      "description": "Sélectionne les modèles de pointe à comparer côte à côte."
+    },
+    {
+      "title": "Analyse les courbes de qualité et de coût pour choisir le meilleur modèle.",
+      "description": "Analyse les courbes de qualité et de coût pour choisir le meilleur modèle."
+    }
+  ]
+}

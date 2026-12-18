@@ -1,0 +1,84 @@
+{
+  "id": "phonic",
+  "name": "Phonic",
+  "url": "https://phonic.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Low-latency speech-to-speech voice AI platform for building and deploying real-time conversational voice agents.",
+  "description": "Low-latency speech-to-speech voice AI platform for building and deploying real-time conversational voice agents.",
+  "categories": [
+    "voice"
+  ],
+  "tags": [
+    "voice-agents",
+    "voice",
+    "api",
+    "audio"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium, usage-based. Starter at 0.07 € per minute with a recurring monthly free allowance (28.03 € value) and no minimum; Pro at 0.06 € per minute with a 186.85 € monthly minimum.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/phonic.png",
+  "image": "/screenshots/phonic.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Low-latency speech-to-speech voice AI platform for real-time conversational agents",
+    "Handles turn-taking, interruptions, and natural voice responses over phone or web",
+    "Starter at 0.07 € per minute with a recurring monthly free allowance",
+    "Pro at 0.06 € per minute with a 186.85 € monthly minimum"
+  ],
+  "howToUse": [
+    {
+      "title": "Open phonic.ai and test the live speech-to-speech demo in your browser.",
+      "description": "Open phonic.ai and test the live speech-to-speech demo in your browser.",
+      "links": [
+        {
+          "label": "Phonic",
+          "url": "https://phonic.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Create a Starter account and configure your voice agent instructions and tools.",
+      "description": "Create a Starter account and configure your voice agent instructions and tools."
+    },
+    {
+      "title": "Connect telephony or web audio streams to deploy real-time conversations.",
+      "description": "Connect telephony or web audio streams to deploy real-time conversations."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme vocale IA speech-to-speech à faible latence pour concevoir et déployer des agents vocaux conversationnels en temps réel.",
+  "description_fr": "Plateforme vocale IA speech-to-speech à faible latence pour concevoir et déployer des agents vocaux conversationnels en temps réel.",
+  "features_fr": [
+    "Plateforme vocale IA speech-to-speech à faible latence pour agents temps réel",
+    "Gère les tours de parole, interruptions et réponses naturelles par téléphone ou web",
+    "Starter à 0,07 € par minute avec un forfait mensuel gratuit récurrent",
+    "Pro à 0,06 € par minute avec un minimum mensuel de 186,85 €"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre phonic.ai et teste la démo vocale speech-to-speech dans ton navigateur.",
+      "description": "Ouvre phonic.ai et teste la démo vocale speech-to-speech dans ton navigateur.",
+      "links": [
+        {
+          "label": "Phonic",
+          "url": "https://phonic.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Crée un compte Starter et configure les consignes et outils de ton agent vocal.",
+      "description": "Crée un compte Starter et configure les consignes et outils de ton agent vocal."
+    },
+    {
+      "title": "Branche la téléphonie ou l’audio web pour déployer des appels en temps réel.",
+      "description": "Branche la téléphonie ou l’audio web pour déployer des appels en temps réel."
+    }
+  ]
+}
