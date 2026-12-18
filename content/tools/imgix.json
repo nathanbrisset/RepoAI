@@ -1,0 +1,83 @@
+{
+  "id": "imgix",
+  "name": "Imgix",
+  "url": "https://www.imgix.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Real-time visual media processing CDN offering AI background removal, upscaling, and automated format optimization.",
+  "description": "Real-time visual media processing CDN offering AI background removal, upscaling, and automated format optimization.",
+  "categories": [
+    "image"
+  ],
+  "tags": [
+    "image",
+    "video",
+    "api",
+    "cloud",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Basic 23.36 €/month (233.56 €/year) plus usage from 0.20 € to 0.23 €.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/imgix.png",
+  "image": "/screenshots/imgix.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Real-time URL-based image and video processing pipeline backed by a global CDN",
+    "Automatic AVIF/WebP negotiation, lossless compression, and responsive srcset generation",
+    "AI-powered background removal, super-resolution upscaling, and smart focal-point cropping",
+    "Direct connections to Amazon S3, Google Cloud Storage, Azure, and web folders without migration"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your existing S3 bucket, cloud storage, or web origin to Imgix.",
+      "description": "Connect your existing S3 bucket, cloud storage, or web origin to Imgix.",
+      "links": [
+        {
+          "label": "Imgix",
+          "url": "https://www.imgix.com/"
+        }
+      ]
+    },
+    {
+      "title": "Append URL query parameters to resize, crop, enhance, or convert media on the fly.",
+      "description": "Append URL query parameters to resize, crop, enhance, or convert media on the fly."
+    },
+    {
+      "title": "Serve optimized assets globally through your custom Imgix CDN domain.",
+      "description": "Serve optimized assets globally through your custom Imgix CDN domain."
+    }
+  ],
+  "summary_fr": "CDN de traitement visuel en temps réel proposant détourage IA, upscaling et optimisation automatique des formats.",
+  "description_fr": "CDN de traitement visuel en temps réel proposant détourage IA, upscaling et optimisation automatique des formats.",
+  "features_fr": [
+    "Pipeline temps réel de traitement d'images et vidéos par URL adossé à un CDN mondial",
+    "Négociation automatique AVIF/WebP, compression optimisée et génération de srcset responsives",
+    "Détourage IA, super-résolution et recadrage intelligent centré sur le sujet",
+    "Connexion directe à Amazon S3, Google Cloud Storage, Azure et dossiers web sans migration"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte ton bucket S3, ton stockage cloud ou ton origine web existante à Imgix.",
+      "description": "Connecte ton bucket S3, ton stockage cloud ou ton origine web existante à Imgix.",
+      "links": [
+        {
+          "label": "Imgix",
+          "url": "https://www.imgix.com/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute des paramètres d'URL pour redimensionner, recadrer ou convertir tes médias.",
+      "description": "Ajoute des paramètres d'URL pour redimensionner, recadrer ou convertir tes médias."
+    },
+    {
+      "title": "Diffuse tes médias optimisés dans le monde entier via ton domaine CDN Imgix.",
+      "description": "Diffuse tes médias optimisés dans le monde entier via ton domaine CDN Imgix."
+    }
+  ]
+}

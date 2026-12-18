@@ -1,0 +1,85 @@
+{
+  "id": "klangio",
+  "name": "Klangio",
+  "url": "https://klang.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI music transcription suite converting audio recordings of piano, guitar, vocals, and bands into sheet music and MIDI.",
+  "description": "AI music transcription suite converting audio recordings of piano, guitar, vocals, and bands into sheet music and MIDI.",
+  "categories": [
+    "music"
+  ],
+  "tags": [
+    "music",
+    "audio",
+    "transcription",
+    "midi",
+    "education"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free demo transcriptions (0 €); Pro plans from 4.66 € to 18.68 €/month billed monthly (annual plan 93.41 €/year).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/klangio.png",
+  "image": "/screenshots/klangio.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "AI audio-to-sheet-music transcription for piano, guitar, vocals, drums, and ensembles",
+    "Exports to PDF sheet music, Guitar Pro tabs, MusicXML, and MIDI files",
+    "Supports direct audio file uploads, microphone recording, and online links",
+    "Built-in interactive playback editor to review and refine detected notes"
+  ],
+  "howToUse": [
+    {
+      "title": "Choose the Klangio transcription app matching your instrument or ensemble.",
+      "description": "Choose the Klangio transcription app matching your instrument or ensemble.",
+      "links": [
+        {
+          "label": "Klangio",
+          "url": "https://klang.io/"
+        }
+      ]
+    },
+    {
+      "title": "Upload an audio track or record directly from your microphone.",
+      "description": "Upload an audio track or record directly from your microphone."
+    },
+    {
+      "title": "Preview the generated sheet music and download it as PDF, MIDI, or MusicXML.",
+      "description": "Preview the generated sheet music and download it as PDF, MIDI, or MusicXML."
+    }
+  ],
+  "hqCountry": "DE",
+  "hqCountrySource": "import",
+  "summary_fr": "Suite IA de transcription musicale convertissant des enregistrements piano, guitare ou voix en partitions et fichiers MIDI.",
+  "description_fr": "Suite IA de transcription musicale convertissant des enregistrements piano, guitare ou voix en partitions et fichiers MIDI.",
+  "features_fr": [
+    "Transcription IA d'audio en partitions pour piano, guitare, chant, batterie et ensembles",
+    "Export en partitions PDF, tablatures Guitar Pro, MusicXML et fichiers MIDI",
+    "Prise en charge de l'import de fichiers audio, de l'enregistrement micro et des liens",
+    "Éditeur de lecture interactif intégré pour relire et corriger les notes détectées"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Choisis l'application Klangio adaptée à ton instrument ou à ton ensemble.",
+      "description": "Choisis l'application Klangio adaptée à ton instrument ou à ton ensemble.",
+      "links": [
+        {
+          "label": "Klangio",
+          "url": "https://klang.io/"
+        }
+      ]
+    },
+    {
+      "title": "Importe une piste audio ou enregistre directement depuis ton micro.",
+      "description": "Importe une piste audio ou enregistre directement depuis ton micro."
+    },
+    {
+      "title": "Prévisualise la partition générée puis télécharge-la en PDF, MIDI ou MusicXML.",
+      "description": "Prévisualise la partition générée puis télécharge-la en PDF, MIDI ou MusicXML."
+    }
+  ]
+}

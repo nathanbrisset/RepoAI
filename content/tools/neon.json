@@ -1,0 +1,83 @@
+{
+  "id": "neon",
+  "name": "Neon",
+  "url": "https://neon.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Serverless Postgres database with instant branching and pgvector built for AI agents, RAG apps, and modern dev workflows.",
+  "description": "Serverless Postgres database with instant branching and pgvector built for AI agents, RAG apps, and modern dev workflows.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "databases",
+    "cloud",
+    "developer-tools",
+    "api",
+    "coding"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €/month); Launch from 14.95 €/month with usage-based compute and storage from 0.09 € to 0.33 €.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/neon.png",
+  "image": "/screenshots/neon.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Serverless PostgreSQL with instant database branching for dev, preview, and AI agents",
+    "Autoscaling compute and scale-to-zero to eliminate idle database costs",
+    "Point-in-time recovery and instant read replicas decoupled from storage",
+    "Built-in connection pooling and native pgvector support for AI embeddings"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Neon project and pick your preferred cloud region and Postgres version.",
+      "description": "Create a Neon project and pick your preferred cloud region and Postgres version.",
+      "links": [
+        {
+          "label": "Neon",
+          "url": "https://neon.com/"
+        }
+      ]
+    },
+    {
+      "title": "Copy the connection string into your application or ORM configuration.",
+      "description": "Copy the connection string into your application or ORM configuration."
+    },
+    {
+      "title": "Use database branching in CI/CD to test schema migrations safely before production.",
+      "description": "Use database branching in CI/CD to test schema migrations safely before production."
+    }
+  ],
+  "summary_fr": "Base Postgres serverless avec branching instantané et pgvector conçue pour agents IA, applications RAG et workflows modernes.",
+  "description_fr": "Base Postgres serverless avec branching instantané et pgvector conçue pour agents IA, applications RAG et workflows modernes.",
+  "features_fr": [
+    "PostgreSQL serverless avec création instantanée de branches pour le dev, les previews et les agents IA",
+    "Calcul auto-scalable et mise en veille à zéro pour éviter les coûts d'inactivité",
+    "Restauration à un instant précis et réplicas de lecture instantanés découplés du stockage",
+    "Pool de connexions intégré et prise en charge native de pgvector pour les embeddings IA"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un projet Neon et choisis ta région cloud ainsi que la version de PostgreSQL.",
+      "description": "Crée un projet Neon et choisis ta région cloud ainsi que la version de PostgreSQL.",
+      "links": [
+        {
+          "label": "Neon",
+          "url": "https://neon.com/"
+        }
+      ]
+    },
+    {
+      "title": "Copie la chaîne de connexion dans la configuration de ton application ou de ton ORM.",
+      "description": "Copie la chaîne de connexion dans la configuration de ton application ou de ton ORM."
+    },
+    {
+      "title": "Utilise les branches de base en CI/CD pour tester tes migrations avant la prod.",
+      "description": "Utilise les branches de base en CI/CD pour tester tes migrations avant la prod."
+    }
+  ]
+}

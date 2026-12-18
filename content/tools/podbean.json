@@ -1,0 +1,83 @@
+{
+  "id": "podbean",
+  "name": "Podbean",
+  "url": "https://www.podbean.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "All-in-one podcast hosting and monetization suite with Podbean AI audio enhancement, noise reduction, and show notes.",
+  "description": "All-in-one podcast hosting and monetization suite with Podbean AI audio enhancement, noise reduction, and show notes.",
+  "categories": [
+    "music"
+  ],
+  "tags": [
+    "audio",
+    "podcasts",
+    "hosting",
+    "creator",
+    "analytics"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free basic plan (0 €); Unlimited Audio from 11.21 €/month; Unlimited Plus 27.09 €/month; Business 73.80 €/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/podbean.png",
+  "image": "/screenshots/podbean.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Unlimited podcast audio hosting with automated RSS distribution to listening apps",
+    "Built-in monetization tools including dynamic ad insertion and listener subscriptions",
+    "AI audio enhancement, noise reduction, and automatic episode transcription",
+    "Live audio streaming and private internal podcast feeds for teams"
+  ],
+  "howToUse": [
+    {
+      "title": "Sign up for Podbean and configure your podcast channel details and cover image.",
+      "description": "Sign up for Podbean and configure your podcast channel details and cover image.",
+      "links": [
+        {
+          "label": "Podbean",
+          "url": "https://www.podbean.com/"
+        }
+      ]
+    },
+    {
+      "title": "Upload or record an episode, then run AI cleanup and generate transcripts.",
+      "description": "Upload or record an episode, then run AI cleanup and generate transcripts."
+    },
+    {
+      "title": "Schedule publication and connect monetization or ad marketplace options.",
+      "description": "Schedule publication and connect monetization or ad marketplace options."
+    }
+  ],
+  "summary_fr": "Plateforme complète d’hébergement et monétisation de podcasts avec Podbean AI pour optimisation audio, réduction de bruit et notes.",
+  "description_fr": "Plateforme complète d’hébergement et monétisation de podcasts avec Podbean AI pour optimisation audio, réduction de bruit et notes.",
+  "features_fr": [
+    "Hébergement audio illimité avec diffusion RSS automatique vers les applications d'écoute",
+    "Outils de monétisation intégrés dont l'insertion publicitaire dynamique et les abonnements auditeurs",
+    "Amélioration audio IA, réduction du bruit et transcription automatique des épisodes",
+    "Diffusion audio en direct et flux privés pour les podcasts internes d'entreprise"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Inscris-toi sur Podbean et paramètre les informations et la vignette de ta chaîne.",
+      "description": "Inscris-toi sur Podbean et paramètre les informations et la vignette de ta chaîne.",
+      "links": [
+        {
+          "label": "Podbean",
+          "url": "https://www.podbean.com/"
+        }
+      ]
+    },
+    {
+      "title": "Importe ou enregistre un épisode, puis lance l'optimisation audio IA et la transcription.",
+      "description": "Importe ou enregistre un épisode, puis lance l'optimisation audio IA et la transcription."
+    },
+    {
+      "title": "Planifie la publication et active les options de monétisation si tu le souhaites.",
+      "description": "Planifie la publication et active les options de monétisation si tu le souhaites."
+    }
+  ]
+}

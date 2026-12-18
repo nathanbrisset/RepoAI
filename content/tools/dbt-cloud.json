@@ -1,0 +1,83 @@
+{
+  "id": "dbt-cloud",
+  "name": "dbt Cloud",
+  "url": "https://www.getdbt.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Analytics engineering platform with dbt Copilot AI for writing SQL transformations, semantic models, and data tests.",
+  "description": "Analytics engineering platform with dbt Copilot AI for writing SQL transformations, semantic models, and data tests.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data",
+    "analytics",
+    "sql",
+    "engineering",
+    "collaboration"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Developer Free tier (0 €); free trial available; Team 93.42 €/developer/month plus usage from 0.08 €.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/dbt-cloud.png",
+  "image": "/screenshots/dbt-cloud.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Managed SQL and Python transformation platform for modern cloud data warehouses",
+    "Built-in version control, automated data testing, CI/CD jobs, and lineage graphs",
+    "Semantic Layer to define consistent business metrics across BI and AI tools",
+    "Browser-based IDE and CLI workflows for collaborative analytics engineering"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect dbt Cloud to your cloud data warehouse and Git repository.",
+      "description": "Connect dbt Cloud to your cloud data warehouse and Git repository.",
+      "links": [
+        {
+          "label": "dbt Cloud",
+          "url": "https://www.getdbt.com/"
+        }
+      ]
+    },
+    {
+      "title": "Write modular SQL models with schema tests and documentation in the IDE.",
+      "description": "Write modular SQL models with schema tests and documentation in the IDE."
+    },
+    {
+      "title": "Schedule production jobs and inspect data lineage and test results.",
+      "description": "Schedule production jobs and inspect data lineage and test results."
+    }
+  ],
+  "summary_fr": "Plateforme d’analytics engineering intégrant dbt Copilot IA pour générer transformations SQL, modèles sémantiques et tests.",
+  "description_fr": "Plateforme d’analytics engineering intégrant dbt Copilot IA pour générer transformations SQL, modèles sémantiques et tests.",
+  "features_fr": [
+    "Plateforme managée de transformation SQL et Python pour les entrepôts cloud modernes",
+    "Gestion de versions, tests automatisés, jobs CI/CD et graphes de lignage intégrés",
+    "Couche sémantique pour définir des indicateurs métier cohérents dans la BI et l'IA",
+    "IDE web et workflows CLI conçus pour l'analytics engineering collaboratif"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte dbt Cloud à ton entrepôt de données cloud et à ton dépôt Git.",
+      "description": "Connecte dbt Cloud à ton entrepôt de données cloud et à ton dépôt Git.",
+      "links": [
+        {
+          "label": "dbt Cloud",
+          "url": "https://www.getdbt.com/"
+        }
+      ]
+    },
+    {
+      "title": "Rédige des modèles SQL modulaires avec tests de schéma et documentation dans l'IDE.",
+      "description": "Rédige des modèles SQL modulaires avec tests de schéma et documentation dans l'IDE."
+    },
+    {
+      "title": "Planifie tes exécutions de production et consulte le lignage et les résultats de tests.",
+      "description": "Planifie tes exécutions de production et consulte le lignage et les résultats de tests."
+    }
+  ]
+}

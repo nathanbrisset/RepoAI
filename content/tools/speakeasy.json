@@ -1,0 +1,83 @@
+{
+  "id": "speakeasy",
+  "name": "Speakeasy",
+  "url": "https://www.speakeasy.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Automated SDK, Terraform provider, and MCP server generator turning OpenAPI specs into production-ready AI agent tools.",
+  "description": "Automated SDK, Terraform provider, and MCP server generator turning OpenAPI specs into production-ready AI agent tools.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "api",
+    "developer-tools",
+    "sdk",
+    "code-generation",
+    "automation"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; usage-based and starter plans from 18.68 €/month (tiers vary by SDK targets).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/speakeasy.png",
+  "image": "/screenshots/speakeasy.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Automated generation of idiomatic SDKs in TypeScript, Python, Go, Java, and more from OpenAPI",
+    "MCP server generation to expose APIs cleanly to AI agents and assistants",
+    "Built-in OpenAPI validation, Terraform provider generation, and CI/CD publishing",
+    "Interactive API documentation portals synced automatically with schema changes"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the Speakeasy CLI and point it at your OpenAPI specification file.",
+      "description": "Install the Speakeasy CLI and point it at your OpenAPI specification file.",
+      "links": [
+        {
+          "label": "Speakeasy",
+          "url": "https://www.speakeasy.com/"
+        }
+      ]
+    },
+    {
+      "title": "Select your target SDK languages or MCP server output and run generation.",
+      "description": "Select your target SDK languages or MCP server output and run generation."
+    },
+    {
+      "title": "Connect GitHub Actions to keep SDKs and documentation updated on every schema change.",
+      "description": "Connect GitHub Actions to keep SDKs and documentation updated on every schema change."
+    }
+  ],
+  "summary_fr": "Générateur automatisé de SDK, providers Terraform et serveurs MCP transformant des specs OpenAPI en outils prêts pour agents IA.",
+  "description_fr": "Générateur automatisé de SDK, providers Terraform et serveurs MCP transformant des specs OpenAPI en outils prêts pour agents IA.",
+  "features_fr": [
+    "Génération automatisée de SDK idiomatiques en TypeScript, Python, Go et Java depuis OpenAPI",
+    "Génération de serveurs MCP pour exposer proprement tes API aux agents IA",
+    "Validation OpenAPI intégrée, génération de providers Terraform et publication CI/CD",
+    "Portails de documentation API interactifs synchronisés automatiquement avec tes schémas"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe la CLI Speakeasy et pointe-la vers ton fichier de spécification OpenAPI.",
+      "description": "Installe la CLI Speakeasy et pointe-la vers ton fichier de spécification OpenAPI.",
+      "links": [
+        {
+          "label": "Speakeasy",
+          "url": "https://www.speakeasy.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis les langages SDK cibles ou la sortie serveur MCP puis lance la génération.",
+      "description": "Choisis les langages SDK cibles ou la sortie serveur MCP puis lance la génération."
+    },
+    {
+      "title": "Connecte GitHub Actions pour maintenir tes SDK et ta documentation à jour automatiquement.",
+      "description": "Connecte GitHub Actions pour maintenir tes SDK et ta documentation à jour automatiquement."
+    }
+  ]
+}

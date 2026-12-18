@@ -1,0 +1,83 @@
+{
+  "id": "buzzsprout",
+  "name": "Buzzsprout",
+  "url": "https://www.buzzsprout.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Podcast hosting and distribution platform featuring Cohost AI for automatic episode titles, show notes, chapters, and transcripts.",
+  "description": "Podcast hosting and distribution platform featuring Cohost AI for automatic episode titles, show notes, chapters, and transcripts.",
+  "categories": [
+    "music"
+  ],
+  "tags": [
+    "audio",
+    "podcasts",
+    "hosting",
+    "transcription",
+    "creator"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €); paid hosting plans at 14.01 €/month, 23.36 €/month, and 28.03 €/month (billed monthly; optional Cohost AI add-on available).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/buzzsprout.png",
+  "image": "/screenshots/buzzsprout.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Podcast hosting with one-click distribution to Apple Podcasts, Spotify, and major directories",
+    "Magic Mastering audio processing to balance volume and reduce background noise",
+    "Optional AI episode transcripts, chapter markers, and show notes generation",
+    "Listener analytics dashboard and customizable embeddable audio players"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Buzzsprout account and set up your podcast title, artwork, and RSS feed.",
+      "description": "Create a Buzzsprout account and set up your podcast title, artwork, and RSS feed.",
+      "links": [
+        {
+          "label": "Buzzsprout",
+          "url": "https://www.buzzsprout.com/"
+        }
+      ]
+    },
+    {
+      "title": "Upload your audio episode and enable Magic Mastering or AI show notes.",
+      "description": "Upload your audio episode and enable Magic Mastering or AI show notes."
+    },
+    {
+      "title": "Publish your episode and submit your feed to podcast directories from the dashboard.",
+      "description": "Publish your episode and submit your feed to podcast directories from the dashboard."
+    }
+  ],
+  "summary_fr": "Plateforme d’hébergement et diffusion de podcasts dotée de Cohost AI pour générer titres, notes d’épisode, chapitres et transcriptions.",
+  "description_fr": "Plateforme d’hébergement et diffusion de podcasts dotée de Cohost AI pour générer titres, notes d’épisode, chapitres et transcriptions.",
+  "features_fr": [
+    "Hébergement de podcasts avec diffusion en un clic vers Apple Podcasts, Spotify et les annuaires majeurs",
+    "Traitement audio Magic Mastering pour équilibrer le volume et réduire le bruit de fond",
+    "Génération IA optionnelle de transcriptions, chapitres et notes d'épisodes",
+    "Tableau de bord d'analytique d'écoute et lecteurs audio intégrables personnalisables"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte Buzzsprout et configure le titre, la pochette et le flux RSS.",
+      "description": "Crée un compte Buzzsprout et configure le titre, la pochette et le flux RSS.",
+      "links": [
+        {
+          "label": "Buzzsprout",
+          "url": "https://www.buzzsprout.com/"
+        }
+      ]
+    },
+    {
+      "title": "Importe ton fichier audio et active Magic Mastering ou les notes d'épisode IA.",
+      "description": "Importe ton fichier audio et active Magic Mastering ou les notes d'épisode IA."
+    },
+    {
+      "title": "Publie ton épisode et diffuse ton flux vers les plateformes d'écoute.",
+      "description": "Publie ton épisode et diffuse ton flux vers les plateformes d'écoute."
+    }
+  ]
+}

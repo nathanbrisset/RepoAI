@@ -1,0 +1,83 @@
+{
+  "id": "cloudinary",
+  "name": "Cloudinary",
+  "url": "https://cloudinary.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Programmable image and video cloud with generative AI fill, background removal, auto-cropping, and CDN optimization.",
+  "description": "Programmable image and video cloud with generative AI fill, background removal, auto-cropping, and CDN optimization.",
+  "categories": [
+    "image"
+  ],
+  "tags": [
+    "image",
+    "video",
+    "api",
+    "cloud",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free forever plan (0 €); Plus 92.49 €/month billed monthly (83.15 €/month billed annually); Advanced 232.62 €/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/cloudinary.png",
+  "image": "/screenshots/cloudinary.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Programmable image and video management platform with automatic format and quality optimization",
+    "Generative AI transformations for background removal, smart cropping, upscaling, and fill",
+    "Global multi-CDN delivery with responsive URL-based resizing and transcoding",
+    "SDKs and APIs for web, mobile, headless CMS, and e-commerce storefronts"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Cloudinary account and upload media via the dashboard, API, or upload widget.",
+      "description": "Create a Cloudinary account and upload media via the dashboard, API, or upload widget.",
+      "links": [
+        {
+          "label": "Cloudinary",
+          "url": "https://cloudinary.com/"
+        }
+      ]
+    },
+    {
+      "title": "Add transformation parameters to delivery URLs for resizing, compression, or AI edits.",
+      "description": "Add transformation parameters to delivery URLs for resizing, compression, or AI edits."
+    },
+    {
+      "title": "Embed the optimized CDN URLs in your web or mobile app for fast global loading.",
+      "description": "Embed the optimized CDN URLs in your web or mobile app for fast global loading."
+    }
+  ],
+  "summary_fr": "Cloud programmable d’images et vidéos intégrant remplissage génératif IA, détourage, recadrage intelligent et CDN.",
+  "description_fr": "Cloud programmable d’images et vidéos intégrant remplissage génératif IA, détourage, recadrage intelligent et CDN.",
+  "features_fr": [
+    "Plateforme programmable de gestion d'images et vidéos avec optimisation automatique de format et qualité",
+    "Transformations IA génératives pour détourage, recadrage intelligent, agrandissement et remplissage",
+    "Diffusion multi-CDN mondiale avec redimensionnement et transcodage dynamiques par URL",
+    "SDK et API pour applications web, mobiles, CMS headless et boutiques e-commerce"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte Cloudinary et importe tes médias via l'API ou le widget.",
+      "description": "Crée un compte Cloudinary et importe tes médias via l'API ou le widget.",
+      "links": [
+        {
+          "label": "Cloudinary",
+          "url": "https://cloudinary.com/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute des paramètres dans les URL pour redimensionner, compresser ou retoucher.",
+      "description": "Ajoute des paramètres dans les URL pour redimensionner, compresser ou retoucher."
+    },
+    {
+      "title": "Intègre les URL CDN optimisées dans ton app web ou mobile pour un chargement rapide.",
+      "description": "Intègre les URL CDN optimisées dans ton app web ou mobile pour un chargement rapide."
+    }
+  ]
+}
