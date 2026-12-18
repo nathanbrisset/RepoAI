@@ -1,0 +1,82 @@
+{
+  "id": "miapi",
+  "name": "MIAPI",
+  "url": "https://miapi.uk/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "OpenAI-compatible web-grounded AI answers API returning cited responses at flat per-answer pricing.",
+  "description": "OpenAI-compatible web-grounded AI answers API returning cited responses at flat per-answer pricing.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "api",
+    "search",
+    "rag",
+    "citations"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. Pay-as-you-go: from 2.34 € per 1,000 grounded answers, with flat per-answer pricing and credits that never expire.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/miapi.png",
+  "image": "/screenshots/miapi.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Returns web-grounded AI answers with citations",
+    "OpenAI-compatible API, easy to plug into existing code",
+    "Flat per-answer pricing, and credits never expire",
+    "From 2.34 € per 1,000 grounded answers"
+  ],
+  "howToUse": [
+    {
+      "title": "Open miapi.uk and create an account to get an API key.",
+      "description": "Open miapi.uk and create an account to get an API key.",
+      "links": [
+        {
+          "label": "MIAPI",
+          "url": "https://miapi.uk/"
+        }
+      ]
+    },
+    {
+      "title": "Point your OpenAI-compatible client to the MIAPI endpoint.",
+      "description": "Point your OpenAI-compatible client to the MIAPI endpoint."
+    },
+    {
+      "title": "Send a question and receive a cited, web-grounded answer.",
+      "description": "Send a question and receive a cited, web-grounded answer."
+    }
+  ],
+  "summary_fr": "API de réponses IA ancrées sur le web avec citations, compatible OpenAI et facturée au forfait par millier de réponses.",
+  "description_fr": "API de réponses IA ancrées sur le web avec citations, compatible OpenAI et facturée au forfait par millier de réponses.",
+  "features_fr": [
+    "Renvoie des réponses IA ancrées sur le web avec citations",
+    "API compatible OpenAI, facile à brancher sur du code existant",
+    "Tarif fixe par réponse, et crédits sans expiration",
+    "Dès 2,34 € pour 1 000 réponses ancrées"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre miapi.uk et crée un compte pour obtenir une clé API.",
+      "description": "Ouvre miapi.uk et crée un compte pour obtenir une clé API.",
+      "links": [
+        {
+          "label": "MIAPI",
+          "url": "https://miapi.uk/"
+        }
+      ]
+    },
+    {
+      "title": "Pointe ton client compatible OpenAI vers le point d’accès MIAPI.",
+      "description": "Pointe ton client compatible OpenAI vers le point d’accès MIAPI."
+    },
+    {
+      "title": "Envoie une question et reçois une réponse citée et ancrée sur le web.",
+      "description": "Envoie une question et reçois une réponse citée et ancrée sur le web."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "songscription",
+  "name": "Songscription",
+  "url": "https://www.songscription.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI music transcription tool that converts songs, YouTube/TikTok links, or PDFs into readable sheet music.",
+  "description": "AI music transcription tool that converts songs, YouTube/TikTok links, or PDFs into readable sheet music.",
+  "categories": [
+    "music"
+  ],
+  "tags": [
+    "audio",
+    "music",
+    "transcription"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Free plan at 0 €, which transcribes the first 30 seconds of each song. Plus 8.99 € per month billed monthly, or 7.24 € per month billed annually (86.90 € per year). Pro 25.99 € per month billed monthly, or 21.75 € per month billed annually (260.95 € per year).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/songscription.png",
+  "image": "/screenshots/songscription.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Converts songs into readable sheet music",
+    "Accepts audio files, YouTube or TikTok links, and PDFs",
+    "Free plan transcribes the first 30 seconds of each song",
+    "Plus from 7.24 € per month billed annually, Pro from 21.75 € per month billed annually"
+  ],
+  "howToUse": [
+    {
+      "title": "Open songscription.ai and upload a song, a link or a PDF.",
+      "description": "Open songscription.ai and upload a song, a link or a PDF.",
+      "links": [
+        {
+          "label": "Songscription",
+          "url": "https://www.songscription.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Let the tool transcribe the music into sheet music.",
+      "description": "Let the tool transcribe the music into sheet music."
+    },
+    {
+      "title": "Review the score and export it to play or share.",
+      "description": "Review the score and export it to play or share."
+    }
+  ],
+  "summary_fr": "Outil IA de transcription musicale qui convertit chansons, liens YouTube/TikTok ou PDF en partitions musicales.",
+  "description_fr": "Outil IA de transcription musicale qui convertit chansons, liens YouTube/TikTok ou PDF en partitions musicales.",
+  "features_fr": [
+    "Convertit des morceaux en partitions lisibles",
+    "Accepte les fichiers audio, les liens YouTube ou TikTok et les PDF",
+    "L’offre gratuite transcrit les 30 premières secondes de chaque morceau",
+    "Plus dès 7,24 € par mois en facturation annuelle, Pro dès 21,75 € par mois en facturation annuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre songscription.ai et importe un morceau, un lien ou un PDF.",
+      "description": "Ouvre songscription.ai et importe un morceau, un lien ou un PDF.",
+      "links": [
+        {
+          "label": "Songscription",
+          "url": "https://www.songscription.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Laisse l’outil transcrire la musique en partition.",
+      "description": "Laisse l’outil transcrire la musique en partition."
+    },
+    {
+      "title": "Relis la partition et exporte-la pour jouer ou partager.",
+      "description": "Relis la partition et exporte-la pour jouer ou partager."
+    }
+  ]
+}

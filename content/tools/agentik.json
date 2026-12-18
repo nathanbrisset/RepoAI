@@ -1,0 +1,84 @@
+{
+  "id": "agentik",
+  "name": "Agentik",
+  "url": "https://www.agentik.cc/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Unified MCP gateway connecting Claude, ChatGPT, Codex, and Cursor to 3,500+ tools from 165 providers via one balance.",
+  "description": "Unified MCP gateway connecting Claude, ChatGPT, Codex, and Cursor to 3,500+ tools from 165 providers via one balance.",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "mcp",
+    "ai-agents",
+    "integrations",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Free plan at 0 € with no card required and access to free tools. Paid tool calls are billed at provider cost from a prepaid balance.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/agentik.png",
+  "image": "/screenshots/agentik.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Connects Claude, ChatGPT, Codex and Cursor to 3,500+ tools through MCP",
+    "Brings together tools from 165 providers behind one balance",
+    "Free plan with no card required",
+    "Paid tool calls billed at provider cost from a prepaid balance"
+  ],
+  "howToUse": [
+    {
+      "title": "Open agentik.cc and create a free account.",
+      "description": "Open agentik.cc and create a free account.",
+      "links": [
+        {
+          "label": "Agentik",
+          "url": "https://www.agentik.cc/"
+        }
+      ]
+    },
+    {
+      "title": "Give your agent the MCP connection address shown on the site.",
+      "description": "Give your agent the MCP connection address shown on the site."
+    },
+    {
+      "title": "Browse the catalog and let your agent call the tools it needs.",
+      "description": "Browse the catalog and let your agent call the tools it needs."
+    }
+  ],
+  "hqCountry": "FR",
+  "hqCountrySource": "import",
+  "summary_fr": "Passerelle MCP unifiée connectant Claude, ChatGPT, Codex et Cursor à plus de 3 500 outils issus de 165 fournisseurs.",
+  "description_fr": "Passerelle MCP unifiée connectant Claude, ChatGPT, Codex et Cursor à plus de 3 500 outils issus de 165 fournisseurs.",
+  "features_fr": [
+    "Connecte Claude, ChatGPT, Codex et Cursor à plus de 3 500 outils via MCP",
+    "Réunit les outils de 165 fournisseurs derrière un seul solde",
+    "Offre gratuite sans carte requise",
+    "Appels d’outils payants facturés au coût fournisseur depuis un solde prépayé"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre agentik.cc et crée un compte gratuit.",
+      "description": "Ouvre agentik.cc et crée un compte gratuit.",
+      "links": [
+        {
+          "label": "Agentik",
+          "url": "https://www.agentik.cc/"
+        }
+      ]
+    },
+    {
+      "title": "Donne à ton agent l’adresse de connexion MCP affichée sur le site.",
+      "description": "Donne à ton agent l’adresse de connexion MCP affichée sur le site."
+    },
+    {
+      "title": "Parcours le catalogue et laisse ton agent appeler les outils dont il a besoin.",
+      "description": "Parcours le catalogue et laisse ton agent appeler les outils dont il a besoin."
+    }
+  ]
+}

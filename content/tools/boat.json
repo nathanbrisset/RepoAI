@@ -1,0 +1,82 @@
+{
+  "id": "boat",
+  "name": "boat",
+  "url": "https://boat.dev/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Persistent European Linux sandboxes for AI coding agents with SSH, Docker, fast forking, and per-second billing.",
+  "description": "Persistent European Linux sandboxes for AI coding agents with SSH, Docker, fast forking, and per-second billing.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "ai-agents",
+    "devtools",
+    "infrastructure"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium, with a 7-day free trial. Plans from 18.68 € per month per seat, including 18.68 € of monthly VM time and 100 concurrent sandboxes; stopped VMs are free. Per-second billing.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/boat.png",
+  "image": "/screenshots/boat.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Provides persistent Linux sandboxes hosted in Europe for AI coding agents",
+    "Supports SSH, Docker and fast forking of sandboxes",
+    "Billed per second, and stopped VMs cost nothing",
+    "Plans from 18.68 € per month per seat after a 7-day free trial"
+  ],
+  "howToUse": [
+    {
+      "title": "Open boat.dev and start the 7-day free trial.",
+      "description": "Open boat.dev and start the 7-day free trial.",
+      "links": [
+        {
+          "label": "boat",
+          "url": "https://boat.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Create a sandbox and connect your AI coding agent over SSH.",
+      "description": "Create a sandbox and connect your AI coding agent over SSH."
+    },
+    {
+      "title": "Fork sandboxes to run parallel tasks, and stop them when idle.",
+      "description": "Fork sandboxes to run parallel tasks, and stop them when idle."
+    }
+  ],
+  "summary_fr": "Environnements Linux persistants hébergés en Europe pour agents IA avec SSH, Docker, clonage rapide et facturation à la seconde.",
+  "description_fr": "Environnements Linux persistants hébergés en Europe pour agents IA avec SSH, Docker, clonage rapide et facturation à la seconde.",
+  "features_fr": [
+    "Fournit des sandboxes Linux persistantes hébergées en Europe pour les agents de code IA",
+    "Prend en charge SSH, Docker et le clonage rapide des sandboxes",
+    "Facturation à la seconde, et les VM arrêtées ne coûtent rien",
+    "Offres dès 18,68 € par mois et par siège après un essai gratuit de 7 jours"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre boat.dev et démarre l’essai gratuit de 7 jours.",
+      "description": "Ouvre boat.dev et démarre l’essai gratuit de 7 jours.",
+      "links": [
+        {
+          "label": "boat",
+          "url": "https://boat.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Crée une sandbox et connecte ton agent de code IA via SSH.",
+      "description": "Crée une sandbox et connecte ton agent de code IA via SSH."
+    },
+    {
+      "title": "Clone des sandboxes pour lancer des tâches en parallèle, et arrête-les au repos.",
+      "description": "Clone des sandboxes pour lancer des tâches en parallèle, et arrête-les au repos."
+    }
+  ]
+}
