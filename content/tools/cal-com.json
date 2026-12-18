@@ -1,0 +1,83 @@
+{
+  "id": "cal-com",
+  "name": "Cal.com",
+  "url": "https://cal.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Open-source scheduling infrastructure offering Cal.ai voice/chat booking agents, team routing, and custom embeds.",
+  "description": "Open-source scheduling infrastructure offering Cal.ai voice/chat booking agents, team routing, and custom embeds.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "scheduling",
+    "calendar",
+    "open-source",
+    "api",
+    "automation"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Individuals Free forever (0 €); Teams 11.21 €/user/month billed yearly or 14.01 €/user/month billed monthly; Organizations 26.16 €/user/month billed yearly (free trial available).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/cal-com.png",
+  "image": "/screenshots/cal-com.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Open-source scheduling infrastructure with custom booking pages and embeds",
+    "AI phone and scheduling agents plus routing forms for sales and support teams",
+    "Round-robin, collective availability, paid bookings, and webhook automations",
+    "Cloud-hosted or self-hosted with full API access for product developers"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Cal.com account, link your calendars, and define event types.",
+      "description": "Create a Cal.com account, link your calendars, and define event types.",
+      "links": [
+        {
+          "label": "Cal.com",
+          "url": "https://cal.com/"
+        }
+      ]
+    },
+    {
+      "title": "Add routing forms, Stripe payments, or AI scheduling workflows if needed.",
+      "description": "Add routing forms, Stripe payments, or AI scheduling workflows if needed."
+    },
+    {
+      "title": "Share your booking link or embed the scheduler inside your app.",
+      "description": "Share your booking link or embed the scheduler inside your app."
+    }
+  ],
+  "summary_fr": "Infrastructure open source de prise de rendez-tu proposant agents IA vocaux/chat (Cal.ai), routage d’équipe et intégrations.",
+  "description_fr": "Infrastructure open source de prise de rendez-tu proposant agents IA vocaux/chat (Cal.ai), routage d’équipe et intégrations.",
+  "features_fr": [
+    "Infrastructure de planification open-source avec pages de réservation personnalisables",
+    "Agents IA de prise de créneaux et formulaires de routage pour équipes vente et support",
+    "Round-robin, disponibilités collectives, réservations payantes et webhooks",
+    "Disponible en cloud ou auto-hébergé avec API complète pour les développeurs"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée ton compte Cal.com, relie tes agendas et configure tes types d'événements.",
+      "description": "Crée ton compte Cal.com, relie tes agendas et configure tes types d'événements.",
+      "links": [
+        {
+          "label": "Cal.com",
+          "url": "https://cal.com/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute formulaires de routage, paiements Stripe ou workflows IA si besoin.",
+      "description": "Ajoute formulaires de routage, paiements Stripe ou workflows IA si besoin."
+    },
+    {
+      "title": "Partage ton lien de réservation ou intègre le module dans ton application.",
+      "description": "Partage ton lien de réservation ou intègre le module dans ton application."
+    }
+  ]
+}

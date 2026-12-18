@@ -1,0 +1,83 @@
+{
+  "id": "loom",
+  "name": "Loom",
+  "url": "https://www.loom.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Async video messaging platform with Loom AI generating titles, summaries, chapters, tasks, and SOP documents automatically.",
+  "description": "Async video messaging platform with Loom AI generating titles, summaries, chapters, tasks, and SOP documents automatically.",
+  "categories": [
+    "video"
+  ],
+  "tags": [
+    "video",
+    "meetings",
+    "transcription",
+    "collaboration",
+    "productivity"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Starter Free plan (0 €); Business 16.82 €/user/month; Business + AI 22.42 €/user/month (free trial available).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/loom.png",
+  "image": "/screenshots/loom.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Async screen and camera video messaging for walkthroughs, bugs, and updates",
+    "Loom AI generating titles, chapters, summaries, and action items automatically",
+    "Text-based video editing with one-click filler-word and silence removal",
+    "Instant link sharing with timestamped comments and Slack, Jira, or Notion embeds"
+  ],
+  "howToUse": [
+    {
+      "title": "Record your screen and camera via the Loom desktop app or Chrome extension.",
+      "description": "Record your screen and camera via the Loom desktop app or Chrome extension.",
+      "links": [
+        {
+          "label": "Loom",
+          "url": "https://www.loom.com/"
+        }
+      ]
+    },
+    {
+      "title": "Let Loom AI create chapters, summaries, and remove awkward pauses.",
+      "description": "Let Loom AI create chapters, summaries, and remove awkward pauses."
+    },
+    {
+      "title": "Copy the share link to send async updates without scheduling a meeting.",
+      "description": "Copy the share link to send async updates without scheduling a meeting."
+    }
+  ],
+  "summary_fr": "Plateforme de messagerie vidéo asynchrone avec Loom AI générant automatiquement titres, résumés, chapitres et procédures.",
+  "description_fr": "Plateforme de messagerie vidéo asynchrone avec Loom AI générant automatiquement titres, résumés, chapitres et procédures.",
+  "features_fr": [
+    "Messagerie vidéo asynchrone écran + caméra pour démos, tickets et points d'avancement",
+    "Loom AI générant automatiquement titres, chapitres, résumés et actions à suivre",
+    "Montage vidéo via la transcription avec suppression des silences et tics de langage",
+    "Partage instantané par lien avec commentaires horodatés et intégrations Slack, Jira, Notion"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Enregistre ton écran et ta caméra avec l'app Loom ou l'extension Chrome.",
+      "description": "Enregistre ton écran et ta caméra avec l'app Loom ou l'extension Chrome.",
+      "links": [
+        {
+          "label": "Loom",
+          "url": "https://www.loom.com/"
+        }
+      ]
+    },
+    {
+      "title": "Laisse Loom AI découper les chapitres, résumer la vidéo et couper les silences.",
+      "description": "Laisse Loom AI découper les chapitres, résumer la vidéo et couper les silences."
+    },
+    {
+      "title": "Copie le lien pour partager ton explication en asynchrone sans réunion.",
+      "description": "Copie le lien pour partager ton explication en asynchrone sans réunion."
+    }
+  ]
+}

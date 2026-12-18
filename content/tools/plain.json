@@ -1,0 +1,83 @@
+{
+  "id": "plain",
+  "name": "Plain",
+  "url": "https://plain.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Modern B2B customer support platform for Slack, Teams, and email with AI triage, suggested replies, and Linear sync.",
+  "description": "Modern B2B customer support platform for Slack, Teams, and email with AI triage, suggested replies, and Linear sync.",
+  "categories": [
+    "support"
+  ],
+  "tags": [
+    "customer-support",
+    "helpdesk",
+    "api",
+    "devtools",
+    "ai-agents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Foundation 42.04 €/user/month billed annually (51.38 €/user/month billed monthly); Horizon 92.49 €/user/month billed annually (129.86 €/user/month billed monthly).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/plain.png",
+  "image": "/screenshots/plain.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Modern B2B support workspace unifying Slack, Microsoft Teams, email, and in-app chat",
+    "AI-assisted thread summaries, auto-tagging, and suggested technical replies",
+    "API-first customer cards displaying live billing, usage, and Linear issues beside tickets",
+    "Keyboard-first queue management with SLAs built for product-led teams"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your support email, Slack Connect channels, and Linear or GitHub.",
+      "description": "Connect your support email, Slack Connect channels, and Linear or GitHub.",
+      "links": [
+        {
+          "label": "Plain",
+          "url": "https://plain.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure custom customer cards via API to surface live account context.",
+      "description": "Configure custom customer cards via API to surface live account context."
+    },
+    {
+      "title": "Triage and reply to B2B threads fast with AI summaries and keyboard shortcuts.",
+      "description": "Triage and reply to B2B threads fast with AI summaries and keyboard shortcuts."
+    }
+  ],
+  "summary_fr": "Plateforme moderne de support B2B pour Slack, Teams et e-mail avec triage IA, réponses suggérées et synchro Linear.",
+  "description_fr": "Plateforme moderne de support B2B pour Slack, Teams et e-mail avec triage IA, réponses suggérées et synchro Linear.",
+  "features_fr": [
+    "Espace de support B2B moderne unifiant Slack, Microsoft Teams, e-mail et chat in-app",
+    "Résumés de fils par IA, catégorisation automatique et suggestions de réponses techniques",
+    "Fiches clients API-first affichant facturation, usage et tickets Linear en temps réel",
+    "Gestion des files au clavier avec SLA conçue pour les équipes product-led"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte ton e-mail support, tes canaux Slack Connect et Linear ou GitHub.",
+      "description": "Connecte ton e-mail support, tes canaux Slack Connect et Linear ou GitHub.",
+      "links": [
+        {
+          "label": "Plain",
+          "url": "https://plain.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure tes cartes clients via API pour afficher le contexte compte en direct.",
+      "description": "Configure tes cartes clients via API pour afficher le contexte compte en direct."
+    },
+    {
+      "title": "Traite rapidement tes fils B2B grâce aux résumés IA et raccourcis clavier.",
+      "description": "Traite rapidement tes fils B2B grâce aux résumés IA et raccourcis clavier."
+    }
+  ]
+}

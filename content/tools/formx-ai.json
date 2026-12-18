@@ -1,0 +1,85 @@
+{
+  "id": "formx-ai",
+  "name": "FormX.ai",
+  "url": "https://www.formx.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI document data extraction API specialized in invoices, receipts, IDs, and KYC forms for finance and retail apps.",
+  "description": "AI document data extraction API specialized in invoices, receipts, IDs, and KYC forms for finance and retail apps.",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "ocr",
+    "pdf",
+    "api",
+    "automation",
+    "data"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; paid plans from 279.33 €/month (overage from 0.28 €/document).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/formx-ai.png",
+  "image": "/screenshots/formx-ai.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "AI document and ID data extraction supporting receipts, invoices, and bank statements",
+    "Pre-trained models plus custom schema extractors for business forms",
+    "Multilingual OCR handling Asian and Western scripts accurately",
+    "REST API, webhook automation, and direct Google Sheets or Zapier export"
+  ],
+  "howToUse": [
+    {
+      "title": "Choose a pre-trained extractor or define custom fields on a sample document.",
+      "description": "Choose a pre-trained extractor or define custom fields on a sample document.",
+      "links": [
+        {
+          "label": "FormX.ai",
+          "url": "https://www.formx.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Upload files in batch or connect the FormX.ai REST API.",
+      "description": "Upload files in batch or connect the FormX.ai REST API."
+    },
+    {
+      "title": "Export validated JSON or spreadsheet rows into your workflow.",
+      "description": "Export validated JSON or spreadsheet rows into your workflow."
+    }
+  ],
+  "hqCountry": "GB",
+  "hqCountrySource": "import",
+  "summary_fr": "API IA d’extraction de données spécialisée dans les factures, reçus, pièces d’identité et formulaires KYC.",
+  "description_fr": "API IA d’extraction de données spécialisée dans les factures, reçus, pièces d’identité et formulaires KYC.",
+  "features_fr": [
+    "Extraction IA de documents et pièces d'identité (reçus, factures, relevés bancaires)",
+    "Modèles pré-entraînés et extracteurs sur mesure pour tes formulaires métier",
+    "OCR multilingue gérant avec précision les alphabets occidentaux et asiatiques",
+    "API REST, webhooks et export direct vers Google Sheets ou Zapier"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Sélectionne un extracteur prêt à l'emploi ou crée tes champs sur un document exemple.",
+      "description": "Sélectionne un extracteur prêt à l'emploi ou crée tes champs sur un document exemple.",
+      "links": [
+        {
+          "label": "FormX.ai",
+          "url": "https://www.formx.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Importe tes fichiers en lot ou connecte l'API REST FormX.ai.",
+      "description": "Importe tes fichiers en lot ou connecte l'API REST FormX.ai."
+    },
+    {
+      "title": "Exporte les données validées en JSON ou vers ton tableur.",
+      "description": "Exporte les données validées en JSON ou vers ton tableur."
+    }
+  ]
+}

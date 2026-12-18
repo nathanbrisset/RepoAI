@@ -1,0 +1,83 @@
+{
+  "id": "calendly",
+  "name": "Calendly",
+  "url": "https://calendly.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Scheduling automation platform with AI meeting summaries, smart routing, and CRM integrations for individuals and teams.",
+  "description": "Scheduling automation platform with AI meeting summaries, smart routing, and CRM integrations for individuals and teams.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "scheduling",
+    "calendar",
+    "meetings",
+    "automation",
+    "integrations"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free forever plan (0 €); Standard 10 €/seat/month billed annually (12 €/seat/month billed monthly); Teams 16 €/seat/month billed annually (20 €/seat/month billed monthly).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/calendly.png",
+  "image": "/screenshots/calendly.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Automated meeting scheduling synced with Google, Outlook, and iCloud calendars",
+    "AI meeting notetaker and actionable recap generation after booked calls",
+    "Round-robin team routing, booking forms, and automated email/SMS reminders",
+    "100+ native integrations including Zoom, Salesforce, HubSpot, and Stripe"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your calendar and configure your availability rules and meeting types.",
+      "description": "Connect your calendar and configure your availability rules and meeting types.",
+      "links": [
+        {
+          "label": "Calendly",
+          "url": "https://calendly.com/"
+        }
+      ]
+    },
+    {
+      "title": "Share your booking link or embed Calendly directly on your website.",
+      "description": "Share your booking link or embed Calendly directly on your website."
+    },
+    {
+      "title": "Automate reminders, video links, and AI call recaps after each booking.",
+      "description": "Automate reminders, video links, and AI call recaps after each booking."
+    }
+  ],
+  "summary_fr": "Plateforme d’automatisation de prise de rendez-tu avec synthèses IA, routage intelligent et intégrations CRM.",
+  "description_fr": "Plateforme d’automatisation de prise de rendez-tu avec synthèses IA, routage intelligent et intégrations CRM.",
+  "features_fr": [
+    "Planification automatisée de réunions synchronisée avec Google, Outlook et iCloud",
+    "Prise de notes IA et synthèses actionnables générées après tes appels",
+    "Routage d'équipe en round-robin, formulaires de qualification et rappels automatiques",
+    "Plus de 100 intégrations natives dont Zoom, Salesforce, HubSpot et Stripe"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte ton agenda puis définis tes plages disponibles et types de réunions.",
+      "description": "Connecte ton agenda puis définis tes plages disponibles et types de réunions.",
+      "links": [
+        {
+          "label": "Calendly",
+          "url": "https://calendly.com/"
+        }
+      ]
+    },
+    {
+      "title": "Partage ton lien de réservation ou intègre Calendly directement sur ton site.",
+      "description": "Partage ton lien de réservation ou intègre Calendly directement sur ton site."
+    },
+    {
+      "title": "Automatise rappels, liens visio et comptes rendus IA après chaque échange.",
+      "description": "Automatise rappels, liens visio et comptes rendus IA après chaque échange."
+    }
+  ]
+}

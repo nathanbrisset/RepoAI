@@ -1,0 +1,83 @@
+{
+  "id": "lido",
+  "name": "Lido",
+  "url": "https://www.lido.app/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI spreadsheet and PDF-to-Excel automation tool extracting structured invoice, PO, and report data into workflows.",
+  "description": "AI spreadsheet and PDF-to-Excel automation tool extracting structured invoice, PO, and report data into workflows.",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "ocr",
+    "pdf",
+    "spreadsheets",
+    "automation",
+    "data"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Standard from 27.09 €/month; Scale from 6,539.61 €/year; Enterprise plans up to 32,698.06 €/year.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/lido.png",
+  "image": "/screenshots/lido.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "No-template AI extraction from invoices, purchase orders, and scanned PDFs",
+    "Direct export into Excel, Google Sheets, CSV, and ERP workflows",
+    "Handles messy tables, multi-page documents, and handwritten fields",
+    "Automated email-forwarding and folder-watch ingestion pipelines"
+  ],
+  "howToUse": [
+    {
+      "title": "Upload a PDF or forward supplier documents to your Lido inbox.",
+      "description": "Upload a PDF or forward supplier documents to your Lido inbox.",
+      "links": [
+        {
+          "label": "Lido",
+          "url": "https://www.lido.app/"
+        }
+      ]
+    },
+    {
+      "title": "Specify the columns you want extracted in plain English.",
+      "description": "Specify the columns you want extracted in plain English."
+    },
+    {
+      "title": "Review extracted rows and sync automatically to Sheets or your ERP.",
+      "description": "Review extracted rows and sync automatically to Sheets or your ERP."
+    }
+  ],
+  "summary_fr": "Outil IA d’extraction PDF-vers-Excel automatisant la saisie de factures, bons de commande et rapports dans tes feuilles.",
+  "description_fr": "Outil IA d’extraction PDF-vers-Excel automatisant la saisie de factures, bons de commande et rapports dans tes feuilles.",
+  "features_fr": [
+    "Extraction IA sans gabarit pour factures, bons de commande et PDF scannés",
+    "Export direct vers Excel, Google Sheets, CSV et tes workflows ERP",
+    "Prise en charge des tableaux complexes, documents multi-pages et zones manuscrites",
+    "Collecte automatisée par transfert d'e-mails ou surveillance de dossiers"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Importe un PDF ou transfère tes documents fournisseurs vers ta boîte Lido.",
+      "description": "Importe un PDF ou transfère tes documents fournisseurs vers ta boîte Lido.",
+      "links": [
+        {
+          "label": "Lido",
+          "url": "https://www.lido.app/"
+        }
+      ]
+    },
+    {
+      "title": "Indique en langage naturel les colonnes que tu veux extraire.",
+      "description": "Indique en langage naturel les colonnes que tu veux extraire."
+    },
+    {
+      "title": "Vérifie les lignes extraites puis synchronise-les vers Google Sheets ou ton ERP.",
+      "description": "Vérifie les lignes extraites puis synchronise-les vers Google Sheets ou ton ERP."
+    }
+  ]
+}

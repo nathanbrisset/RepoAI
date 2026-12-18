@@ -1,0 +1,83 @@
+{
+  "id": "tolgee",
+  "name": "Tolgee",
+  "url": "https://tolgee.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Open-source localization platform with in-context editing and AI translator for web and mobile engineering teams.",
+  "description": "Open-source localization platform with in-context editing and AI translator for web and mobile engineering teams.",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "localization",
+    "translation",
+    "open-source",
+    "developer-tools",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €); Translate 59 €/month billed annually; Optimise 139 €/month billed annually; Manage 360 €/month billed annually.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/tolgee.png",
+  "image": "/screenshots/tolgee.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Open-source localization platform with live in-context app editing",
+    "Context-aware AI Translator using screenshots and key descriptions",
+    "Native SDKs for React, Next.js, Vue, Angular, and Svelte",
+    "Cloud-hosted or self-hosted deployment with automated screenshot capture"
+  ],
+  "howToUse": [
+    {
+      "title": "Integrate the Tolgee SDK into your web app or import existing JSON keys.",
+      "description": "Integrate the Tolgee SDK into your web app or import existing JSON keys.",
+      "links": [
+        {
+          "label": "Tolgee",
+          "url": "https://tolgee.io/"
+        }
+      ]
+    },
+    {
+      "title": "Alt-click strings in your running app or trigger context-aware AI translation.",
+      "description": "Alt-click strings in your running app or trigger context-aware AI translation."
+    },
+    {
+      "title": "Review translations and export or serve them dynamically in production.",
+      "description": "Review translations and export or serve them dynamically in production."
+    }
+  ],
+  "summary_fr": "Plateforme de localisation open source avec édition en contexte et traducteur IA pour équipes web et mobiles.",
+  "description_fr": "Plateforme de localisation open source avec édition en contexte et traducteur IA pour équipes web et mobiles.",
+  "features_fr": [
+    "Plateforme de localisation open-source avec édition directe en contexte dans ton app",
+    "Traducteur IA contextuel nourri par tes captures d'écran et descriptions de clés",
+    "SDK natifs pour React, Next.js, Vue, Angular et Svelte",
+    "Déploiement cloud ou auto-hébergé avec capture automatique du contexte visuel"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Intègre le SDK Tolgee dans ton application web ou importe tes fichiers JSON.",
+      "description": "Intègre le SDK Tolgee dans ton application web ou importe tes fichiers JSON.",
+      "links": [
+        {
+          "label": "Tolgee",
+          "url": "https://tolgee.io/"
+        }
+      ]
+    },
+    {
+      "title": "Édite les textes directement dans l'interface ou lance la traduction IA contextuelle.",
+      "description": "Édite les textes directement dans l'interface ou lance la traduction IA contextuelle."
+    },
+    {
+      "title": "Valide les traductions puis exporte-les ou diffuse-les en production.",
+      "description": "Valide les traductions puis exporte-les ou diffuse-les en production."
+    }
+  ]
+}

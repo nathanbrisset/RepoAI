@@ -1,0 +1,85 @@
+{
+  "id": "airparser",
+  "name": "Airparser",
+  "url": "https://airparser.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "LLM-powered email, PDF, and document parser exporting structured data to Google Sheets, Zapier, and webhooks.",
+  "description": "LLM-powered email, PDF, and document parser exporting structured data to Google Sheets, Zapier, and webhooks.",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "ocr",
+    "email",
+    "pdf",
+    "automation",
+    "integrations"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Starter 30.83 €/month billed annually or 36.43 €/month billed monthly; Growth 45.78 €/month billed annually or 55.12 €/month billed monthly; Business 139.20 €/month billed annually or 167.23 €/month billed monthly; Premium 232.62 €/month billed annually or 279.33 €/month billed monthly.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/airparser.png",
+  "image": "/screenshots/airparser.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "LLM-powered parser extracting structured data from emails, PDFs, and images",
+    "Schema-based extraction without fragile regex or positional templates",
+    "Real-time export to Google Sheets, Zapier, Make, and custom webhooks",
+    "Multilingual OCR supporting invoices, leads, resumes, and shipping docs"
+  ],
+  "howToUse": [
+    {
+      "title": "Create an Airparser inbox and forward a sample email or PDF.",
+      "description": "Create an Airparser inbox and forward a sample email or PDF.",
+      "links": [
+        {
+          "label": "Airparser",
+          "url": "https://airparser.com/"
+        }
+      ]
+    },
+    {
+      "title": "Define the JSON schema fields you want extracted from each document.",
+      "description": "Define the JSON schema fields you want extracted from each document."
+    },
+    {
+      "title": "Connect Zapier, Make, or a webhook to route parsed data automatically.",
+      "description": "Connect Zapier, Make, or a webhook to route parsed data automatically."
+    }
+  ],
+  "hqCountry": "EE",
+  "hqCountrySource": "import",
+  "summary_fr": "Parseur d’e-mails, PDF et documents propulsé par LLM exportant des données structurées vers Sheets, Zapier et webhooks.",
+  "description_fr": "Parseur d’e-mails, PDF et documents propulsé par LLM exportant des données structurées vers Sheets, Zapier et webhooks.",
+  "features_fr": [
+    "Parseur propulsé par LLM pour extraire des données structurées d'e-mails, PDF et images",
+    "Extraction par schéma sans expressions régulières fragiles ni gabarits fixes",
+    "Export en temps réel vers Google Sheets, Zapier, Make et tes webhooks",
+    "OCR multilingue adapté aux factures, leads, CV et bordereaux"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée une boîte Airparser et transfère un e-mail ou un PDF exemple.",
+      "description": "Crée une boîte Airparser et transfère un e-mail ou un PDF exemple.",
+      "links": [
+        {
+          "label": "Airparser",
+          "url": "https://airparser.com/"
+        }
+      ]
+    },
+    {
+      "title": "Définis le schéma de champs à extraire pour chaque document.",
+      "description": "Définis le schéma de champs à extraire pour chaque document."
+    },
+    {
+      "title": "Connecte Zapier, Make ou un webhook pour acheminer automatiquement tes données.",
+      "description": "Connecte Zapier, Make ou un webhook pour acheminer automatiquement tes données."
+    }
+  ]
+}

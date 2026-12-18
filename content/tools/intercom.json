@@ -1,0 +1,85 @@
+{
+  "id": "intercom",
+  "name": "Intercom",
+  "url": "https://www.intercom.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Customer service platform powered by Fin AI Agent for automated ticket resolution, shared inbox, and proactive support.",
+  "description": "Customer service platform powered by Fin AI Agent for automated ticket resolution, shared inbox, and proactive support.",
+  "categories": [
+    "support"
+  ],
+  "tags": [
+    "customer-support",
+    "helpdesk",
+    "ai-agents",
+    "chatbot",
+    "enterprise"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; billed annually: Essential 27.09 €/seat/month; Advanced 79.41 €/seat/month; Expert 123.32 €/seat/month; Fin AI Agent at 0.92 € per resolution.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/intercom.png",
+  "image": "/screenshots/intercom.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Omnichannel customer service platform combining live messenger, inbox, and help center",
+    "Fin AI Agent resolving complex customer queries grounded in your help docs",
+    "AI Copilot assisting support agents with instant drafts and conversation summaries",
+    "Visual workflow builder for routing, SLAs, and proactive in-app messaging"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the Intercom Messenger in your app and connect your help center articles.",
+      "description": "Install the Intercom Messenger in your app and connect your help center articles.",
+      "links": [
+        {
+          "label": "Intercom",
+          "url": "https://www.intercom.com/"
+        }
+      ]
+    },
+    {
+      "title": "Enable Fin AI Agent to resolve common questions automatically across channels.",
+      "description": "Enable Fin AI Agent to resolve common questions automatically across channels."
+    },
+    {
+      "title": "Route complex tickets to human agents assisted by Intercom Copilot.",
+      "description": "Route complex tickets to human agents assisted by Intercom Copilot."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme de service client propulsée par l’agent Fin AI pour résolution automatisée des tickets, boîte partagée et support proactif.",
+  "description_fr": "Plateforme de service client propulsée par l’agent Fin AI pour résolution automatisée des tickets, boîte partagée et support proactif.",
+  "features_fr": [
+    "Plateforme de service client omnicanale réunissant chat, boîte partagée et centre d'aide",
+    "Agent IA Fin résolvant les demandes clients complexes à partir de ta documentation",
+    "Copilot IA épaulant les agents avec brouillons instantanés et résumés de conversations",
+    "Constructeur visuel de workflows pour routage, SLA et messages in-app proactifs"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Intègre Intercom Messenger dans ton produit et connecte tes articles d'aide.",
+      "description": "Intègre Intercom Messenger dans ton produit et connecte tes articles d'aide.",
+      "links": [
+        {
+          "label": "Intercom",
+          "url": "https://www.intercom.com/"
+        }
+      ]
+    },
+    {
+      "title": "Active Fin AI Agent pour résoudre automatiquement les demandes courantes.",
+      "description": "Active Fin AI Agent pour résoudre automatiquement les demandes courantes."
+    },
+    {
+      "title": "Achemine les cas complexes vers ton équipe support assistée par Copilot.",
+      "description": "Achemine les cas complexes vers ton équipe support assistée par Copilot."
+    }
+  ]
+}

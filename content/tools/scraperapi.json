@@ -1,0 +1,83 @@
+{
+  "id": "scraperapi",
+  "name": "ScraperAPI",
+  "url": "https://www.scraperapi.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Scalable web scraping and structured data API powering market intelligence, price monitoring, and AI training datasets.",
+  "description": "Scalable web scraping and structured data API powering market intelligence, price monitoring, and AI training datasets.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "web-scraping",
+    "api",
+    "data",
+    "automation",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Hobby 45.78 €/month billed monthly (41.20 €/month billed annually); Startup 139.20 €/month billed monthly (125.28 €/month billed annually); Business 279.33 €/month.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/scraperapi.png",
+  "image": "/screenshots/scraperapi.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Single-endpoint scraping API handling proxies, browsers, and CAPTCHAs automatically",
+    "Structured data endpoints for e-commerce, search engines, and marketplaces",
+    "Async scraper jobs for high-volume batch collection without timeouts",
+    "Easy drop-in integration with Python, Node.js, Scrapy, and LangChain"
+  ],
+  "howToUse": [
+    {
+      "title": "Sign up for ScraperAPI and copy your API key into your HTTP client.",
+      "description": "Sign up for ScraperAPI and copy your API key into your HTTP client.",
+      "links": [
+        {
+          "label": "ScraperAPI",
+          "url": "https://www.scraperapi.com/"
+        }
+      ]
+    },
+    {
+      "title": "Pass your target URL or choose a structured e-commerce/SERP endpoint.",
+      "description": "Pass your target URL or choose a structured e-commerce/SERP endpoint."
+    },
+    {
+      "title": "Collect clean HTML or JSON responses at scale without proxy maintenance.",
+      "description": "Collect clean HTML or JSON responses at scale without proxy maintenance."
+    }
+  ],
+  "summary_fr": "API évolutive de collecte web et données structurées pour veille tarifaire, intelligence marché et datasets IA.",
+  "description_fr": "API évolutive de collecte web et données structurées pour veille tarifaire, intelligence marché et datasets IA.",
+  "features_fr": [
+    "API de scraping à endpoint unique gérant proxys, navigateurs et CAPTCHA automatiquement",
+    "Endpoints de données structurées prêts pour l'e-commerce, les moteurs et marketplaces",
+    "Tâches asynchrones pour collecter de gros volumes en lot sans timeout",
+    "Intégration immédiate avec Python, Node.js, Scrapy et LangChain"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée ton compte ScraperAPI et copie ta clé API dans ton client HTTP.",
+      "description": "Crée ton compte ScraperAPI et copie ta clé API dans ton client HTTP.",
+      "links": [
+        {
+          "label": "ScraperAPI",
+          "url": "https://www.scraperapi.com/"
+        }
+      ]
+    },
+    {
+      "title": "Passe ton URL cible ou choisis un endpoint structuré e-commerce ou SERP.",
+      "description": "Passe ton URL cible ou choisis un endpoint structuré e-commerce ou SERP."
+    },
+    {
+      "title": "Récupère des réponses HTML ou JSON fiables à grande échelle sans gérer de proxys.",
+      "description": "Récupère des réponses HTML ou JSON fiables à grande échelle sans gérer de proxys."
+    }
+  ]
+}

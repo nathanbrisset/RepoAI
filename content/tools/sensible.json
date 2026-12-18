@@ -1,0 +1,83 @@
+{
+  "id": "sensible",
+  "name": "Sensible",
+  "url": "https://www.sensible.so/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Developer-first AI document extraction platform turning complex insurance, finance, and tax PDFs into clean JSON.",
+  "description": "Developer-first AI document extraction platform turning complex insurance, finance, and tax PDFs into clean JSON.",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "ocr",
+    "pdf",
+    "api",
+    "automation",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Growth 466.18 €/month billed monthly (419.47 €/month billed annually); Scale 1,400.41 €/month billed monthly (1,260.28 €/month billed annually).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/sensible.png",
+  "image": "/screenshots/sensible.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Hybrid LLM and rule-based document extraction for complex PDFs and scans",
+    "Deterministic validation rules ensuring clean JSON schemas for downstream APIs",
+    "Handles multi-page tables, handwritten forms, and variable vendor layouts",
+    "SOC 2 and HIPAA compliant processing with webhook and SDK integrations"
+  ],
+  "howToUse": [
+    {
+      "title": "Upload sample PDFs and define extraction fields with SenseML or LLM prompts.",
+      "description": "Upload sample PDFs and define extraction fields with SenseML or LLM prompts.",
+      "links": [
+        {
+          "label": "Sensible",
+          "url": "https://www.sensible.so/"
+        }
+      ]
+    },
+    {
+      "title": "Add validation checks and test accuracy across layout variations.",
+      "description": "Add validation checks and test accuracy across layout variations."
+    },
+    {
+      "title": "Call the Sensible API to stream structured JSON into your backend.",
+      "description": "Call the Sensible API to stream structured JSON into your backend."
+    }
+  ],
+  "summary_fr": "Plateforme IA d’extraction documentaire pour développeurs convertissant PDF complexes (assurance, finance, fiscalité) en JSON.",
+  "description_fr": "Plateforme IA d’extraction documentaire pour développeurs convertissant PDF complexes (assurance, finance, fiscalité) en JSON.",
+  "features_fr": [
+    "Extraction documentaire hybride (LLM + règles) pour PDF complexes et scans",
+    "Règles de validation déterministes garantissant un JSON propre pour tes API",
+    "Gestion des tableaux multi-pages, formulaires manuscrits et mises en page variables",
+    "Traitement conforme SOC 2 et HIPAA avec intégrations webhooks et SDK"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Importe des PDF exemples et définis tes champs d'extraction par prompts ou SenseML.",
+      "description": "Importe des PDF exemples et définis tes champs d'extraction par prompts ou SenseML.",
+      "links": [
+        {
+          "label": "Sensible",
+          "url": "https://www.sensible.so/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute des contrôles de validation et teste la précision sur plusieurs mises en page.",
+      "description": "Ajoute des contrôles de validation et teste la précision sur plusieurs mises en page."
+    },
+    {
+      "title": "Appelle l'API Sensible pour injecter le JSON structuré dans ton backend.",
+      "description": "Appelle l'API Sensible pour injecter le JSON structuré dans ton backend."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "tettra",
+  "name": "Tettra",
+  "url": "https://tettra.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Internal knowledge management and AI Q&A wiki integrated with Slack and MS Teams for fast team onboarding.",
+  "description": "Internal knowledge management and AI Q&A wiki integrated with Slack and MS Teams for fast team onboarding.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "knowledge-base",
+    "wiki",
+    "collaboration",
+    "search",
+    "productivity"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Scaling 7.47 €/user/month billed yearly, 10 user minimum.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/tettra.png",
+  "image": "/screenshots/tettra.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "AI-powered internal knowledge base built specifically for Slack-first teams",
+    "Kai AI bot answering repetitive team questions directly inside Slack channels",
+    "Question-to-page workflow turning answered queries into permanent wiki articles",
+    "Verification schedules and content gap tracking across Google Docs and Notion"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect Tettra to Slack and import your existing Google Docs or wiki pages.",
+      "description": "Connect Tettra to Slack and import your existing Google Docs or wiki pages.",
+      "links": [
+        {
+          "label": "Tettra",
+          "url": "https://tettra.com/"
+        }
+      ]
+    },
+    {
+      "title": "Let the Kai AI bot answer teammate questions from verified knowledge.",
+      "description": "Let the Kai AI bot answer teammate questions from verified knowledge."
+    },
+    {
+      "title": "Assign unanswered questions to owners and save new answers automatically.",
+      "description": "Assign unanswered questions to owners and save new answers automatically."
+    }
+  ],
+  "summary_fr": "Wiki interne et base Q&A IA intégrée à Slack et MS Teams pour accélérer l’onboarding et les réponses d’équipe.",
+  "description_fr": "Wiki interne et base Q&A IA intégrée à Slack et MS Teams pour accélérer l’onboarding et les réponses d’équipe.",
+  "features_fr": [
+    "Base de connaissances interne IA pensée pour les équipes qui travaillent sur Slack",
+    "Bot IA Kai répondant aux questions récurrentes directement dans tes canaux Slack",
+    "Transformation en un clic d'une réponse en page wiki durable",
+    "Calendriers de mise à jour et synchronisation avec Google Docs et Notion"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte Tettra à Slack et importe tes Google Docs ou pages internes.",
+      "description": "Connecte Tettra à Slack et importe tes Google Docs ou pages internes.",
+      "links": [
+        {
+          "label": "Tettra",
+          "url": "https://tettra.com/"
+        }
+      ]
+    },
+    {
+      "title": "Laisse le bot IA Kai répondre aux questions de l'équipe depuis tes docs vérifiés.",
+      "description": "Laisse le bot IA Kai répondre aux questions de l'équipe depuis tes docs vérifiés."
+    },
+    {
+      "title": "Assigne les questions sans réponse aux référents puis archive chaque nouvelle réponse.",
+      "description": "Assigne les questions sans réponse aux référents puis archive chaque nouvelle réponse."
+    }
+  ]
+}

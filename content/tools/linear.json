@@ -1,0 +1,83 @@
+{
+  "id": "linear",
+  "name": "Linear",
+  "url": "https://linear.app/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Modern software issue tracking and product roadmap platform with AI triage, issue drafting, and agent integrations.",
+  "description": "Modern software issue tracking and product roadmap platform with AI triage, issue drafting, and agent integrations.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "issue-tracking",
+    "project-management",
+    "devtools",
+    "productivity",
+    "workflow"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €); Basic 9.34 €/user/month billed yearly; Business 14.95 €/user/month billed yearly.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/linear.png",
+  "image": "/screenshots/linear.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Ultra-fast issue tracking, sprints, and product roadmaps for software teams",
+    "AI triage, duplicate detection, and coding-agent integrations right in issues",
+    "Tight two-way GitHub, GitLab, Slack, Zendesk, and Figma workflows",
+    "Keyboard-first interface with cycles, milestones, and velocity insights"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Linear workspace and connect your GitHub or GitLab repositories.",
+      "description": "Create a Linear workspace and connect your GitHub or GitLab repositories.",
+      "links": [
+        {
+          "label": "Linear",
+          "url": "https://linear.app/"
+        }
+      ]
+    },
+    {
+      "title": "Organize issues into cycles and roadmaps using keyboard shortcuts and AI triage.",
+      "description": "Organize issues into cycles and roadmaps using keyboard shortcuts and AI triage."
+    },
+    {
+      "title": "Track PR status automatically from draft to production release.",
+      "description": "Track PR status automatically from draft to production release."
+    }
+  ],
+  "summary_fr": "Outil moderne de suivi d’issues et feuilles de route produit doté de triage IA, rédaction assistée et intégrations agents.",
+  "description_fr": "Outil moderne de suivi d’issues et feuilles de route produit doté de triage IA, rédaction assistée et intégrations agents.",
+  "features_fr": [
+    "Suivi de tickets, cycles et roadmaps produit ultra-rapide pour équipes tech",
+    "Triage IA, détection de doublons et intégration d'agents de code dans les issues",
+    "Synchronisation bidirectionnelle fluide avec GitHub, GitLab, Slack, Zendesk et Figma",
+    "Interface pilotable au clavier avec cycles, jalons et indicateurs de vélocité"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée ton espace Linear et connecte tes dépôts GitHub ou GitLab.",
+      "description": "Crée ton espace Linear et connecte tes dépôts GitHub ou GitLab.",
+      "links": [
+        {
+          "label": "Linear",
+          "url": "https://linear.app/"
+        }
+      ]
+    },
+    {
+      "title": "Organise tes tickets en cycles et roadmaps avec raccourcis clavier et triage IA.",
+      "description": "Organise tes tickets en cycles et roadmaps avec raccourcis clavier et triage IA."
+    },
+    {
+      "title": "Suis automatiquement l'avancement des pull requests jusqu'à la mise en prod.",
+      "description": "Suis automatiquement l'avancement des pull requests jusqu'à la mise en prod."
+    }
+  ]
+}

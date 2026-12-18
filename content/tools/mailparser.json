@@ -1,0 +1,83 @@
+{
+  "id": "mailparser",
+  "name": "Mailparser",
+  "url": "https://mailparser.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Automated email and attachment data extractor converting recurring order, lead, and shipping emails into structured feeds.",
+  "description": "Automated email and attachment data extractor converting recurring order, lead, and shipping emails into structured feeds.",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "email",
+    "automation",
+    "integrations",
+    "data",
+    "workflow"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Professional plans from 27.98 €/month (annual billing savings available).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/mailparser.png",
+  "image": "/screenshots/mailparser.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Automated data extraction from recurring emails and attached files",
+    "AI-assisted and rule-based parsing filters for leads, orders, and alerts",
+    "Direct integrations with Excel, Google Sheets, CRMs, and webhooks",
+    "Custom data formatting, deduplication, and multi-inbox routing"
+  ],
+  "howToUse": [
+    {
+      "title": "Set up a dedicated Mailparser inbox and forward recurring emails to it.",
+      "description": "Set up a dedicated Mailparser inbox and forward recurring emails to it.",
+      "links": [
+        {
+          "label": "Mailparser",
+          "url": "https://mailparser.io/"
+        }
+      ]
+    },
+    {
+      "title": "Configure parsing rules or AI field detection on a sample message.",
+      "description": "Configure parsing rules or AI field detection on a sample message."
+    },
+    {
+      "title": "Connect your destination spreadsheet, CRM, or webhook endpoint.",
+      "description": "Connect your destination spreadsheet, CRM, or webhook endpoint."
+    }
+  ],
+  "summary_fr": "Extracteur automatisé de données d’e-mails et pièces jointes convertissant commandes, leads et suivis en flux structurés.",
+  "description_fr": "Extracteur automatisé de données d’e-mails et pièces jointes convertissant commandes, leads et suivis en flux structurés.",
+  "features_fr": [
+    "Extraction automatisée de données depuis tes e-mails récurrents et pièces jointes",
+    "Filtres d'analyse combinant IA et règles pour leads, commandes et alertes",
+    "Intégrations directes avec Excel, Google Sheets, CRM et webhooks",
+    "Formatage personnalisé, dédoublonnage et routage multi-boîtes"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée une adresse Mailparser dédiée et transfères-y tes e-mails récurrents.",
+      "description": "Crée une adresse Mailparser dédiée et transfères-y tes e-mails récurrents.",
+      "links": [
+        {
+          "label": "Mailparser",
+          "url": "https://mailparser.io/"
+        }
+      ]
+    },
+    {
+      "title": "Configure les règles d'extraction ou la détection IA sur un message exemple.",
+      "description": "Configure les règles d'extraction ou la détection IA sur un message exemple."
+    },
+    {
+      "title": "Relie ton tableur, ton CRM ou ton webhook de destination.",
+      "description": "Relie ton tableur, ton CRM ou ton webhook de destination."
+    }
+  ]
+}
