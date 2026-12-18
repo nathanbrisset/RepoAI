@@ -486,6 +486,37 @@
       "agents IA"
     ]
   },
+  "actordo": {
+    "summary_fr": "Assistant IA pour e-mails, agenda et tâches qui trie la boîte de réception, prépare les réponses et envoie un briefing quotidien.",
+    "description_fr": "Assistant IA pour e-mails, agenda et tâches qui trie la boîte de réception, prépare les réponses et envoie un briefing quotidien.",
+    "features_fr": [
+      "Assistant exécutif IA pilotant Gmail, Outlook, ton agenda et tes relances",
+      "Tri automatique de ta boîte de réception avec étiquettes et brouillons prêts à envoyer",
+      "Briefings quotidiens et rappels envoyés par e-mail, Slack ou WhatsApp",
+      "Traitement axé sur la confidentialité pour fondateurs et indépendants"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte ta boîte Google Workspace ou Microsoft 365 et ton agenda.",
+        "description": "Connecte ta boîte Google Workspace ou Microsoft 365 et ton agenda.",
+        "links": [
+          {
+            "label": "ActorDO",
+            "url": "https://actordo.com/"
+          }
+        ]
+      },
+      {
+        "title": "Définis tes règles de tri, ton style de réponse et ton canal de briefing quotidien.",
+        "description": "Définis tes règles de tri, ton style de réponse et ton canal de briefing quotidien."
+      },
+      {
+        "title": "Valide les brouillons générés et laisse ActorDO suivre tes tâches et relances.",
+        "description": "Valide les brouillons générés et laisse ActorDO suivre tes tâches et relances."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Pro à 14,01 €/mois ; Business à 23,36 €/mois (essai gratuit disponible)."
+  },
   "ada": {
     "summary_fr": "Agent de service client IA qui résout les demandes sur tous les canaux.",
     "description_fr": "Ada déploie un agent IA qui répond aux clients par chat, email, messagerie et téléphone, en s'appuyant sur la base de connaissances et les systèmes de l'entreprise. Il peut traiter des actions concrètes (suivi de commande, remboursement) et transfère à un humain quand c'est nécessaire.",
@@ -1180,6 +1211,37 @@
       }
     ],
     "pricingNote_fr": "Formule gratuite à vie ; Storyteller 44 €/mois ; Family Legacy 142 €/mois ; Memory Booster 26 € en paiement unique ; Time Capsule (objet physique en option) 1 339 €."
+  },
+  "affinity": {
+    "summary_fr": "CRM d’intelligence relationnelle pour fonds VC et équipes M&A avec capture IA des notes, enrichissement et workflows.",
+    "description_fr": "CRM d’intelligence relationnelle pour fonds VC et équipes M&A avec capture IA des notes, enrichissement et workflows.",
+    "features_fr": [
+      "CRM d'intelligence relationnelle pensé pour le VC, le private equity et le M&A",
+      "Capture automatique des contacts et deals depuis e-mails et agendas sans saisie manuelle",
+      "Score IA de force relationnelle pour identifier les meilleures mises en relation",
+      "Pipelines d'investissement enrichis automatiquement en données sociétés et levées"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Synchronise les e-mails et agendas de ton équipe avec Affinity.",
+        "description": "Synchronise les e-mails et agendas de ton équipe avec Affinity.",
+        "links": [
+          {
+            "label": "Affinity",
+            "url": "https://www.affinity.co/"
+          }
+        ]
+      },
+      {
+        "title": "Explore les graphes relationnels et chemins d'introduction vers tes sociétés cibles.",
+        "description": "Explore les graphes relationnels et chemins d'introduction vers tes sociétés cibles."
+      },
+      {
+        "title": "Pilote tes pipelines de deals avec données enrichies et historiques automatiques.",
+        "description": "Pilote tes pipelines de deals avec données enrichies et historiques automatiques."
+      }
+    ],
+    "pricingNote_fr": "Facturation annuelle : Essential à 1 868,46 €/utilisateur/an ; Scale à 2 148,73 €/utilisateur/an ; Advanced à 2 522,42 €/utilisateur/an."
   },
   "aftershoot": {
     "summary_fr": "Logiciel desktop IA de tri, retouche et traitement photo par lots conçu pour les photographes professionnels.",
@@ -2228,6 +2290,37 @@
       }
     ],
     "pricingNote_fr": "Payant. Facturation annuelle : Starter 11,12 € par mois (133,41 € par an, 300 crédits par mois, 60 chansons par mois) ; Creator 16,72 € par mois (200,67 € par an, 600 crédits par mois, 120 chansons par mois)."
+  },
+  "airparser": {
+    "summary_fr": "Parseur d’e-mails, PDF et documents propulsé par LLM exportant des données structurées vers Sheets, Zapier et webhooks.",
+    "description_fr": "Parseur d’e-mails, PDF et documents propulsé par LLM exportant des données structurées vers Sheets, Zapier et webhooks.",
+    "features_fr": [
+      "Parseur propulsé par LLM pour extraire des données structurées d'e-mails, PDF et images",
+      "Extraction par schéma sans expressions régulières fragiles ni gabarits fixes",
+      "Export en temps réel vers Google Sheets, Zapier, Make et tes webhooks",
+      "OCR multilingue adapté aux factures, leads, CV et bordereaux"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée une boîte Airparser et transfère un e-mail ou un PDF exemple.",
+        "description": "Crée une boîte Airparser et transfère un e-mail ou un PDF exemple.",
+        "links": [
+          {
+            "label": "Airparser",
+            "url": "https://airparser.com/"
+          }
+        ]
+      },
+      {
+        "title": "Définis le schéma de champs à extraire pour chaque document.",
+        "description": "Définis le schéma de champs à extraire pour chaque document."
+      },
+      {
+        "title": "Connecte Zapier, Make ou un webhook pour acheminer automatiquement tes données.",
+        "description": "Connecte Zapier, Make ou un webhook pour acheminer automatiquement tes données."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; Starter à 30,83 €/mois en facturation annuelle ou 36,43 €/mois en mensuel ; Growth à 45,78 €/mois en annuel ou 55,12 €/mois en mensuel ; Business à 139,20 €/mois en annuel ou 167,23 €/mois en mensuel ; Premium à 232,62 €/mois en annuel ou 279,33 €/mois en mensuel."
   },
   "airtable-ai": {
     "features_fr": [
@@ -3879,6 +3972,37 @@
       "écriture"
     ],
     "pricingNote_fr": "Consulte antidote.info pour les formules et limites actuelles."
+  },
+  "any-do": {
+    "summary_fr": "Gestionnaire de tâches multiplateforme, calendrier et rappels WhatsApp avec découpage de tâches et planification IA.",
+    "description_fr": "Gestionnaire de tâches multiplateforme, calendrier et rappels WhatsApp avec découpage de tâches et planification IA.",
+    "features_fr": [
+      "Gestionnaire de tâches, planificateur quotidien et tableaux d'équipe multi-supports",
+      "Suggestions IA de tâches, rappels en langage naturel et intégration WhatsApp",
+      "Vue calendrier unifiée synchronisée avec Google, Apple et Outlook",
+      "Tableaux partagés perso ou pro avec tâches récurrentes et checklists"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Installe Any.do sur ordinateur ou mobile et relie ton agenda perso ou pro.",
+        "description": "Installe Any.do sur ordinateur ou mobile et relie ton agenda perso ou pro.",
+        "links": [
+          {
+            "label": "Any.do",
+            "url": "https://www.any.do/"
+          }
+        ]
+      },
+      {
+        "title": "Note tes tâches rapidement et organise ta journée avec les suggestions IA.",
+        "description": "Note tes tâches rapidement et organise ta journée avec les suggestions IA."
+      },
+      {
+        "title": "Partage des tableaux avec ton équipe ou tes proches pour suivre les checklists.",
+        "description": "Partage des tableaux avec ton équipe ou tes proches pour suivre les checklists."
+      }
+    ],
+    "pricingNote_fr": "Plan Personal gratuit permanent (0 €) ; offres Premium, Family et Teams de 3,74 € à 8,41 €/mois selon la période de facturation."
   },
   "anyimg": {
     "summary_fr": "Modifie ou crée des images à partir d’un prompt, sur les modèles proposés, via deux offres mensuelles officielles : Starter à 9 € et Pro à 27 €.",
@@ -5963,6 +6087,37 @@
       "catalogue"
     ]
   },
+  "avidnote": {
+    "summary_fr": "Espace IA pour équipes de recherche permettant d’annoter des PDF, structurer ses notes, analyser des entretiens et rédiger.",
+    "description_fr": "Espace IA pour équipes de recherche permettant d’annoter des PDF, structurer ses notes, analyser des entretiens et rédiger.",
+    "features_fr": [
+      "Espace de recherche unifié réunissant lecteur PDF, prise de notes et analyse IA",
+      "Annotation d'articles côte à côte avec lien direct vers tes notes et citations",
+      "Analyse qualitative assistée par IA pour tes entretiens et transcriptions",
+      "Modèles structurés pour tes revues de littérature et protocoles"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe tes articles PDF ou transcriptions d'entretiens dans un projet Avidnote.",
+        "description": "Importe tes articles PDF ou transcriptions d'entretiens dans un projet Avidnote.",
+        "links": [
+          {
+            "label": "Avidnote",
+            "url": "https://avidnote.com/"
+          }
+        ]
+      },
+      {
+        "title": "Annote les passages clés côte à côte et utilise l'IA pour résumer ou coder les thèmes.",
+        "description": "Annote les passages clés côte à côte et utilise l'IA pour résumer ou coder les thèmes."
+      },
+      {
+        "title": "Classe tes découvertes par tags puis exporte ta synthèse.",
+        "description": "Classe tes découvertes par tags puis exporte ta synthèse."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Professional à 17,75 €/mois ; Premium à 55,12 €/mois ; Ultimate à 92,49 €/mois (facturation mensuelle, ou annuelle au prix de 10 mois)."
+  },
   "avii": {
     "summary_fr": "Studio IA permettant de créer un personnage virtuel cohérent et de produire des vidéos tendance, remakes et lip-sync.",
     "description_fr": "Studio IA permettant de créer un personnage virtuel cohérent et de produire des vidéos tendance, remakes et lip-sync.",
@@ -6152,6 +6307,68 @@
       "azure"
     ],
     "pricingNote_fr": "Facturation à l'usage ; consulte la page tarifs pour les quotas et le détail."
+  },
+  "b12": {
+    "summary_fr": "Créateur de sites web IA pour cabinets et prestataires de services intégrant prise de rendez-tu et facturation.",
+    "description_fr": "Créateur de sites web IA pour cabinets et prestataires de services intégrant prise de rendez-tu et facturation.",
+    "features_fr": [
+      "Créateur de sites web IA pensé pour les indépendants, cabinets et prestataires de services",
+      "Génération rapide de la structure, des textes métier et des formulaires de contact",
+      "Prise de créneaux en ligne, formulaires clients, facturation et e-mailing intégrés",
+      "Accompagnement optionnel par des designers et rédacteurs humains si besoin"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Décris ton activité et tes services pour générer un premier site complet.",
+        "description": "Décris ton activité et tes services pour générer un premier site complet.",
+        "links": [
+          {
+            "label": "B12",
+            "url": "https://www.b12.io/"
+          }
+        ]
+      },
+      {
+        "title": "Personnalise tes pages, ta charte ainsi que les modules de réservation et facturation.",
+        "description": "Personnalise tes pages, ta charte ainsi que les modules de réservation et facturation."
+      },
+      {
+        "title": "Connecte ton nom de domaine et mets ton site en ligne.",
+        "description": "Connecte ton nom de domaine et mets ton site en ligne."
+      }
+    ],
+    "pricingNote_fr": "Plan de démarrage gratuit (0 €) ; Website à 22,42 €/mois ; Website + Client Engagement à 72,87 €/mois."
+  },
+  "balsamiq": {
+    "summary_fr": "Outil rapide de wireframing basse fidélité avec assistance IA pour chefs de produit et designers UX.",
+    "description_fr": "Outil rapide de wireframing basse fidélité avec assistance IA pour chefs de produit et designers UX.",
+    "features_fr": [
+      "Wireframing basse fidélité rapide pour concentrer ton équipe sur la structure",
+      "Génération de wireframes IA à partir de descriptions texte ou de croquis",
+      "Des centaines de composants UI glisser-déposer et symboles réutilisables",
+      "Liens cliquables, commentaires d'équipe et intégrations Jira ou Confluence"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un projet sur Balsamiq Cloud et génère tes écrans par IA ou glisser-déposer.",
+        "description": "Crée un projet sur Balsamiq Cloud et génère tes écrans par IA ou glisser-déposer.",
+        "links": [
+          {
+            "label": "Balsamiq",
+            "url": "https://balsamiq.com/"
+          }
+        ]
+      },
+      {
+        "title": "Relie tes boutons entre wireframes pour tester rapidement tes parcours.",
+        "description": "Relie tes boutons entre wireframes pour tester rapidement tes parcours."
+      },
+      {
+        "title": "Recueille les retours de l'équipe puis exporte tes écrans en PDF ou PNG.",
+        "description": "Recueille les retours de l'équipe puis exporte tes écrans en PDF ou PNG."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; offres Business dès 14,95 €/mois en facturation annuelle (179,37 €/an) et 22,42 €/mois en annuel (269,06 €/an)."
   },
   "banani": {
     "summary_fr": "Génère des maquettes d'interface à partir d'une description.",
@@ -7642,6 +7859,37 @@
       "tracks"
     ]
   },
+  "boords": {
+    "summary_fr": "Plateforme IA de storyboards et découpage technique aidant producteurs vidéo et agences à préparer leurs tournages.",
+    "description_fr": "Plateforme IA de storyboards et découpage technique aidant producteurs vidéo et agences à préparer leurs tournages.",
+    "features_fr": [
+      "Générateur de plans de storyboard IA avec cohérence visuelle des personnages",
+      "Passage du script au storyboard avec minutage des plans et notes voix off",
+      "Liens de validation client avec commentaires à l'image près et historique de versions",
+      "Prévisualisation en animatique et export PDF ou MP4 pour la production"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Colle ton script vidéo ou ouvre un projet de storyboard vierge.",
+        "description": "Colle ton script vidéo ou ouvre un projet de storyboard vierge.",
+        "links": [
+          {
+            "label": "Boords",
+            "url": "https://boords.com/"
+          }
+        ]
+      },
+      {
+        "title": "Génère ou importe les illustrations de chaque plan et règle leur durée.",
+        "description": "Génère ou importe les illustrations de chaque plan et règle leur durée."
+      },
+      {
+        "title": "Partage un lien de validation à tes clients puis exporte l'animatique.",
+        "description": "Partage un lien de validation à tes clients puis exporte l'animatique."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Solo à 36,43 €/mois ; Pro à 70,07 €/mois ; Team à 116,78 €/mois ; Agency à 233,56 €/mois (facturation mensuelle)."
+  },
   "botgauge": {
     "summary_fr": "Plateforme de red-teaming et d'évaluation d'agents IA avec traces, tests de régression et garde-fous.",
     "description_fr": "Plateforme de red-teaming et d'évaluation d'agents IA avec traces, tests de régression et garde-fous.",
@@ -8365,6 +8613,37 @@
     ],
     "pricingNote_fr": "Outil payant (Premium) : essai gratuit sans carte bancaire, pas d’offre gratuite durable. Seule la facturation annuelle est publiée, par siège et par mois. Individual : 55,01 € (1 siège, 650 crédits IA par mois). Pro : 68,76 € (minimum 5 sièges, 700 crédits IA par mois, complément Outlook, Learning Hub). Enterprise (20 sièges et plus) est sur mesure."
   },
+  "bright-data": {
+    "summary_fr": "Infrastructure de données web, proxies et navigateurs pour agents IA dédiée à la collecte temps réel et aux pipelines RAG.",
+    "description_fr": "Infrastructure de données web, proxies et navigateurs pour agents IA dédiée à la collecte temps réel et aux pipelines RAG.",
+    "features_fr": [
+      "Infrastructure de collecte web conçue pour les agents IA, le RAG et l'analytique",
+      "Web Unlocker, Scraping Browser et API SERP avec gestion automatique des CAPTCHA",
+      "Jeux de données structurés prêts à l'emploi et endpoints de collecte en temps réel",
+      "Réseau mondial de proxys avec géociblage et contrôles de conformité"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte-toi à Bright Data et choisis une Scraper API, Browser API ou un dataset.",
+        "description": "Connecte-toi à Bright Data et choisis une Scraper API, Browser API ou un dataset.",
+        "links": [
+          {
+            "label": "Bright Data",
+            "url": "https://brightdata.com/"
+          }
+        ]
+      },
+      {
+        "title": "Configure tes URL cibles, le format de sortie (JSON/Markdown) et la localisation.",
+        "description": "Configure tes URL cibles, le format de sortie (JSON/Markdown) et la localisation."
+      },
+      {
+        "title": "Intègre l'endpoint directement dans ton agent IA ou ton pipeline de données.",
+        "description": "Intègre l'endpoint directement dans ton agent IA ou ton pipeline de données."
+      }
+    ],
+    "pricingNote_fr": "Offre gratuite et essai gratuit disponibles ; facturation à l'usage de 0,70 € à 0,93 € pour 1 000 requêtes ou enregistrements (packs d'usage dès 4,67 €)."
+  },
   "brightedge": {
     "summary_fr": "BrightEdge est une plateforme de SEO et de performance de contenu fondée sur l'IA, qui permet aux spécialistes du marketing de découvrir des opportunités, d'optimiser le contenu et de suivre les classements. Sa suite analytique transforme les données de recherche en enseignements exploitables.",
     "description_fr": "BrightEdge est une plateforme de SEO et de performance de contenu fondée sur l'IA, qui permet aux spécialistes du marketing de découvrir des opportunités, d'optimiser le contenu et de suivre les classements. Sa suite analytique transforme les données de recherche en enseignements exploitables. BrightEdge est une plateforme AEO et SEO d'entreprise pour la recherche par IA. Développ la visibilité, le trafic et le revenu sur Google, ChatGPT, Perplexity, Gemini et plus encore. Recommandations de contenu guidées par l'IA pour le SEO. Suivi des classements pour les mots-clés et les concurrents. Tableaux de bord analytiques au niveau du site et de la page. Découverte d'opportunités pour la croissance organique.",
@@ -8952,6 +9231,37 @@
     ],
     "pricingNote_fr": "Freemium. Offre gratuite à 0 € (20 générations uniques). Mini 14,01 € par utilisateur et par mois (120 générations par mois) ; Starter 42,04 € par utilisateur et par mois (350 générations par mois). Des offres supérieures sont aussi proposées."
   },
+  "cal-com": {
+    "summary_fr": "Infrastructure open source de prise de rendez-tu proposant agents IA vocaux/chat (Cal.ai), routage d’équipe et intégrations.",
+    "description_fr": "Infrastructure open source de prise de rendez-tu proposant agents IA vocaux/chat (Cal.ai), routage d’équipe et intégrations.",
+    "features_fr": [
+      "Infrastructure de planification open-source avec pages de réservation personnalisables",
+      "Agents IA de prise de créneaux et formulaires de routage pour équipes vente et support",
+      "Round-robin, disponibilités collectives, réservations payantes et webhooks",
+      "Disponible en cloud ou auto-hébergé avec API complète pour les développeurs"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée ton compte Cal.com, relie tes agendas et configure tes types d'événements.",
+        "description": "Crée ton compte Cal.com, relie tes agendas et configure tes types d'événements.",
+        "links": [
+          {
+            "label": "Cal.com",
+            "url": "https://cal.com/"
+          }
+        ]
+      },
+      {
+        "title": "Ajoute formulaires de routage, paiements Stripe ou workflows IA si besoin.",
+        "description": "Ajoute formulaires de routage, paiements Stripe ou workflows IA si besoin."
+      },
+      {
+        "title": "Partage ton lien de réservation ou intègre le module dans ton application.",
+        "description": "Partage ton lien de réservation ou intègre le module dans ton application."
+      }
+    ],
+    "pricingNote_fr": "Plan individuel gratuit permanent (0 €) ; Teams à 11,21 €/utilisateur/mois en facturation annuelle ou 14,01 €/utilisateur/mois en mensuel ; Organizations à 26,16 €/utilisateur/mois en facturation annuelle (essai gratuit disponible)."
+  },
   "calendio": {
     "summary_fr": "Plateforme de prise de créneaux assistée par IA pour équipes commerciales avec pages personnalisées et routage automatisé.",
     "description_fr": "Plateforme de prise de créneaux assistée par IA pour équipes commerciales avec pages personnalisées et routage automatisé.",
@@ -8982,6 +9292,37 @@
       }
     ],
     "pricingNote_fr": "Freemium. Offre gratuite à vie à 0 € ; offres équipe payantes disponibles en facturation mensuelle et annuelle."
+  },
+  "calendly": {
+    "summary_fr": "Plateforme d’automatisation de prise de rendez-tu avec synthèses IA, routage intelligent et intégrations CRM.",
+    "description_fr": "Plateforme d’automatisation de prise de rendez-tu avec synthèses IA, routage intelligent et intégrations CRM.",
+    "features_fr": [
+      "Planification automatisée de réunions synchronisée avec Google, Outlook et iCloud",
+      "Prise de notes IA et synthèses actionnables générées après tes appels",
+      "Routage d'équipe en round-robin, formulaires de qualification et rappels automatiques",
+      "Plus de 100 intégrations natives dont Zoom, Salesforce, HubSpot et Stripe"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte ton agenda puis définis tes plages disponibles et types de réunions.",
+        "description": "Connecte ton agenda puis définis tes plages disponibles et types de réunions.",
+        "links": [
+          {
+            "label": "Calendly",
+            "url": "https://calendly.com/"
+          }
+        ]
+      },
+      {
+        "title": "Partage ton lien de réservation ou intègre Calendly directement sur ton site.",
+        "description": "Partage ton lien de réservation ou intègre Calendly directement sur ton site."
+      },
+      {
+        "title": "Automatise rappels, liens visio et comptes rendus IA après chaque échange.",
+        "description": "Automatise rappels, liens visio et comptes rendus IA après chaque échange."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit permanent (0 €) ; Standard à 10 €/utilisateur/mois en facturation annuelle (12 €/utilisateur/mois en mensuel) ; Teams à 16 €/utilisateur/mois en annuel (20 €/utilisateur/mois en mensuel)."
   },
   "call24": {
     "summary_fr": "Service de réponse IA pour les entreprises de services à domicile aux États-Unis, qui prend les appels, réserve les interventions et envoie des SMS.",
@@ -10212,6 +10553,37 @@
       }
     ],
     "pricingNote_fr": "Freemium : Chroma Cloud Starter est gratuit et comprend 4,62 € de crédits. L’usage est ensuite facturé : écritures 2,31 € par Gio, stockage 0,30 € par Gio et par mois, réseau 0,08 € par Gio. La version open source peut être auto-hébergée gratuitement."
+  },
+  "chronicle": {
+    "summary_fr": "Plateforme de présentations IA nouvelle génération remplaçant les slides statiques par des récits visuels interactifs.",
+    "description_fr": "Plateforme de présentations IA nouvelle génération remplaçant les slides statiques par des récits visuels interactifs.",
+    "features_fr": [
+      "Créateur de présentations IA produisant des decks interactifs soignés à partir d'un brief",
+      "Blocs modulaires interactifs pour chiffres clés, frises et intégrations dynamiques",
+      "Mise en page équilibrée automatiquement avec respect de ta charte graphique",
+      "Collaboration en temps réel, partage par lien web et statistiques de lecture"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Décris le sujet de ta présentation ou colle tes notes brutes dans Chronicle.",
+        "description": "Décris le sujet de ta présentation ou colle tes notes brutes dans Chronicle.",
+        "links": [
+          {
+            "label": "Chronicle",
+            "url": "https://chroniclehq.com/"
+          }
+        ]
+      },
+      {
+        "title": "Laisse l'IA assembler les slides avec des blocs interactifs et ta charte.",
+        "description": "Laisse l'IA assembler les slides avec des blocs interactifs et ta charte."
+      },
+      {
+        "title": "Peaufine le contenu avec ton équipe puis partage un lien interactif.",
+        "description": "Peaufine le contenu avec ton équipe puis partage un lien interactif."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Pro à 14,01 €/mois en mensuel (11,21 €/mois en facturation annuelle) ; Team à 28,03 €/mois en mensuel (23,36 €/mois en annuel)."
   },
   "chui": {
     "summary_fr": "Notes de réunion par IA sans bot dans l’appel : enregistre directement ou envoie Chui, avec sous-titres en direct, traduction, suivi du script et clavier vocal.",
@@ -13753,6 +14125,37 @@
       "IA"
     ]
   },
+  "crowdin": {
+    "summary_fr": "Plateforme cloud de localisation intégrant traduction IA, respect des glossaires et synchronisation continue GitHub/Figma.",
+    "description_fr": "Plateforme cloud de localisation intégrant traduction IA, respect des glossaires et synchronisation continue GitHub/Figma.",
+    "features_fr": [
+      "Plateforme de localisation continue avec pré-traduction IA et captures de contexte",
+      "Plus de 600 intégrations dont GitHub, GitLab, Contentful et Figma",
+      "Éditeur en contexte pour tes traducteurs internes ou contributeurs",
+      "Mémoire de traduction, gestion terminologique et contrôles qualité automatisés"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un projet Crowdin et connecte ton dépôt source ou ton CMS.",
+        "description": "Crée un projet Crowdin et connecte ton dépôt source ou ton CMS.",
+        "links": [
+          {
+            "label": "Crowdin",
+            "url": "https://crowdin.com/"
+          }
+        ]
+      },
+      {
+        "title": "Active la pré-traduction IA avec ton glossaire et assigne tes relecteurs.",
+        "description": "Active la pré-traduction IA avec ton glossaire et assigne tes relecteurs."
+      },
+      {
+        "title": "Automatise les pull requests ou mises à jour dès validation des chaînes.",
+        "description": "Automatise les pull requests ou mises à jour dès validation des chaînes."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Pro dès 70,07 €/mois en facturation annuelle (840,81 €/an) ; Team dès 420,40 €/mois, facturation annuelle uniquement (5 044,84 €/an)."
+  },
   "crowdstrike-charlotte-ai": {
     "features_fr": [
       "Questions en langage naturel sur la sécurité",
@@ -14262,6 +14665,37 @@
     ],
     "pricingNote_fr": "Offre payante ; consulte la page tarifs pour les formules en vigueur."
   },
+  "dabble": {
+    "summary_fr": "Espace cloud d’écriture de romans combinant grille de scénario, fiches personnages, synchronisation et aide à la rédaction.",
+    "description_fr": "Espace cloud d’écriture de romans combinant grille de scénario, fiches personnages, synchronisation et aide à la rédaction.",
+    "features_fr": [
+      "Éditeur de romans cloud sans distraction avec synchronisation automatique",
+      "Grille d'intrigue intégrée qui relie tes cartes de scènes directement au manuscrit",
+      "Objectifs de mots, suivi quotidien et organisation rapide des chapitres",
+      "Vérifications grammaticales et stylistiques intégrées avec export DOCX propre"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un nouveau manuscrit et définis ton objectif de mots.",
+        "description": "Crée un nouveau manuscrit et définis ton objectif de mots.",
+        "links": [
+          {
+            "label": "Dabble",
+            "url": "https://www.dabblewriter.com/"
+          }
+        ]
+      },
+      {
+        "title": "Structure tes chapitres dans la Plot Grid et centralise tes fiches personnages.",
+        "description": "Structure tes chapitres dans la Plot Grid et centralise tes fiches personnages."
+      },
+      {
+        "title": "Rédige tes chapitres en mode concentration puis exporte ton manuscrit formaté.",
+        "description": "Rédige tes chapitres en mode concentration puis exporte ton manuscrit formaté."
+      }
+    ],
+    "pricingNote_fr": "Writer à 15 €/mois en facturation annuelle (180 €/an) ; Author à 23 €/mois en annuel (276 €/an) ; Bestseller à 39 €/mois en annuel (468 €/an) ; licences à vie à 699 € et 899 €."
+  },
   "dageno-ai": {
     "summary_fr": "Plateforme GEO qui montre comment les IA parlent de ta marque, puis t'aide à corriger les trous de visibilité avec des agents.",
     "description_fr": "Plateforme GEO qui montre comment les IA parlent de ta marque, puis t'aide à corriger les trous de visibilité avec des agents.",
@@ -14450,6 +14884,37 @@
       "lakehouse"
     ],
     "pricingNote_fr": "Détails tarifaires sur databricks.com : consulte la page officielle."
+  },
+  "datapad": {
+    "summary_fr": "Analyste de données IA autonome connecté aux bases SQL, GA4 et tableurs pour générer KPI et rapports par chat.",
+    "description_fr": "Analyste de données IA autonome connecté aux bases SQL, GA4 et tableurs pour générer KPI et rapports par chat.",
+    "features_fr": [
+      "Analyste de données IA transformant tes questions en langage naturel en SQL, Python et graphiques",
+      "Connecteurs directs pour PostgreSQL, BigQuery, Snowflake, HubSpot et GA4",
+      "Tableaux de bord automatisés et synthèses périodiques des variations de KPI",
+      "Espaces collaboratifs pour partager tes analyses aux équipes non techniques"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte ta base SQL, tes tableurs ou tes sources analytiques SaaS.",
+        "description": "Connecte ta base SQL, tes tableurs ou tes sources analytiques SaaS.",
+        "links": [
+          {
+            "label": "Datapad",
+            "url": "https://datapad.io/"
+          }
+        ]
+      },
+      {
+        "title": "Pose tes questions en langage naturel pour obtenir graphiques, SQL et synthèses.",
+        "description": "Pose tes questions en langage naturel pour obtenir graphiques, SQL et synthèses."
+      },
+      {
+        "title": "Épingle tes indicateurs clés dans des tableaux partagés et planifie les envois.",
+        "description": "Épingle tes indicateurs clés dans des tableaux partagés et planifie les envois."
+      }
+    ],
+    "pricingNote_fr": "Plans payants de 14,01 € à 28,03 €/mois jusqu'à 46,71 €/mois ; options équipe et entreprise jusqu'à 934,23 €/mois."
   },
   "datarails": {
     "summary_fr": "Planification financière qui garde Excel au centre, avec IA.",
@@ -16030,6 +16495,37 @@
       }
     ],
     "pricingNote_fr": "Starter 0 €/an (1 single/an, 85 % de royalties). Pro 9 €/an en promo officielle limitée (50 % de réduction sur le tarif affiché 18 € ; sorties illimitées, 100 % de royalties). Label 45 €/an. API 88 €/mois ou 891 €/an."
+  },
+  "docparser": {
+    "summary_fr": "Plateforme cloud OCR et parsing documentaire IA extrayant tableaux et champs depuis factures, reçus et contrats.",
+    "description_fr": "Plateforme cloud OCR et parsing documentaire IA extrayant tableaux et champs depuis factures, reçus et contrats.",
+    "features_fr": [
+      "Extraction en lot sur PDF, Word et images avec OCR zonal et préréglages IA",
+      "Modèles prêts à l'emploi pour factures, relevés bancaires et bons de commande",
+      "Extraction de lignes de tableaux et règles de nettoyage conditionnelles",
+      "Livraison automatisée vers Excel, Google Sheets, Zapier et API REST"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un parseur documentaire et importe quelques PDF ou scans exemples.",
+        "description": "Crée un parseur documentaire et importe quelques PDF ou scans exemples.",
+        "links": [
+          {
+            "label": "Docparser",
+            "url": "https://docparser.com/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis un modèle prêt à l'emploi ou règle tes champs et tableaux à extraire.",
+        "description": "Choisis un modèle prêt à l'emploi ou règle tes champs et tableaux à extraire."
+      },
+      {
+        "title": "Automatise l'envoi des fichiers et l'export des lignes structurées vers tes outils.",
+        "description": "Automatise l'envoi des fichiers et l'export des lignes structurées vers tes outils."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; Starter à 36,43 €/mois en mensuel ou 30,36 €/mois en facturation annuelle."
   },
   "docsalot": {
     "summary_fr": "Regroupe docs support et développeurs en une source unique pour humains et agents IA, avec MCP, llms.txt et un bot d'assistance.",
@@ -18024,6 +18520,68 @@
     ],
     "pricingNote_fr": "Freemium. Une offre gratuite avec une marque et un encodage complet. Offres : Registry Certified 550,55 € par marque et par mois ou 458,64 € par marque et par mois en facturation annuelle. Offre Enterprise avec un tarif sur mesure."
   },
+  "enhancv": {
+    "summary_fr": "Créateur IA de CV et lettres de motivation avec score ATS, suggestions de formulations et modèles modernes.",
+    "description_fr": "Créateur IA de CV et lettres de motivation avec score ATS, suggestions de formulations et modèles modernes.",
+    "features_fr": [
+      "Créateur de CV et lettres de motivation compatibles ATS aux mises en page flexibles",
+      "Réécriture IA de tes réalisations adaptée à chaque offre d'emploi",
+      "Analyseur de contenu en temps réel pour la clarté, l'impact et la lisibilité",
+      "Export PDF en un clic et lien en ligne partageable"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe ton CV actuel ou choisis un modèle compatible ATS.",
+        "description": "Importe ton CV actuel ou choisis un modèle compatible ATS.",
+        "links": [
+          {
+            "label": "Enhancv",
+            "url": "https://enhancv.com/"
+          }
+        ]
+      },
+      {
+        "title": "Colle l'offre d'emploi visée pour adapter tes expériences avec l'IA.",
+        "description": "Colle l'offre d'emploi visée pour adapter tes expériences avec l'IA."
+      },
+      {
+        "title": "Passe l'analyseur de contenu intégré puis télécharge ton PDF final.",
+        "description": "Passe l'analyseur de contenu intégré puis télécharge ton PDF final."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; offres Pro dès 15,41 €/mois selon la période de facturation."
+  },
+  "enterpret": {
+    "summary_fr": "Plateforme IA d’analyse des retours clients unifiant tickets support, avis et appels en taxonomie produit exploitable.",
+    "description_fr": "Plateforme IA d’analyse des retours clients unifiant tickets support, avis et appels en taxonomie produit exploitable.",
+    "features_fr": [
+      "Taxonomie IA adaptative unifiant tes retours clients issus des tickets, appels et avis",
+      "Alertes d'anomalies en temps réel reliant bugs et demandes produit au chiffre d'affaires",
+      "Requêtes en langage naturel pour explorer le ressenti client par segment",
+      "Connecteurs natifs avec Zendesk, Intercom, Gong, Slack et tes entrepôts de données"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte ton outil de support, tes enregistrements d'appels et tes enquêtes.",
+        "description": "Connecte ton outil de support, tes enregistrements d'appels et tes enquêtes.",
+        "links": [
+          {
+            "label": "Enterpret",
+            "url": "https://www.enterpret.com/"
+          }
+        ]
+      },
+      {
+        "title": "Laisse Enterpret bâtir une taxonomie de retours adaptée à ton produit.",
+        "description": "Laisse Enterpret bâtir une taxonomie de retours adaptée à ton produit."
+      },
+      {
+        "title": "Explore les tendances, active les alertes et partage tes synthèses à l'équipe produit.",
+        "description": "Explore les tendances, active les alertes et partage tes synthèses à l'équipe produit."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit de 30 jours ; formules de démarrage dès 233,56 €/mois (dépassement à l'usage dès 0,19 €) ; offre Enterprise sur devis."
+  },
   "entire": {
     "summary_fr": "Forge Git pour la collaboration agents-humains avec Trails, mémoire continue et stockage des sessions d'agents.",
     "description_fr": "Forge Git pour la collaboration agents-humains avec Trails, mémoire continue et stockage des sessions d'agents.",
@@ -18663,6 +19221,37 @@
       }
     ],
     "pricingNote_fr": "Essai gratuit sur les offres payantes ; aucune offre gratuite durable n’est indiquée (Premium). Exploratory Desktop, par mois en facturation annuelle ou par mois en facturation mensuelle : Personal 44,93 € ou 54,09 € ; Business 90,77 € ou 109,10 € (jusqu’à 20 membres) ; Business Plus 108,19 € ou 136,61 € (jusqu’à 50 membres) ; Business Premier 274,14 € ou 365,82 € (jusqu’à 100 membres). Exploratory Server, facturation annuelle uniquement : Standard 540,94 €/mois ; Plus 815,99 €/mois ; On-Prem 297,06 €/mois. L’offre hébergée démarre à partir de 540,94 €/mois."
+  },
+  "extend": {
+    "summary_fr": "Plateforme IA de traitement documentaire combinant OCR, extraction par schéma, workflows et évaluations de précision.",
+    "description_fr": "Plateforme IA de traitement documentaire combinant OCR, extraction par schéma, workflows et évaluations de précision.",
+    "features_fr": [
+      "Plateforme Document AI pour parser, extraire, découper et classer des fichiers complexes",
+      "Studio d'évaluation visuel pour mesurer la précision sur tes documents réels",
+      "Sortie JSON structurée avec coordonnées visuelles et scores de confiance",
+      "Files de relecture humaine intégrées et API REST prêtes pour la production"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe tes documents exemples dans Extend et configure ton schéma d'extraction.",
+        "description": "Importe tes documents exemples dans Extend et configure ton schéma d'extraction.",
+        "links": [
+          {
+            "label": "Extend",
+            "url": "https://www.extend.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Lance des évaluations pour mesurer la précision et ajuster tes règles.",
+        "description": "Lance des évaluations pour mesurer la précision et ajuster tes règles."
+      },
+      {
+        "title": "Déploie le workflow via API pour automatiser ton traitement documentaire.",
+        "description": "Déploie le workflow via API pour automatiser ton traitement documentaire."
+      }
+    ],
+    "pricingNote_fr": "Accès Pay-As-You-Go gratuit (0 €), puis facturation à l'usage dès 0,01 €/page ; offres Growth sur devis."
   },
   "fabric-so": {
     "summary_fr": "Espace de travail IA qui relie fichiers, notes et liens.",
@@ -20703,6 +21292,37 @@
     ],
     "pricingNote_fr": "Payant. Facturation annuelle : Classroom Plan 19,39 € par mois et par enseignant (232,62 € par an) ; offre School dès 243,29 € par mois (jusqu’à 250 élèves)."
   },
+  "formx-ai": {
+    "summary_fr": "API IA d’extraction de données spécialisée dans les factures, reçus, pièces d’identité et formulaires KYC.",
+    "description_fr": "API IA d’extraction de données spécialisée dans les factures, reçus, pièces d’identité et formulaires KYC.",
+    "features_fr": [
+      "Extraction IA de documents et pièces d'identité (reçus, factures, relevés bancaires)",
+      "Modèles pré-entraînés et extracteurs sur mesure pour tes formulaires métier",
+      "OCR multilingue gérant avec précision les alphabets occidentaux et asiatiques",
+      "API REST, webhooks et export direct vers Google Sheets ou Zapier"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Sélectionne un extracteur prêt à l'emploi ou crée tes champs sur un document exemple.",
+        "description": "Sélectionne un extracteur prêt à l'emploi ou crée tes champs sur un document exemple.",
+        "links": [
+          {
+            "label": "FormX.ai",
+            "url": "https://www.formx.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Importe tes fichiers en lot ou connecte l'API REST FormX.ai.",
+        "description": "Importe tes fichiers en lot ou connecte l'API REST FormX.ai."
+      },
+      {
+        "title": "Exporte les données validées en JSON ou vers ton tableur.",
+        "description": "Exporte les données validées en JSON ou vers ton tableur."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; plans payants dès 279,33 €/mois (dépassement dès 0,28 €/document)."
+  },
   "fotor-ai": {
     "summary_fr": "Plateforme de retouche photo et de génération d'images fondée sur l'IA.",
     "description_fr": "Plateforme de retouche photo et de génération d'images fondée sur l'IA. Amélioration des photos : améliore automatiquement la qualité des images. Suppression de l'arrière-plan : retire les arrière-plans des photos. Retouche par IA : améliore les portraits avec des outils d'IA. Effets artistiques : applique des filtres créatifs aux images.",
@@ -21691,6 +22311,37 @@
     ],
     "pricingNote_fr": "Freemium. Offre gratuite disponible pour un usage personnel. Offres mensuelles standard : Basic à 8,41 € par mois et Pro à 27,09 € par mois. Des paliers supérieurs sont aussi proposés."
   },
+  "genei": {
+    "summary_fr": "Outil IA de synthèse documentaire extrayant points clés, mots-clés et citations de longs PDF et articles scientifiques.",
+    "description_fr": "Outil IA de synthèse documentaire extrayant points clés, mots-clés et citations de longs PDF et articles scientifiques.",
+    "features_fr": [
+      "Résumé automatique section par section de tes PDF, articles et pages web",
+      "Extraction de mots-clés et recherche sémantique dans tout ton dossier de recherche",
+      "Questions-réponses multi-documents avec renvoi précis aux sources",
+      "Bloc-notes intégré pour transformer tes extraits en brouillon structuré"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe tes PDF ou enregistre des articles web dans un dossier Genei.",
+        "description": "Importe tes PDF ou enregistre des articles web dans un dossier Genei.",
+        "links": [
+          {
+            "label": "Genei",
+            "url": "https://www.genei.io/"
+          }
+        ]
+      },
+      {
+        "title": "Génère les résumés structurés et interroge les concepts clés sur plusieurs documents.",
+        "description": "Génère les résumés structurés et interroge les concepts clés sur plusieurs documents."
+      },
+      {
+        "title": "Assemble tes notes sourcées puis exporte ton brouillon de recherche.",
+        "description": "Assemble tes notes sourcées puis exporte ton brouillon de recherche."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit de 14 jours ; Basic à 11,94 €/mois en mensuel ou 9,55 €/mois en facturation annuelle ; Pro à 35,85 €/mois en mensuel ou 29,88 €/mois en annuel."
+  },
   "generated-photos": {
     "summary_fr": "Bibliothèque et générateurs de photos de mannequins IA uniques — visages et corps — pour le design, le marketing et la recherche, avec usage commercial sur les offres payantes.",
     "description_fr": "Bibliothèque et générateurs de photos de mannequins IA uniques — visages et corps — pour le design, le marketing et la recherche, avec usage commercial sur les offres payantes.",
@@ -22565,6 +23216,37 @@
     ],
     "pricingNote_fr": "Offre payante ; consulte la page tarifs pour les formules en vigueur."
   },
+  "gitmind": {
+    "summary_fr": "Générateur multiplateforme IA de cartes mentales et organigrammes convertissant prompts, PDF et vidéos en schémas.",
+    "description_fr": "Générateur multiplateforme IA de cartes mentales et organigrammes convertissant prompts, PDF et vidéos en schémas.",
+    "features_fr": [
+      "Générateur IA de cartes mentales et schémas depuis prompts, PDF, vidéos et liens web",
+      "Chat IA intégré pour synthétiser des documents longs en arborescences visuelles",
+      "Synchronisation multi-appareils sur web, Windows, macOS, iOS et Android",
+      "Riche galerie de modèles pour fiches de révision, roadmaps et organigrammes"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Saisis un sujet ou importe un PDF, un lien web ou une vidéo dans GitMind.",
+        "description": "Saisis un sujet ou importe un PDF, un lien web ou une vidéo dans GitMind.",
+        "links": [
+          {
+            "label": "GitMind",
+            "url": "https://gitmind.com/"
+          }
+        ]
+      },
+      {
+        "title": "Génère automatiquement ta carte mentale puis ajuste les branches et le style.",
+        "description": "Génère automatiquement ta carte mentale puis ajuste les branches et le style."
+      },
+      {
+        "title": "Synchronise sur tes appareils ou exporte ton schéma en PNG, PDF ou Markdown.",
+        "description": "Synchronise sur tes appareils ou exporte ton schéma en PNG, PDF ou Markdown."
+      }
+    ],
+    "pricingNote_fr": "Plan mensuel à 8,41 €/mois ; plan annuel à 3,81 €/mois facturé annuellement ; formule supérieure à 73,80 €."
+  },
   "gizmo": {
     "features_fr": [
       "Flashcards et quiz à partir de notes, PDF ou vidéos",
@@ -22895,6 +23577,37 @@
       "agents IA"
     ],
     "pricingNote_fr": "23 €/mois (Basic)"
+  },
+  "gliffy": {
+    "summary_fr": "Outil collaboratif de diagrammes et schémas d’architecture pour Confluence et Jira avec génération IA.",
+    "description_fr": "Outil collaboratif de diagrammes et schémas d’architecture pour Confluence et Jira avec génération IA.",
+    "features_fr": [
+      "Création de diagrammes techniques assistée par IA (organigrammes, UML, ERD, architecture cloud)",
+      "Intégration native poussée dans Atlassian Confluence et Jira",
+      "Bibliothèques de formes AWS, Azure, GCP et BPMN par glisser-déposer",
+      "Historique des versions, intégrations dynamiques et import/export Visio"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre Gliffy en ligne ou dans Confluence et choisis un modèle de diagramme.",
+        "description": "Ouvre Gliffy en ligne ou dans Confluence et choisis un modèle de diagramme.",
+        "links": [
+          {
+            "label": "Gliffy",
+            "url": "https://www.gliffy.com/"
+          }
+        ]
+      },
+      {
+        "title": "Génère une première structure avec l'IA ou assemble tes formes cloud et UML.",
+        "description": "Génère une première structure avec l'IA ou assemble tes formes cloud et UML."
+      },
+      {
+        "title": "Intègre le diagramme vivant dans ta doc ou exporte-le en SVG/PNG.",
+        "description": "Intègre le diagramme vivant dans ta doc ou exporte-le en SVG/PNG."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; plans payants dès 3,55 €/utilisateur/mois (tarifs dégressifs dès 2,62 €/utilisateur/mois)."
   },
   "gling": {
     "summary_fr": "Gling est un éditeur vidéo par IA pour les youtubeurs, qui retire automatiquement les silences, les mauvaises prises et les bégaiements, et accélère ainsi le montage des vlogs et des interviews.",
@@ -23918,6 +24631,37 @@
         "description": "Exporte, partage ou connecte ton environnement existant avant d'étendre l'usage en équipe."
       }
     ]
+  },
+  "grantable": {
+    "summary_fr": "Espace IA de rédaction de demandes de subventions s’appuyant sur tes dossiers passés, données et critères bailleurs.",
+    "description_fr": "Espace IA de rédaction de demandes de subventions s’appuyant sur tes dossiers passés, données et critères bailleurs.",
+    "features_fr": [
+      "Rédaction de dossiers de subvention IA appuyée sur les documents internes de ton organisation",
+      "Bibliothèque centralisée de présentations, budgets et réponses validées",
+      "Analyse automatique des appels à projets pour bâtir un plan de réponse structuré",
+      "Édition et relecture collaboratives pensées pour les équipes associatives"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe tes anciens dossiers et documents de référence dans la bibliothèque.",
+        "description": "Importe tes anciens dossiers et documents de référence dans la bibliothèque.",
+        "links": [
+          {
+            "label": "Grantable",
+            "url": "https://grantable.co/"
+          }
+        ]
+      },
+      {
+        "title": "Ajoute les questions de l'appel à projets et génère un premier jet fidèle à ton ton.",
+        "description": "Ajoute les questions de l'appel à projets et génère un premier jet fidèle à ton ton."
+      },
+      {
+        "title": "Affines les réponses avec ton équipe puis exporte le dossier final.",
+        "description": "Affines les réponses avec ton équipe puis exporte le dossier final."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Starter à 46,71 €/mois en mensuel ou 39,24 €/mois en facturation annuelle (467,12 €/an) ; Pro à 140,13 €/mois en mensuel ou 116,78 €/mois en facturation annuelle (1 401,35 €/an) ; option Agency Hub à 280,27 €/mois."
   },
   "granular-build": {
     "summary_fr": "Espace de travail IA de bureau où un agent chef coordonne des agents spécialisés en parallèle, avec ton propre compte Claude, Codex ou Gemini, pour construire apps, designs ou vidéos avec aperçu en direct.",
@@ -27365,6 +28109,37 @@
       "flux automatisation"
     ],
     "pricingNote_fr": "Gratuit (100 tâches), puis 18,09 €/mois (Starter, facturé à l’année). Professional 35,29 €, Growth 89,58 € et Business 216,25 € par mois facturés à l’année. Une promo sur le premier mois était affichée : elle n’est pas utilisée comme prix normal."
+  },
+  "intercom": {
+    "summary_fr": "Plateforme de service client propulsée par l’agent Fin AI pour résolution automatisée des tickets, boîte partagée et support proactif.",
+    "description_fr": "Plateforme de service client propulsée par l’agent Fin AI pour résolution automatisée des tickets, boîte partagée et support proactif.",
+    "features_fr": [
+      "Plateforme de service client omnicanale réunissant chat, boîte partagée et centre d'aide",
+      "Agent IA Fin résolvant les demandes clients complexes à partir de ta documentation",
+      "Copilot IA épaulant les agents avec brouillons instantanés et résumés de conversations",
+      "Constructeur visuel de workflows pour routage, SLA et messages in-app proactifs"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Intègre Intercom Messenger dans ton produit et connecte tes articles d'aide.",
+        "description": "Intègre Intercom Messenger dans ton produit et connecte tes articles d'aide.",
+        "links": [
+          {
+            "label": "Intercom",
+            "url": "https://www.intercom.com/"
+          }
+        ]
+      },
+      {
+        "title": "Active Fin AI Agent pour résoudre automatiquement les demandes courantes.",
+        "description": "Active Fin AI Agent pour résoudre automatiquement les demandes courantes."
+      },
+      {
+        "title": "Achemine les cas complexes vers ton équipe support assistée par Copilot.",
+        "description": "Achemine les cas complexes vers ton équipe support assistée par Copilot."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; facturation annuelle : Essential à 27,09 €/agent/mois ; Advanced à 79,41 €/agent/mois ; Expert à 123,32 €/agent/mois ; Fin AI Agent à 0,92 € par résolution."
   },
   "intercom-fin": {
     "summary_fr": "Agent client IA d'Intercom pour le service, les ventes et le commerce électronique, facturé par résultat résolu.",
@@ -32511,6 +33286,37 @@
     ],
     "pricingNote_fr": "Open source ; l'hébergement ou les services cloud peuvent être payants selon ton déploiement."
   },
+  "lido": {
+    "summary_fr": "Outil IA d’extraction PDF-vers-Excel automatisant la saisie de factures, bons de commande et rapports dans tes feuilles.",
+    "description_fr": "Outil IA d’extraction PDF-vers-Excel automatisant la saisie de factures, bons de commande et rapports dans tes feuilles.",
+    "features_fr": [
+      "Extraction IA sans gabarit pour factures, bons de commande et PDF scannés",
+      "Export direct vers Excel, Google Sheets, CSV et tes workflows ERP",
+      "Prise en charge des tableaux complexes, documents multi-pages et zones manuscrites",
+      "Collecte automatisée par transfert d'e-mails ou surveillance de dossiers"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe un PDF ou transfère tes documents fournisseurs vers ta boîte Lido.",
+        "description": "Importe un PDF ou transfère tes documents fournisseurs vers ta boîte Lido.",
+        "links": [
+          {
+            "label": "Lido",
+            "url": "https://www.lido.app/"
+          }
+        ]
+      },
+      {
+        "title": "Indique en langage naturel les colonnes que tu veux extraire.",
+        "description": "Indique en langage naturel les colonnes que tu veux extraire."
+      },
+      {
+        "title": "Vérifie les lignes extraites puis synchronise-les vers Google Sheets ou ton ERP.",
+        "description": "Vérifie les lignes extraites puis synchronise-les vers Google Sheets ou ton ERP."
+      }
+    ],
+    "pricingNote_fr": "Standard dès 27,09 €/mois ; Scale dès 6 539,61 €/an ; offres Enterprise jusqu'à 32 698,06 €/an."
+  },
   "lifen": {
     "summary_fr": "Gestion et échange des documents médicaux par IA (France).",
     "description_fr": "Lifen automatise la réception, le classement et l'envoi des documents médicaux entre établissements de santé et médecins. Son IA extrait les informations utiles des comptes rendus pour les intégrer au dossier patient.",
@@ -32755,6 +33561,37 @@
         "description": "Exporte, partage ou connecte ton environnement existant avant d'étendre l'usage en équipe."
       }
     ]
+  },
+  "linear": {
+    "summary_fr": "Outil moderne de suivi d’issues et feuilles de route produit doté de triage IA, rédaction assistée et intégrations agents.",
+    "description_fr": "Outil moderne de suivi d’issues et feuilles de route produit doté de triage IA, rédaction assistée et intégrations agents.",
+    "features_fr": [
+      "Suivi de tickets, cycles et roadmaps produit ultra-rapide pour équipes tech",
+      "Triage IA, détection de doublons et intégration d'agents de code dans les issues",
+      "Synchronisation bidirectionnelle fluide avec GitHub, GitLab, Slack, Zendesk et Figma",
+      "Interface pilotable au clavier avec cycles, jalons et indicateurs de vélocité"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée ton espace Linear et connecte tes dépôts GitHub ou GitLab.",
+        "description": "Crée ton espace Linear et connecte tes dépôts GitHub ou GitLab.",
+        "links": [
+          {
+            "label": "Linear",
+            "url": "https://linear.app/"
+          }
+        ]
+      },
+      {
+        "title": "Organise tes tickets en cycles et roadmaps avec raccourcis clavier et triage IA.",
+        "description": "Organise tes tickets en cycles et roadmaps avec raccourcis clavier et triage IA."
+      },
+      {
+        "title": "Suis automatiquement l'avancement des pull requests jusqu'à la mise en prod.",
+        "description": "Suis automatiquement l'avancement des pull requests jusqu'à la mise en prod."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Basic à 9,34 €/utilisateur/mois en facturation annuelle ; Business à 14,95 €/utilisateur/mois en facturation annuelle."
   },
   "liner": {
     "summary_fr": "Copilote de recherche IA avec surlignages, chat PDF et extension navigateur.",
@@ -33192,6 +34029,37 @@
       "community"
     ]
   },
+  "localazy": {
+    "summary_fr": "Plateforme de localisation logicielle pour développeurs avec traductions IA automatisées, mises à jour OTA et CLI.",
+    "description_fr": "Plateforme de localisation logicielle pour développeurs avec traductions IA automatisées, mises à jour OTA et CLI.",
+    "features_fr": [
+      "Plateforme de localisation pensée pour les développeurs avec CLI et mises à jour OTA",
+      "Traduction IA contextuelle complétée par une relecture humaine à la demande",
+      "Prise en charge de plus de 50 formats pour web, iOS, Android et Flutter",
+      "Gestion des versions, glossaires et synchronisation CI/CD automatisée"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Installe la CLI Localazy et envoie tes chaînes dans la langue source.",
+        "description": "Installe la CLI Localazy et envoie tes chaînes dans la langue source.",
+        "links": [
+          {
+            "label": "Localazy",
+            "url": "https://localazy.com/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis la traduction IA ou la relecture humaine continue pour tes langues cibles.",
+        "description": "Choisis la traduction IA ou la relecture humaine continue pour tes langues cibles."
+      },
+      {
+        "title": "Récupère les fichiers mis à jour en CI ou déploie-les directement en OTA.",
+        "description": "Récupère les fichiers mis à jour en CI ou déploie-les directement en OTA."
+      }
+    ],
+    "pricingNote_fr": "Offre gratuite (0 €) ; Professional à 31,76 €/mois en facturation annuelle (381,17 €/an) ; Autopilot à 72,87 €/mois en annuel (874,44 €/an) ; Business à 163,49 €/mois en annuel (1 961,88 €/an) ; options dès 9,34 €."
+  },
   "localbanana": {
     "summary_fr": "Studio créatif IA pour images, vidéo, diapositives et retouche visuelle, avec copilote.",
     "description_fr": "Studio créatif IA pour images, vidéo, diapositives et retouche visuelle, avec copilote.",
@@ -33433,6 +34301,37 @@
     ],
     "pricingNote_fr": "Détails tarifaires sur logomakr.com : consulte la page officielle."
   },
+  "lokalise": {
+    "summary_fr": "Plateforme IA de localisation et gestion des traductions automatisant les chaînes d’applications, sites et logiciels.",
+    "description_fr": "Plateforme IA de localisation et gestion des traductions automatisant les chaînes d’applications, sites et logiciels.",
+    "features_fr": [
+      "Plateforme de localisation IA conçue pour les équipes web, mobile et SaaS",
+      "Respect automatique de tes glossaires, guides de style et mémoires de traduction",
+      "Intégrations bidirectionnelles avec GitHub, Figma, Jira et tes pipelines CI/CD",
+      "Contrôles qualité automatiques sur les variables et longueurs de chaînes"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte ton dépôt ou importe tes fichiers de traduction (JSON, YAML, PO, Strings).",
+        "description": "Connecte ton dépôt ou importe tes fichiers de traduction (JSON, YAML, PO, Strings).",
+        "links": [
+          {
+            "label": "Lokalise",
+            "url": "https://lokalise.com/"
+          }
+        ]
+      },
+      {
+        "title": "Configure tes glossaires et lance la traduction IA avec relecture d'équipe.",
+        "description": "Configure tes glossaires et lance la traduction IA avec relecture d'équipe."
+      },
+      {
+        "title": "Synchronise les traductions validées en production via pull request ou API.",
+        "description": "Synchronise les traductions validées en production via pull request ou API."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; Explorer à 139,20 €/mois ; Growth à 354,07 €/mois ; Advanced à 980,01 €/mois (avec facturation annuelle)."
+  },
   "longformly": {
     "summary_fr": "Transforme un script en vidéo YouTube longue terminée, avec narration, scènes, mouvement et son, après un aperçu gratuit.",
     "description_fr": "Transforme un script en vidéo YouTube longue terminée, avec narration, scènes, mouvement et son, après un aperçu gratuit.",
@@ -33575,6 +34474,37 @@
     ],
     "pricingNote_fr": "App iPhone : 3 looks gratuits par mois, sans carte. Le navigateur n’a pas d’offre gratuite. Packs de looks, payés une fois : 1 € pour 5 looks, ou 4 € pour 30 looks. Pas d’abonnement ; les looks n’expirent pas."
   },
+  "loom": {
+    "summary_fr": "Plateforme de messagerie vidéo asynchrone avec Loom AI générant automatiquement titres, résumés, chapitres et procédures.",
+    "description_fr": "Plateforme de messagerie vidéo asynchrone avec Loom AI générant automatiquement titres, résumés, chapitres et procédures.",
+    "features_fr": [
+      "Messagerie vidéo asynchrone écran + caméra pour démos, tickets et points d'avancement",
+      "Loom AI générant automatiquement titres, chapitres, résumés et actions à suivre",
+      "Montage vidéo via la transcription avec suppression des silences et tics de langage",
+      "Partage instantané par lien avec commentaires horodatés et intégrations Slack, Jira, Notion"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Enregistre ton écran et ta caméra avec l'app Loom ou l'extension Chrome.",
+        "description": "Enregistre ton écran et ta caméra avec l'app Loom ou l'extension Chrome.",
+        "links": [
+          {
+            "label": "Loom",
+            "url": "https://www.loom.com/"
+          }
+        ]
+      },
+      {
+        "title": "Laisse Loom AI découper les chapitres, résumer la vidéo et couper les silences.",
+        "description": "Laisse Loom AI découper les chapitres, résumer la vidéo et couper les silences."
+      },
+      {
+        "title": "Copie le lien pour partager ton explication en asynchrone sans réunion.",
+        "description": "Copie le lien pour partager ton explication en asynchrone sans réunion."
+      }
+    ],
+    "pricingNote_fr": "Plan Starter gratuit (0 €) ; Business à 16,82 €/utilisateur/mois ; Business + AI à 22,42 €/utilisateur/mois (essai gratuit disponible)."
+  },
   "loopa": {
     "summary_fr": "Agent IA d’automatisation du travail capable de créer des présentations, analyser des PDF, générer des vidéos et automatiser les e-mails.",
     "description_fr": "Agent IA d’automatisation du travail capable de créer des présentations, analyser des PDF, générer des vidéos et automatiser les e-mails.",
@@ -33698,6 +34628,37 @@
       }
     ],
     "pricingNote_fr": "Payant. Standard 29,99 € par mois."
+  },
+  "lottiefiles": {
+    "summary_fr": "Plateforme de motion design avec génération d’animations Lottie par prompt IA et exports vectoriels légers web/mobile.",
+    "description_fr": "Plateforme de motion design avec génération d’animations Lottie par prompt IA et exports vectoriels légers web/mobile.",
+    "features_fr": [
+      "Plateforme d'animations vectorielles légères avec génération Lottie assistée par IA",
+      "Vaste bibliothèque d'animations personnalisables pour web, iOS et Android",
+      "Plugins Figma et After Effects avec compression optimisée au format dotLottie",
+      "Hébergement CDN et déclencheurs interactifs prêts à intégrer en code"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Explore la bibliothèque LottieFiles ou génère une animation par prompt IA.",
+        "description": "Explore la bibliothèque LottieFiles ou génère une animation par prompt IA.",
+        "links": [
+          {
+            "label": "LottieFiles",
+            "url": "https://lottiefiles.com/"
+          }
+        ]
+      },
+      {
+        "title": "Personnalise les couleurs, la cadence et le comportement dans l'éditeur web.",
+        "description": "Personnalise les couleurs, la cadence et le comportement dans l'éditeur web."
+      },
+      {
+        "title": "Exporte en dotLottie/JSON ou intègre le lecteur léger dans ton application.",
+        "description": "Exporte en dotLottie/JSON ou intègre le lecteur léger dans ton application."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit de base (0 €) ; Individual à 18,68 €/utilisateur/mois en facturation annuelle ; Team à 23,35 €/utilisateur/mois en facturation annuelle."
   },
   "loudly": {
     "features_fr": [
@@ -34916,6 +35877,37 @@
     ],
     "pricingNote_fr": "Freemium. Une offre gratuite avec 25 tris en direct par mois et 5 catégories prêtes à l’emploi, sans carte. Offres : Low 1,87 € par mois ; Mid 3,74 € par mois ; High 7,47 € par mois. Packs ponctuels de tri groupé : 500 tris pour 2,80 €, 2 000 pour 4,67 €, 5 000 pour 7,47 € ; ils n’expirent jamais."
   },
+  "mailparser": {
+    "summary_fr": "Extracteur automatisé de données d’e-mails et pièces jointes convertissant commandes, leads et suivis en flux structurés.",
+    "description_fr": "Extracteur automatisé de données d’e-mails et pièces jointes convertissant commandes, leads et suivis en flux structurés.",
+    "features_fr": [
+      "Extraction automatisée de données depuis tes e-mails récurrents et pièces jointes",
+      "Filtres d'analyse combinant IA et règles pour leads, commandes et alertes",
+      "Intégrations directes avec Excel, Google Sheets, CRM et webhooks",
+      "Formatage personnalisé, dédoublonnage et routage multi-boîtes"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée une adresse Mailparser dédiée et transfères-y tes e-mails récurrents.",
+        "description": "Crée une adresse Mailparser dédiée et transfères-y tes e-mails récurrents.",
+        "links": [
+          {
+            "label": "Mailparser",
+            "url": "https://mailparser.io/"
+          }
+        ]
+      },
+      {
+        "title": "Configure les règles d'extraction ou la détection IA sur un message exemple.",
+        "description": "Configure les règles d'extraction ou la détection IA sur un message exemple."
+      },
+      {
+        "title": "Relie ton tableur, ton CRM ou ton webhook de destination.",
+        "description": "Relie ton tableur, ton CRM ou ton webhook de destination."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; offres Professional dès 27,98 €/mois (tarif réduit en facturation annuelle)."
+  },
   "make": {
     "summary_fr": "Plateforme visuelle sans code pour créer des automatisations et des flux de travail d'agents IA dans toutes les applications.",
     "description_fr": "Make est une plate-forme d'automatisation sans code où les utilisateurs créent des flux de travail, appelés scénarios, sur un canevas visuel qui connecte des milliers d'applications. Il prend également en charge les agents IA qui s'exécutent dans ces flux de travail. L'utilisation est mesurée en crédits. Un forfait gratuit comprend 1 000 crédits par mois, et les forfaits payants ajoutent plus de crédits et de fonctionnalités ; les forfaits d'entreprise incluent une assistance 24h/24 et 7j/7.",
@@ -35397,6 +36389,37 @@
     ],
     "pricingNote_fr": "Outil payant (Premium). Offres : Solo 36,02 € par mois ; Growth 72,97 € par mois ; Pro 211,51 € par mois. Canal supplémentaire 6,47 € par mois. Tu peux l’essayer gratuitement."
   },
+  "marlowe": {
+    "summary_fr": "Éditeur de manuscrits IA analysant rythme, arcs narratifs, dialogues et lisibilité pour les auteurs de fiction.",
+    "description_fr": "Éditeur de manuscrits IA analysant rythme, arcs narratifs, dialogues et lisibilité pour les auteurs de fiction.",
+    "features_fr": [
+      "Rapport d'édition structurelle analytique pour tes manuscrits de fiction en quelques minutes",
+      "Graphiques de rythme, d'arc narratif et d'émotions comparés aux standards du genre",
+      "Diagnostic chapitre par chapitre des dialogues, clichés et répétitions",
+      "Confidentialité stricte de ton manuscrit sans réécriture générative intrusive"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe ton manuscrit DOCX sur Authors AI et indique ton genre littéraire.",
+        "description": "Importe ton manuscrit DOCX sur Authors AI et indique ton genre littéraire.",
+        "links": [
+          {
+            "label": "Marlowe",
+            "url": "https://authors.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Génère ton rapport éditorial Marlowe en une dizaine de minutes.",
+        "description": "Génère ton rapport éditorial Marlowe en une dizaine de minutes."
+      },
+      {
+        "title": "Analyse les courbes de rythme et de personnages pour cibler ta prochaine révision.",
+        "description": "Analyse les courbes de rythme et de personnages pour cibler ta prochaine révision."
+      }
+    ],
+    "pricingNote_fr": "Rapport unique sur manuscrit à 27,98 € ; abonnements mensuels et Pro pour auteurs de 18,64 € à 37,28 €/mois."
+  },
   "marsell": {
     "summary_fr": "Une équipe marketing et commerciale IA : donne le lien de ton activité, elle planifie le mois, crée posts, pubs et petits films, publie partout, répond aux commentaires et trouve des acheteurs.",
     "description_fr": "Une équipe marketing et commerciale IA : donne le lien de ton activité, elle planifie le mois, crée posts, pubs et petits films, publie partout, répond aux commentaires et trouve des acheteurs.",
@@ -35491,6 +36514,37 @@
       "masterchannel"
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
+  },
+  "masterpiece-x": {
+    "summary_fr": "Studio IA générative texte-vers-3D produisant des modèles 3D texturés et riggés prêts pour le jeu vidéo dans le navigateur.",
+    "description_fr": "Studio IA générative texte-vers-3D produisant des modèles 3D texturés et riggés prêts pour le jeu vidéo dans le navigateur.",
+    "features_fr": [
+      "Génération de modèles 3D à partir de texte ou d'images avec maillages et textures",
+      "Rigging automatique et exports prêts à être animés pour personnages et objets",
+      "Compatibilité directe avec Blender, Unity et Unreal Engine",
+      "Prévisualisation et ajustement 3D dans le navigateur sans matériel lourd"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Saisis un prompt texte ou importe une image de référence pour ton modèle 3D.",
+        "description": "Saisis un prompt texte ou importe une image de référence pour ton modèle 3D.",
+        "links": [
+          {
+            "label": "Masterpiece X",
+            "url": "https://masterpiecex.com/"
+          }
+        ]
+      },
+      {
+        "title": "Contrôle le maillage généré, les textures et le rigging automatique si besoin.",
+        "description": "Contrôle le maillage généré, les textures et le rigging automatique si besoin."
+      },
+      {
+        "title": "Télécharge ton fichier 3D prêt pour Blender, Unity ou Unreal Engine.",
+        "description": "Télécharge ton fichier 3D prêt pour Blender, Unity ou Unreal Engine."
+      }
+    ],
+    "pricingNote_fr": "Abonnements mensuels à 14,01 €/mois (750 crédits), 28,03 €/mois (1 500 crédits) et 56,05 €/mois (3 000 crédits) ; packs ponctuels dès 14,01 €."
   },
   "mastra": {
     "summary_fr": "Framework TypeScript et cloud managé pour créer des agents IA dotés de mémoire, workflows, appels d’outils et observabilité.",
@@ -35898,6 +36952,37 @@
       }
     ],
     "pricingNote_fr": "Pack Starter 200 crédits 27 € ; pack 2 000 crédits 177 € ; illimité annuel 267 € une fois pour un an (sans tacite reconduction indiquée sur la page des tarifs). Packs de crédits prépayés, sans abonnement obligatoire."
+  },
+  "memoq": {
+    "summary_fr": "Environnement de traduction assistée intégrant mémoire de traduction IA, gestion terminologique et estimation qualité.",
+    "description_fr": "Environnement de traduction assistée intégrant mémoire de traduction IA, gestion terminologique et estimation qualité.",
+    "features_fr": [
+      "Système de gestion de traduction combinant TAO avancée et moteurs IA",
+      "Mémoires de traduction, bases terminologiques et réutilisation LiveDocs",
+      "Modèles de projets automatisés et pilotage multi-prestataires",
+      "Règles qualité poussées pour les contenus techniques, réglementés ou jeu vidéo"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un modèle de projet memoQ avec tes mémoires et bases terminologiques.",
+        "description": "Crée un modèle de projet memoQ avec tes mémoires et bases terminologiques.",
+        "links": [
+          {
+            "label": "MemoQ",
+            "url": "https://www.memoq.com/"
+          }
+        ]
+      },
+      {
+        "title": "Importe tes fichiers sources et pré-traduis les segments via tes moteurs IA.",
+        "description": "Importe tes fichiers sources et pré-traduis les segments via tes moteurs IA."
+      },
+      {
+        "title": "Assigne la relecture, lance le contrôle qualité puis exporte les fichiers cibles.",
+        "description": "Assigne la relecture, lance le contrôle qualité puis exporte les fichiers cibles."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; licence Starter TMS dès 2 750 €/an en facturation annuelle."
   },
   "memrise": {
     "summary_fr": "Apprentissage des langues avec vidéos de natifs et partenaire IA.",
@@ -36834,6 +37919,37 @@
     ],
     "pricingNote_fr": "Gratuit (3 générations par jour sur des modèles limités). Mindmaps 6 €/mois facturé à l’année (cartes illimitées, plus d’IA quotidienne). Promptmaps 26 €/mois facturé à l’année (tous les modèles frontière, 10× plus d’IA ; 9 €/mois d’IA inclus, comme indiqué). Une offre Lifetime est aussi vendue par lots officiels limités (liste 240 € ; un lot à 88 € puis 151 € était affiché le 11 novembre 2026)."
   },
+  "mindmeister": {
+    "summary_fr": "Espace collaboratif de cartes mentales en ligne avec brainstorming IA et développement d’idées pour équipes produit.",
+    "description_fr": "Espace collaboratif de cartes mentales en ligne avec brainstorming IA et développement d’idées pour équipes produit.",
+    "features_fr": [
+      "Cartes mentales collaboratives en ligne avec génération de branches par IA",
+      "Mises en page combinant cartes radiales, organigrammes et listes structurées",
+      "Co-édition en temps réel, votes, commentaires et pièces jointes intégrées",
+      "Transformation directe de tes branches en tâches actionnables avec MeisterTask"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée une carte mentale autour d'une idée centrale ou d'un modèle prêt à l'emploi.",
+        "description": "Crée une carte mentale autour d'une idée centrale ou d'un modèle prêt à l'emploi.",
+        "links": [
+          {
+            "label": "MindMeister",
+            "url": "https://www.mindmeister.com/"
+          }
+        ]
+      },
+      {
+        "title": "Développe tes sous-branches avec l'IA et invite ton équipe à co-éditer.",
+        "description": "Développe tes sous-branches avec l'IA et invite ton équipe à co-éditer."
+      },
+      {
+        "title": "Présente ta carte ou exporte-la en PDF, Word ou vers MeisterTask.",
+        "description": "Présente ta carte ou exporte-la en PDF, Word ou vers MeisterTask."
+      }
+    ],
+    "pricingNote_fr": "Plan Basic gratuit (0 €) ; facturation annuelle : Personal à 6 €/utilisateur/mois ; Pro à 10 €/utilisateur/mois ; Business à 15 €/utilisateur/mois (facturation sur 6 mois : 7 €, 12 € et 18 €/utilisateur/mois)."
+  },
   "mindpal": {
     "summary_fr": "Transforme tes documents, cours et procédures en agents IA et workflows multi-agents à partager ou intégrer.",
     "description_fr": "Transforme tes documents, cours et procédures en agents IA et workflows multi-agents à partager ou intégrer.",
@@ -37165,6 +38281,37 @@
       "no",
       "catalogue"
     ]
+  },
+  "mixpanel": {
+    "summary_fr": "Plateforme d’analytics produit événementiel dotée de Spark AI pour interroger entonnoirs, rétention et cohortes en langage naturel.",
+    "description_fr": "Plateforme d’analytics produit événementiel dotée de Spark AI pour interroger entonnoirs, rétention et cohortes en langage naturel.",
+    "features_fr": [
+      "Analytique produit en libre-service pour tunnels, cohortes, parcours et rétention",
+      "Assistant IA Spark pour créer des rapports et expliquer les variations de métriques",
+      "Synchronisation native avec Snowflake, BigQuery et Databricks",
+      "Replays de sessions et expérimentations reliés directement à tes cohortes"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Envoie tes événements produit vers Mixpanel via SDK, Segment ou ton entrepôt.",
+        "description": "Envoie tes événements produit vers Mixpanel via SDK, Segment ou ton entrepôt.",
+        "links": [
+          {
+            "label": "Mixpanel",
+            "url": "https://mixpanel.com/home/"
+          }
+        ]
+      },
+      {
+        "title": "Utilise Spark AI ou l'éditeur visuel pour analyser tunnels et rétention.",
+        "description": "Utilise Spark AI ou l'éditeur visuel pour analyser tunnels et rétention."
+      },
+      {
+        "title": "Partage tes tableaux en direct et configure des alertes pour ton équipe.",
+        "description": "Partage tes tableaux en direct et configure des alertes pour ton équipe."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; offres Growth dès 70,07 €/mois (paliers selon le volume d'événements)."
   },
   "mixtranslate": {
     "summary_fr": "Espace de traduction IA qui compare plus de 20 modèles côte à côte, avec glossaires et contrôle du ton.",
@@ -37817,6 +38964,37 @@
       }
     ],
     "pricingNote_fr": "Premium. Unlimited Individual 11,20 € par mois en facturation mensuelle ou 92,49 € par an ; offres School et District dès 466,18 € par an."
+  },
+  "motherduck": {
+    "summary_fr": "Entrepôt cloud serverless basé sur DuckDB intégrant un assistant SQL IA pour analyses interactives et agents de données.",
+    "description_fr": "Entrepôt cloud serverless basé sur DuckDB intégrant un assistant SQL IA pour analyses interactives et agents de données.",
+    "features_fr": [
+      "Entrepôt de données cloud serverless basé sur DuckDB avec exécution hybride local/cloud",
+      "Assistant SQL IA intégré pour interroger en langage naturel et corriger tes requêtes",
+      "Requêtes analytiques ultra-rapides sur fichiers Parquet, CSV, JSON et Iceberg",
+      "Partage instantané de bases et intégrations BI avec dbt, Hex et Tableau"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un compte MotherDuck et connecte ta CLI DuckDB ou ton stockage cloud.",
+        "description": "Crée un compte MotherDuck et connecte ta CLI DuckDB ou ton stockage cloud.",
+        "links": [
+          {
+            "label": "MotherDuck",
+            "url": "https://motherduck.com/"
+          }
+        ]
+      },
+      {
+        "title": "Interroge tes tables en SQL ou demande à l'assistant IA intégré de rédiger tes requêtes.",
+        "description": "Interroge tes tables en SQL ou demande à l'assistant IA intégré de rédiger tes requêtes."
+      },
+      {
+        "title": "Partage tes vues en direct ou branche MotherDuck sur tes tableaux de bord BI.",
+        "description": "Partage tes vues en direct ou branche MotherDuck sur tes tableaux de bord BI."
+      }
+    ],
+    "pricingNote_fr": "Plan Lite gratuit (0 €) ; offres Business dès 233,56 €/mois (calcul et stockage à l'usage dès 0,04 €)."
   },
   "motiff": {
     "features_fr": [
@@ -40771,6 +41949,37 @@
     ],
     "pricingNote_fr": "Gratuit 0 €/mois — 9 € de crédit d’essai chaque mois pour les comptes éligibles et les modèles à crédit offert dans l’app, 3 sièges, recharges sans expiration (abonnement ChatGPT ou SuperGrok non inclus). Pro 18 €/mois — 90 € d’usage chaque mois (5× ce que tu paies), 5 sièges, possibilité de connecter ton abonnement ChatGPT ou SuperGrok. Max 90 €/mois — 452 € d’usage, 10 sièges. Enterprise sur devis (SSO, cloud géré ou VPC auto-hébergé). Auto-hébergement: gratuit, sans frais de licence, plateforme complète. Pied de page officiel: « Made in Norway »."
   },
+  "opengrants": {
+    "summary_fr": "Plateforme de découverte de subventions et d’appariement IA reliant startups, associations et équipes de recherche aux financements.",
+    "description_fr": "Plateforme de découverte de subventions et d’appariement IA reliant startups, associations et équipes de recherche aux financements.",
+    "features_fr": [
+      "Base de données dédiée aux subventions publiques et privées",
+      "Appariement assisté par IA selon ton secteur, ton éligibilité et ton profil",
+      "Suivi des échéances et pipelines enregistrés pour piloter tes candidatures",
+      "Mise en relation directe avec des rédacteurs et consultants en financement"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Complète le profil de ton organisation et tes axes de financement.",
+        "description": "Complète le profil de ton organisation et tes axes de financement.",
+        "links": [
+          {
+            "label": "OpenGrants",
+            "url": "https://opengrants.io/"
+          }
+        ]
+      },
+      {
+        "title": "Filtre les subventions par montant, date limite et critères d'éligibilité.",
+        "description": "Filtre les subventions par montant, date limite et critères d'éligibilité."
+      },
+      {
+        "title": "Enregistre les meilleures opportunités dans ton suivi et lance tes dossiers.",
+        "description": "Enregistre les meilleures opportunités dans ton suivi et lance tes dossiers."
+      }
+    ],
+    "pricingNote_fr": "Plan payant à 8,41 €/mois en mensuel ou 92,49 €/an en facturation annuelle."
+  },
   "openhands": {
     "summary_fr": "Plateforme open source pour créer et exécuter des agents de codage d'IA localement ou dans le cloud.",
     "description_fr": "OpenHands est une plateforme open source pour les agents de codage d'IA. Les développeurs peuvent démarrer localement avec n'importe quel modèle, utiliser le SDK pour créer des agents et automatiser les flux de travail d'ingénierie, et évoluer avec un plan de contrôle cloud. Le niveau open source est gratuit. Teams coûte 452 € par mois et Teams Plus 904 € par mois, tous deux avec un essai de 30 jours ; la tarification de l'entreprise est personnalisée. Le référentiel GitHub du projet affiche environ 91 500 étoiles.",
@@ -41888,6 +43097,37 @@
       "frontline"
     ]
   },
+  "paragraphai": {
+    "summary_fr": "Clavier et assistant de rédaction IA multilingue pour rédiger e-mails, réponses, essais et textes adaptés au ton souhaité.",
+    "description_fr": "Clavier et assistant de rédaction IA multilingue pour rédiger e-mails, réponses, essais et textes adaptés au ton souhaité.",
+    "features_fr": [
+      "Clavier d'écriture IA disponible sur iOS, Android et navigateur de bureau",
+      "Rédaction instantanée et réglage du ton pour e-mails, messages et textes longs",
+      "Correction grammaticale, orthographique et stylistique dans plus de 30 langues",
+      "Génération de réponses contextualisées directement dans tes applications de messagerie"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Installe l'application clavier ou l'extension navigateur ParagraphAI et connecte-toi.",
+        "description": "Installe l'application clavier ou l'extension navigateur ParagraphAI et connecte-toi.",
+        "links": [
+          {
+            "label": "ParagraphAI",
+            "url": "https://www.paragraphai.com/"
+          }
+        ]
+      },
+      {
+        "title": "Sélectionne Rédiger, Répondre ou Améliorer puis règle les curseurs de ton.",
+        "description": "Sélectionne Rédiger, Répondre ou Améliorer puis règle les curseurs de ton."
+      },
+      {
+        "title": "Insère le paragraphe généré directement dans ton e-mail ou ton document.",
+        "description": "Insère le paragraphe généré directement dans ton e-mail ou ton document."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Pro à 23,35 €/mois en mensuel ou 11,67 €/mois en facturation annuelle (140,02 €/an)."
+  },
   "parallel-ai": {
     "summary_fr": "Plateforme d’agents IA pour le travail sur Google Ads : recherche, audits, création de campagnes et rapports clients dans Docs et Sheets, avec ta validation à chaque modification du compte.",
     "description_fr": "Plateforme d’agents IA pour le travail sur Google Ads : recherche, audits, création de campagnes et rapports clients dans Docs et Sheets, avec ta validation à chaque modification du compte.",
@@ -42824,6 +44064,37 @@
     ],
     "pricingNote_fr": "Détails tarifaires sur photoroom.com : consulte la page officielle."
   },
+  "phrase": {
+    "summary_fr": "Suite de localisation dotée de traduction automatique IA, estimation de qualité et workflows multilingues automatisés.",
+    "description_fr": "Suite de localisation dotée de traduction automatique IA, estimation de qualité et workflows multilingues automatisés.",
+    "features_fr": [
+      "Suite de localisation complète réunissant Phrase TMS et Phrase Strings",
+      "Routage de traduction automatique IA avec score d'estimation de qualité",
+      "Workflows automatisés reliés à Git, Figma et tes CMS d'entreprise",
+      "Mémoire de traduction et gouvernance terminologique centralisées à grande échelle"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un espace Phrase et connecte ton dépôt de code ou ton CMS.",
+        "description": "Crée un espace Phrase et connecte ton dépôt de code ou ton CMS.",
+        "links": [
+          {
+            "label": "Phrase",
+            "url": "https://phrase.com/"
+          }
+        ]
+      },
+      {
+        "title": "Configure la traduction automatique IA avec tes seuils de qualité.",
+        "description": "Configure la traduction automatique IA avec tes seuils de qualité."
+      },
+      {
+        "title": "Dirige les segments sensibles vers tes linguistes puis publie tes versions localisées.",
+        "description": "Dirige les segments sensibles vers tes linguistes puis publie tes versions localisées."
+      }
+    ],
+    "pricingNote_fr": "Plan de démarrage gratuit (essai gratuit de 14 jours sur les offres payantes) ; plans payants dès 25,22 €/mois en facturation annuelle, avec options à l'usage dès 0,06 €."
+  },
   "pi": {
     "summary_fr": "Assistant de chat personnel IA d'Inflection AI, conçu pour une conversation ouverte.",
     "description_fr": "Pi est un assistant personnel d'IA développé par Inflection AI. Il est conçu pour une conversation ouverte et solidaire plutôt que pour l'automatisation des tâches, et tu peux lui parler sur le Web ou dans ses applications mobiles après t'être inscrit. Le service se présente avec la ligne \"Hé, je suis Pi — ton IA personnelle\". Pi reste gratuit sur le web et le mobile ; Inflection applique des limites de messages pour les usages intensifs et ne publie pas d'abonnement payant pour les particuliers.",
@@ -43167,6 +44438,37 @@
       }
     ],
     "pricingNote_fr": "Outil payant (Premium). Offres : Essential 36,02 € par mois ou 24,94 € par mois en facturation annuelle ; Premium 54,49 € par mois ou 37,87 € par mois en facturation annuelle ; Ultimate 109,91 € par mois ou 76,66 € par mois en facturation annuelle."
+  },
+  "pineapple-builder": {
+    "summary_fr": "Générateur IA de sites web pensé pour les petites entreprises afin de lancer un site et un blog SEO en quelques minutes.",
+    "description_fr": "Générateur IA de sites web pensé pour les petites entreprises afin de lancer un site et un blog SEO en quelques minutes.",
+    "features_fr": [
+      "Créateur de sites web IA guidé par prompt pour solopreneurs et petites entreprises",
+      "Rédaction automatique des textes, mise en page responsive et balises SEO incluses",
+      "Blog intégré, formulaires de capture de leads et hébergement sur domaine propre",
+      "Éditeur visuel par blocs pour ajuster couleurs, polices et sections rapidement"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Décris ton activité et choisis une direction visuelle de départ.",
+        "description": "Décris ton activité et choisis une direction visuelle de départ.",
+        "links": [
+          {
+            "label": "Pineapple Builder",
+            "url": "https://www.pineapplebuilder.com/"
+          }
+        ]
+      },
+      {
+        "title": "Parcours les sections générées par l'IA puis ajuste textes et visuels.",
+        "description": "Parcours les sections générées par l'IA puis ajuste textes et visuels."
+      },
+      {
+        "title": "Relie ton nom de domaine et publie ton site en un clic.",
+        "description": "Relie ton nom de domaine et publie ton site en un clic."
+      }
+    ],
+    "pricingNote_fr": "Basic à 14,95 €/mois en facturation annuelle (179,37 €/an) ; Grow à 36,43 €/mois en annuel (437,22 €/an) ; Agency à 229,82 €/mois."
   },
   "pinecone": {
     "summary_fr": "Base de données vectorielle gérée et plateforme de connaissances IA pour la recherche sémantique et la récupération.",
@@ -43721,6 +45023,68 @@
       "placeit"
     ],
     "pricingNote_fr": "Offre payante ; consulte la page tarifs pour les formules en vigueur."
+  },
+  "plain": {
+    "summary_fr": "Plateforme moderne de support B2B pour Slack, Teams et e-mail avec triage IA, réponses suggérées et synchro Linear.",
+    "description_fr": "Plateforme moderne de support B2B pour Slack, Teams et e-mail avec triage IA, réponses suggérées et synchro Linear.",
+    "features_fr": [
+      "Espace de support B2B moderne unifiant Slack, Microsoft Teams, e-mail et chat in-app",
+      "Résumés de fils par IA, catégorisation automatique et suggestions de réponses techniques",
+      "Fiches clients API-first affichant facturation, usage et tickets Linear en temps réel",
+      "Gestion des files au clavier avec SLA conçue pour les équipes product-led"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte ton e-mail support, tes canaux Slack Connect et Linear ou GitHub.",
+        "description": "Connecte ton e-mail support, tes canaux Slack Connect et Linear ou GitHub.",
+        "links": [
+          {
+            "label": "Plain",
+            "url": "https://plain.com/"
+          }
+        ]
+      },
+      {
+        "title": "Configure tes cartes clients via API pour afficher le contexte compte en direct.",
+        "description": "Configure tes cartes clients via API pour afficher le contexte compte en direct."
+      },
+      {
+        "title": "Traite rapidement tes fils B2B grâce aux résumés IA et raccourcis clavier.",
+        "description": "Traite rapidement tes fils B2B grâce aux résumés IA et raccourcis clavier."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; Foundation à 42,04 €/utilisateur/mois en facturation annuelle (51,38 €/utilisateur/mois en mensuel) ; Horizon à 92,49 €/utilisateur/mois en facturation annuelle (129,86 €/utilisateur/mois en mensuel)."
+  },
+  "plane": {
+    "summary_fr": "Espace open source de gestion de projets, sprints et wikis intégrant des crédits IA pour spécifications et triage.",
+    "description_fr": "Espace open source de gestion de projets, sprints et wikis intégrant des crédits IA pour spécifications et triage.",
+    "features_fr": [
+      "Gestion de projet open-source réunissant tickets, cycles, modules et pages wiki",
+      "Agents IA et Plane AI intégrés pour résumer tes specs et créer des tâches",
+      "Déploiement flexible en cloud ou auto-hébergé pour garder la maîtrise des données",
+      "Vues Kanban, liste, tableur, Gantt et calendrier dans un même espace"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre un espace cloud ou auto-héberge Plane puis crée ton premier projet.",
+        "description": "Ouvre un espace cloud ou auto-héberge Plane puis crée ton premier projet.",
+        "links": [
+          {
+            "label": "Plane",
+            "url": "https://plane.so/"
+          }
+        ]
+      },
+      {
+        "title": "Rédige tes specs dans Pages, découpe-les en tickets avec l'IA et planifie tes cycles.",
+        "description": "Rédige tes specs dans Pages, découpe-les en tickets avec l'IA et planifie tes cycles."
+      },
+      {
+        "title": "Suis l'avancement de l'équipe en vue Kanban, Gantt ou analytique.",
+        "description": "Suis l'avancement de l'équipe en vue Kanban, Gantt ou analytique."
+      }
+    ],
+    "pricingNote_fr": "Offre gratuite (0 €) ; essai gratuit de 14 jours sur les formules payantes ; Pro de 5,61 € à 6,54 €/utilisateur/mois."
   },
   "planner_5d": {
     "summary_fr": "Planner 5D est un outil d'aménagement intérieur simple à utiliser, qui permet de créer des plans 2D et 3D, d'ameubler des pièces et de visualiser des projets de maison. Ses fonctions assistées par IA accélèrent la conception des agencements et les recommandations de style, ce qui le rend idéal pour les propriétaires comme pour les professionnels.",
@@ -44446,6 +45810,37 @@
       }
     ],
     "pricingNote_fr": "Premium. Packs individuels en paiement unique dès 32,70 € et 42,04 € ; packs équipe dès 140,13 €."
+  },
+  "posthog": {
+    "summary_fr": "Suite tout-en-un d’analytics produit, replays de session, feature flags et requêtes IA (Max AI) pour équipes produit.",
+    "description_fr": "Suite tout-en-un d’analytics produit, replays de session, feature flags et requêtes IA (Max AI) pour équipes produit.",
+    "features_fr": [
+      "Suite complète réunissant product analytics, session replay, feature flags et tests A/B",
+      "Assistant PostHog AI intégré pour explorer tes tunnels, ta rétention et ton SQL",
+      "Observabilité LLM pour suivre tes prompts, ta latence et tes coûts de tokens",
+      "SDK open-source avec hébergement cloud au choix en Europe ou aux États-Unis"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Installe le snippet ou le SDK PostHog dans ton application web ou mobile.",
+        "description": "Installe le snippet ou le SDK PostHog dans ton application web ou mobile.",
+        "links": [
+          {
+            "label": "PostHog",
+            "url": "https://posthog.com/"
+          }
+        ]
+      },
+      {
+        "title": "Analyse tes événements, tunnels et replays ou interroge tes données via l'IA.",
+        "description": "Analyse tes événements, tunnels et replays ou interroge tes données via l'IA."
+      },
+      {
+        "title": "Déploie tes feature flags et tests A/B depuis le même espace.",
+        "description": "Déploie tes feature flags et tests A/B depuis le même espace."
+      }
+    ],
+    "pricingNote_fr": "Offre gratuite (0 €) ; plans payants à l'usage dès 4,67 € à 18,68 €/mois selon ton volume d'événements."
   },
   "postman-postbot": {
     "summary_fr": "Assistant IA de Postman pour tester et documenter les API.",
@@ -45310,6 +46705,37 @@
     ],
     "pricingNote_fr": "Premium. Facturation mensuelle : Platform 70,07 € par commercial et par mois ; coaching Aria Live à 5,61 € par heure d’appel."
   },
+  "protopie": {
+    "summary_fr": "Outil de prototypage interactif haute fidélité pour mobile, web et automobile avec déclencheurs vocaux IA et capteurs.",
+    "description_fr": "Outil de prototypage interactif haute fidélité pour mobile, web et automobile avec déclencheurs vocaux IA et capteurs.",
+    "features_fr": [
+      "Prototypage interactif haute fidélité sans code pour mobile, web et interfaces embarquées",
+      "Génération d'interactions assistée par IA, variables, formules et capteurs matériels",
+      "Import en un clic de tes maquettes depuis Figma, Sketch et Adobe XD",
+      "Partage cloud et spécifications d'interactions précises pour le passage en dev"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe tes écrans UI depuis Figma dans ProtoPie Studio.",
+        "description": "Importe tes écrans UI depuis Figma dans ProtoPie Studio.",
+        "links": [
+          {
+            "label": "ProtoPie",
+            "url": "https://www.protopie.io/"
+          }
+        ]
+      },
+      {
+        "title": "Ajoute des déclencheurs réalistes, variables et transitions avec l'aide de l'IA.",
+        "description": "Ajoute des déclencheurs réalistes, variables et transitions avec l'aide de l'IA."
+      },
+      {
+        "title": "Teste sur appareil réel via ProtoPie Player puis partage les specs aux développeurs.",
+        "description": "Teste sur appareil réel via ProtoPie Player puis partage les specs aux développeurs."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Basic à 23,36 €/mois ; Pro à 43,91 €/mois ; Enterprise dès 467,12 €/mois."
+  },
   "prowork": {
     "summary_fr": "Espace de travail IA de Parabola qui répond à des questions, construit des rapports et exécute des processus métier.",
     "description_fr": "Prowork est l'espace de travail IA de Parabola pour les opérations. Il répond à des questions, construit des rapports et exécute des processus récurrents. On décrit une tâche en langage courant à son constructeur d'agent, et on peut inspecter les données et la logique à chaque étape et modifier un calcul. La page tarifs liste des plans en libre-service avec une offre gratuite utilisable sans limite de durée, et des plans Business avec des volumes de crédits sur mesure, un onboarding en preuve de concept et un responsable de compte.",
@@ -45582,6 +47008,37 @@
       "pydantic"
     ],
     "pricingNote_fr": "Open source ; l'hébergement ou les services cloud peuvent être payants selon ton déploiement."
+  },
+  "pylon": {
+    "summary_fr": "Plateforme de support B2B et d’intelligence comptes unifiant Slack, Teams et e-mail avec assistants IA et base de connaissances.",
+    "description_fr": "Plateforme de support B2B et d’intelligence comptes unifiant Slack, Teams et e-mail avec assistants IA et base de connaissances.",
+    "features_fr": [
+      "Plateforme de support B2B conçue nativement autour de Slack, Teams, e-mail et chat",
+      "Agents IA de support, création automatique d'articles d'aide et suivi de santé client",
+      "Synchronisation bidirectionnelle avec Linear, Jira, Salesforce et HubSpot",
+      "Portails clients, suivi des SLA et diffusions ciblées pour tes comptes B2B"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte Pylon à tes canaux Slack Connect, ta boîte support et ton CRM.",
+        "description": "Connecte Pylon à tes canaux Slack Connect, ta boîte support et ton CRM.",
+        "links": [
+          {
+            "label": "Pylon",
+            "url": "https://www.usepylon.com/"
+          }
+        ]
+      },
+      {
+        "title": "Active le triage IA, les réponses assistées et la mise à jour de ta base d'aide.",
+        "description": "Active le triage IA, les réponses assistées et la mise à jour de ta base d'aide."
+      },
+      {
+        "title": "Suis tes SLA comptes et escalade les bugs directement vers Linear ou Jira.",
+        "description": "Suis tes SLA comptes et escalade les bugs directement vers Linear ou Jira."
+      }
+    ],
+    "pricingNote_fr": "Professional à 83,15 €/agent/mois sur contrat annuel ; Advanced à 129,86 €/agent/mois sur contrat annuel (modules complémentaires optionnels dès 233,56 €/mois)."
   },
   "qa-tech": {
     "summary_fr": "Plateforme de test IA pour le web, le mobile et les API : des agents QA explorent ton application, génèrent des tests de bout en bout et de pull request, et un serveur MCP permet à ton agent de code de contrôler chaque changement.",
@@ -48277,6 +49734,37 @@
     ],
     "pricingNote_fr": "Détails tarifaires sur restream.io : consulte la page officielle."
   },
+  "resume-genius": {
+    "summary_fr": "Créateur IA de CV et lettres de motivation générant des réalisations ciblées par métier et formats compatibles ATS.",
+    "description_fr": "Créateur IA de CV et lettres de motivation générant des réalisations ciblées par métier et formats compatibles ATS.",
+    "features_fr": [
+      "Créateur guidé étape par étape de CV et lettres de motivation assisté par IA",
+      "Suggestions de réalisations adaptées à des centaines d'intitulés de postes",
+      "Modèles éprouvés par les recruteurs et compatibles avec les filtres ATS",
+      "Téléchargement immédiat aux formats PDF et Microsoft Word"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Choisis un modèle de CV et renseigne le poste que tu vises.",
+        "description": "Choisis un modèle de CV et renseigne le poste que tu vises.",
+        "links": [
+          {
+            "label": "Resume Genius",
+            "url": "https://resumegenius.com/"
+          }
+        ]
+      },
+      {
+        "title": "Sélectionne les suggestions IA pour tes expériences puis personnalise tes compétences.",
+        "description": "Sélectionne les suggestions IA pour tes expériences puis personnalise tes compétences."
+      },
+      {
+        "title": "Vérifie la mise en page et télécharge ton CV en PDF ou DOCX.",
+        "description": "Vérifie la mise en page et télécharge ton CV en PDF ou DOCX."
+      }
+    ],
+    "pricingNote_fr": "Export texte basique gratuit (0 €) ; essai complet 14 jours à 2,76 € puis 22,37 €/mois ; formule annuelle à 7,43 €/mois en facturation annuelle (89,13 €/an)."
+  },
   "resume-io": {
     "summary_fr": "Créateur de CV en ligne avec assistance IA, modèles éprouvés et outils de lettres de motivation pour rédiger et télécharger un CV prêt à postuler.",
     "description_fr": "Créateur de CV en ligne avec assistance IA, modèles éprouvés et outils de lettres de motivation pour rédiger et télécharger un CV prêt à postuler.",
@@ -48700,6 +50188,37 @@
       }
     ],
     "pricingNote_fr": "Offre gratuite : 2 000 mots IA par mois, 1 site, sans carte. Solo : 44,93 € par mois en facturation annuelle (539,10 € par an), ou 54,09 € au mois (1 site). Pro : 63,26 € par mois en facturation annuelle (759,15 € par an), ou 81,60 € au mois (3 sites). Agency : 182,45 € par mois en facturation annuelle (2 189,42 € par an), ou 274,14 € au mois (10 sites). Chaque site supplémentaire coûte 18,34 € par mois en facturation annuelle ou 27,51 € en facturation mensuelle. Essai gratuit de 7 jours sur les offres payantes."
+  },
+  "rive": {
+    "summary_fr": "Éditeur d’animations UI interactives et moteur d’exécution assisté par IA pour applications, sites web et jeux.",
+    "description_fr": "Éditeur d’animations UI interactives et moteur d’exécution assisté par IA pour applications, sites web et jeux.",
+    "features_fr": [
+      "Moteur d'animation vectorielle 2D/3D interactif avec machines à états pour UI et jeux",
+      "Rendu temps réel réagissant aux clics, survols, scrolls et données de ton app",
+      "Fichiers ultra-légers compatibles web, iOS, Android, Flutter et Unity",
+      "Éditeur collaboratif dans le navigateur reliant designers motion et développeurs"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée ou importe tes vecteurs dans l'éditeur Rive et anime tes séquences.",
+        "description": "Crée ou importe tes vecteurs dans l'éditeur Rive et anime tes séquences.",
+        "links": [
+          {
+            "label": "Rive",
+            "url": "https://rive.app/"
+          }
+        ]
+      },
+      {
+        "title": "Connecte tes transitions interactives dans la State Machine sans coder.",
+        "description": "Connecte tes transitions interactives dans la State Machine sans coder."
+      },
+      {
+        "title": "Exporte le fichier .riv et intègre-le avec le runtime natif Rive.",
+        "description": "Exporte le fichier .riv et intègre-le avec le runtime natif Rive."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €/utilisateur) ; Cadet à 8,41 €/utilisateur/mois ; Voyager à 29,90 €/utilisateur/mois (option annuelle à 18,68 €/utilisateur/mois)."
   },
   "riversidefm": {
     "summary_fr": "Plateforme professionnelle d'enregistrement de podcasts et de vidéos, avec un traitement audio de haute qualité et des capacités d'enregistrement à distance.",
@@ -50097,6 +51616,99 @@
     ],
     "pricingNote_fr": "Gratuit : 10 participants, sans carte (tu peux arrêter sans frais si tu n’as pas encore eu 10 participants). Essential 50 €/mois ou 500 €/an (10 participants/mois) ; Plus 125 €/mois ou 1 250 €/an (50/mois) ; Pro 475 €/mois ou 4 750 €/an (250/mois). Prix hors TVA. En annuel, tu paies 10 mois pour 12. Utilisateurs illimités ; SSO en sus ; Enterprise sur demande."
   },
+  "scraperapi": {
+    "summary_fr": "API évolutive de collecte web et données structurées pour veille tarifaire, intelligence marché et datasets IA.",
+    "description_fr": "API évolutive de collecte web et données structurées pour veille tarifaire, intelligence marché et datasets IA.",
+    "features_fr": [
+      "API de scraping à endpoint unique gérant proxys, navigateurs et CAPTCHA automatiquement",
+      "Endpoints de données structurées prêts pour l'e-commerce, les moteurs et marketplaces",
+      "Tâches asynchrones pour collecter de gros volumes en lot sans timeout",
+      "Intégration immédiate avec Python, Node.js, Scrapy et LangChain"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée ton compte ScraperAPI et copie ta clé API dans ton client HTTP.",
+        "description": "Crée ton compte ScraperAPI et copie ta clé API dans ton client HTTP.",
+        "links": [
+          {
+            "label": "ScraperAPI",
+            "url": "https://www.scraperapi.com/"
+          }
+        ]
+      },
+      {
+        "title": "Passe ton URL cible ou choisis un endpoint structuré e-commerce ou SERP.",
+        "description": "Passe ton URL cible ou choisis un endpoint structuré e-commerce ou SERP."
+      },
+      {
+        "title": "Récupère des réponses HTML ou JSON fiables à grande échelle sans gérer de proxys.",
+        "description": "Récupère des réponses HTML ou JSON fiables à grande échelle sans gérer de proxys."
+      }
+    ],
+    "pricingNote_fr": "Hobby à 45,78 €/mois en mensuel (41,20 €/mois en facturation annuelle) ; Startup à 139,20 €/mois en mensuel (125,28 €/mois en annuel) ; Business à 279,33 €/mois."
+  },
+  "scrapingbee": {
+    "summary_fr": "API de web scraping et d’extraction IA gérant navigateurs headless, rotation de proxies et sortie structurée.",
+    "description_fr": "API de web scraping et d’extraction IA gérant navigateurs headless, rotation de proxies et sortie structurée.",
+    "features_fr": [
+      "API de navigateur headless et rotation de proxys pour les sites riches en JavaScript",
+      "Règles d'extraction IA renvoyant du JSON structuré à partir d'un simple prompt",
+      "Endpoints dédiés pour Google SERP, captures d'écran et sortie Markdown pour LLM",
+      "Contournement anti-bot automatisé sans gérer de parc de proxys"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Récupère ta clé API ScrapingBee et choisis la sortie HTML, Markdown ou JSON.",
+        "description": "Récupère ta clé API ScrapingBee et choisis la sortie HTML, Markdown ou JSON.",
+        "links": [
+          {
+            "label": "ScrapingBee",
+            "url": "https://www.scrapingbee.com/"
+          }
+        ]
+      },
+      {
+        "title": "Envoie tes URL cibles avec rendu JavaScript ou prompt d'extraction IA si besoin.",
+        "description": "Envoie tes URL cibles avec rendu JavaScript ou prompt d'extraction IA si besoin."
+      },
+      {
+        "title": "Exploite directement la réponse structurée dans ton script ou ton automatisation.",
+        "description": "Exploite directement la réponse structurée dans ton script ou ton automatisation."
+      }
+    ],
+    "pricingNote_fr": "Starter à 17,75 €/mois ; Freelance à 45,78 €/mois ; Startup à 92,49 €/mois ; Business à 232,62 €/mois ; Business+ à 559,60 €/mois."
+  },
+  "scrapy-cloud": {
+    "summary_fr": "Plateforme d’extraction de données web IA (Zyte) gérant contournement anti-bot et collecte structurée à grande échelle.",
+    "description_fr": "Plateforme d’extraction de données web IA (Zyte) gérant contournement anti-bot et collecte structurée à grande échelle.",
+    "features_fr": [
+      "Plateforme cloud managée par Zyte pour déployer et faire monter en charge tes spiders Scrapy",
+      "API Zyte assistée par IA gérant déblocage, rotation de proxys et extraction",
+      "Planification des crawls, journaux en direct et stockage structuré des données",
+      "Supervision et contrôles de qualité intégrés pour tes pipelines en production"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Déploie ton spider Scrapy ou active l'API Zyte dans ton projet.",
+        "description": "Déploie ton spider Scrapy ou active l'API Zyte dans ton projet.",
+        "links": [
+          {
+            "label": "Scrapy Cloud",
+            "url": "https://www.zyte.com/"
+          }
+        ]
+      },
+      {
+        "title": "Planifie la fréquence des crawls et configure tes schémas d'extraction IA.",
+        "description": "Planifie la fréquence des crawls et configure tes schémas d'extraction IA."
+      },
+      {
+        "title": "Surveille l'exécution et exporte tes jeux de données propres par API ou webhook.",
+        "description": "Surveille l'exécution et exporte tes jeux de données propres par API ou webhook."
+      }
+    ],
+    "pricingNote_fr": "Offre gratuite et facturation à l'usage dès 0,06 € pour 1 000 réponses ; forfaits mensuels à 93,42 €/mois, 186,85 €/mois et 326,98 €/mois."
+  },
   "screen-studio": {
     "summary_fr": "Enregistreur d’écran macOS avec zooms automatiques fluides, lissage du curseur et sous-titres IA pour vidéos produit.",
     "description_fr": "Enregistreur d’écran macOS avec zooms automatiques fluides, lissage du curseur et sous-titres IA pour vidéos produit.",
@@ -51206,6 +52818,37 @@
       }
     ],
     "pricingNote_fr": "Essai gratuit (9 € de crédits IA une fois, frais Senpi de 0,03 %). Pro 45 €/mois (49 € de crédits, 0 % de frais Senpi) ; Advanced 89 €/mois (103 € de crédits) ; Quant 178 €/mois (214 € de crédits)."
+  },
+  "sensible": {
+    "summary_fr": "Plateforme IA d’extraction documentaire pour développeurs convertissant PDF complexes (assurance, finance, fiscalité) en JSON.",
+    "description_fr": "Plateforme IA d’extraction documentaire pour développeurs convertissant PDF complexes (assurance, finance, fiscalité) en JSON.",
+    "features_fr": [
+      "Extraction documentaire hybride (LLM + règles) pour PDF complexes et scans",
+      "Règles de validation déterministes garantissant un JSON propre pour tes API",
+      "Gestion des tableaux multi-pages, formulaires manuscrits et mises en page variables",
+      "Traitement conforme SOC 2 et HIPAA avec intégrations webhooks et SDK"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe des PDF exemples et définis tes champs d'extraction par prompts ou SenseML.",
+        "description": "Importe des PDF exemples et définis tes champs d'extraction par prompts ou SenseML.",
+        "links": [
+          {
+            "label": "Sensible",
+            "url": "https://www.sensible.so/"
+          }
+        ]
+      },
+      {
+        "title": "Ajoute des contrôles de validation et teste la précision sur plusieurs mises en page.",
+        "description": "Ajoute des contrôles de validation et teste la précision sur plusieurs mises en page."
+      },
+      {
+        "title": "Appelle l'API Sensible pour injecter le JSON structuré dans ton backend.",
+        "description": "Appelle l'API Sensible pour injecter le JSON structuré dans ton backend."
+      }
+    ],
+    "pricingNote_fr": "Growth à 466,18 €/mois en mensuel (419,47 €/mois en facturation annuelle) ; Scale à 1 400,41 €/mois en mensuel (1 260,28 €/mois en annuel)."
   },
   "sentinelone-purple-ai": {
     "summary_fr": "Analyste sécurité IA de la plateforme SentinelOne.",
@@ -52592,6 +54235,37 @@
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
   },
+  "slite": {
+    "summary_fr": "Base de connaissances d’équipe propulsée par IA avec réponses vérifiées (Ask AI), revue documentaire et wikis collaboratifs.",
+    "description_fr": "Base de connaissances d’équipe propulsée par IA avec réponses vérifiées (Ask AI), revue documentaire et wikis collaboratifs.",
+    "features_fr": [
+      "Base de connaissances collaborative avec réponses instantanées Ask AI sur tes docs",
+      "Rappels automatiques de vérification pour garder tes procédures internes à jour",
+      "Assistant d'écriture IA pour résumer, traduire et structurer tes pages wiki",
+      "Éditeur épuré intégré à Slack, Linear et Google Workspace"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Importe tes documents existants ou organise les canaux de ton équipe dans Slite.",
+        "description": "Importe tes documents existants ou organise les canaux de ton équipe dans Slite.",
+        "links": [
+          {
+            "label": "Slite",
+            "url": "https://slite.com/"
+          }
+        ]
+      },
+      {
+        "title": "Marque tes guides clés comme vérifiés et active Ask AI pour les réponses directes.",
+        "description": "Marque tes guides clés comme vérifiés et active Ask AI pour les réponses directes."
+      },
+      {
+        "title": "Connecte Slack pour que ton équipe interroge la base sans quitter ses discussions.",
+        "description": "Connecte Slack pour que ton équipe interroge la base sans quitter ses discussions."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit de 14 jours ; Basic à 9,34 €/utilisateur/mois en facturation annuelle ou 11,21 €/utilisateur/mois en mensuel ; Pro à 18,68 €/utilisateur/mois en annuel ou 23,36 €/utilisateur/mois en mensuel."
+  },
   "sloyd": {
     "summary_fr": "Modèles 3D générés pour jeux vidéo et e-commerce (Norvège).",
     "description_fr": "Sloyd génère des objets 3D optimisés et personnalisables à partir de texte, d'images ou de modèles paramétriques. Les assets s'exportent vers les moteurs de jeu et outils 3D.",
@@ -52752,6 +54426,37 @@
       "warmup",
       "agency"
     ]
+  },
+  "smartsheet": {
+    "summary_fr": "Plateforme collaborative de gestion de projets en mode tableur intégrant génération de formules IA, synthèses et automatisations.",
+    "description_fr": "Plateforme collaborative de gestion de projets en mode tableur intégrant génération de formules IA, synthèses et automatisations.",
+    "features_fr": [
+      "Plateforme de pilotage combinant grilles tableur, diagrammes de Gantt et cartes",
+      "Outils IA pour écrire des formules, résumer des feuilles et créer des graphiques",
+      "Automatisations no-code pour validations, alertes et demandes de mise à jour",
+      "Tableaux de bord portefeuille connectés à Jira, Salesforce, Slack et Microsoft 365"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Pars d'un modèle de projet ou importe un fichier Excel existant dans Smartsheet.",
+        "description": "Pars d'un modèle de projet ou importe un fichier Excel existant dans Smartsheet.",
+        "links": [
+          {
+            "label": "Smartsheet",
+            "url": "https://www.smartsheet.com/"
+          }
+        ]
+      },
+      {
+        "title": "Utilise l'IA pour tes formules, bascule en vue Gantt et automatise tes validations.",
+        "description": "Utilise l'IA pour tes formules, bascule en vue Gantt et automatise tes validations."
+      },
+      {
+        "title": "Consolide tes indicateurs en direct dans des tableaux de bord partagés.",
+        "description": "Consolide tes indicateurs en direct dans des tableaux de bord partagés."
+      }
+    ],
+    "pricingNote_fr": "Pro à 11 €/membre/mois en mensuel (8 €/membre/mois en facturation annuelle) ; Business à 22 €/membre/mois en mensuel (17 €/membre/mois en annuel) ; offre Enterprise sur devis."
   },
   "smith-ai": {
     "summary_fr": "Service de réceptionniste IA et hybride répondant aux appels entrants, qualifiant les prospects et prenant les créneaux.",
@@ -53417,6 +55122,37 @@
       "sourcegraph"
     ],
     "pricingNote_fr": "Offre entreprise ; contacte l'éditeur ou consulte le site pour un devis."
+  },
+  "sourcely": {
+    "summary_fr": "Moteur IA de recherche bibliographique reliant un texte ou essai à des sources académiques vérifiées avec résumés.",
+    "description_fr": "Moteur IA de recherche bibliographique reliant un texte ou essai à des sources académiques vérifiées avec résumés.",
+    "features_fr": [
+      "Recherche instantanée de sources académiques à partir d'un paragraphe ou d'un essai",
+      "Accès à plus de 200 millions d'articles filtrables par date et nombre de citations",
+      "Résumés IA des études trouvées pour contrôler chaque argument avant citation",
+      "Export de bibliographies aux formats APA, MLA, Chicago et Harvard"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Colle un paragraphe de ton essai ou ton hypothèse dans Sourcely.",
+        "description": "Colle un paragraphe de ton essai ou ton hypothèse dans Sourcely.",
+        "links": [
+          {
+            "label": "Sourcely",
+            "url": "https://www.sourcely.net/"
+          }
+        ]
+      },
+      {
+        "title": "Filtre les articles scientifiques trouvés par année et nombre de citations.",
+        "description": "Filtre les articles scientifiques trouvés par année et nombre de citations."
+      },
+      {
+        "title": "Lis le résumé IA puis copie la référence formatée dans ton document.",
+        "description": "Lis le résumé IA puis copie la référence formatée dans ton document."
+      }
+    ],
+    "pricingNote_fr": "Pro à 17,75 €/mois en mensuel ou 8,41 €/mois en facturation annuelle (100,90 €/an)."
   },
   "sourcery": {
     "summary_fr": "Revue de code par IA qui détecte plus de problèmes que n'importe quel autre outil de revue par IA. Exige la perfection de tes agents de code. Essaie Sourcery gratuitement !",
@@ -57817,6 +59553,37 @@
     ],
     "pricingNote_fr": "Offre gratuite disponible, avec un quota mensuel de crédits. Offres payantes : Starter, Standard, Pro et Enterprise (crédits, environnements, historique, exécutions planifiées et exécution prioritaire augmentent à chaque palier). Starter propose en promotion un premier mois offert ; cette offre n’est pas le prix habituel."
   },
+  "tettra": {
+    "summary_fr": "Wiki interne et base Q&A IA intégrée à Slack et MS Teams pour accélérer l’onboarding et les réponses d’équipe.",
+    "description_fr": "Wiki interne et base Q&A IA intégrée à Slack et MS Teams pour accélérer l’onboarding et les réponses d’équipe.",
+    "features_fr": [
+      "Base de connaissances interne IA pensée pour les équipes qui travaillent sur Slack",
+      "Bot IA Kai répondant aux questions récurrentes directement dans tes canaux Slack",
+      "Transformation en un clic d'une réponse en page wiki durable",
+      "Calendriers de mise à jour et synchronisation avec Google Docs et Notion"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte Tettra à Slack et importe tes Google Docs ou pages internes.",
+        "description": "Connecte Tettra à Slack et importe tes Google Docs ou pages internes.",
+        "links": [
+          {
+            "label": "Tettra",
+            "url": "https://tettra.com/"
+          }
+        ]
+      },
+      {
+        "title": "Laisse le bot IA Kai répondre aux questions de l'équipe depuis tes docs vérifiés.",
+        "description": "Laisse le bot IA Kai répondre aux questions de l'équipe depuis tes docs vérifiés."
+      },
+      {
+        "title": "Assigne les questions sans réponse aux référents puis archive chaque nouvelle réponse.",
+        "description": "Assigne les questions sans réponse aux référents puis archive chaque nouvelle réponse."
+      }
+    ],
+    "pricingNote_fr": "Essai gratuit disponible ; Scaling à 7,47 €/utilisateur/mois en facturation annuelle, minimum 10 utilisateurs."
+  },
   "text-blaze": {
     "summary_fr": "Modèles de texte dynamiques et IA pour écrire plus vite partout.",
     "description_fr": "Text Blaze insère des modèles de texte personnalisables avec des raccourcis, avec des champs dynamiques et des formules. Son assistant IA aide à rédiger et reformuler dans n'importe quel site.",
@@ -58564,6 +60331,37 @@
     ],
     "pricingNote_fr": "Freemium : consulte le site officiel pour les limites et offres payantes."
   },
+  "tolgee": {
+    "summary_fr": "Plateforme de localisation open source avec édition en contexte et traducteur IA pour équipes web et mobiles.",
+    "description_fr": "Plateforme de localisation open source avec édition en contexte et traducteur IA pour équipes web et mobiles.",
+    "features_fr": [
+      "Plateforme de localisation open-source avec édition directe en contexte dans ton app",
+      "Traducteur IA contextuel nourri par tes captures d'écran et descriptions de clés",
+      "SDK natifs pour React, Next.js, Vue, Angular et Svelte",
+      "Déploiement cloud ou auto-hébergé avec capture automatique du contexte visuel"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Intègre le SDK Tolgee dans ton application web ou importe tes fichiers JSON.",
+        "description": "Intègre le SDK Tolgee dans ton application web ou importe tes fichiers JSON.",
+        "links": [
+          {
+            "label": "Tolgee",
+            "url": "https://tolgee.io/"
+          }
+        ]
+      },
+      {
+        "title": "Édite les textes directement dans l'interface ou lance la traduction IA contextuelle.",
+        "description": "Édite les textes directement dans l'interface ou lance la traduction IA contextuelle."
+      },
+      {
+        "title": "Valide les traductions puis exporte-les ou diffuse-les en production.",
+        "description": "Valide les traductions puis exporte-les ou diffuse-les en production."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Translate à 59 €/mois en facturation annuelle ; Optimise à 139 €/mois en annuel ; Manage à 360 €/mois en annuel."
+  },
   "tonic-ai": {
     "summary_fr": "Plateforme de données synthétiques et anonymisées pour entraîner l’IA en sécurité et produire des données de test réalistes.",
     "description_fr": "Plateforme de données synthétiques et anonymisées pour entraîner l’IA en sécurité et produire des données de test réalistes.",
@@ -59234,6 +61032,37 @@
       }
     ]
   },
+  "trevor-ai": {
+    "summary_fr": "Assistant IA de time-blocking et planification quotidienne synchronisé avec Google Calendar, Outlook et tes listes de tâches.",
+    "description_fr": "Assistant IA de time-blocking et planification quotidienne synchronisé avec Google Calendar, Outlook et tes listes de tâches.",
+    "features_fr": [
+      "Planificateur de time-blocking IA synchronisé en temps réel avec Google et Outlook",
+      "Suggestions intelligentes pour placer tes tâches dans tes créneaux disponibles",
+      "Mode concentration avec estimation des durées et plan d'action quotidien",
+      "Synchronisation directe avec Google Tasks et tes listes de tâches sur un seul agenda"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte ton agenda Google ou Outlook et importe ta liste de tâches.",
+        "description": "Connecte ton agenda Google ou Outlook et importe ta liste de tâches.",
+        "links": [
+          {
+            "label": "Trevor AI",
+            "url": "https://www.trevorai.com/"
+          }
+        ]
+      },
+      {
+        "title": "Glisse tes tâches dans la journée ou laisse Trevor AI proposer les meilleurs créneaux.",
+        "description": "Glisse tes tâches dans la journée ou laisse Trevor AI proposer les meilleurs créneaux."
+      },
+      {
+        "title": "Exécute ton plan en mode focus avec synchronisation continue de ton agenda.",
+        "description": "Exécute ton plan en mode focus avec synchronisation continue de ton agenda."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Pro à 5,61 €/mois en mensuel ou 4,67 €/mois en facturation annuelle (56,05 €/an)."
+  },
   "trigger-dev": {
     "summary_fr": "Tâches de fond et workflows IA pour développeurs, en TypeScript.",
     "description_fr": "Trigger.dev permet d'écrire en TypeScript des tâches longues, planifiées ou déclenchées par événement, sans gérer de serveurs. Il est souvent utilisé pour orchestrer des agents et traitements IA en production.",
@@ -59670,6 +61499,37 @@
       "lectures"
     ]
   },
+  "turbologo": {
+    "summary_fr": "Créateur IA de logos et kits de marque générant logos vectoriels, cartes de visite et déclinaisons réseaux sociaux.",
+    "description_fr": "Créateur IA de logos et kits de marque générant logos vectoriels, cartes de visite et déclinaisons réseaux sociaux.",
+    "features_fr": [
+      "Générateur de logos IA proposant des dizaines de pistes selon ton nom et ton secteur",
+      "Éditeur en ligne pour ajuster icônes, typographies, palettes et espacements",
+      "Exports vectoriels haute définition (SVG, PDF) et PNG à fond transparent",
+      "Kit de marque complet avec bannières réseaux sociaux, favicons et cartes de visite"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Renseigne le nom de ta marque, ton secteur et tes préférences de couleurs et d'icônes.",
+        "description": "Renseigne le nom de ta marque, ton secteur et tes préférences de couleurs et d'icônes.",
+        "links": [
+          {
+            "label": "Turbologo",
+            "url": "https://turbologo.com/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis une proposition et affine la mise en page ainsi que les polices dans l'éditeur.",
+        "description": "Choisis une proposition et affine la mise en page ainsi que les polices dans l'éditeur."
+      },
+      {
+        "title": "Télécharge tes fichiers vectoriels et ton kit de marque complet.",
+        "description": "Télécharge tes fichiers vectoriels et ton kit de marque complet."
+      }
+    ],
+    "pricingNote_fr": "Packs en paiement unique : Lite à 19,99 € ; Standard à 39,99 € ; Business à 79,99 €."
+  },
   "turboscribe": {
     "summary_fr": "Transcription IA rapide pour fichiers audio/vidéo longs, avec traduction et exports.",
     "description_fr": "Transcription IA rapide pour fichiers audio/vidéo longs, avec traduction et exports.",
@@ -60031,6 +61891,37 @@
       "personnages"
     ],
     "pricingNote_fr": "4,52 €/mois (Basic) ou 48,86 €/an. La génération et l’écoute sont gratuites sur chaque offre ; l’offre Free impose une attribution."
+  },
+  "typedream": {
+    "summary_fr": "Créateur de sites no-code IA doté d’un éditeur inspiré de Notion pour lancer pages SaaS, portfolios et boutiques.",
+    "description_fr": "Créateur de sites no-code IA doté d’un éditeur inspiré de Notion pour lancer pages SaaS, portfolios et boutiques.",
+    "features_fr": [
+      "Créateur de sites no-code à la prise en main façon Notion avec génération IA",
+      "Encaissement intégré et vente de produits numériques via Stripe",
+      "Collections CMS pour gérer ton blog, un annuaire ou un changelog",
+      "Modèles responsives avec domaine personnalisé, SEO et intégrations tierces"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Génère une page depuis un prompt ou pars d'un modèle Typedream.",
+        "description": "Génère une page depuis un prompt ou pars d'un modèle Typedream.",
+        "links": [
+          {
+            "label": "Typedream",
+            "url": "https://typedream.com/"
+          }
+        ]
+      },
+      {
+        "title": "Édite tes blocs, ajoute formulaires ou paiements Stripe puis ajuste le design.",
+        "description": "Édite tes blocs, ajoute formulaires ou paiements Stripe puis ajuste le design."
+      },
+      {
+        "title": "Connecte ton nom de domaine et mets ton site en ligne.",
+        "description": "Connecte ton nom de domaine et mets ton site en ligne."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit (0 €) ; Launch à 14,01 €/mois en facturation annuelle ou 18,68 €/mois en mensuel ; Grow à 39,24 €/mois en facturation annuelle ou 45,78 €/mois en mensuel."
   },
   "typeform": {
     "summary_fr": "Formulaires et sondages conversationnels, avec génération par IA.",
@@ -60568,6 +62459,37 @@
       "full texte",
       "agents"
     ]
+  },
+  "unicorn-platform": {
+    "summary_fr": "Créateur IA de landing pages et sites SaaS pensé pour les startups, créateurs indépendants et fondateurs.",
+    "description_fr": "Créateur IA de landing pages et sites SaaS pensé pour les startups, créateurs indépendants et fondateurs.",
+    "features_fr": [
+      "Créateur IA de pages de lancement et sites SaaS pensé pour les indépendants",
+      "Génération de textes par prompt, édition de sections et traduction multilingue",
+      "Blog intégré, blocs HTML personnalisés, formulaires et paiements Stripe",
+      "Hébergement rapide avec domaine personnalisé et réglages SEO intégrés"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Décris ton produit ou sélectionne un modèle de landing page SaaS.",
+        "description": "Décris ton produit ou sélectionne un modèle de landing page SaaS.",
+        "links": [
+          {
+            "label": "Unicorn Platform",
+            "url": "https://unicornplatform.com/"
+          }
+        ]
+      },
+      {
+        "title": "Génère et ajuste tes sections, grilles tarifaires et formulaires avec l'IA.",
+        "description": "Génère et ajuste tes sections, grilles tarifaires et formulaires avec l'IA."
+      },
+      {
+        "title": "Connecte ton nom de domaine personnalisé et mets ton site en ligne.",
+        "description": "Connecte ton nom de domaine personnalisé et mets ton site en ligne."
+      }
+    ],
+    "pricingNote_fr": "Maker à 13,08 €/mois en mensuel ou 8,41 €/mois en facturation annuelle ; Startup à 45,78 €/mois en mensuel ou 27,09 €/mois en annuel ; Business à 64,46 €/mois."
   },
   "unleashx": {
     "summary_fr": "Plateforme pour « embaucher » des employés IA par rôle qui exécutent tes workflows dans ton CRM et tes outils.",
@@ -61667,6 +63589,37 @@
     ],
     "pricingNote_fr": "Open source ; l'hébergement ou les services cloud peuvent être payants selon ton déploiement."
   },
+  "veryfi": {
+    "summary_fr": "API OCR IA temps réel pour reçus, factures, chèques et relevés bancaires retournant un JSON structuré en moins d’une seconde.",
+    "description_fr": "API OCR IA temps réel pour reçus, factures, chèques et relevés bancaires retournant un JSON structuré en moins d’une seconde.",
+    "features_fr": [
+      "API OCR temps réel pour reçus, factures et chèques sans saisie manuelle",
+      "Détection de fraude documentaire intégrée pour repérer les justificatifs altérés",
+      "Extraction ligne par ligne avec normalisation TVA, devise et fournisseur",
+      "SDK de capture mobile iOS/Android et conformité SOC 2 Type II"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Ouvre un compte sandbox gratuit Veryfi et récupère tes clés API.",
+        "description": "Ouvre un compte sandbox gratuit Veryfi et récupère tes clés API.",
+        "links": [
+          {
+            "label": "Veryfi",
+            "url": "https://www.veryfi.com/"
+          }
+        ]
+      },
+      {
+        "title": "Envoie une image de reçu ou de facture via l'API REST ou le SDK mobile.",
+        "description": "Envoie une image de reçu ou de facture via l'API REST ou le SDK mobile."
+      },
+      {
+        "title": "Reçois en temps réel le JSON détaillé ligne par ligne et les alertes de fraude.",
+        "description": "Reçois en temps réel le JSON détaillé ligne par ligne et les alertes de fraude."
+      }
+    ],
+    "pricingNote_fr": "Accès sandbox gratuit (0 €) ; facturation à l'usage dès 0,07 €/document ; offres Business dès 467,12 €/mois."
+  },
   "vibecode-surf": {
     "summary_fr": "Éditeur de code IA de bureau où une équipe d’agents planifie, écrit, exécute et teste ton code sur ton propre ordinateur, avec le modèle de ton choix.",
     "description_fr": "Éditeur de code IA de bureau où une équipe d’agents planifie, écrit, exécute et teste ton code sur ton propre ordinateur, avec le modèle de ton choix.",
@@ -62244,6 +64197,37 @@
       }
     ],
     "pricingNote_fr": "Outil payant (Premium). Offres : Team 92,36 € par mois. Démarrage gratuit avec jusqu’à 92,36 € de crédits."
+  },
+  "vimcal": {
+    "summary_fr": "Calendrier IA ultra-rapide conçu pour dirigeants et assistants avec liens de disponibilité et planification en langage naturel.",
+    "description_fr": "Calendrier IA ultra-rapide conçu pour dirigeants et assistants avec liens de disponibilité et planification en langage naturel.",
+    "features_fr": [
+      "Agenda IA pensé pour la vitesse au clavier chez les dirigeants et équipes distribuées",
+      "Partage instantané de créneaux disponibles et gestion fluide de plusieurs fuseaux",
+      "Assistant de planification IA intégré et fiches de préparation avant chaque réunion",
+      "Mode dédié Vimcal EA pour piloter simultanément plusieurs agendas"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Connecte ton agenda Google ou Microsoft 365 dans l'app desktop ou mobile Vimcal.",
+        "description": "Connecte ton agenda Google ou Microsoft 365 dans l'app desktop ou mobile Vimcal.",
+        "links": [
+          {
+            "label": "Vimcal",
+            "url": "https://www.vimcal.com/"
+          }
+        ]
+      },
+      {
+        "title": "Utilise les raccourcis clavier pour proposer des créneaux et gérer les fuseaux.",
+        "description": "Utilise les raccourcis clavier pour proposer des créneaux et gérer les fuseaux."
+      },
+      {
+        "title": "Rejoins tes réunions en un clic avec le contexte préparé automatiquement.",
+        "description": "Rejoins tes réunions en un clic avec le contexte préparé automatiquement."
+      }
+    ],
+    "pricingNote_fr": "Individual à 28,03 €/mois en mensuel (22,42 €/mois en facturation annuelle) ; offres Team et EA dès 37,37 €/mois (29,90 €/mois en annuel) jusqu'à 79,41 €/mois."
   },
   "viralkey": {
     "summary_fr": "Gestionnaire social media IA qui extrait l’identité de marque depuis une URL, analyse les concurrents viraux et crée du contenu court.",
@@ -64851,6 +66835,37 @@
       "creator"
     ]
   },
+  "wonsultingai": {
+    "summary_fr": "Suite IA de recherche d’emploi incluant rédaction de CV, lettres de motivation, messages LinkedIn et préparation d’entretiens.",
+    "description_fr": "Suite IA de recherche d’emploi incluant rédaction de CV, lettres de motivation, messages LinkedIn et préparation d’entretiens.",
+    "features_fr": [
+      "Module ResumAI pour rédiger des points d'expérience chiffrés et compatibles ATS",
+      "CoverLetterAI et NetworkAI pour personnaliser tes candidatures et messages LinkedIn",
+      "Entraînement aux entretiens avec InterviewAI, questions ciblées et retours",
+      "Suivi de recherche d'emploi centralisant candidatures et relances"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un compte gratuit WonsultingAI et importe ton CV actuel.",
+        "description": "Crée un compte gratuit WonsultingAI et importe ton CV actuel.",
+        "links": [
+          {
+            "label": "WonsultingAI",
+            "url": "https://www.wonsulting.com/wonsultingai"
+          }
+        ]
+      },
+      {
+        "title": "Génère des points d'expérience ciblés, lettres de motivation et messages LinkedIn.",
+        "description": "Génère des points d'expérience ciblés, lettres de motivation et messages LinkedIn."
+      },
+      {
+        "title": "Suis tes candidatures et entraîne-toi aux entretiens depuis le même espace.",
+        "description": "Suis tes candidatures et entraîne-toi aux entretiens depuis le même espace."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit permanent (0 €) ; Pro à 18,68 €/mois (packs de coaching optionnels jusqu'à 233,56 €)."
+  },
   "wooclap": {
     "summary_fr": "Outil d’interaction et de présentation pour cours, formations et réunions, avec des fonctions IA de création de questions et de brainstorming sur l’offre Pro.",
     "description_fr": "Outil d’interaction et de présentation pour cours, formations et réunions, avec des fonctions IA de création de questions et de brainstorming sur l’offre Pro.",
@@ -64985,6 +67000,37 @@
       "style édition"
     ],
     "pricingNote_fr": "Détails tarifaires sur wordtune.com : consulte la page officielle."
+  },
+  "wordvice-ai": {
+    "summary_fr": "Assistant IA de correction, reformulation, résumé et traduction conçu pour les écrits académiques et professionnels.",
+    "description_fr": "Assistant IA de correction, reformulation, résumé et traduction conçu pour les écrits académiques et professionnels.",
+    "features_fr": [
+      "Correcteur grammatical et stylistique IA calibré pour les textes académiques et professionnels",
+      "Outils de reformulation, résumé et traduction réunis dans un même espace",
+      "Détecteur de texte IA et contrôle anti-plagiat avant soumission",
+      "Passage fluide vers une relecture humaine professionnelle si besoin"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Colle ton brouillon ou importe un document dans l'éditeur Wordvice AI.",
+        "description": "Colle ton brouillon ou importe un document dans l'éditeur Wordvice AI.",
+        "links": [
+          {
+            "label": "Wordvice AI",
+            "url": "https://wordvice.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Choisis le niveau de correction (léger, standard ou intensif) et valide les suggestions.",
+        "description": "Choisis le niveau de correction (léger, standard ou intensif) et valide les suggestions."
+      },
+      {
+        "title": "Lance la reformulation ou le contrôle anti-plagiat puis exporte ton fichier final.",
+        "description": "Lance la reformulation ou le contrôle anti-plagiat puis exporte ton fichier final."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit de base (0 €) ; Premium dès 9,30 €/mois en facturation annuelle (18,64 €/mois en mensuel) ; Team dès 7,89 €/utilisateur/mois en facturation annuelle."
   },
   "workable": {
     "summary_fr": "Plateforme RH et ATS assistée par IA pour sourcer des candidats, présélectionner les CV et piloter les recrutements.",
@@ -65502,6 +67548,37 @@
     ],
     "pricingNote_fr": "Gratuit. Notes de réunion officiellement privées, gratuites et open source, qui restent sur ton ordinateur. Mac, Windows et Linux. Aucun plan payant n’est publié sur le site officiel."
   },
+  "yomu-ai": {
+    "summary_fr": "Assistant de rédaction académique IA conçu pour équipes de recherche et étudiants afin de rédiger articles et gérer les citations.",
+    "description_fr": "Assistant de rédaction académique IA conçu pour équipes de recherche et étudiants afin de rédiger articles et gérer les citations.",
+    "features_fr": [
+      "Éditeur académique avec complétion IA et structuration de paragraphes",
+      "Recherche automatique de références et insertion de citations dans le texte",
+      "Dialogue avec ta bibliothèque PDF pour extraire résultats et passages clés",
+      "Contrôle anti-plagiat intégré et ajustement du registre académique"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Crée un nouveau document dans Yomu AI et importe tes PDF de référence.",
+        "description": "Crée un nouveau document dans Yomu AI et importe tes PDF de référence.",
+        "links": [
+          {
+            "label": "Yomu AI",
+            "url": "https://www.yomu.ai/"
+          }
+        ]
+      },
+      {
+        "title": "Rédige tes sections avec l'auto-complétion IA et insère tes citations vérifiées.",
+        "description": "Rédige tes sections avec l'auto-complétion IA et insère tes citations vérifiées."
+      },
+      {
+        "title": "Affines le style académique puis exporte ton manuscrit avec sa bibliographie.",
+        "description": "Affines le style académique puis exporte ton manuscrit avec sa bibliographie."
+      }
+    ],
+    "pricingNote_fr": "Pro à 19,62 €/mois en mensuel ou 9,34 €/mois en facturation annuelle (112,11 €/an) ; Ultra à 15,88 €/mois en facturation annuelle."
+  },
   "yoodli": {
     "summary_fr": "Coach d’entraînement IA pour entretiens, prise de parole et pratique commerciale, avec un retour sur tes sessions en direct ou tes enregistrements.",
     "description_fr": "Coach d’entraînement IA pour entretiens, prise de parole et pratique commerciale, avec un retour sur tes sessions en direct ou tes enregistrements.",
@@ -65917,6 +67994,37 @@
       }
     ],
     "pricingNote_fr": "Premium. Facturation mensuelle : Starter dès 512,89 € par mois ; Growth dès 746,45 € par mois ; Enterprise dès 1 493,83 € par mois plus 1 868,46 € de frais de mise en place."
+  },
+  "zenrows": {
+    "summary_fr": "API de web scraping conçue pour contourner les protections anti-bot et alimenter les workflows LLM en markdown ou JSON.",
+    "description_fr": "API de web scraping conçue pour contourner les protections anti-bot et alimenter les workflows LLM en markdown ou JSON.",
+    "features_fr": [
+      "API de web scraping tout-en-un avec contournement anti-bot et proxys résidentiels",
+      "Parsing automatique et export Markdown propre optimisé pour les agents IA et le RAG",
+      "Rendu navigateur headless pour les applications web dynamiques",
+      "Infrastructure haute disponibilité avec SDK Python, Node.js et cURL"
+    ],
+    "howToUse_fr": [
+      {
+        "title": "Génère ta clé API ZenRows et teste une URL cible dans le constructeur de requêtes.",
+        "description": "Génère ta clé API ZenRows et teste une URL cible dans le constructeur de requêtes.",
+        "links": [
+          {
+            "label": "ZenRows",
+            "url": "https://www.zenrows.com/"
+          }
+        ]
+      },
+      {
+        "title": "Active le rendu JavaScript, l'autoparse ou la sortie Markdown selon ton besoin.",
+        "description": "Active le rendu JavaScript, l'autoparse ou la sortie Markdown selon ton besoin."
+      },
+      {
+        "title": "Intègre la requête générée dans ton pipeline de données ou ton agent IA.",
+        "description": "Intègre la requête générée dans ton pipeline de données ou ton agent IA."
+      }
+    ],
+    "pricingNote_fr": "Plan gratuit permanent (0 €) ; Starter à 14,95 €/mois ; Developer à 54,19 €/mois ; Growth à 155,08 €/mois ; Scale à 427,88 €/mois (facturation mensuelle)."
   },
   "zernio": {
     "summary_fr": "Infrastructure marketing pour agents: social, pubs, boîte de réception, WhatsApp, SMS et appels derrière une seule clé API, avec un serveur MCP inclus. Les deux premiers comptes sont gratuits.",

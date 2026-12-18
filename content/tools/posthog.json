@@ -1,0 +1,83 @@
+{
+  "id": "posthog",
+  "name": "PostHog",
+  "url": "https://posthog.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "All-in-one product analytics, session replay, feature flags, and Max AI data-query platform for software teams.",
+  "description": "All-in-one product analytics, session replay, feature flags, and Max AI data-query platform for software teams.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "analytics",
+    "open-source",
+    "data",
+    "developer-tools",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free tier (0 €); usage-based paid plans starting from 4.67 € to 18.68 €/month depending on event volume.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/posthog.png",
+  "image": "/screenshots/posthog.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "All-in-one product analytics, session replay, feature flags, and A/B testing",
+    "Built-in PostHog AI assistant for querying funnels, retention, and SQL",
+    "LLM observability to monitor AI prompts, latency, and token costs",
+    "Open-source SDKs with EU and US cloud hosting options"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the PostHog snippet or SDK in your web or mobile app.",
+      "description": "Install the PostHog snippet or SDK in your web or mobile app.",
+      "links": [
+        {
+          "label": "PostHog",
+          "url": "https://posthog.com/"
+        }
+      ]
+    },
+    {
+      "title": "Explore autocaptured events, funnels, and session replays or query with AI.",
+      "description": "Explore autocaptured events, funnels, and session replays or query with AI."
+    },
+    {
+      "title": "Launch feature flags and experiments directly from the same workspace.",
+      "description": "Launch feature flags and experiments directly from the same workspace."
+    }
+  ],
+  "summary_fr": "Suite tout-en-un d’analytics produit, replays de session, feature flags et requêtes IA (Max AI) pour équipes produit.",
+  "description_fr": "Suite tout-en-un d’analytics produit, replays de session, feature flags et requêtes IA (Max AI) pour équipes produit.",
+  "features_fr": [
+    "Suite complète réunissant product analytics, session replay, feature flags et tests A/B",
+    "Assistant PostHog AI intégré pour explorer tes tunnels, ta rétention et ton SQL",
+    "Observabilité LLM pour suivre tes prompts, ta latence et tes coûts de tokens",
+    "SDK open-source avec hébergement cloud au choix en Europe ou aux États-Unis"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe le snippet ou le SDK PostHog dans ton application web ou mobile.",
+      "description": "Installe le snippet ou le SDK PostHog dans ton application web ou mobile.",
+      "links": [
+        {
+          "label": "PostHog",
+          "url": "https://posthog.com/"
+        }
+      ]
+    },
+    {
+      "title": "Analyse tes événements, tunnels et replays ou interroge tes données via l'IA.",
+      "description": "Analyse tes événements, tunnels et replays ou interroge tes données via l'IA."
+    },
+    {
+      "title": "Déploie tes feature flags et tests A/B depuis le même espace.",
+      "description": "Déploie tes feature flags et tests A/B depuis le même espace."
+    }
+  ]
+}

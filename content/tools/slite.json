@@ -1,0 +1,83 @@
+{
+  "id": "slite",
+  "name": "Slite",
+  "url": "https://slite.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI-powered team knowledge base with Ask AI verified answers, doc verification workflows, and collaborative wikis.",
+  "description": "AI-powered team knowledge base with Ask AI verified answers, doc verification workflows, and collaborative wikis.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "knowledge-base",
+    "wiki",
+    "notes",
+    "collaboration",
+    "search"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "14-day free trial; Basic 9.34 €/user/month billed yearly or 11.21 €/user/month billed monthly; Pro 18.68 €/user/month billed yearly or 23.36 €/user/month billed monthly.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/slite.png",
+  "image": "/screenshots/slite.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Collaborative team knowledge base with Ask AI instant answers over company docs",
+    "Automated doc verification reminders keeping internal SOPs up to date",
+    "AI writing assistant for summarizing notes, translating, and formatting wikis",
+    "Clean Notion-style editor with Slack, Linear, and Google Workspace integrations"
+  ],
+  "howToUse": [
+    {
+      "title": "Import existing docs or create team channels in Slite.",
+      "description": "Import existing docs or create team channels in Slite.",
+      "links": [
+        {
+          "label": "Slite",
+          "url": "https://slite.com/"
+        }
+      ]
+    },
+    {
+      "title": "Mark key handbooks as verified and enable Ask AI for instant Q&A.",
+      "description": "Mark key handbooks as verified and enable Ask AI for instant Q&A."
+    },
+    {
+      "title": "Connect Slack so teammates can query company knowledge directly.",
+      "description": "Connect Slack so teammates can query company knowledge directly."
+    }
+  ],
+  "summary_fr": "Base de connaissances d’équipe propulsée par IA avec réponses vérifiées (Ask AI), revue documentaire et wikis collaboratifs.",
+  "description_fr": "Base de connaissances d’équipe propulsée par IA avec réponses vérifiées (Ask AI), revue documentaire et wikis collaboratifs.",
+  "features_fr": [
+    "Base de connaissances collaborative avec réponses instantanées Ask AI sur tes docs",
+    "Rappels automatiques de vérification pour garder tes procédures internes à jour",
+    "Assistant d'écriture IA pour résumer, traduire et structurer tes pages wiki",
+    "Éditeur épuré intégré à Slack, Linear et Google Workspace"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Importe tes documents existants ou organise les canaux de ton équipe dans Slite.",
+      "description": "Importe tes documents existants ou organise les canaux de ton équipe dans Slite.",
+      "links": [
+        {
+          "label": "Slite",
+          "url": "https://slite.com/"
+        }
+      ]
+    },
+    {
+      "title": "Marque tes guides clés comme vérifiés et active Ask AI pour les réponses directes.",
+      "description": "Marque tes guides clés comme vérifiés et active Ask AI pour les réponses directes."
+    },
+    {
+      "title": "Connecte Slack pour que ton équipe interroge la base sans quitter ses discussions.",
+      "description": "Connecte Slack pour que ton équipe interroge la base sans quitter ses discussions."
+    }
+  ]
+}

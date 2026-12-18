@@ -1,0 +1,83 @@
+{
+  "id": "scrapy-cloud",
+  "name": "Scrapy Cloud",
+  "url": "https://www.zyte.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Zyte’s AI-powered web data extraction and scraping platform handling anti-bot unlocking and structured web feeds.",
+  "description": "Zyte’s AI-powered web data extraction and scraping platform handling anti-bot unlocking and structured web feeds.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "web-scraping",
+    "data",
+    "api",
+    "cloud",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free tier and pay-as-you-go from 0.06 € per 1,000 responses; monthly plans at 93.42 €/month, 186.85 €/month, and 326.98 €/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/scrapy-cloud.png",
+  "image": "/screenshots/scrapy-cloud.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Managed cloud platform by Zyte for deploying and scaling Scrapy spiders",
+    "AI-powered Zyte API for automatic unblocking, proxy rotation, and extraction",
+    "Scheduled crawl runs, live logs, and structured item storage",
+    "Built-in monitoring and data quality checks for production pipelines"
+  ],
+  "howToUse": [
+    {
+      "title": "Deploy your Scrapy spider or enable Zyte API inside your project.",
+      "description": "Deploy your Scrapy spider or enable Zyte API inside your project.",
+      "links": [
+        {
+          "label": "Scrapy Cloud",
+          "url": "https://www.zyte.com/"
+        }
+      ]
+    },
+    {
+      "title": "Schedule crawl intervals and configure AI extraction schemas.",
+      "description": "Schedule crawl intervals and configure AI extraction schemas."
+    },
+    {
+      "title": "Monitor job health and export clean datasets via API or webhook.",
+      "description": "Monitor job health and export clean datasets via API or webhook."
+    }
+  ],
+  "summary_fr": "Plateforme d’extraction de données web IA (Zyte) gérant contournement anti-bot et collecte structurée à grande échelle.",
+  "description_fr": "Plateforme d’extraction de données web IA (Zyte) gérant contournement anti-bot et collecte structurée à grande échelle.",
+  "features_fr": [
+    "Plateforme cloud managée par Zyte pour déployer et faire monter en charge tes spiders Scrapy",
+    "API Zyte assistée par IA gérant déblocage, rotation de proxys et extraction",
+    "Planification des crawls, journaux en direct et stockage structuré des données",
+    "Supervision et contrôles de qualité intégrés pour tes pipelines en production"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Déploie ton spider Scrapy ou active l'API Zyte dans ton projet.",
+      "description": "Déploie ton spider Scrapy ou active l'API Zyte dans ton projet.",
+      "links": [
+        {
+          "label": "Scrapy Cloud",
+          "url": "https://www.zyte.com/"
+        }
+      ]
+    },
+    {
+      "title": "Planifie la fréquence des crawls et configure tes schémas d'extraction IA.",
+      "description": "Planifie la fréquence des crawls et configure tes schémas d'extraction IA."
+    },
+    {
+      "title": "Surveille l'exécution et exporte tes jeux de données propres par API ou webhook.",
+      "description": "Surveille l'exécution et exporte tes jeux de données propres par API ou webhook."
+    }
+  ]
+}

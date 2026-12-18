@@ -1,0 +1,83 @@
+{
+  "id": "gliffy",
+  "name": "Gliffy",
+  "url": "https://www.gliffy.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Collaborative diagramming and architecture flowchart tool for Confluence and Jira with AI diagram creation.",
+  "description": "Collaborative diagramming and architecture flowchart tool for Confluence and Jira with AI diagram creation.",
+  "categories": [
+    "design"
+  ],
+  "tags": [
+    "design",
+    "collaboration",
+    "workflow",
+    "productivity",
+    "enterprise"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; paid plans from 3.55 €/user/month (volume tiers from 2.62 €/user/month).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/gliffy.png",
+  "image": "/screenshots/gliffy.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "AI-assisted technical diagramming for flowcharts, UML, ERD, and cloud architecture",
+    "Deep native integration inside Atlassian Confluence and Jira",
+    "Drag-and-drop shape libraries for AWS, Azure, GCP, and BPMN workflows",
+    "Version history, live embeds, and Visio file import/export"
+  ],
+  "howToUse": [
+    {
+      "title": "Open Gliffy online or inside Confluence and pick a diagram template.",
+      "description": "Open Gliffy online or inside Confluence and pick a diagram template.",
+      "links": [
+        {
+          "label": "Gliffy",
+          "url": "https://www.gliffy.com/"
+        }
+      ]
+    },
+    {
+      "title": "Generate an initial flowchart with AI or drag cloud/UML shapes onto the canvas.",
+      "description": "Generate an initial flowchart with AI or drag cloud/UML shapes onto the canvas."
+    },
+    {
+      "title": "Embed the live diagram into your documentation or export as SVG/PNG.",
+      "description": "Embed the live diagram into your documentation or export as SVG/PNG."
+    }
+  ],
+  "summary_fr": "Outil collaboratif de diagrammes et schémas d’architecture pour Confluence et Jira avec génération IA.",
+  "description_fr": "Outil collaboratif de diagrammes et schémas d’architecture pour Confluence et Jira avec génération IA.",
+  "features_fr": [
+    "Création de diagrammes techniques assistée par IA (organigrammes, UML, ERD, architecture cloud)",
+    "Intégration native poussée dans Atlassian Confluence et Jira",
+    "Bibliothèques de formes AWS, Azure, GCP et BPMN par glisser-déposer",
+    "Historique des versions, intégrations dynamiques et import/export Visio"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre Gliffy en ligne ou dans Confluence et choisis un modèle de diagramme.",
+      "description": "Ouvre Gliffy en ligne ou dans Confluence et choisis un modèle de diagramme.",
+      "links": [
+        {
+          "label": "Gliffy",
+          "url": "https://www.gliffy.com/"
+        }
+      ]
+    },
+    {
+      "title": "Génère une première structure avec l'IA ou assemble tes formes cloud et UML.",
+      "description": "Génère une première structure avec l'IA ou assemble tes formes cloud et UML."
+    },
+    {
+      "title": "Intègre le diagramme vivant dans ta doc ou exporte-le en SVG/PNG.",
+      "description": "Intègre le diagramme vivant dans ta doc ou exporte-le en SVG/PNG."
+    }
+  ]
+}

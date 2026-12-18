@@ -1,0 +1,83 @@
+{
+  "id": "mixpanel",
+  "name": "Mixpanel",
+  "url": "https://mixpanel.com/home/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Event-based product analytics platform with Spark AI natural-language querying for funnels, retention, and cohorts.",
+  "description": "Event-based product analytics platform with Spark AI natural-language querying for funnels, retention, and cohorts.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "analytics",
+    "data",
+    "bi",
+    "integrations",
+    "enterprise"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €); Growth plans from 70.07 €/month (usage-based event tiers).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/mixpanel.png",
+  "image": "/screenshots/mixpanel.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Self-serve product analytics for funnels, cohorts, flows, and retention",
+    "Spark AI assistant to build reports and explain metric shifts in plain English",
+    "Warehouse-native sync with Snowflake, BigQuery, and Databricks",
+    "Session replay and experimentation tied directly to user cohorts"
+  ],
+  "howToUse": [
+    {
+      "title": "Send product events to Mixpanel via SDK, Segment, or your data warehouse.",
+      "description": "Send product events to Mixpanel via SDK, Segment, or your data warehouse.",
+      "links": [
+        {
+          "label": "Mixpanel",
+          "url": "https://mixpanel.com/home/"
+        }
+      ]
+    },
+    {
+      "title": "Use Spark AI or the visual builder to inspect funnels and retention.",
+      "description": "Use Spark AI or the visual builder to inspect funnels and retention."
+    },
+    {
+      "title": "Share live boards and alerts with product and growth teams.",
+      "description": "Share live boards and alerts with product and growth teams."
+    }
+  ],
+  "summary_fr": "Plateforme d’analytics produit événementiel dotée de Spark AI pour interroger entonnoirs, rétention et cohortes en langage naturel.",
+  "description_fr": "Plateforme d’analytics produit événementiel dotée de Spark AI pour interroger entonnoirs, rétention et cohortes en langage naturel.",
+  "features_fr": [
+    "Analytique produit en libre-service pour tunnels, cohortes, parcours et rétention",
+    "Assistant IA Spark pour créer des rapports et expliquer les variations de métriques",
+    "Synchronisation native avec Snowflake, BigQuery et Databricks",
+    "Replays de sessions et expérimentations reliés directement à tes cohortes"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Envoie tes événements produit vers Mixpanel via SDK, Segment ou ton entrepôt.",
+      "description": "Envoie tes événements produit vers Mixpanel via SDK, Segment ou ton entrepôt.",
+      "links": [
+        {
+          "label": "Mixpanel",
+          "url": "https://mixpanel.com/home/"
+        }
+      ]
+    },
+    {
+      "title": "Utilise Spark AI ou l'éditeur visuel pour analyser tunnels et rétention.",
+      "description": "Utilise Spark AI ou l'éditeur visuel pour analyser tunnels et rétention."
+    },
+    {
+      "title": "Partage tes tableaux en direct et configure des alertes pour ton équipe.",
+      "description": "Partage tes tableaux en direct et configure des alertes pour ton équipe."
+    }
+  ]
+}

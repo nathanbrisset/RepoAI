@@ -1,0 +1,83 @@
+{
+  "id": "memoq",
+  "name": "MemoQ",
+  "url": "https://www.memoq.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Computer-assisted translation environment integrating AI translation memory, terminology management, and MTQE.",
+  "description": "Computer-assisted translation environment integrating AI translation memory, terminology management, and MTQE.",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "localization",
+    "translation",
+    "enterprise",
+    "workflow",
+    "collaboration"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Starter TMS license from 2,750 €/year billed annually.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/memoq.png",
+  "image": "/screenshots/memoq.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Enterprise translation management system combining CAT tools and AI MT",
+    "Deep translation memory, term bases, and LiveDocs corpus reuse",
+    "Automated project templates and vendor workflow orchestration",
+    "Comprehensive QA rules for regulated, technical, and game localization"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a memoQ project template with your translation memories and term bases.",
+      "description": "Create a memoQ project template with your translation memories and term bases.",
+      "links": [
+        {
+          "label": "MemoQ",
+          "url": "https://www.memoq.com/"
+        }
+      ]
+    },
+    {
+      "title": "Import source files and pre-translate segments with connected AI engines.",
+      "description": "Import source files and pre-translate segments with connected AI engines."
+    },
+    {
+      "title": "Assign linguists for review, run QA checks, and export target files.",
+      "description": "Assign linguists for review, run QA checks, and export target files."
+    }
+  ],
+  "summary_fr": "Environnement de traduction assistée intégrant mémoire de traduction IA, gestion terminologique et estimation qualité.",
+  "description_fr": "Environnement de traduction assistée intégrant mémoire de traduction IA, gestion terminologique et estimation qualité.",
+  "features_fr": [
+    "Système de gestion de traduction combinant TAO avancée et moteurs IA",
+    "Mémoires de traduction, bases terminologiques et réutilisation LiveDocs",
+    "Modèles de projets automatisés et pilotage multi-prestataires",
+    "Règles qualité poussées pour les contenus techniques, réglementés ou jeu vidéo"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un modèle de projet memoQ avec tes mémoires et bases terminologiques.",
+      "description": "Crée un modèle de projet memoQ avec tes mémoires et bases terminologiques.",
+      "links": [
+        {
+          "label": "MemoQ",
+          "url": "https://www.memoq.com/"
+        }
+      ]
+    },
+    {
+      "title": "Importe tes fichiers sources et pré-traduis les segments via tes moteurs IA.",
+      "description": "Importe tes fichiers sources et pré-traduis les segments via tes moteurs IA."
+    },
+    {
+      "title": "Assigne la relecture, lance le contrôle qualité puis exporte les fichiers cibles.",
+      "description": "Assigne la relecture, lance le contrôle qualité puis exporte les fichiers cibles."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "localazy",
+  "name": "Localazy",
+  "url": "https://localazy.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Developer-friendly software localization platform with automated AI translations, OTA updates, and CLI integration.",
+  "description": "Developer-friendly software localization platform with automated AI translations, OTA updates, and CLI integration.",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "localization",
+    "translation",
+    "developer-tools",
+    "automation",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free tier (0 €); Professional 31.76 €/month billed annually (381.17 €/year); Autopilot 72.87 €/month billed annually (874.44 €/year); Business 163.49 €/month billed annually (1,961.88 €/year); add-ons from 9.34 €.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/localazy.png",
+  "image": "/screenshots/localazy.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Developer-friendly localization platform with CLI and OTA mobile updates",
+    "Context-aware AI translation plus on-demand human linguistic review",
+    "Support for 50+ file formats across web, iOS, Android, and Flutter",
+    "Release tags, glossary rules, and automated CI/CD synchronization"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the Localazy CLI and upload your source language strings.",
+      "description": "Install the Localazy CLI and upload your source language strings.",
+      "links": [
+        {
+          "label": "Localazy",
+          "url": "https://localazy.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choose AI translation or continuous human review for target languages.",
+      "description": "Choose AI translation or continuous human review for target languages."
+    },
+    {
+      "title": "Download updated files in CI or deliver translations over the air.",
+      "description": "Download updated files in CI or deliver translations over the air."
+    }
+  ],
+  "summary_fr": "Plateforme de localisation logicielle pour développeurs avec traductions IA automatisées, mises à jour OTA et CLI.",
+  "description_fr": "Plateforme de localisation logicielle pour développeurs avec traductions IA automatisées, mises à jour OTA et CLI.",
+  "features_fr": [
+    "Plateforme de localisation pensée pour les développeurs avec CLI et mises à jour OTA",
+    "Traduction IA contextuelle complétée par une relecture humaine à la demande",
+    "Prise en charge de plus de 50 formats pour web, iOS, Android et Flutter",
+    "Gestion des versions, glossaires et synchronisation CI/CD automatisée"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe la CLI Localazy et envoie tes chaînes dans la langue source.",
+      "description": "Installe la CLI Localazy et envoie tes chaînes dans la langue source.",
+      "links": [
+        {
+          "label": "Localazy",
+          "url": "https://localazy.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis la traduction IA ou la relecture humaine continue pour tes langues cibles.",
+      "description": "Choisis la traduction IA ou la relecture humaine continue pour tes langues cibles."
+    },
+    {
+      "title": "Récupère les fichiers mis à jour en CI ou déploie-les directement en OTA.",
+      "description": "Récupère les fichiers mis à jour en CI ou déploie-les directement en OTA."
+    }
+  ]
+}

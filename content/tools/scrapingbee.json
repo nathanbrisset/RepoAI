@@ -1,0 +1,83 @@
+{
+  "id": "scrapingbee",
+  "name": "ScrapingBee",
+  "url": "https://www.scrapingbee.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Web scraping and AI data extraction API handling headless browsers, proxies, and structured CSS/AI extraction.",
+  "description": "Web scraping and AI data extraction API handling headless browsers, proxies, and structured CSS/AI extraction.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "web-scraping",
+    "api",
+    "automation",
+    "data",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Starter 17.75 €/month; Freelance 45.78 €/month; Startup 92.49 €/month; Business 232.62 €/month; Business+ 559.60 €/month.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/scrapingbee.png",
+  "image": "/screenshots/scrapingbee.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Headless browser and proxy rotation API to scrape JavaScript-heavy sites",
+    "AI-powered extraction rules returning structured JSON from natural prompts",
+    "Dedicated Google Search SERP, screenshot, and Markdown endpoints for LLMs",
+    "Automatic anti-bot handling without managing proxy pools yourself"
+  ],
+  "howToUse": [
+    {
+      "title": "Get your ScrapingBee API key and pick HTML, Markdown, or JSON extraction.",
+      "description": "Get your ScrapingBee API key and pick HTML, Markdown, or JSON extraction.",
+      "links": [
+        {
+          "label": "ScrapingBee",
+          "url": "https://www.scrapingbee.com/"
+        }
+      ]
+    },
+    {
+      "title": "Send target URLs with optional JavaScript rendering or AI extraction prompts.",
+      "description": "Send target URLs with optional JavaScript rendering or AI extraction prompts."
+    },
+    {
+      "title": "Consume the clean structured response in your script or workflow.",
+      "description": "Consume the clean structured response in your script or workflow."
+    }
+  ],
+  "summary_fr": "API de web scraping et d’extraction IA gérant navigateurs headless, rotation de proxies et sortie structurée.",
+  "description_fr": "API de web scraping et d’extraction IA gérant navigateurs headless, rotation de proxies et sortie structurée.",
+  "features_fr": [
+    "API de navigateur headless et rotation de proxys pour les sites riches en JavaScript",
+    "Règles d'extraction IA renvoyant du JSON structuré à partir d'un simple prompt",
+    "Endpoints dédiés pour Google SERP, captures d'écran et sortie Markdown pour LLM",
+    "Contournement anti-bot automatisé sans gérer de parc de proxys"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Récupère ta clé API ScrapingBee et choisis la sortie HTML, Markdown ou JSON.",
+      "description": "Récupère ta clé API ScrapingBee et choisis la sortie HTML, Markdown ou JSON.",
+      "links": [
+        {
+          "label": "ScrapingBee",
+          "url": "https://www.scrapingbee.com/"
+        }
+      ]
+    },
+    {
+      "title": "Envoie tes URL cibles avec rendu JavaScript ou prompt d'extraction IA si besoin.",
+      "description": "Envoie tes URL cibles avec rendu JavaScript ou prompt d'extraction IA si besoin."
+    },
+    {
+      "title": "Exploite directement la réponse structurée dans ton script ou ton automatisation.",
+      "description": "Exploite directement la réponse structurée dans ton script ou ton automatisation."
+    }
+  ]
+}

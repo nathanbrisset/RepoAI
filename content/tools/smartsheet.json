@@ -1,0 +1,85 @@
+{
+  "id": "smartsheet",
+  "name": "Smartsheet",
+  "url": "https://www.smartsheet.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Enterprise work and spreadsheet project-management platform featuring AI formula generation, summaries, and workflow automation.",
+  "description": "Enterprise work and spreadsheet project-management platform featuring AI formula generation, summaries, and workflow automation.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "project-management",
+    "spreadsheets",
+    "automation",
+    "enterprise",
+    "collaboration"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Pro 11 €/member/month billed monthly (8 €/member/month billed annually); Business 22 €/member/month billed monthly (17 €/member/month billed annually); custom Enterprise plans.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/smartsheet.png",
+  "image": "/screenshots/smartsheet.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Enterprise work execution platform combining spreadsheet grids, Gantt charts, and cards",
+    "AI tools for generating formulas, summarizing sheets, and building executive charts",
+    "No-code workflow automation for approvals, alerts, and update requests",
+    "Portfolio dashboards with connectors for Jira, Salesforce, Slack, and Microsoft 365"
+  ],
+  "howToUse": [
+    {
+      "title": "Start from a project template or import an existing Excel sheet into Smartsheet.",
+      "description": "Start from a project template or import an existing Excel sheet into Smartsheet.",
+      "links": [
+        {
+          "label": "Smartsheet",
+          "url": "https://www.smartsheet.com/"
+        }
+      ]
+    },
+    {
+      "title": "Use AI to generate formulas, switch to Gantt view, and automate approval alerts.",
+      "description": "Use AI to generate formulas, switch to Gantt view, and automate approval alerts."
+    },
+    {
+      "title": "Roll up live metrics into shared executive dashboards.",
+      "description": "Roll up live metrics into shared executive dashboards."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme collaborative de gestion de projets en mode tableur intégrant génération de formules IA, synthèses et automatisations.",
+  "description_fr": "Plateforme collaborative de gestion de projets en mode tableur intégrant génération de formules IA, synthèses et automatisations.",
+  "features_fr": [
+    "Plateforme de pilotage combinant grilles tableur, diagrammes de Gantt et cartes",
+    "Outils IA pour écrire des formules, résumer des feuilles et créer des graphiques",
+    "Automatisations no-code pour validations, alertes et demandes de mise à jour",
+    "Tableaux de bord portefeuille connectés à Jira, Salesforce, Slack et Microsoft 365"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Pars d'un modèle de projet ou importe un fichier Excel existant dans Smartsheet.",
+      "description": "Pars d'un modèle de projet ou importe un fichier Excel existant dans Smartsheet.",
+      "links": [
+        {
+          "label": "Smartsheet",
+          "url": "https://www.smartsheet.com/"
+        }
+      ]
+    },
+    {
+      "title": "Utilise l'IA pour tes formules, bascule en vue Gantt et automatise tes validations.",
+      "description": "Utilise l'IA pour tes formules, bascule en vue Gantt et automatise tes validations."
+    },
+    {
+      "title": "Consolide tes indicateurs en direct dans des tableaux de bord partagés.",
+      "description": "Consolide tes indicateurs en direct dans des tableaux de bord partagés."
+    }
+  ]
+}

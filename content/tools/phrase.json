@@ -1,0 +1,83 @@
+{
+  "id": "phrase",
+  "name": "Phrase",
+  "url": "https://phrase.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Enterprise-grade localization suite with AI machine translation, quality estimation, and automated translation workflows.",
+  "description": "Enterprise-grade localization suite with AI machine translation, quality estimation, and automated translation workflows.",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "localization",
+    "translation",
+    "enterprise",
+    "automation",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free starter plan (14-day free trial for paid tiers); paid plans from 25.22 €/month billed annually, with usage add-ons from 0.06 €.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/phrase.png",
+  "image": "/screenshots/phrase.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "End-to-end localization suite combining Phrase TMS and Phrase Strings",
+    "AI-powered machine translation routing with quality estimation scores",
+    "Automated workflows connecting Git, Figma, and enterprise CMS platforms",
+    "Centralized translation memory and terminology governance at scale"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Phrase workspace and connect your code repository or CMS.",
+      "description": "Create a Phrase workspace and connect your code repository or CMS.",
+      "links": [
+        {
+          "label": "Phrase",
+          "url": "https://phrase.com/"
+        }
+      ]
+    },
+    {
+      "title": "Set up AI machine translation with quality estimation thresholds.",
+      "description": "Set up AI machine translation with quality estimation thresholds."
+    },
+    {
+      "title": "Route flagged segments to linguists and publish localized releases automatically.",
+      "description": "Route flagged segments to linguists and publish localized releases automatically."
+    }
+  ],
+  "summary_fr": "Suite de localisation dotée de traduction automatique IA, estimation de qualité et workflows multilingues automatisés.",
+  "description_fr": "Suite de localisation dotée de traduction automatique IA, estimation de qualité et workflows multilingues automatisés.",
+  "features_fr": [
+    "Suite de localisation complète réunissant Phrase TMS et Phrase Strings",
+    "Routage de traduction automatique IA avec score d'estimation de qualité",
+    "Workflows automatisés reliés à Git, Figma et tes CMS d'entreprise",
+    "Mémoire de traduction et gouvernance terminologique centralisées à grande échelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un espace Phrase et connecte ton dépôt de code ou ton CMS.",
+      "description": "Crée un espace Phrase et connecte ton dépôt de code ou ton CMS.",
+      "links": [
+        {
+          "label": "Phrase",
+          "url": "https://phrase.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure la traduction automatique IA avec tes seuils de qualité.",
+      "description": "Configure la traduction automatique IA avec tes seuils de qualité."
+    },
+    {
+      "title": "Dirige les segments sensibles vers tes linguistes puis publie tes versions localisées.",
+      "description": "Dirige les segments sensibles vers tes linguistes puis publie tes versions localisées."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "docparser",
+  "name": "Docparser",
+  "url": "https://docparser.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Cloud OCR and AI document parsing platform extracting tables and fields from invoices, receipts, and contracts.",
+  "description": "Cloud OCR and AI document parsing platform extracting tables and fields from invoices, receipts, and contracts.",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "ocr",
+    "pdf",
+    "automation",
+    "integrations",
+    "data"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Starter 36.43 €/month billed monthly or 30.36 €/month billed annually.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/docparser.png",
+  "image": "/screenshots/docparser.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Batch PDF, Word, and image parsing with zonal OCR and AI presets",
+    "Pre-built templates for invoices, bank statements, and purchase orders",
+    "Table row extraction and conditional data cleanup rules",
+    "Automated delivery to Excel, Google Sheets, Zapier, and REST API"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a document parser and upload sample PDFs or scans.",
+      "description": "Create a document parser and upload sample PDFs or scans.",
+      "links": [
+        {
+          "label": "Docparser",
+          "url": "https://docparser.com/"
+        }
+      ]
+    },
+    {
+      "title": "Select a preset or define extraction rules for fields and tables.",
+      "description": "Select a preset or define extraction rules for fields and tables."
+    },
+    {
+      "title": "Automate uploads and export structured rows to your apps.",
+      "description": "Automate uploads and export structured rows to your apps."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme cloud OCR et parsing documentaire IA extrayant tableaux et champs depuis factures, reçus et contrats.",
+  "description_fr": "Plateforme cloud OCR et parsing documentaire IA extrayant tableaux et champs depuis factures, reçus et contrats.",
+  "features_fr": [
+    "Extraction en lot sur PDF, Word et images avec OCR zonal et préréglages IA",
+    "Modèles prêts à l'emploi pour factures, relevés bancaires et bons de commande",
+    "Extraction de lignes de tableaux et règles de nettoyage conditionnelles",
+    "Livraison automatisée vers Excel, Google Sheets, Zapier et API REST"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un parseur documentaire et importe quelques PDF ou scans exemples.",
+      "description": "Crée un parseur documentaire et importe quelques PDF ou scans exemples.",
+      "links": [
+        {
+          "label": "Docparser",
+          "url": "https://docparser.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis un modèle prêt à l'emploi ou règle tes champs et tableaux à extraire.",
+      "description": "Choisis un modèle prêt à l'emploi ou règle tes champs et tableaux à extraire."
+    },
+    {
+      "title": "Automatise l'envoi des fichiers et l'export des lignes structurées vers tes outils.",
+      "description": "Automatise l'envoi des fichiers et l'export des lignes structurées vers tes outils."
+    }
+  ]
+}

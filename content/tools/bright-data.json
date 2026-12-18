@@ -1,0 +1,85 @@
+{
+  "id": "bright-data",
+  "name": "Bright Data",
+  "url": "https://brightdata.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Enterprise web data, proxy, and AI agent browser infrastructure for real-time dataset collection and RAG pipelines.",
+  "description": "Enterprise web data, proxy, and AI agent browser infrastructure for real-time dataset collection and RAG pipelines.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "web-scraping",
+    "data",
+    "api",
+    "ai-agents",
+    "enterprise"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free tier and free trial available; pay-as-you-go from 0.70 € to 0.93 € per 1,000 requests/records (starter usage bundles from 4.67 €).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/bright-data.png",
+  "image": "/screenshots/bright-data.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Enterprise web data infrastructure built for AI agents, RAG, and analytics",
+    "Web Unlocker, Scraping Browser, and SERP APIs with automatic CAPTCHA handling",
+    "Pre-built structured datasets and real-time scraping endpoints at scale",
+    "Global proxy network with geo-targeting and compliance controls"
+  ],
+  "howToUse": [
+    {
+      "title": "Sign in to Bright Data and select a Scraper API, Browser API, or dataset.",
+      "description": "Sign in to Bright Data and select a Scraper API, Browser API, or dataset.",
+      "links": [
+        {
+          "label": "Bright Data",
+          "url": "https://brightdata.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure target URLs, output format (JSON/Markdown), and geo settings.",
+      "description": "Configure target URLs, output format (JSON/Markdown), and geo settings."
+    },
+    {
+      "title": "Integrate the endpoint into your AI agent or data pipeline.",
+      "description": "Integrate the endpoint into your AI agent or data pipeline."
+    }
+  ],
+  "hqCountry": "IL",
+  "hqCountrySource": "import",
+  "summary_fr": "Infrastructure de données web, proxies et navigateurs pour agents IA dédiée à la collecte temps réel et aux pipelines RAG.",
+  "description_fr": "Infrastructure de données web, proxies et navigateurs pour agents IA dédiée à la collecte temps réel et aux pipelines RAG.",
+  "features_fr": [
+    "Infrastructure de collecte web conçue pour les agents IA, le RAG et l'analytique",
+    "Web Unlocker, Scraping Browser et API SERP avec gestion automatique des CAPTCHA",
+    "Jeux de données structurés prêts à l'emploi et endpoints de collecte en temps réel",
+    "Réseau mondial de proxys avec géociblage et contrôles de conformité"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte-toi à Bright Data et choisis une Scraper API, Browser API ou un dataset.",
+      "description": "Connecte-toi à Bright Data et choisis une Scraper API, Browser API ou un dataset.",
+      "links": [
+        {
+          "label": "Bright Data",
+          "url": "https://brightdata.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure tes URL cibles, le format de sortie (JSON/Markdown) et la localisation.",
+      "description": "Configure tes URL cibles, le format de sortie (JSON/Markdown) et la localisation."
+    },
+    {
+      "title": "Intègre l'endpoint directement dans ton agent IA ou ton pipeline de données.",
+      "description": "Intègre l'endpoint directement dans ton agent IA ou ton pipeline de données."
+    }
+  ]
+}

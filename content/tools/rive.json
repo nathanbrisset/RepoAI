@@ -1,0 +1,83 @@
+{
+  "id": "rive",
+  "name": "Rive",
+  "url": "https://rive.app/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Interactive UI animation editor and runtime with AI-assisted scripting for apps, websites, and games.",
+  "description": "Interactive UI animation editor and runtime with AI-assisted scripting for apps, websites, and games.",
+  "categories": [
+    "design"
+  ],
+  "tags": [
+    "animation",
+    "motion",
+    "design",
+    "ui",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €/seat); Cadet 8.41 €/seat/month; Voyager 29.90 €/seat/month (annual option at 18.68 €/seat/month).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/rive.png",
+  "image": "/screenshots/rive.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Interactive 2D/3D vector animation engine with state machines for UI and games",
+    "Real-time runtime reacting to user clicks, hovers, scroll, and data inputs",
+    "Tiny file footprint running smoothly across web, iOS, Android, Flutter, and Unity",
+    "Collaborative browser editor bridging motion designers and engineers"
+  ],
+  "howToUse": [
+    {
+      "title": "Design or import vector assets into the Rive editor and animate keyframes.",
+      "description": "Design or import vector assets into the Rive editor and animate keyframes.",
+      "links": [
+        {
+          "label": "Rive",
+          "url": "https://rive.app/"
+        }
+      ]
+    },
+    {
+      "title": "Wire interactive transitions inside the State Machine without writing code.",
+      "description": "Wire interactive transitions inside the State Machine without writing code."
+    },
+    {
+      "title": "Export the .riv file and load it via Rive's native runtime SDK.",
+      "description": "Export the .riv file and load it via Rive's native runtime SDK."
+    }
+  ],
+  "summary_fr": "Éditeur d’animations UI interactives et moteur d’exécution assisté par IA pour applications, sites web et jeux.",
+  "description_fr": "Éditeur d’animations UI interactives et moteur d’exécution assisté par IA pour applications, sites web et jeux.",
+  "features_fr": [
+    "Moteur d'animation vectorielle 2D/3D interactif avec machines à états pour UI et jeux",
+    "Rendu temps réel réagissant aux clics, survols, scrolls et données de ton app",
+    "Fichiers ultra-légers compatibles web, iOS, Android, Flutter et Unity",
+    "Éditeur collaboratif dans le navigateur reliant designers motion et développeurs"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée ou importe tes vecteurs dans l'éditeur Rive et anime tes séquences.",
+      "description": "Crée ou importe tes vecteurs dans l'éditeur Rive et anime tes séquences.",
+      "links": [
+        {
+          "label": "Rive",
+          "url": "https://rive.app/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes transitions interactives dans la State Machine sans coder.",
+      "description": "Connecte tes transitions interactives dans la State Machine sans coder."
+    },
+    {
+      "title": "Exporte le fichier .riv et intègre-le avec le runtime natif Rive.",
+      "description": "Exporte le fichier .riv et intègre-le avec le runtime natif Rive."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "lokalise",
+  "name": "Lokalise",
+  "url": "https://lokalise.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI localization and translation management platform automating app, website, and software string translations.",
+  "description": "AI localization and translation management platform automating app, website, and software string translations.",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "localization",
+    "translation",
+    "developer-tools",
+    "automation",
+    "enterprise"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Explorer 139.20 €/month; Growth 354.07 €/month; Advanced 980.01 €/month (with annual billing).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/lokalise.png",
+  "image": "/screenshots/lokalise.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "AI-powered translation management system for web, mobile, and SaaS teams",
+    "Glossary, style guide, and translation memory enforcement across languages",
+    "Two-way integrations with GitHub, Figma, Jira, and CI/CD pipelines",
+    "Automated quality assurance checks for placeholders and length limits"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your repository or upload localization files (JSON, YAML, PO, Strings).",
+      "description": "Connect your repository or upload localization files (JSON, YAML, PO, Strings).",
+      "links": [
+        {
+          "label": "Lokalise",
+          "url": "https://lokalise.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure glossaries and run Lokalise AI translation with team review.",
+      "description": "Configure glossaries and run Lokalise AI translation with team review."
+    },
+    {
+      "title": "Sync approved translations back to production via pull requests or API.",
+      "description": "Sync approved translations back to production via pull requests or API."
+    }
+  ],
+  "summary_fr": "Plateforme IA de localisation et gestion des traductions automatisant les chaînes d’applications, sites et logiciels.",
+  "description_fr": "Plateforme IA de localisation et gestion des traductions automatisant les chaînes d’applications, sites et logiciels.",
+  "features_fr": [
+    "Plateforme de localisation IA conçue pour les équipes web, mobile et SaaS",
+    "Respect automatique de tes glossaires, guides de style et mémoires de traduction",
+    "Intégrations bidirectionnelles avec GitHub, Figma, Jira et tes pipelines CI/CD",
+    "Contrôles qualité automatiques sur les variables et longueurs de chaînes"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte ton dépôt ou importe tes fichiers de traduction (JSON, YAML, PO, Strings).",
+      "description": "Connecte ton dépôt ou importe tes fichiers de traduction (JSON, YAML, PO, Strings).",
+      "links": [
+        {
+          "label": "Lokalise",
+          "url": "https://lokalise.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure tes glossaires et lance la traduction IA avec relecture d'équipe.",
+      "description": "Configure tes glossaires et lance la traduction IA avec relecture d'équipe."
+    },
+    {
+      "title": "Synchronise les traductions validées en production via pull request ou API.",
+      "description": "Synchronise les traductions validées en production via pull request ou API."
+    }
+  ]
+}

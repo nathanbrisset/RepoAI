@@ -1,0 +1,83 @@
+{
+  "id": "veryfi",
+  "name": "Veryfi",
+  "url": "https://www.veryfi.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Real-time AI OCR API for receipts, invoices, checks, and bank statements with sub-second structured JSON output.",
+  "description": "Real-time AI OCR API for receipts, invoices, checks, and bank statements with sub-second structured JSON output.",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "ocr",
+    "api",
+    "finance",
+    "accounting",
+    "security"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free sandbox tier (0 €); pay-as-you-go from 0.07 €/document; Business plans from 467.12 €/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/veryfi.png",
+  "image": "/screenshots/veryfi.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Sub-second OCR API for receipts, invoices, W-2s, and checks without human-in-the-loop",
+    "Built-in document fraud detection flagging forged or altered uploads",
+    "Line-item extraction with tax, currency, and vendor normalization",
+    "Mobile capture SDKs for iOS and Android plus SOC 2 Type II compliance"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a free Veryfi sandbox account and grab your API credentials.",
+      "description": "Create a free Veryfi sandbox account and grab your API credentials.",
+      "links": [
+        {
+          "label": "Veryfi",
+          "url": "https://www.veryfi.com/"
+        }
+      ]
+    },
+    {
+      "title": "Send a receipt or invoice image via REST API or the mobile capture SDK.",
+      "description": "Send a receipt or invoice image via REST API or the mobile capture SDK."
+    },
+    {
+      "title": "Receive structured JSON line items and fraud signals in real time.",
+      "description": "Receive structured JSON line items and fraud signals in real time."
+    }
+  ],
+  "summary_fr": "API OCR IA temps réel pour reçus, factures, chèques et relevés bancaires retournant un JSON structuré en moins d’une seconde.",
+  "description_fr": "API OCR IA temps réel pour reçus, factures, chèques et relevés bancaires retournant un JSON structuré en moins d’une seconde.",
+  "features_fr": [
+    "API OCR temps réel pour reçus, factures et chèques sans saisie manuelle",
+    "Détection de fraude documentaire intégrée pour repérer les justificatifs altérés",
+    "Extraction ligne par ligne avec normalisation TVA, devise et fournisseur",
+    "SDK de capture mobile iOS/Android et conformité SOC 2 Type II"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre un compte sandbox gratuit Veryfi et récupère tes clés API.",
+      "description": "Ouvre un compte sandbox gratuit Veryfi et récupère tes clés API.",
+      "links": [
+        {
+          "label": "Veryfi",
+          "url": "https://www.veryfi.com/"
+        }
+      ]
+    },
+    {
+      "title": "Envoie une image de reçu ou de facture via l'API REST ou le SDK mobile.",
+      "description": "Envoie une image de reçu ou de facture via l'API REST ou le SDK mobile."
+    },
+    {
+      "title": "Reçois en temps réel le JSON détaillé ligne par ligne et les alertes de fraude.",
+      "description": "Reçois en temps réel le JSON détaillé ligne par ligne et les alertes de fraude."
+    }
+  ]
+}

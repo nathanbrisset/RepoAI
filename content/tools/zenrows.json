@@ -1,0 +1,83 @@
+{
+  "id": "zenrows",
+  "name": "ZenRows",
+  "url": "https://www.zenrows.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI-ready web scraping API built to bypass anti-bot protections and feed clean markdown or JSON to LLM workflows.",
+  "description": "AI-ready web scraping API built to bypass anti-bot protections and feed clean markdown or JSON to LLM workflows.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "web-scraping",
+    "api",
+    "data",
+    "ai-agents",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free forever plan (0 €); Starter 14.95 €/month; Developer 54.19 €/month; Growth 155.08 €/month; Scale 427.88 €/month (billed monthly).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/zenrows.png",
+  "image": "/screenshots/zenrows.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "All-in-one web scraping API with anti-bot bypass and residential proxies",
+    "Auto-parsing and clean Markdown output optimized for AI agents and RAG",
+    "Headless browser rendering for dynamic single-page applications",
+    "High-uptime infrastructure with SDKs for Python, Node.js, and cURL"
+  ],
+  "howToUse": [
+    {
+      "title": "Generate a ZenRows API key and test a target URL in the request builder.",
+      "description": "Generate a ZenRows API key and test a target URL in the request builder.",
+      "links": [
+        {
+          "label": "ZenRows",
+          "url": "https://www.zenrows.com/"
+        }
+      ]
+    },
+    {
+      "title": "Enable JavaScript rendering, autoparse, or Markdown output as needed.",
+      "description": "Enable JavaScript rendering, autoparse, or Markdown output as needed."
+    },
+    {
+      "title": "Embed the generated request into your data pipeline or AI agent.",
+      "description": "Embed the generated request into your data pipeline or AI agent."
+    }
+  ],
+  "summary_fr": "API de web scraping conçue pour contourner les protections anti-bot et alimenter les workflows LLM en markdown ou JSON.",
+  "description_fr": "API de web scraping conçue pour contourner les protections anti-bot et alimenter les workflows LLM en markdown ou JSON.",
+  "features_fr": [
+    "API de web scraping tout-en-un avec contournement anti-bot et proxys résidentiels",
+    "Parsing automatique et export Markdown propre optimisé pour les agents IA et le RAG",
+    "Rendu navigateur headless pour les applications web dynamiques",
+    "Infrastructure haute disponibilité avec SDK Python, Node.js et cURL"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Génère ta clé API ZenRows et teste une URL cible dans le constructeur de requêtes.",
+      "description": "Génère ta clé API ZenRows et teste une URL cible dans le constructeur de requêtes.",
+      "links": [
+        {
+          "label": "ZenRows",
+          "url": "https://www.zenrows.com/"
+        }
+      ]
+    },
+    {
+      "title": "Active le rendu JavaScript, l'autoparse ou la sortie Markdown selon ton besoin.",
+      "description": "Active le rendu JavaScript, l'autoparse ou la sortie Markdown selon ton besoin."
+    },
+    {
+      "title": "Intègre la requête générée dans ton pipeline de données ou ton agent IA.",
+      "description": "Intègre la requête générée dans ton pipeline de données ou ton agent IA."
+    }
+  ]
+}

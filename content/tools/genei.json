@@ -1,0 +1,83 @@
+{
+  "id": "genei",
+  "name": "Genei",
+  "url": "https://www.genei.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI summarization and research tool that extracts key findings, keywords, and citations from long PDFs and articles.",
+  "description": "AI summarization and research tool that extracts key findings, keywords, and citations from long PDFs and articles.",
+  "categories": [
+    "search"
+  ],
+  "tags": [
+    "research",
+    "academic",
+    "papers",
+    "pdf",
+    "notes"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "14-day free trial; Basic 11.94 €/month billed monthly or 9.55 €/month billed annually; Pro 35.85 €/month billed monthly or 29.88 €/month billed annually.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/genei.png",
+  "image": "/screenshots/genei.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Automatic section-by-section summarization of PDFs, articles, and web pages",
+    "Keyword extraction and semantic search across your entire research folder",
+    "Multi-document question answering with source-linked citations",
+    "Integrated notepad for turning extracted insights into structured drafts"
+  ],
+  "howToUse": [
+    {
+      "title": "Upload research PDFs or save web articles into a Genei project folder.",
+      "description": "Upload research PDFs or save web articles into a Genei project folder.",
+      "links": [
+        {
+          "label": "Genei",
+          "url": "https://www.genei.io/"
+        }
+      ]
+    },
+    {
+      "title": "Generate structured summaries and query key concepts across documents.",
+      "description": "Generate structured summaries and query key concepts across documents."
+    },
+    {
+      "title": "Compile linked notes and export your annotated research draft.",
+      "description": "Compile linked notes and export your annotated research draft."
+    }
+  ],
+  "summary_fr": "Outil IA de synthèse documentaire extrayant points clés, mots-clés et citations de longs PDF et articles scientifiques.",
+  "description_fr": "Outil IA de synthèse documentaire extrayant points clés, mots-clés et citations de longs PDF et articles scientifiques.",
+  "features_fr": [
+    "Résumé automatique section par section de tes PDF, articles et pages web",
+    "Extraction de mots-clés et recherche sémantique dans tout ton dossier de recherche",
+    "Questions-réponses multi-documents avec renvoi précis aux sources",
+    "Bloc-notes intégré pour transformer tes extraits en brouillon structuré"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Importe tes PDF ou enregistre des articles web dans un dossier Genei.",
+      "description": "Importe tes PDF ou enregistre des articles web dans un dossier Genei.",
+      "links": [
+        {
+          "label": "Genei",
+          "url": "https://www.genei.io/"
+        }
+      ]
+    },
+    {
+      "title": "Génère les résumés structurés et interroge les concepts clés sur plusieurs documents.",
+      "description": "Génère les résumés structurés et interroge les concepts clés sur plusieurs documents."
+    },
+    {
+      "title": "Assemble tes notes sourcées puis exporte ton brouillon de recherche.",
+      "description": "Assemble tes notes sourcées puis exporte ton brouillon de recherche."
+    }
+  ]
+}

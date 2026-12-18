@@ -1,0 +1,83 @@
+{
+  "id": "datapad",
+  "name": "Datapad",
+  "url": "https://datapad.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Autonomous AI data analyst that connects to SQL databases, GA4, and spreadsheets to build KPIs and reports via chat.",
+  "description": "Autonomous AI data analyst that connects to SQL databases, GA4, and spreadsheets to build KPIs and reports via chat.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "analytics",
+    "bi",
+    "sql",
+    "data",
+    "ai-agents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Paid plans from 14.01 € to 28.03 €/month up to 46.71 €/month; team and enterprise options up to 934.23 €/month.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/datapad.png",
+  "image": "/screenshots/datapad.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "AI data analyst that turns natural-language questions into SQL and Python charts",
+    "Live connectors for PostgreSQL, BigQuery, Snowflake, HubSpot, and GA4",
+    "Automated executive dashboards and scheduled KPI anomaly digests",
+    "Collaborative workspaces for sharing insights with non-technical teams"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your SQL database, spreadsheet, or SaaS analytics sources.",
+      "description": "Connect your SQL database, spreadsheet, or SaaS analytics sources.",
+      "links": [
+        {
+          "label": "Datapad",
+          "url": "https://datapad.io/"
+        }
+      ]
+    },
+    {
+      "title": "Ask questions in plain English to generate charts, SQL, and narrative summaries.",
+      "description": "Ask questions in plain English to generate charts, SQL, and narrative summaries."
+    },
+    {
+      "title": "Pin key visuals to shared dashboards and schedule team updates.",
+      "description": "Pin key visuals to shared dashboards and schedule team updates."
+    }
+  ],
+  "summary_fr": "Analyste de données IA autonome connecté aux bases SQL, GA4 et tableurs pour générer KPI et rapports par chat.",
+  "description_fr": "Analyste de données IA autonome connecté aux bases SQL, GA4 et tableurs pour générer KPI et rapports par chat.",
+  "features_fr": [
+    "Analyste de données IA transformant tes questions en langage naturel en SQL, Python et graphiques",
+    "Connecteurs directs pour PostgreSQL, BigQuery, Snowflake, HubSpot et GA4",
+    "Tableaux de bord automatisés et synthèses périodiques des variations de KPI",
+    "Espaces collaboratifs pour partager tes analyses aux équipes non techniques"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte ta base SQL, tes tableurs ou tes sources analytiques SaaS.",
+      "description": "Connecte ta base SQL, tes tableurs ou tes sources analytiques SaaS.",
+      "links": [
+        {
+          "label": "Datapad",
+          "url": "https://datapad.io/"
+        }
+      ]
+    },
+    {
+      "title": "Pose tes questions en langage naturel pour obtenir graphiques, SQL et synthèses.",
+      "description": "Pose tes questions en langage naturel pour obtenir graphiques, SQL et synthèses."
+    },
+    {
+      "title": "Épingle tes indicateurs clés dans des tableaux partagés et planifie les envois.",
+      "description": "Épingle tes indicateurs clés dans des tableaux partagés et planifie les envois."
+    }
+  ]
+}

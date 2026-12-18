@@ -1,0 +1,83 @@
+{
+  "id": "motherduck",
+  "name": "MotherDuck",
+  "url": "https://motherduck.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Serverless DuckDB cloud analytics warehouse with AI SQL assistant for fast interactive queries and AI agents.",
+  "description": "Serverless DuckDB cloud analytics warehouse with AI SQL assistant for fast interactive queries and AI agents.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "sql",
+    "database",
+    "analytics",
+    "cloud",
+    "data"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Lite Free tier (0 €); Business plans from 233.56 €/month (usage-based compute and storage from 0.04 €).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/motherduck.png",
+  "image": "/screenshots/motherduck.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Serverless cloud data warehouse built on DuckDB with hybrid local/cloud execution",
+    "Built-in AI SQL assistant for natural-language queries and error fixing",
+    "Sub-second analytical queries over Parquet, CSV, JSON, and Iceberg tables",
+    "Instant database sharing and BI integrations with dbt, Hex, and Tableau"
+  ],
+  "howToUse": [
+    {
+      "title": "Sign up for MotherDuck and connect your local DuckDB CLI or cloud storage.",
+      "description": "Sign up for MotherDuck and connect your local DuckDB CLI or cloud storage.",
+      "links": [
+        {
+          "label": "MotherDuck",
+          "url": "https://motherduck.com/"
+        }
+      ]
+    },
+    {
+      "title": "Query tables with SQL or ask the built-in AI assistant to draft queries.",
+      "description": "Query tables with SQL or ask the built-in AI assistant to draft queries."
+    },
+    {
+      "title": "Share live views or plug MotherDuck into your BI dashboards.",
+      "description": "Share live views or plug MotherDuck into your BI dashboards."
+    }
+  ],
+  "summary_fr": "Entrepôt cloud serverless basé sur DuckDB intégrant un assistant SQL IA pour analyses interactives et agents de données.",
+  "description_fr": "Entrepôt cloud serverless basé sur DuckDB intégrant un assistant SQL IA pour analyses interactives et agents de données.",
+  "features_fr": [
+    "Entrepôt de données cloud serverless basé sur DuckDB avec exécution hybride local/cloud",
+    "Assistant SQL IA intégré pour interroger en langage naturel et corriger tes requêtes",
+    "Requêtes analytiques ultra-rapides sur fichiers Parquet, CSV, JSON et Iceberg",
+    "Partage instantané de bases et intégrations BI avec dbt, Hex et Tableau"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte MotherDuck et connecte ta CLI DuckDB ou ton stockage cloud.",
+      "description": "Crée un compte MotherDuck et connecte ta CLI DuckDB ou ton stockage cloud.",
+      "links": [
+        {
+          "label": "MotherDuck",
+          "url": "https://motherduck.com/"
+        }
+      ]
+    },
+    {
+      "title": "Interroge tes tables en SQL ou demande à l'assistant IA intégré de rédiger tes requêtes.",
+      "description": "Interroge tes tables en SQL ou demande à l'assistant IA intégré de rédiger tes requêtes."
+    },
+    {
+      "title": "Partage tes vues en direct ou branche MotherDuck sur tes tableaux de bord BI.",
+      "description": "Partage tes vues en direct ou branche MotherDuck sur tes tableaux de bord BI."
+    }
+  ]
+}

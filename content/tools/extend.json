@@ -1,0 +1,83 @@
+{
+  "id": "extend",
+  "name": "Extend",
+  "url": "https://www.extend.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI document processing platform combining OCR, schema extraction, workflows, and evaluation benchmarks for complex files.",
+  "description": "AI document processing platform combining OCR, schema extraction, workflows, and evaluation benchmarks for complex files.",
+  "categories": [
+    "automation"
+  ],
+  "tags": [
+    "ocr",
+    "pdf",
+    "api",
+    "ai-agents",
+    "automation"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free Pay-As-You-Go tier (0 €), then usage-based pricing from 0.01 €/page; custom Growth plans.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/extend.png",
+  "image": "/screenshots/extend.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Document AI platform to parse, extract, split, and classify complex files",
+    "Visual evaluation studio for benchmarking extraction accuracy on real documents",
+    "Structured JSON output with bounding-box citations and confidence scores",
+    "Built-in human-in-the-loop review queues and production REST APIs"
+  ],
+  "howToUse": [
+    {
+      "title": "Upload sample documents into Extend and configure your extraction schema.",
+      "description": "Upload sample documents into Extend and configure your extraction schema.",
+      "links": [
+        {
+          "label": "Extend",
+          "url": "https://www.extend.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Run evaluations to measure field accuracy and tune prompts or split rules.",
+      "description": "Run evaluations to measure field accuracy and tune prompts or split rules."
+    },
+    {
+      "title": "Deploy the workflow via API to automate document processing at scale.",
+      "description": "Deploy the workflow via API to automate document processing at scale."
+    }
+  ],
+  "summary_fr": "Plateforme IA de traitement documentaire combinant OCR, extraction par schéma, workflows et évaluations de précision.",
+  "description_fr": "Plateforme IA de traitement documentaire combinant OCR, extraction par schéma, workflows et évaluations de précision.",
+  "features_fr": [
+    "Plateforme Document AI pour parser, extraire, découper et classer des fichiers complexes",
+    "Studio d'évaluation visuel pour mesurer la précision sur tes documents réels",
+    "Sortie JSON structurée avec coordonnées visuelles et scores de confiance",
+    "Files de relecture humaine intégrées et API REST prêtes pour la production"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Importe tes documents exemples dans Extend et configure ton schéma d'extraction.",
+      "description": "Importe tes documents exemples dans Extend et configure ton schéma d'extraction.",
+      "links": [
+        {
+          "label": "Extend",
+          "url": "https://www.extend.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Lance des évaluations pour mesurer la précision et ajuster tes règles.",
+      "description": "Lance des évaluations pour mesurer la précision et ajuster tes règles."
+    },
+    {
+      "title": "Déploie le workflow via API pour automatiser ton traitement documentaire.",
+      "description": "Déploie le workflow via API pour automatiser ton traitement documentaire."
+    }
+  ]
+}

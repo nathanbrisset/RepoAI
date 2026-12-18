@@ -1,0 +1,85 @@
+{
+  "id": "grantable",
+  "name": "Grantable",
+  "url": "https://grantable.co/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI grant-writing workspace that drafts proposals using your nonprofit’s past applications, data, and funding criteria.",
+  "description": "AI grant-writing workspace that drafts proposals using your nonprofit’s past applications, data, and funding criteria.",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "writing",
+    "assistant",
+    "research",
+    "collaboration",
+    "productivity"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €); Starter 46.71 €/month billed monthly or 39.24 €/month billed annually (467.12 €/year); Pro 140.13 €/month billed monthly or 116.78 €/month billed annually (1,401.35 €/year); Agency Hub add-on 280.27 €/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/grantable.png",
+  "image": "/screenshots/grantable.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "AI grant proposal drafting grounded in your organization's past documents",
+    "Centralized library of mission statements, budgets, and approved answers",
+    "RFP question parsing to build structured proposal outlines automatically",
+    "Collaborative editing and review workflow for nonprofit teams"
+  ],
+  "howToUse": [
+    {
+      "title": "Upload your organization's past proposals and background files to the library.",
+      "description": "Upload your organization's past proposals and background files to the library.",
+      "links": [
+        {
+          "label": "Grantable",
+          "url": "https://grantable.co/"
+        }
+      ]
+    },
+    {
+      "title": "Import the grant RFP questions and generate first-draft answers in your voice.",
+      "description": "Import the grant RFP questions and generate first-draft answers in your voice."
+    },
+    {
+      "title": "Refine, review with your team, and export the final submission.",
+      "description": "Refine, review with your team, and export the final submission."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Espace IA de rédaction de demandes de subventions s’appuyant sur tes dossiers passés, données et critères bailleurs.",
+  "description_fr": "Espace IA de rédaction de demandes de subventions s’appuyant sur tes dossiers passés, données et critères bailleurs.",
+  "features_fr": [
+    "Rédaction de dossiers de subvention IA appuyée sur les documents internes de ton organisation",
+    "Bibliothèque centralisée de présentations, budgets et réponses validées",
+    "Analyse automatique des appels à projets pour bâtir un plan de réponse structuré",
+    "Édition et relecture collaboratives pensées pour les équipes associatives"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Importe tes anciens dossiers et documents de référence dans la bibliothèque.",
+      "description": "Importe tes anciens dossiers et documents de référence dans la bibliothèque.",
+      "links": [
+        {
+          "label": "Grantable",
+          "url": "https://grantable.co/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute les questions de l'appel à projets et génère un premier jet fidèle à ton ton.",
+      "description": "Ajoute les questions de l'appel à projets et génère un premier jet fidèle à ton ton."
+    },
+    {
+      "title": "Affines les réponses avec ton équipe puis exporte le dossier final.",
+      "description": "Affines les réponses avec ton équipe puis exporte le dossier final."
+    }
+  ]
+}

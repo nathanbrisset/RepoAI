@@ -1,0 +1,83 @@
+{
+  "id": "crowdin",
+  "name": "Crowdin",
+  "url": "https://crowdin.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Cloud localization platform with AI translation, glossary enforcement, and continuous GitHub/Figma sync.",
+  "description": "Cloud localization platform with AI translation, glossary enforcement, and continuous GitHub/Figma sync.",
+  "categories": [
+    "writing"
+  ],
+  "tags": [
+    "localization",
+    "translation",
+    "collaboration",
+    "api",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €); Pro from 70.07 €/month billed annually (840.81 €/year); Team from 420.40 €/month, annual billing only (5,044.84 €/year).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/crowdin.png",
+  "image": "/screenshots/crowdin.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Continuous localization platform with AI pre-translation and context screenshots",
+    "600+ integrations including GitHub, GitLab, Contentful, and Figma",
+    "In-context web editor for translators and community contributors",
+    "Translation memory, terminology management, and automated QA workflows"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Crowdin project and connect your source repo or CMS.",
+      "description": "Create a Crowdin project and connect your source repo or CMS.",
+      "links": [
+        {
+          "label": "Crowdin",
+          "url": "https://crowdin.com/"
+        }
+      ]
+    },
+    {
+      "title": "Enable AI pre-translation with your glossary and assign reviewers.",
+      "description": "Enable AI pre-translation with your glossary and assign reviewers."
+    },
+    {
+      "title": "Automate pull requests or OTA updates as strings are approved.",
+      "description": "Automate pull requests or OTA updates as strings are approved."
+    }
+  ],
+  "summary_fr": "Plateforme cloud de localisation intégrant traduction IA, respect des glossaires et synchronisation continue GitHub/Figma.",
+  "description_fr": "Plateforme cloud de localisation intégrant traduction IA, respect des glossaires et synchronisation continue GitHub/Figma.",
+  "features_fr": [
+    "Plateforme de localisation continue avec pré-traduction IA et captures de contexte",
+    "Plus de 600 intégrations dont GitHub, GitLab, Contentful et Figma",
+    "Éditeur en contexte pour tes traducteurs internes ou contributeurs",
+    "Mémoire de traduction, gestion terminologique et contrôles qualité automatisés"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un projet Crowdin et connecte ton dépôt source ou ton CMS.",
+      "description": "Crée un projet Crowdin et connecte ton dépôt source ou ton CMS.",
+      "links": [
+        {
+          "label": "Crowdin",
+          "url": "https://crowdin.com/"
+        }
+      ]
+    },
+    {
+      "title": "Active la pré-traduction IA avec ton glossaire et assigne tes relecteurs.",
+      "description": "Active la pré-traduction IA avec ton glossaire et assigne tes relecteurs."
+    },
+    {
+      "title": "Automatise les pull requests ou mises à jour dès validation des chaînes.",
+      "description": "Automatise les pull requests ou mises à jour dès validation des chaînes."
+    }
+  ]
+}
