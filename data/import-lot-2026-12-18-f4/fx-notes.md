@@ -14,7 +14,7 @@
 | Outil | Devise | Conversions |
 |---|---|---|
 | Mini Course Generator | USD | 39 $ → 36,43 €, 49 $ → 45,78 €, 79 $ → 73,80 € |
-| LearnWorlds | USD | 5 $ → 4,67 € |
+| LearnWorlds | USD | 5 $ → 4,67 €, 44 $ → 41,11 €, 49 $ → 45,78 €, 79 $ → 73,80 €, 99 $ → 92,49 €, 249 $ → 232,62 €, 299 $ → 279,33 € |
 | Limbiks | USD | 5 $ → 4,67 € |
 | Monsha | USD | 10 $ → 9,34 €, 20 $ → 18,68 €, 120 $ → 112,11 €, 240 $ → 224,22 € |
 | Heuristica | USD | 5 $ → 4,67 €, 7.99 $ → 7,46 €, 59.99 $ → 56,04 € |
@@ -47,13 +47,13 @@
 | Supademo | USD | 1 $ → 0,93 €, 38 $ → 35,50 €, 50 $ → 46,71 € |
 | Storylane | USD | 2000 $ → 1868,46 € |
 | Navattic | USD | 500 $ → 467,12 €, 1200 $ → 1121,08 € |
-| Tella | USD | 16 $ → 14,95 €, 24 $ → 22,42 € |
+| Tella | USD | 16 $ → 14,95 €, 24 $ → 22,42 €, 29 $ → 27,09 €, 39 $ → 36,43 € |
 | Screen Studio | USD | 9 $ → 8,41 €, 29 $ → 27,09 € |
 | Recut | USD | 19 $ → 17,75 €, 149 $ → 139,20 € |
 | FireCut | USD | 11 $ → 10,28 €, 19 $ → 17,75 €, 24 $ → 22,42 €, 34 $ → 31,76 €, 59 $ → 55,12 € |
 | StoryShort | USD | 39 $ → 36,43 €, 69 $ → 64,46 €, 129 $ → 120,52 €, 199 $ → 185,91 € |
 | Syllaby | USD | 9 $ → 8,41 €, 29 $ → 27,09 €, 78 $ → 72,87 € |
-| BigVu | USD | 19 $ → 17,75 €, 49 $ → 45,78 €, 229 $ → 213,94 € |
+| BigVu | USD | 19 $ → 17,75 €, 49 $ → 45,78 €, 229 $ → 213,94 €, 589 $ → 550,26 € |
 | Checksub | USD | 12 $ → 11,21 €, 18 $ → 16,82 €, 59 $ → 55,12 €, 299 $ → 279,33 € |
 | Wideo | USD | 59 $ → 55,12 € |
 | Momentic | USD | 500 $ → 467,12 € |
@@ -68,6 +68,16 @@
 | Vellum | USD | 30 $ → 28,03 €, 100 $ → 93,42 €, 200 $ → 186,85 € |
 | Agenta | USD | 29 $ → 27,09 €, 299 $ → 279,33 € |
 | Daytona | USD | 0.0162 $ → 0,02 €, 0.0504 $ → 0,05 € |
-| Reducto | USD | 150 $ → 140,13 € |
+| Reducto | USD | pay-as-you-go (aucun montant publié retenu) |
 | Visme | USD | 12.25 $ → 11,44 €, 24.75 $ → 23,12 €, 147 $ → 137,33 €, 297 $ → 277,47 € |
 | Venngage | USD | 10 $ → 9,34 €, 19 $ → 17,75 €, 24 $ → 22,42 €, 49 $ → 45,78 € |
+
+## Delta QA #88 (18/12/2026)
+
+- **B1 Tella :** facturation annuelle précisée sur Pro 14,95 € et Premium 22,42 € par utilisateur et par mois ; tarif mensuel régulier affiché sur tella.com/pricing (sélecteur Monthly) ajouté : Pro 29 $ → 27,09 €, Premium 39 $ → 36,43 € par utilisateur et par mois en facturation mensuelle.
+- **B2 Navattic :** facturation annuelle précisée sur Base 467,12 €/mois et Growth 1 121,08 €/mois (navattic.com/pricing : « Billed annually »). Le montant ≥ 1 000 € reste uniquement dans les champs prix (garde 58).
+- **B3 BigVu :** noms de paliers alignés sur bigvu.tv/pricing : AI Pro 19 $/mois → 17,75 €/mois (229 $/an → 213,94 €/an) et Max 49 $/mois → 45,78 €/mois (589 $/an → 550,26 €/an), facturation annuelle précisée sur les deux paliers. L’ancien libellé « Starter » pour le palier à 19 $ est retiré.
+- **B4 ReadMe / Checksub :** facturation annuelle précisée sur ReadMe Pro 233,56 €/mois (« Billed annually ») et Checksub Agency 279,33 €/mois (« Billed Yearly »).
+- **B5 Reducto :** mention des crédits de démarrage gratuits retirée des textes EN/FR, des features, de pricing_usd_official et de ce tableau ; seule l’offre Standard pay-as-you-go et les offres Growth/Enterprise sont indiquées.
+- **B6 LearnWorlds :** abonnements publics de learnworlds.com/pricing ajoutés : Starter 44 $/mois annuel → 41,11 € / 49 $/mois mensuel → 45,78 € ; Pro Trainer 79 $ → 73,80 € / 99 $ → 92,49 € ; Learning Center 249 $ → 232,62 € / 299 $ → 279,33 € ; frais de transaction Starter 5 $ → 4,67 € conservés. Parité EN/FR.
+- Taux inchangé : 1 € = 1,0704 USD (BCE 18/12/2026), 2 décimales, half-up.
