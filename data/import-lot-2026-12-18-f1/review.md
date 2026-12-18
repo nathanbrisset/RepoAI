@@ -1,6 +1,6 @@
 # Revue du pack — Lot F1 du 18 décembre 2026 (70 outils)
 
-- **Build :** FINAL (taux BCE 18/12/2026 : 1 € = 1.0704 USD · 0.83648 GBP · 1.5453 CAD) — 18/12/2026 à 16:50 (CET).
+- **Build :** FINAL (taux BCE 18/12/2026 : 1 € = 1.0704 USD · 0.83648 GBP · 1.5453 CAD) — 18/12/2026 à 17:35 (CET).
 - **Empilement :** après #83 (compteur attendu **1 536 + 70 = 1606**).
 - **Livraison :** à PM Projet uniquement (jamais à Dev, aucun commit).
 - **Sécurité :** 0 domaine confirmé avec instructions cachées pour agents IA (faux positif écarté sur citeme.io après vérification directe du DOM).
@@ -19,7 +19,7 @@
 | 10 | Eddie AI | eddie-ai | Video | Premium | USD | — | [176, 176] | centre (x 102→1817, y 0→1072) |
 | 11 | T-Shirt Design AI | t-shirt-design-ai | Design & UI | Premium | USD | — | [180, 180] | centre (x 102→1817, y 0→1072) |
 | 12 | RenderLion | renderlion | Video | Premium | USD | — | [180, 180] | centre (x 102→1817, y 0→1072) |
-| 13 | Panzoe | panzoe | Productivity & Workspace | Premium | CAD | Canada | [180, 180] | centre (x 102→1817, y 0→1072) |
+| 13 | Panzoe | panzoe | Productivity & Workspace | Premium | EUR | Canada | [180, 180] | centre (x 102→1817, y 0→1072) |
 | 14 | Stivio | stivio | Video | Freemium | USD | — | [180, 180] | centre (x 102→1817, y 0→1072) |
 | 15 | CoSupport AI | cosupport-ai | Customer Support | Premium | USD | — | [1200, 630] | centre (x 102→1817, y 0→1072) |
 | 16 | ThumbnailCreator | thumbnailcreator | Image Generation & Editing | Premium | USD | — | [180, 180] | centre (x 102→1817, y 0→1072) |
@@ -45,7 +45,7 @@
 | 36 | Parliant | parliant | Data & Analytics | Freemium | USD | — | [180, 180] | centre (x 102→1817, y 0→1072) |
 | 37 | ChatCut | chatcut | Video | Premium | USD | — | [180, 180] | centre (x 102→1817, y 0→1072) |
 | 38 | PostPlanify | postplanify | Marketing & SEO | Premium | USD | — | [32, 32] | centre (x 102→1817, y 0→1072) |
-| 39 | GoStudio.ai | gostudio-ai | Image Generation & Editing | Premium | EUR | — | [180, 180] | centre (x 102→1817, y 0→1072) |
+| 39 | GoStudio.ai | gostudio-ai | Image Generation & Editing | Premium | EUR | — | [180, 180] | gauche (x 0→1715, y 0→1072) |
 | 40 | Squirrly SEO | squirrly-seo | Marketing & SEO | Freemium | USD | United Kingdom | [500, 500] | centre sous un bandeau de 135 px (x 210→1709, y 135→1072) |
 | 41 | Easy-Peasy.AI | easy-peasy-ai | Writing & Content | Freemium | USD | — | [180, 180] | centre (x 102→1817, y 0→1072) |
 | 42 | Klu | klu | Coding & Dev Tools | Premium | USD | — | [48, 48] | centre (x 102→1817, y 0→1072) |

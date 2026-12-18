@@ -1,11 +1,11 @@
 # Conversion des prix — Lot F1 du 18 décembre 2026 (70 outils)
 
-- **Source :** BCE eurofxref-daily (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), relevé le 18/12/2026 à 16:50 (CET). Flux daté du **18/12/2026** — taux final du jour du lot.
-- **Taux utilisés :** 1 € = 1.0704 $ (USD) · 1 € = 0.83648 £ (GBP, DescriptionWise) · 1 € = 1.5453 C$ (CAD, Panzoe).
+- **Source :** BCE eurofxref-daily (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), relevé le 18/12/2026 à 17:35 (CET). Flux daté du **18/12/2026** — taux final du jour du lot.
+- **Taux utilisés :** 1 € = 1.0704 $ (USD) · 1 € = 0.83648 £ (GBP, DescriptionWise).
 - **Méthode :** montant officiel ÷ taux BCE, arrondi **à 2 décimales, half-up**, jamais à l’euro entier. Format EN 18.68 € / 1,770.24 €, FR 18,68 € / 1 770,24 €.
-- **€ officiels conservés tels quels (8) :** Chattee, Virvid, GoStudio.ai, PrivaSearch, VoiceAct, Xinity, HowSeen, Qwairy.
+- **€ officiels conservés tels quels (9) :** Panzoe, Chattee, Virvid, GoStudio.ai, PrivaSearch, VoiceAct, Xinity, HowSeen, Qwairy.
 - **Outils 100 % gratuits (2) :** Freefall, Kaeso (Free, 0 €).
-- **Palier seul (0) :** aucun.
+- **Palier seul (1) :** SearchInsight.
 - **Montants ≥ 1 000 € (uniquement dans les champs prix, garde 58) :** NuHQ Connect, Xinity, CueScout, HowSeen, Am I On AI, Evertune, Qwairy.
 - **Zéro promo / crédits offerts / essai à 1 $ :** exclusions appliquées sur TurnCage, Gendia, AskAiRank, Cliptalk, uscale, Mindcase, AthenaHQ et BrandAxis.
 
@@ -25,7 +25,6 @@
 | Eddie AI | USD | 15 $ → 14,01 €, 45 $ → 42,04 €, 120 $ → 112,11 €, 350 $ → 326,98 € |
 | T-Shirt Design AI | USD | 19 $ → 17,75 € |
 | RenderLion | USD | 10 $ → 9,34 €, 20 $ → 18,68 €, 30 $ → 28,03 €, 50 $ → 46,71 €, 80 $ → 74,74 €, 100 $ → 93,42 € |
-| Panzoe | CAD | 9.99 C$ → 6,46 € |
 | Stivio | USD | 19 $ → 17,75 €, 59 $ → 55,12 € |
 | CoSupport AI | USD | 0.5 $ → 0,47 € |
 | ThumbnailCreator | USD | 29 $ → 27,09 €, 49 $ → 45,78 € |
@@ -72,4 +71,3 @@
 | CiteMe | USD | 69 $ → 64,46 €, 149 $ → 139,20 €, 349 $ → 326,05 € |
 | Evertune | USD | 60 $ → 56,05 €, 800 $ → 747,38 €, 3000 $ → 2802,69 € |
 | Rankability | USD | 97 $ → 90,62 €, 297 $ → 277,47 €, 497 $ → 464,31 € |
-| SearchInsight | USD | 59 $ → 55,12 €, 149 $ → 139,20 € |
