@@ -1,0 +1,84 @@
+{
+  "id": "checkly",
+  "name": "Checkly",
+  "url": "https://www.checklyhq.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Synthetic monitoring and Playwright testing-as-code platform with AI root-cause analysis for engineering teams.",
+  "description": "Synthetic monitoring and Playwright testing-as-code platform with AI root-cause analysis for engineering teams.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "testing",
+    "devops",
+    "devtools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Hobby free forever plan at 0 €; billed annually: Starter 22.42 € per month; Team 59.79 € per month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/checkly.png",
+  "image": "/screenshots/checkly.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Active reliability layer for developers and agents",
+    "Monitoring and testing built on Playwright",
+    "Free forever Hobby plan",
+    "Starter from 22.42 € per month billed annually"
+  ],
+  "howToUse": [
+    {
+      "title": "Open checklyhq.com and create a free account.",
+      "description": "Open checklyhq.com and create a free account.",
+      "links": [
+        {
+          "label": "Checkly",
+          "url": "https://www.checklyhq.com/"
+        }
+      ]
+    },
+    {
+      "title": "Set up a browser or API check for your app.",
+      "description": "Set up a browser or API check for your app."
+    },
+    {
+      "title": "Monitor results and get alerts when checks fail.",
+      "description": "Monitor results and get alerts when checks fail."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme de monitoring synthétique et tests Playwright-as-code avec analyse IA des causes racines pour développeurs.",
+  "description_fr": "Plateforme de monitoring synthétique et tests Playwright-as-code avec analyse IA des causes racines pour développeurs.",
+  "features_fr": [
+    "Couche de fiabilité active pour les développeurs et les agents",
+    "Monitoring et tests basés sur Playwright",
+    "Offre Hobby gratuite à vie",
+    "Starter dès 22,42 € par mois en facturation annuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre checklyhq.com et crée un compte gratuit.",
+      "description": "Ouvre checklyhq.com et crée un compte gratuit.",
+      "links": [
+        {
+          "label": "Checkly",
+          "url": "https://www.checklyhq.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure un contrôle navigateur ou API pour ton application.",
+      "description": "Configure un contrôle navigateur ou API pour ton application."
+    },
+    {
+      "title": "Surveille les résultats et reçois des alertes en cas d’échec.",
+      "description": "Surveille les résultats et reçois des alertes en cas d’échec."
+    }
+  ]
+}

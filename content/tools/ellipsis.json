@@ -1,0 +1,84 @@
+{
+  "id": "ellipsis",
+  "name": "Ellipsis",
+  "url": "https://www.ellipsis.dev/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI code review and autonomous bug-fixing agent that reviews pull requests and ships verified patches on GitHub.",
+  "description": "AI code review and autonomous bug-fixing agent that reviews pull requests and ships verified patches on GitHub.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "ai-agents",
+    "code-review",
+    "devtools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. No platform fee on the first 934.23 € per month of usage (pay-as-you-go compute); Managed Enterprise from 4,671.15 € per month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/ellipsis.png",
+  "image": "/screenshots/ellipsis.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Model-agnostic managed agent platform for software teams",
+    "Runs AI agents for code review and development tasks",
+    "No platform fee on the first 934.23 € per month of usage",
+    "Managed Enterprise plans for larger teams"
+  ],
+  "howToUse": [
+    {
+      "title": "Open ellipsis.dev and connect your GitHub repositories.",
+      "description": "Open ellipsis.dev and connect your GitHub repositories.",
+      "links": [
+        {
+          "label": "Ellipsis",
+          "url": "https://www.ellipsis.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Configure the agents for code review or tasks.",
+      "description": "Configure the agents for code review or tasks."
+    },
+    {
+      "title": "Review the agents’ pull requests and feedback.",
+      "description": "Review the agents’ pull requests and feedback."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Agent IA de revue de code et correction de bugs qui analyse les pull requests et propose des correctifs vérifiés sur GitHub.",
+  "description_fr": "Agent IA de revue de code et correction de bugs qui analyse les pull requests et propose des correctifs vérifiés sur GitHub.",
+  "features_fr": [
+    "Plateforme d’agents managés indépendante du modèle pour les équipes logicielles",
+    "Exécute des agents IA pour la revue de code et les tâches de développement",
+    "Pas de frais de plateforme sur les premiers 934,23 € par mois d’utilisation",
+    "Offres Managed Enterprise pour les grandes équipes"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre ellipsis.dev et connecte tes dépôts GitHub.",
+      "description": "Ouvre ellipsis.dev et connecte tes dépôts GitHub.",
+      "links": [
+        {
+          "label": "Ellipsis",
+          "url": "https://www.ellipsis.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Configure les agents pour la revue de code ou les tâches.",
+      "description": "Configure les agents pour la revue de code ou les tâches."
+    },
+    {
+      "title": "Examine les pull requests et les retours des agents.",
+      "description": "Examine les pull requests et les retours des agents."
+    }
+  ]
+}

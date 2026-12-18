@@ -1,0 +1,81 @@
+{
+  "id": "macroscope",
+  "name": "Macroscope",
+  "url": "https://macroscope.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "High-precision AI code review engine benchmarked for high signal-to-noise bug detection on production pull requests.",
+  "description": "High-precision AI code review engine benchmarked for high signal-to-noise bug detection on production pull requests.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "code-review",
+    "devtools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. Usage-based pricing per code review, depending on the depth mode; subscription tiers are available for teams.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/macroscope.png",
+  "image": "/screenshots/macroscope.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "AI code review that helps teams avoid slow reviews",
+    "Adapts review depth to the change being reviewed",
+    "Usage-based pricing per review",
+    "Team subscriptions available"
+  ],
+  "howToUse": [
+    {
+      "title": "Open macroscope.com and connect your GitHub repositories.",
+      "description": "Open macroscope.com and connect your GitHub repositories.",
+      "links": [
+        {
+          "label": "Macroscope",
+          "url": "https://macroscope.com/"
+        }
+      ]
+    },
+    {
+      "title": "Open a pull request to start an AI code review.",
+      "description": "Open a pull request to start an AI code review."
+    },
+    {
+      "title": "Read the findings and fix issues before merging.",
+      "description": "Read the findings and fix issues before merging."
+    }
+  ],
+  "summary_fr": "Moteur de revue de code IA haute précision conçu pour maximiser le ratio signal/bruit sur les pull requests en production.",
+  "description_fr": "Moteur de revue de code IA haute précision conçu pour maximiser le ratio signal/bruit sur les pull requests en production.",
+  "features_fr": [
+    "Revue de code IA qui aide les équipes à éviter les revues lentes",
+    "Adapte la profondeur de la revue au changement examiné",
+    "Tarification à l’usage par revue",
+    "Abonnements équipe disponibles"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre macroscope.com et connecte tes dépôts GitHub.",
+      "description": "Ouvre macroscope.com et connecte tes dépôts GitHub.",
+      "links": [
+        {
+          "label": "Macroscope",
+          "url": "https://macroscope.com/"
+        }
+      ]
+    },
+    {
+      "title": "Ouvre une pull request pour lancer une revue de code IA.",
+      "description": "Ouvre une pull request pour lancer une revue de code IA."
+    },
+    {
+      "title": "Lis les remarques et corrige les problèmes avant de fusionner.",
+      "description": "Lis les remarques et corrige les problèmes avant de fusionner."
+    }
+  ]
+}

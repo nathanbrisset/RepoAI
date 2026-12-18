@@ -1,0 +1,82 @@
+{
+  "id": "portkey",
+  "name": "Portkey",
+  "url": "https://portkey.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI gateway, LLM observability, guardrails, and prompt management platform for production AI applications.",
+  "description": "AI gateway, LLM observability, guardrails, and prompt management platform for production AI applications.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "llm",
+    "observability",
+    "devtools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Free developer tier; paid plans from 56.04 € per month (500K requests).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/portkey.png",
+  "image": "/screenshots/portkey.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "AI gateway for routing requests across LLM providers",
+    "Adds observability and controls for AI apps",
+    "Free developer tier",
+    "Paid plans from 56.04 € per month"
+  ],
+  "howToUse": [
+    {
+      "title": "Open portkey.ai and create a free account.",
+      "description": "Open portkey.ai and create a free account.",
+      "links": [
+        {
+          "label": "Portkey",
+          "url": "https://portkey.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Add your LLM provider keys and create a gateway config.",
+      "description": "Add your LLM provider keys and create a gateway config."
+    },
+    {
+      "title": "Route your app requests through Portkey and monitor usage.",
+      "description": "Route your app requests through Portkey and monitor usage."
+    }
+  ],
+  "summary_fr": "Passerelle IA, observabilité LLM, garde-fous et gestion de prompts pour applications IA en production.",
+  "description_fr": "Passerelle IA, observabilité LLM, garde-fous et gestion de prompts pour applications IA en production.",
+  "features_fr": [
+    "Passerelle IA pour router les requêtes entre fournisseurs de LLM",
+    "Ajoute de l’observabilité et des contrôles pour les applications IA",
+    "Offre développeur gratuite",
+    "Offres payantes dès 56,04 € par mois"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre portkey.ai et crée un compte gratuit.",
+      "description": "Ouvre portkey.ai et crée un compte gratuit.",
+      "links": [
+        {
+          "label": "Portkey",
+          "url": "https://portkey.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute les clés de tes fournisseurs de LLM et crée une configuration de passerelle.",
+      "description": "Ajoute les clés de tes fournisseurs de LLM et crée une configuration de passerelle."
+    },
+    {
+      "title": "Route les requêtes de ton application via Portkey et surveille l’utilisation.",
+      "description": "Route les requêtes de ton application via Portkey et surveille l’utilisation."
+    }
+  ]
+}

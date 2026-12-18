@@ -1,0 +1,82 @@
+{
+  "id": "daytona",
+  "name": "Daytona",
+  "url": "https://www.daytona.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Secure elastic sandbox infrastructure built specifically for running AI-generated code and autonomous coding agents.",
+  "description": "Secure elastic sandbox infrastructure built specifically for running AI-generated code and autonomous coding agents.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "ai-agents",
+    "devtools",
+    "code-execution"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Usage-based pricing with starter usage included: compute vCPU 0.05 € per hour, memory 0.02 € per GiB per hour.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/daytona.png",
+  "image": "/screenshots/daytona.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Secure elastic sandboxes for running AI-generated code",
+    "Built for autonomous coding agents",
+    "Starter usage included",
+    "Compute vCPU at 0.05 € per hour"
+  ],
+  "howToUse": [
+    {
+      "title": "Open daytona.io and create an account.",
+      "description": "Open daytona.io and create an account.",
+      "links": [
+        {
+          "label": "Daytona",
+          "url": "https://www.daytona.io/"
+        }
+      ]
+    },
+    {
+      "title": "Create a sandbox through the dashboard, SDK, or API.",
+      "description": "Create a sandbox through the dashboard, SDK, or API."
+    },
+    {
+      "title": "Run your AI-generated code in the sandbox.",
+      "description": "Run your AI-generated code in the sandbox."
+    }
+  ],
+  "summary_fr": "Infrastructure de sandboxes sécurisés et élastiques conçue pour exécuter du code généré par IA et des agents développeurs.",
+  "description_fr": "Infrastructure de sandboxes sécurisés et élastiques conçue pour exécuter du code généré par IA et des agents développeurs.",
+  "features_fr": [
+    "Sandboxes sécurisés et élastiques pour exécuter du code généré par IA",
+    "Conçu pour les agents de code autonomes",
+    "Usage de départ inclus",
+    "Calcul vCPU à 0,05 € par heure"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre daytona.io et crée un compte.",
+      "description": "Ouvre daytona.io et crée un compte.",
+      "links": [
+        {
+          "label": "Daytona",
+          "url": "https://www.daytona.io/"
+        }
+      ]
+    },
+    {
+      "title": "Crée un sandbox via le tableau de bord, le SDK ou l’API.",
+      "description": "Crée un sandbox via le tableau de bord, le SDK ou l’API."
+    },
+    {
+      "title": "Exécute ton code généré par IA dans le sandbox.",
+      "description": "Exécute ton code généré par IA dans le sandbox."
+    }
+  ]
+}

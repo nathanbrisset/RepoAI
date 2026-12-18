@@ -1,0 +1,82 @@
+{
+  "id": "korbit",
+  "name": "Korbit",
+  "url": "https://www.korbit.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI code review mentor for GitHub, GitLab, and Bitbucket that spots bugs, security flaws, and provides coaching feedback.",
+  "description": "AI code review mentor for GitHub, GitLab, and Bitbucket that spots bugs, security flaws, and provides coaching feedback.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "code-review",
+    "security",
+    "devtools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. Team 11.21 € per user per month billed yearly or 14.01 € per user per month billed monthly; Pro 16.82 € per user per month billed yearly or 22.42 € per user per month billed monthly. 14-day free trial.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/korbit.png",
+  "image": "/screenshots/korbit.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Delivers better code faster with AI-powered code reviews",
+    "Reviews pull requests for quality and security issues",
+    "14-day free trial",
+    "Team from 11.21 € per user per month billed yearly"
+  ],
+  "howToUse": [
+    {
+      "title": "Open korbit.ai and connect your code repository.",
+      "description": "Open korbit.ai and connect your code repository.",
+      "links": [
+        {
+          "label": "Korbit",
+          "url": "https://www.korbit.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Open a pull request to trigger an AI review.",
+      "description": "Open a pull request to trigger an AI review."
+    },
+    {
+      "title": "Read the review comments and apply the suggested fixes.",
+      "description": "Read the review comments and apply the suggested fixes."
+    }
+  ],
+  "summary_fr": "Mentor IA de revue de code pour GitHub, GitLab et Bitbucket détectant bugs, failles de sécurité et axes d’amélioration.",
+  "description_fr": "Mentor IA de revue de code pour GitHub, GitLab et Bitbucket détectant bugs, failles de sécurité et axes d’amélioration.",
+  "features_fr": [
+    "Permet de livrer un meilleur code plus vite grâce aux revues de code par IA",
+    "Examine les pull requests pour repérer les problèmes de qualité et de sécurité",
+    "Essai gratuit de 14 jours",
+    "Team dès 11,21 € par utilisateur et par mois en facturation annuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre korbit.ai et connecte ton dépôt de code.",
+      "description": "Ouvre korbit.ai et connecte ton dépôt de code.",
+      "links": [
+        {
+          "label": "Korbit",
+          "url": "https://www.korbit.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Ouvre une pull request pour déclencher une revue IA.",
+      "description": "Ouvre une pull request pour déclencher une revue IA."
+    },
+    {
+      "title": "Lis les commentaires de revue et applique les corrections suggérées.",
+      "description": "Lis les commentaires de revue et applique les corrections suggérées."
+    }
+  ]
+}
