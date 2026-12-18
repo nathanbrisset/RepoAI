@@ -1,0 +1,82 @@
+{
+  "id": "orgo",
+  "name": "Orgo",
+  "url": "https://www.orgo.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Always-on Linux, Windows, and macOS cloud desktops built for autonomous AI agents with persistent disks.",
+  "description": "Always-on Linux, Windows, and macOS cloud desktops built for autonomous AI agents with persistent disks.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "ai-agents",
+    "infrastructure",
+    "desktop"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. Hourly usage pricing, paid only while running: Small 0.02 € per hour; Medium 0.05 € per hour; Large 0.10 € per hour; XL 0.19 € per hour.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/orgo.png",
+  "image": "/screenshots/orgo.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Runs always-on Linux, Windows and macOS cloud desktops for AI agents",
+    "Keeps persistent disks so agents keep their state",
+    "Four sizes: Small, Medium, Large and XL",
+    "Usage from 0.02 € per hour, paid only while the desktop runs"
+  ],
+  "howToUse": [
+    {
+      "title": "Open orgo.ai and create an account.",
+      "description": "Open orgo.ai and create an account.",
+      "links": [
+        {
+          "label": "Orgo",
+          "url": "https://www.orgo.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Launch a cloud desktop and choose its operating system and size.",
+      "description": "Launch a cloud desktop and choose its operating system and size."
+    },
+    {
+      "title": "Give your AI agent access to the desktop and let it work.",
+      "description": "Give your AI agent access to the desktop and let it work."
+    }
+  ],
+  "summary_fr": "Postes cloud Linux, Windows et macOS toujours actifs conçus pour les agents IA autonomes avec disques persistants.",
+  "description_fr": "Postes cloud Linux, Windows et macOS toujours actifs conçus pour les agents IA autonomes avec disques persistants.",
+  "features_fr": [
+    "Fait tourner des postes cloud Linux, Windows et macOS toujours actifs pour agents IA",
+    "Conserve des disques persistants pour que les agents gardent leur état",
+    "Quatre tailles : Small, Medium, Large et XL",
+    "Usage dès 0,02 € par heure, payé uniquement quand le poste tourne"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre orgo.ai et crée un compte.",
+      "description": "Ouvre orgo.ai et crée un compte.",
+      "links": [
+        {
+          "label": "Orgo",
+          "url": "https://www.orgo.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Lance un poste cloud et choisis son système d’exploitation et sa taille.",
+      "description": "Lance un poste cloud et choisis son système d’exploitation et sa taille."
+    },
+    {
+      "title": "Donne à ton agent IA accès au poste et laisse-le travailler.",
+      "description": "Donne à ton agent IA accès au poste et laisse-le travailler."
+    }
+  ]
+}

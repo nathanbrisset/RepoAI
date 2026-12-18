@@ -1,0 +1,84 @@
+{
+  "id": "alice",
+  "name": "Alice",
+  "url": "https://alice.tech/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI study companion that turns lecture slides, notes, and readings into podcasts, quizzes, flashcards, and explainer videos.",
+  "description": "AI study companion that turns lecture slides, notes, and readings into podcasts, quizzes, flashcards, and explainer videos.",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "education",
+    "study",
+    "flashcards",
+    "podcasts"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. Pro 13 € per month, billed 155 € per year.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/alice.png",
+  "image": "/screenshots/alice.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Turns lecture slides, notes and readings into study material",
+    "Generates podcasts, quizzes, flashcards and explainer videos",
+    "Built for students who want to revise in different formats",
+    "Pro at 13 € per month billed annually"
+  ],
+  "howToUse": [
+    {
+      "title": "Open alice.tech and upload your lecture slides or notes.",
+      "description": "Open alice.tech and upload your lecture slides or notes.",
+      "links": [
+        {
+          "label": "Alice",
+          "url": "https://alice.tech/"
+        }
+      ]
+    },
+    {
+      "title": "Choose a format: podcast, quiz, flashcards or explainer video.",
+      "description": "Choose a format: podcast, quiz, flashcards or explainer video."
+    },
+    {
+      "title": "Revise with the generated material and track what you know.",
+      "description": "Revise with the generated material and track what you know."
+    }
+  ],
+  "hqCountry": "DK",
+  "hqCountrySource": "import",
+  "summary_fr": "Compagnon d’études IA transformant cours, notes et lectures en podcasts, quiz, flashcards et vidéos explicatives.",
+  "description_fr": "Compagnon d’études IA transformant cours, notes et lectures en podcasts, quiz, flashcards et vidéos explicatives.",
+  "features_fr": [
+    "Transforme supports de cours, notes et lectures en matériel de révision",
+    "Génère podcasts, quiz, flashcards et vidéos explicatives",
+    "Conçu pour les étudiants qui veulent réviser sous différents formats",
+    "Pro à 13 € par mois en facturation annuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre alice.tech et importe tes supports de cours ou tes notes.",
+      "description": "Ouvre alice.tech et importe tes supports de cours ou tes notes.",
+      "links": [
+        {
+          "label": "Alice",
+          "url": "https://alice.tech/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis un format : podcast, quiz, flashcards ou vidéo explicative.",
+      "description": "Choisis un format : podcast, quiz, flashcards ou vidéo explicative."
+    },
+    {
+      "title": "Révise avec le matériel généré et suis ce que tu maîtrises.",
+      "description": "Révise avec le matériel généré et suis ce que tu maîtrises."
+    }
+  ]
+}

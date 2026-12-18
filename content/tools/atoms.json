@@ -1,0 +1,82 @@
+{
+  "id": "atoms",
+  "name": "Atoms",
+  "url": "https://atoms.dev/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI full-stack builder and multimodal agent workspace with usage-based pricing for app builds and media generation.",
+  "description": "AI full-stack builder and multimodal agent workspace with usage-based pricing for app builds and media generation.",
+  "categories": [
+    "no-code"
+  ],
+  "tags": [
+    "app-builder",
+    "full-stack",
+    "no-code",
+    "ai-agents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. Usage-based pricing: full-stack builds from 0.04 € per build; video generation from 0.04 € per second.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/atoms.png",
+  "image": "/screenshots/atoms.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Builds full-stack apps and websites from a text prompt",
+    "Offers a multimodal agent workspace with templates",
+    "Also generates media such as videos",
+    "Full-stack builds from 0.04 € per build"
+  ],
+  "howToUse": [
+    {
+      "title": "Open atoms.dev and describe the app you want to build.",
+      "description": "Open atoms.dev and describe the app you want to build.",
+      "links": [
+        {
+          "label": "Atoms",
+          "url": "https://atoms.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Let the agents generate the interface, login and database.",
+      "description": "Let the agents generate the interface, login and database."
+    },
+    {
+      "title": "Refine the result in the chat and publish your app.",
+      "description": "Refine the result in the chat and publish your app."
+    }
+  ],
+  "summary_fr": "Espace IA agentique de développement full-stack et génération multimodale facturé à l’usage par build et par génération.",
+  "description_fr": "Espace IA agentique de développement full-stack et génération multimodale facturé à l’usage par build et par génération.",
+  "features_fr": [
+    "Construit des applications full-stack et des sites à partir d’un prompt",
+    "Propose un espace agentique multimodal avec des modèles",
+    "Génère aussi des médias comme des vidéos",
+    "Builds full-stack dès 0,04 € par build"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre atoms.dev et décris l’application que tu veux construire.",
+      "description": "Ouvre atoms.dev et décris l’application que tu veux construire.",
+      "links": [
+        {
+          "label": "Atoms",
+          "url": "https://atoms.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Laisse les agents générer l’interface, la connexion et la base de données.",
+      "description": "Laisse les agents générer l’interface, la connexion et la base de données."
+    },
+    {
+      "title": "Affine le résultat dans le chat et publie ton application.",
+      "description": "Affine le résultat dans le chat et publie ton application."
+    }
+  ]
+}

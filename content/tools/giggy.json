@@ -1,0 +1,82 @@
+{
+  "id": "giggy",
+  "name": "Giggy",
+  "url": "https://giggy.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI voice platform offering lifelike voiceovers, voice cloning, and audio transcription at usage-based rates.",
+  "description": "AI voice platform offering lifelike voiceovers, voice cloning, and audio transcription at usage-based rates.",
+  "categories": [
+    "voice"
+  ],
+  "tags": [
+    "audio",
+    "voiceover",
+    "voice-cloning",
+    "transcription"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Usage-based pricing: 2,500 free credits to start; batch voice generation from 0.56 € per 1M characters (Fast 0.75 € per 1M characters).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/giggy.png",
+  "image": "/screenshots/giggy.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Generates lifelike AI voiceovers",
+    "Offers voice cloning and audio transcription",
+    "2,500 free credits to get started",
+    "Batch voice generation from 0.56 € per 1M characters"
+  ],
+  "howToUse": [
+    {
+      "title": "Open giggy.ai and create an account to get your free credits.",
+      "description": "Open giggy.ai and create an account to get your free credits.",
+      "links": [
+        {
+          "label": "Giggy",
+          "url": "https://giggy.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Paste your script and pick a voice, or clone your own voice.",
+      "description": "Paste your script and pick a voice, or clone your own voice."
+    },
+    {
+      "title": "Generate the audio and download the voiceover.",
+      "description": "Generate the audio and download the voiceover."
+    }
+  ],
+  "summary_fr": "Plateforme vocale IA proposant voix off réalistes, clonage vocal et transcription audio avec tarification à l’usage.",
+  "description_fr": "Plateforme vocale IA proposant voix off réalistes, clonage vocal et transcription audio avec tarification à l’usage.",
+  "features_fr": [
+    "Génère des voix off IA réalistes",
+    "Propose le clonage vocal et la transcription audio",
+    "2 500 crédits gratuits pour démarrer",
+    "Génération vocale par lots dès 0,56 € par million de caractères"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre giggy.ai et crée un compte pour obtenir tes crédits gratuits.",
+      "description": "Ouvre giggy.ai et crée un compte pour obtenir tes crédits gratuits.",
+      "links": [
+        {
+          "label": "Giggy",
+          "url": "https://giggy.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Colle ton script et choisis une voix, ou clone ta propre voix.",
+      "description": "Colle ton script et choisis une voix, ou clone ta propre voix."
+    },
+    {
+      "title": "Génère l’audio et télécharge la voix off.",
+      "description": "Génère l’audio et télécharge la voix off."
+    }
+  ]
+}
