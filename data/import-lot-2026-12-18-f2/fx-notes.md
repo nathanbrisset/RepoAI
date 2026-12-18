@@ -1,13 +1,13 @@
 # Conversion des prix — Lot F2 du 18 décembre 2026 (70 outils)
 
-- **Source :** BCE eurofxref-daily (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), relevé le 18/12/2026 à 17:30 (CET). Flux daté du **18/12/2026** — taux final du jour du lot.
+- **Source :** BCE eurofxref-daily (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), relevé le 18/12/2026 à 18:43 (CET). Flux daté du **18/12/2026** — taux final du jour du lot.
 - **Taux utilisés :** 1 € = 1.0704 $ (USD) · 1 € = 0.83648 £ (GBP, Taxley).
 - **Méthode :** montant officiel ÷ taux BCE, arrondi **à 2 décimales, half-up**, jamais à l’euro entier. Format EN 18.68 € / 1,770.24 €, FR 18,68 € / 1 770,24 €.
-- **€ officiels conservés tels quels (5) :** Alice, Zoviz, LLM Pulse, Lorka AI, Libertify.
+- **€ officiels conservés tels quels (6) :** Songscription, Alice, Zoviz, LLM Pulse, Lorka AI, Libertify.
 - **Outils 100 % gratuits (3) :** ego lite, Fight Health Insurance, Demand Letter (Free, 0 €).
 - **Palier seul (0) :** aucun.
 - **Montants ≥ 1 000 € (uniquement dans les champs prix, garde 58) :** aucun.
-- **Zéro promo / crédits offerts / essai à 1 $ :** tarifs réguliers retenus pour Plimo, OakGen, VidMage AI, CreatOK, Refont AI, Inkle et Kuberns ; crédits de départ offerts (Palabra.ai) non comptés comme prix.
+- **Zéro promo / crédits offerts / essai à 1 $ :** tarifs réguliers retenus pour Plimo, OakGen, VidMage AI, CreatOK, Refont AI, Inkle et Kuberns ; mentions de crédits de départ offerts retirées des textes (Palabra.ai, Giggy, PolishPhoto, Agentik — delta QA #86).
 
 ## Montants convertis (référence)
 

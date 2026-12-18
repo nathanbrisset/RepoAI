@@ -81,28 +81,28 @@
     "features_en": [
       "Translates speech in real time for live calls, events and streams",
       "Provides speech synthesis for voice agents",
-      "Free credits included when you sign up",
+      "Usage-based pricing with no fixed subscription",
       "Real-time text-to-speech from 0.01 € per 1,000 characters"
     ],
     "features_fr": [
       "Traduit la parole en temps réel pour les appels, événements et directs",
       "Fournit une synthèse vocale pour les agents vocaux",
-      "Crédits gratuits inclus à l’inscription",
+      "Tarification à l’usage, sans abonnement fixe",
       "Synthèse vocale en temps réel dès 0,01 € pour 1 000 caractères"
     ],
     "howTo_en": [
-      "Open palabra.ai and create an account to receive your starter credits.",
+      "Open palabra.ai and create an account.",
       "Choose real-time translation or speech synthesis for your use case.",
       "Connect your call, stream or voice agent and start translating."
     ],
     "howTo_fr": [
-      "Ouvre palabra.ai et crée un compte pour recevoir tes crédits de départ.",
+      "Ouvre palabra.ai et crée un compte.",
       "Choisis la traduction en temps réel ou la synthèse vocale selon ton besoin.",
       "Connecte ton appel, ton direct ou ton agent vocal et lance la traduction."
     ],
-    "pricing_en": "Freemium. Usage-based pricing: free credits are included on sign-up, and real-time text-to-speech starts at 0.01 € per 1,000 characters.",
-    "pricing_fr": "Freemium. Tarification à l’usage : des crédits gratuits sont inclus à l’inscription, et la synthèse vocale en temps réel démarre à 0,01 € pour 1 000 caractères.",
-    "pricing_usd_official": "Official pricing (USD, usage-based): $50 free credits on sign-up; real-time TTS from $0.009 per 1,000 characters. Streaming translation tiers not fully isolated in static HTML.",
+    "pricing_en": "Freemium. Usage-based pricing: real-time text-to-speech starts at 0.01 € per 1,000 characters.",
+    "pricing_fr": "Freemium. Tarification à l’usage : la synthèse vocale en temps réel démarre à 0,01 € pour 1 000 caractères.",
+    "pricing_usd_official": "Official pricing (USD, usage-based): real-time TTS from $0.009 per 1,000 characters. Streaming translation tiers not fully isolated in static HTML.",
     "hqCountry": "United Kingdom",
     "tier_only": false,
     "tags": [
@@ -314,8 +314,8 @@
     "name": "Songscription",
     "category": "Music & Audio",
     "category_note": "Catégorie publique : Music & Audio (CSV : Audio).",
-    "converted_from_usd": true,
-    "official_currency": "USD",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
     "official_url": "https://www.songscription.ai/",
     "official_url_final": "https://www.songscription.ai/",
     "url": "https://www.songscription.ai/",
@@ -330,13 +330,13 @@
       "Converts songs into readable sheet music",
       "Accepts audio files, YouTube or TikTok links, and PDFs",
       "Free plan transcribes the first 30 seconds of each song",
-      "Paid subscriptions unlock longer transcriptions"
+      "Plus from 7.24 € per month billed annually, Pro from 21.75 € per month billed annually"
     ],
     "features_fr": [
       "Convertit des morceaux en partitions lisibles",
       "Accepte les fichiers audio, les liens YouTube ou TikTok et les PDF",
       "L’offre gratuite transcrit les 30 premières secondes de chaque morceau",
-      "Les abonnements payants débloquent des transcriptions plus longues"
+      "Plus dès 7,24 € par mois en facturation annuelle, Pro dès 21,75 € par mois en facturation annuelle"
     ],
     "howTo_en": [
       "Open songscription.ai and upload a song, a link or a PDF.",
@@ -348,8 +348,8 @@
       "Laisse l’outil transcrire la musique en partition.",
       "Relis la partition et exporte-la pour jouer ou partager."
     ],
-    "pricing_en": "Freemium. Free plan at 0 €, which transcribes the first 30 seconds of each song. Paid subscription tiers are also available.",
-    "pricing_fr": "Freemium. Offre gratuite à 0 €, qui transcrit les 30 premières secondes de chaque morceau. Des abonnements payants sont aussi proposés.",
+    "pricing_en": "Freemium. Free plan at 0 €, which transcribes the first 30 seconds of each song. Plus 8.99 € per month billed monthly, or 7.24 € per month billed annually (86.90 € per year). Pro 25.99 € per month billed monthly, or 21.75 € per month billed annually (260.95 € per year).",
+    "pricing_fr": "Freemium. Offre gratuite à 0 €, qui transcrit les 30 premières secondes de chaque morceau. Plus 8,99 € par mois en facturation mensuelle, ou 7,24 € par mois en facturation annuelle (86,90 € par an). Pro 25,99 € par mois en facturation mensuelle, ou 21,75 € par mois en facturation annuelle (260,95 € par an).",
     "pricing_usd_official": "Official pricing (USD): Free $0 (first 30 seconds of each song). Paid subscription tiers require login/JS expansion (exact paid amounts not isolated in static HTML).",
     "hqCountry": "",
     "tier_only": false,
@@ -390,28 +390,28 @@
     "features_en": [
       "Generates lifelike AI voiceovers",
       "Offers voice cloning and audio transcription",
-      "2,500 free credits to get started",
+      "Voice generation billed by usage",
       "Batch voice generation from 0.56 € per 1M characters"
     ],
     "features_fr": [
       "Génère des voix off IA réalistes",
       "Propose le clonage vocal et la transcription audio",
-      "2 500 crédits gratuits pour démarrer",
+      "Génération vocale facturée à l’usage",
       "Génération vocale par lots dès 0,56 € par million de caractères"
     ],
     "howTo_en": [
-      "Open giggy.ai and create an account to get your free credits.",
+      "Open giggy.ai and create an account.",
       "Paste your script and pick a voice, or clone your own voice.",
       "Generate the audio and download the voiceover."
     ],
     "howTo_fr": [
-      "Ouvre giggy.ai et crée un compte pour obtenir tes crédits gratuits.",
+      "Ouvre giggy.ai et crée un compte.",
       "Colle ton script et choisis une voix, ou clone ta propre voix.",
       "Génère l’audio et télécharge la voix off."
     ],
-    "pricing_en": "Freemium. Usage-based pricing: 2,500 free credits to start; batch voice generation from 0.56 € per 1M characters (Fast 0.75 € per 1M characters).",
-    "pricing_fr": "Freemium. Tarification à l’usage : 2 500 crédits gratuits pour démarrer ; génération vocale par lots dès 0,56 € par million de caractères (Fast 0,75 € par million de caractères).",
-    "pricing_usd_official": "Official pricing (USD): 2,500 free credits to start; Batch voice generation from $0.60 per 1M characters (Fast $0.80 per 1M characters). Monthly subscription tiers not fully isolated in static HTML.",
+    "pricing_en": "Freemium. Usage-based pricing: batch voice generation from 0.56 € per 1M characters (Fast 0.75 € per 1M characters).",
+    "pricing_fr": "Freemium. Tarification à l’usage : génération vocale par lots dès 0,56 € par million de caractères (Fast 0,75 € par million de caractères).",
+    "pricing_usd_official": "Official pricing (USD): Batch voice generation from $0.60 per 1M characters (Fast $0.80 per 1M characters). Monthly subscription tiers not fully isolated in static HTML.",
     "hqCountry": "",
     "tier_only": false,
     "tags": [
@@ -595,9 +595,9 @@
       "Donne à ton agent l’adresse de connexion MCP affichée sur le site.",
       "Parcours le catalogue et laisse ton agent appeler les outils dont il a besoin."
     ],
-    "pricing_en": "Freemium. Free plan at 0 € with no card required and access to free tools; a starter credit is added for eligible accounts. Paid tool calls are billed at provider cost from a prepaid balance.",
-    "pricing_fr": "Freemium. Offre gratuite à 0 € sans carte requise et avec accès aux outils gratuits ; un crédit de départ est ajouté pour les comptes éligibles. Les appels d’outils payants sont facturés au coût fournisseur depuis un solde prépayé.",
-    "pricing_usd_official": "Official pricing (USD): Free $0 (no card required, access to free tools; $2 starter credit for eligible accounts); paid tool calls billed at provider cost from a prepaid balance.",
+    "pricing_en": "Freemium. Free plan at 0 € with no card required and access to free tools. Paid tool calls are billed at provider cost from a prepaid balance.",
+    "pricing_fr": "Freemium. Offre gratuite à 0 € sans carte requise et avec accès aux outils gratuits. Les appels d’outils payants sont facturés au coût fournisseur depuis un solde prépayé.",
+    "pricing_usd_official": "Official pricing (USD): Free $0 (no card required, access to free tools); paid tool calls billed at provider cost from a prepaid balance.",
     "hqCountry": "France",
     "tier_only": false,
     "tags": [
@@ -2434,13 +2434,13 @@
     "features_en": [
       "AI photo sharpener and enhancer",
       "Clarifies blurry images, soft text and edges",
-      "Free starter credits to try it",
+      "Free plan available before buying credit packs",
       "One-time packs from 4.66 €"
     ],
     "features_fr": [
       "Outil IA pour améliorer la netteté des photos",
       "Rend nets les clichés flous, les textes doux et les contours",
-      "Crédits de départ gratuits pour l’essayer",
+      "Offre gratuite disponible avant d’acheter des packs de crédits",
       "Packs ponctuels dès 4,66 €"
     ],
     "howTo_en": [
@@ -2453,9 +2453,9 @@
       "Laisse l’IA améliorer la netteté de l’image.",
       "Compare avant et après, puis télécharge le résultat."
     ],
-    "pricing_en": "Freemium. Free starter credits (about 5). One-time credit packs, no subscription: 4.66 €, 9.33 € and 28.02 €.",
-    "pricing_fr": "Freemium. Crédits de départ gratuits (environ 5). Packs de crédits ponctuels, sans abonnement : 4,66 €, 9,33 € et 28,02 €.",
-    "pricing_usd_official": "Official pricing (USD, one-time credit packs, no subscription): Free (~5 starter credits); paid packs $4.99, $9.99, and $29.99.",
+    "pricing_en": "Freemium. One-time credit packs, no subscription: 4.66 €, 9.33 € and 28.02 €.",
+    "pricing_fr": "Freemium. Packs de crédits ponctuels, sans abonnement : 4,66 €, 9,33 € et 28,02 €.",
+    "pricing_usd_official": "Official pricing (USD, one-time credit packs, no subscription): Free plan; paid packs $4.99, $9.99, and $29.99.",
     "hqCountry": "",
     "tier_only": false,
     "tags": [
