@@ -1,0 +1,82 @@
+{
+  "id": "sonarqube",
+  "name": "SonarQube",
+  "url": "https://www.sonarsource.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Code quality and security platform featuring Gitar AI Code Review for automated pull request analysis and fixes.",
+  "description": "Code quality and security platform featuring Gitar AI Code Review for automated pull request analysis and fixes.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "devtools",
+    "code-review",
+    "security"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. Team and Cloud plans start at 31.76 € per month billed monthly; enterprise tiers are available on custom quote.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/sonarqube.png",
+  "image": "/screenshots/sonarqube.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Combines static code analysis with Gitar AI Code Review for pull requests",
+    "Detects security vulnerabilities, bugs, and maintainability issues",
+    "Suggests automated fixes directly inside your review workflow",
+    "Team and Cloud plans from 31.76 € per month billed monthly"
+  ],
+  "howToUse": [
+    {
+      "title": "Open sonarsource.com and set up a SonarQube Cloud workspace.",
+      "description": "Open sonarsource.com and set up a SonarQube Cloud workspace.",
+      "links": [
+        {
+          "label": "SonarQube",
+          "url": "https://www.sonarsource.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your repositories to scan code quality and security.",
+      "description": "Connect your repositories to scan code quality and security."
+    },
+    {
+      "title": "Review automated findings and apply suggested fixes on pull requests.",
+      "description": "Review automated findings and apply suggested fixes on pull requests."
+    }
+  ],
+  "summary_fr": "Plateforme de qualité et sécurité du code intégrant Gitar AI Code Review pour analyser et corriger automatiquement les pull requests.",
+  "description_fr": "Plateforme de qualité et sécurité du code intégrant Gitar AI Code Review pour analyser et corriger automatiquement les pull requests.",
+  "features_fr": [
+    "Associe analyse statique et Gitar AI Code Review pour tes pull requests",
+    "Détecte les failles de sécurité, bugs et dettes de maintenabilité",
+    "Propose des correctifs automatisés directement dans ton flux de revue",
+    "Offres Team et Cloud dès 31,76 € par mois en facturation mensuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre sonarsource.com et crée un espace SonarQube Cloud.",
+      "description": "Ouvre sonarsource.com et crée un espace SonarQube Cloud.",
+      "links": [
+        {
+          "label": "SonarQube",
+          "url": "https://www.sonarsource.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes dépôts pour analyser la qualité et la sécurité du code.",
+      "description": "Connecte tes dépôts pour analyser la qualité et la sécurité du code."
+    },
+    {
+      "title": "Examine les alertes automatiques et applique les correctifs sur tes PR.",
+      "description": "Examine les alertes automatiques et applique les correctifs sur tes PR."
+    }
+  ]
+}

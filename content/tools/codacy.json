@@ -1,0 +1,82 @@
+{
+  "id": "codacy",
+  "name": "Codacy",
+  "url": "https://www.codacy.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Code quality, security, and AI coding governance platform with IDE plugins and automated agent fixes.",
+  "description": "Code quality, security, and AI coding governance platform with IDE plugins and automated agent fixes.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "devtools",
+    "code-review",
+    "security"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium. Free forever plan at 0 € per developer per month (IDE plugin and local analysis); paid plans start at 16.82 € per developer per month billed monthly.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/codacy.png",
+  "image": "/screenshots/codacy.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Monitors code quality, security rules, and AI coding governance",
+    "Provides IDE plugins with local checks and automated agent fixes",
+    "Free forever plan at 0 € per developer per month",
+    "Paid plans from 16.82 € per developer per month billed monthly"
+  ],
+  "howToUse": [
+    {
+      "title": "Open codacy.com and install the IDE plugin on the free plan.",
+      "description": "Open codacy.com and install the IDE plugin on the free plan.",
+      "links": [
+        {
+          "label": "Codacy",
+          "url": "https://www.codacy.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your repositories and choose your quality and security rules.",
+      "description": "Connect your repositories and choose your quality and security rules."
+    },
+    {
+      "title": "Track issues on every commit and apply automated fixes.",
+      "description": "Track issues on every commit and apply automated fixes."
+    }
+  ],
+  "summary_fr": "Plateforme de gouvernance qualité, sécurité et code IA dotée de plugins IDE et de corrections automatisées par agents.",
+  "description_fr": "Plateforme de gouvernance qualité, sécurité et code IA dotée de plugins IDE et de corrections automatisées par agents.",
+  "features_fr": [
+    "Contrôle la qualité du code, la sécurité et la gouvernance du code IA",
+    "Fournit des plugins IDE avec analyse locale et correctifs automatisés",
+    "Offre gratuite à vie à 0 € par développeur et par mois",
+    "Offres payantes dès 16,82 € par développeur et par mois en facturation mensuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre codacy.com et installe le plugin IDE avec l’offre gratuite.",
+      "description": "Ouvre codacy.com et installe le plugin IDE avec l’offre gratuite.",
+      "links": [
+        {
+          "label": "Codacy",
+          "url": "https://www.codacy.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes dépôts et choisis tes règles de qualité et de sécurité.",
+      "description": "Connecte tes dépôts et choisis tes règles de qualité et de sécurité."
+    },
+    {
+      "title": "Suis les alertes à chaque commit et applique les correctifs.",
+      "description": "Suis les alertes à chaque commit et applique les correctifs."
+    }
+  ]
+}

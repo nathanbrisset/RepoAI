@@ -1,0 +1,82 @@
+{
+  "id": "lightdash",
+  "name": "Lightdash",
+  "url": "https://www.lightdash.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Governed AI analytics and BI layer connecting dbt semantic models to dashboards, embedded analytics, and AI agents.",
+  "description": "Governed AI analytics and BI layer connecting dbt semantic models to dashboards, embedded analytics, and AI agents.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "analytics",
+    "bi",
+    "sql",
+    "ai-agents"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. Cloud and Managed plans start from 2,802.69 € per month billed monthly (no per-seat pricing, includes AI credits); Embedding add-on is pay-as-you-go (0.05 € per load after 1,000 free) or 738.04 € per month billed monthly.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/lightdash.png",
+  "image": "/screenshots/lightdash.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Connects dbt semantic models to governed dashboards and AI analytics agents",
+    "No per-seat pricing on Cloud and Managed plans",
+    "Optional embedded analytics add-on for customer-facing products",
+    "Embedding add-on at 738.04 € per month or 0.05 € per load"
+  ],
+  "howToUse": [
+    {
+      "title": "Open lightdash.com and connect your dbt project and warehouse.",
+      "description": "Open lightdash.com and connect your dbt project and warehouse.",
+      "links": [
+        {
+          "label": "Lightdash",
+          "url": "https://www.lightdash.com/"
+        }
+      ]
+    },
+    {
+      "title": "Expose governed metrics to dashboards and AI agents.",
+      "description": "Expose governed metrics to dashboards and AI agents."
+    },
+    {
+      "title": "Share live charts across your team or embed them in your app.",
+      "description": "Share live charts across your team or embed them in your app."
+    }
+  ],
+  "summary_fr": "Couche BI et d’analytics IA gouvernée reliant les modèles sémantiques dbt aux tableaux de bord, analytique embarquée et agents IA.",
+  "description_fr": "Couche BI et d’analytics IA gouvernée reliant les modèles sémantiques dbt aux tableaux de bord, analytique embarquée et agents IA.",
+  "features_fr": [
+    "Relie tes modèles sémantiques dbt à des tableaux gouvernés et agents IA d’analyse",
+    "Aucun tarif par utilisateur sur les offres Cloud et Managed",
+    "Module d’analyse embarquée en option pour tes produits clients",
+    "Option Embedding à 738,04 € par mois ou 0,05 € par chargement"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre lightdash.com et connecte ton projet dbt et ton entrepôt.",
+      "description": "Ouvre lightdash.com et connecte ton projet dbt et ton entrepôt.",
+      "links": [
+        {
+          "label": "Lightdash",
+          "url": "https://www.lightdash.com/"
+        }
+      ]
+    },
+    {
+      "title": "Expose tes métriques gouvernées dans des tableaux et agents IA.",
+      "description": "Expose tes métriques gouvernées dans des tableaux et agents IA."
+    },
+    {
+      "title": "Partage les graphiques à ton équipe ou intègre-les dans ton produit.",
+      "description": "Partage les graphiques à ton équipe ou intègre-les dans ton produit."
+    }
+  ]
+}

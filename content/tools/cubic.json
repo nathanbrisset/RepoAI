@@ -1,0 +1,81 @@
+{
+  "id": "cubic",
+  "name": "Cubic",
+  "url": "https://www.cubic.dev/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI code review platform engineered to detect subtle bugs and architectural issues across complex repositories.",
+  "description": "AI code review platform engineered to detect subtle bugs and architectural issues across complex repositories.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "devtools",
+    "code-review"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Premium. 7-day free trial. Annual billing: Team 28.03 € per developer per month; Pro 73.80 € per developer per month; Max tier also available.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/cubic.png",
+  "image": "/screenshots/cubic.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Reviews pull requests across complex repositories to catch subtle bugs",
+    "Flags architectural issues before code reaches production",
+    "Includes a 7-day free trial with Team, Pro, and Max plans",
+    "Team from 28.03 € per developer per month billed annually"
+  ],
+  "howToUse": [
+    {
+      "title": "Open cubic.dev and start the 7-day free trial.",
+      "description": "Open cubic.dev and start the 7-day free trial.",
+      "links": [
+        {
+          "label": "Cubic",
+          "url": "https://www.cubic.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your Git repositories to enable automated PR reviews.",
+      "description": "Connect your Git repositories to enable automated PR reviews."
+    },
+    {
+      "title": "Review inline bug findings and merge cleaner code.",
+      "description": "Review inline bug findings and merge cleaner code."
+    }
+  ],
+  "summary_fr": "Plateforme de revue de code IA conçue pour détecter les bugs subtils et problèmes d’architecture sur des dépôts complexes.",
+  "description_fr": "Plateforme de revue de code IA conçue pour détecter les bugs subtils et problèmes d’architecture sur des dépôts complexes.",
+  "features_fr": [
+    "Analyse les pull requests sur des dépôts complexes pour repérer les bugs subtils",
+    "Signale les problèmes d’architecture avant la mise en production",
+    "Inclut un essai gratuit de 7 jours avec les offres Team, Pro et Max",
+    "Offre Team dès 28,03 € par développeur et par mois en facturation annuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre cubic.dev et démarre l’essai gratuit de 7 jours.",
+      "description": "Ouvre cubic.dev et démarre l’essai gratuit de 7 jours.",
+      "links": [
+        {
+          "label": "Cubic",
+          "url": "https://www.cubic.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes dépôts Git pour activer les revues automatiques de PR.",
+      "description": "Connecte tes dépôts Git pour activer les revues automatiques de PR."
+    },
+    {
+      "title": "Consulte les alertes dans le code et fusionne plus sereinement.",
+      "description": "Consulte les alertes dans le code et fusionne plus sereinement."
+    }
+  ]
+}
