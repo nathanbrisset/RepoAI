@@ -26,7 +26,7 @@
 | 17 | Hevo Data | hevo-data | Data & Analytics | Premium | USD | — | 512x512 (svg) | pleine largeur (1920×1072→1440×900) |
 | 18 | dbt Cloud | dbt-cloud | Data & Analytics | Freemium | USD | — | 180x180 (png) | pleine largeur (1920×1072→1440×900) |
 | 19 | Supermetrics | supermetrics | Data & Analytics | Premium | EUR | — | 512x512 (png) | pleine largeur (1920×1072→1440×900) |
-| 20 | Coupler.io | coupler-io | Data & Analytics | Premium | USD | — | 512x512 (svg) | pleine largeur (1920×1072→1440×900) |
+| 20 | Coupler.io | coupler-io | Data & Analytics | Freemium | USD | — | 512x512 (svg) | pleine largeur (1920×1072→1440×900) |
 | 21 | Funnel.io | funnel-io | Data & Analytics | Premium | EUR | Sweden | 120x120 (png) | centre (x 102→1817, y 0→1072) |
 | 22 | Klipfolio | klipfolio | Data & Analytics | Premium | USD | Canada | 512x512 (png) | centre (x 102→1817, y 0→1072) |
 | 23 | Geckoboard | geckoboard | Data & Analytics | Premium | USD | United Kingdom | 180x180 (png) | pleine largeur (1920×1072→1440×900) |
@@ -39,13 +39,13 @@
 | 30 | Onshape | onshape | Design & UI | Freemium | USD | United States | 180x180 (png) | pleine largeur (1920×1072→1440×900) |
 | 31 | RoomSketcher | roomsketcher | Design & UI | Freemium | USD | — | 180x180 (png) | pleine largeur (1920×1072→1440×900) |
 | 32 | Marq | marq | Design & UI | Freemium | USD | — | 26x22 (png) | pleine largeur (1920×1072→1440×900) |
-| 33 | Teachable | teachable | Education & Learning | Freemium | USD | — | 256x256 (png) | pleine largeur (1920×1072→1440×900) |
+| 33 | Teachable | teachable | Education & Learning | Premium | USD | — | 256x256 (png) | pleine largeur (1920×1072→1440×900) |
 | 34 | Thinkific | thinkific | Education & Learning | Premium | EUR | — | 175x162 (png) | pleine largeur (1920×1072→1440×900) |
 | 35 | Kajabi | kajabi | Education & Learning | Premium | USD | — | 256x256 (png) | pleine largeur (1920×1072→1440×900) |
 | 36 | Podia | podia | Education & Learning | Premium | USD | — | 48x48 (png) | pleine largeur (1920×1072→1440×900) |
 | 37 | Mighty Networks | mighty-networks | Education & Learning | Premium | USD | United States | 512x512 (svg) | centre (x 102→1817, y 0→1072) |
-| 38 | Circle | circle | Education & Learning | Freemium | USD | — | 192x192 (png) | centre (x 102→1817, y 0→1072) |
-| 39 | TalentLMS | talentlms | Education & Learning | Freemium | USD | United Kingdom | 512x512 (svg) | centre (x 102→1817, y 0→1072) |
+| 38 | Circle | circle | Education & Learning | Premium | USD | — | 192x192 (png) | centre (x 102→1817, y 0→1072) |
+| 39 | TalentLMS | talentlms | Education & Learning | Freemium | USD | United Kingdom | 512x512 (svg) | gauche (x 0→1715, y 0→1072) |
 | 40 | Slido | slido | Education & Learning | Freemium | EUR | Slovakia | 152x152 (png) | centre (x 102→1817, y 0→1072) |
 | 41 | Nearpod | nearpod | Education & Learning | Freemium | USD | — | 152x152 (png) | pleine largeur (1920×1072→1440×900) |
 | 42 | Kami | kami | Education & Learning | Freemium | USD | — | 180x180 (png) | centre (x 102→1817, y 0→1072) |
@@ -77,3 +77,17 @@
 | 68 | WeVideo | wevideo | Video | Premium | USD | United States | 834x835 (webp) | pleine largeur (1920×1072→1440×900) |
 | 69 | Promo.com | promo-com | Video | Premium | EUR | — | 180x180 (webp) | pleine largeur (1920×1072→1440×900) |
 | 70 | Rotato | rotato | Video | Premium | USD | Switzerland | 48x48 (ico) | pleine largeur (1920×1072→1440×900) |
+
+## Delta QA #91 (30/12/2026)
+
+- B1–B22 : tarifs et facturation corrigés en EN/FR sur 32 fiches (voir fx-notes.md).
+- M1 : `screenshots/talentlms.webp` refaite, H1 du hero visible (« Intelligent by design. Simple by nature. Powerful at scale. »), recadrage gauche.
+- M2 : `logos/amadeus-code.png` remplacé par la variante sombre officielle (noir sur fond transparent), lisible sur fond clair.
+- M3 : `shapr3d`, paliers Solo / Studio en EN et FR.
+- M4 (tags FR) : non touché.
+
+## Delta QA #91 v2 (30/12/2026)
+
+- `amadeus-code` : paliers renommés Creator Studio et Business en EN et FR, montants et facturation inchangés.
+- `podbean` : vérifié sur la page officielle, sans modification (Unlimited Audio, Unlimited Plus, Network, Business).
+- Libellés conservés : Teachable et Circle en Premium, Coupler.io en Freemium.

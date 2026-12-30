@@ -4,8 +4,8 @@
 - **Taux utilisés :** 1 € = 1.0704 $ (USD, 64 outils) · 1 € = 0.83648 £ (GBP, non utilisé dans ce lot) · 1 € = 1.5453 C$ (CAD, non utilisé dans ce lot).
 - **Méthode :** montant officiel ÷ taux BCE, arrondi **à 2 décimales, half-up**, jamais à l’euro entier. Format EN 18.68 € / 1,770.24 €, FR 18,68 € / 1 770,24 €.
 - **€ officiels conservés tels quels (6) :** Supermetrics, Funnel.io, Thinkific, Slido, Filestage, Promo.com (grilles officielles en € vérifiées directement sur leurs pages tarifs le 18/12/2026 ; aucun autre site du lot n’expose de sélecteur EUR fixe officiel).
-- **Outils 100 % gratuits (0) :** aucun (36 Freemium, 34 Premium).
-- **Palier seul (0) :** aucun.
+- **Outils 100 % gratuits (0) :** aucun (36 Freemium, 34 Premium ; après delta QA #91 : 35 Freemium, 35 Premium).
+- **Palier seul (1) :** Fivetran (delta QA #91, tarification purement à l'usage).
 - **Montants ≥ 1 000 € (uniquement dans les champs prix, garde 58) :** Grafana, Onshape, Proposify, Promo.com.
 - **Zéro promo / crédits offerts :** aucune offre promotionnelle, remise annuelle chiffrée ou mention de crédits gratuits de départ dans les textes EN/FR ni dans les captures (bandeaux promo retirés sur Klangio, Teachable, Deel et Klipfolio).
 
@@ -13,67 +13,71 @@
 
 | Outil | Devise | Conversions |
 |---|---|---|
-| Buzzsprout | USD | 15 $ → 14,01 €, 25 $ → 23,36 €, 30 $ → 28,03 € |
-| Podbean | USD | 12 $ → 11,21 €, 29 $ → 27,09 €, 79 $ → 73,80 € |
-| Amadeus Code | USD | 7.99 $ → 7,46 €, 23.99 $ → 22,41 €, 95.9 $ → 89,59 €, 287.88 $ → 268,95 € |
-| Klangio | USD | 4.99 $ → 4,66 €, 19.99 $ → 18,68 €, 99.99 $ → 93,41 € |
+| Buzzsprout | USD | corrigé (delta QA #91) : Official pricing (USD): Free plan $0; paid hosting plans $15/month, $25/month, and $30/month when billed annually (Cohost AI add-on available). → EN : Free plan (0 €); paid hosting plans at 14.01 €/month, 23.36 €/month, and 28.03 €/month billed annually (optional Cohost AI add-on available). |
+| Podbean | USD | corrigé (delta QA #91) : Official pricing (USD): Free basic plan; Unlimited Audio $12/month yearly ($17 monthly); Unlimited Plus $29 yearly ($39 monthly); Network $79 yearly ($99 monthly); Business $99 yearly ($129 monthly). → EN : Free basic plan (0 €); Unlimited Audio 11.21 €/month billed annually (15.88 €/month billed monthly); Unlimited Plus 27.09 €/month billed annually (36.43 €/month billed monthly); Network 73.80 €/month billed annually (92.49 €/month billed monthly); Business 92.49 €/month billed annually (120.52 €/month billed monthly). |
+| Amadeus Code | USD | corrigé (delta QA #91) : Official pricing (USD): Free $0; Creator Studio $7.99/month annual billing ($95.90/year; $9.99 monthly billing); Business $23.99/month annual billing ($287.88/year; $29.99 monthly billing). → EN : Free plan (0 €); Creator Studio 7.46 €/month billed annually (89.59 €/year; 9.33 €/month billed monthly); Business 22.41 €/month billed annually (268.95 €/year; 28.02 €/month billed monthly). |
+| Klangio | USD | corrigé (delta QA #91) : Official pricing (USD): Free demo transcriptions; single transcription $4.99 (one-time purchase); Transcription Studio Pro $19.99/month or $99.99/year. → EN : Free demo transcriptions (0 €); single transcription 4.66 € (one-time purchase); Transcription Studio Pro 18.68 €/month billed monthly or 93.41 €/year billed annually. |
 | ReadSpeaker | USD | 9 $ → 8,41 € |
 | Datadog | USD | 20 $ → 18,68 €, 35 $ → 32,70 € |
 | Grafana | USD | 19 $ → 17,75 €, 25000 $ → 23355,75 € |
 | Incident.io | USD | 15 $ → 14,01 €, 19 $ → 17,75 €, 25 $ → 23,36 € |
 | Rootly | USD | 20 $ → 18,68 €, 50 $ → 46,71 € |
 | Insomnia | USD | 10 $ → 9,34 €, 12 $ → 11,21 €, 45 $ → 42,04 € |
-| Speakeasy | USD | 20 $ → 18,68 € |
+| Speakeasy | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): pay as you go, no platform fee: $0.35 per million tokens of agent session storage, $0.99 per million tokens scanned for risk, $20 per GiB of MCP gateway egress; Enterprise custom. → EN : Free trial available; pay-as-you-go usage-based pricing with no platform fee: 0.33 € per million tokens of agent session storage, 0.92 € per million tokens scanned for risk, and 18.68 € per GiB of MCP gateway egress; Enterprise custom pricing. |
 | Render | USD | 25 $ → 23,36 €, 100 $ → 93,42 €, 499 $ → 466,18 € |
 | Neon | USD | 0.1 $ → 0,09 €, 0.35 $ → 0,33 €, 16 $ → 14,95 € |
 | Convex | USD | 25 $ → 23,36 € |
-| Fivetran | USD | 15.88 $ → 14,84 €, 22.06 $ → 20,61 € |
+| Fivetran | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Free plan $0 (up to 500K MAR); usage-based paid plans (simulator examples not used). → EN : Free plan (0 €, up to 500K monthly active rows); free trial available; usage-based paid plans priced by monthly active rows and plan tier. |
 | Airbyte | USD | 20 $ → 18,68 €, 189 $ → 176,57 €, 449 $ → 419,47 €, 999 $ → 933,30 € |
 | Hevo Data | USD | 265 $ → 247,57 €, 299 $ → 279,33 €, 750 $ → 700,67 €, 849 $ → 793,16 € |
 | dbt Cloud | USD | 0.09 $ → 0,08 €, 100 $ → 93,42 € |
-| Coupler.io | USD | 24 $ → 22,42 €, 32 $ → 29,90 €, 132 $ → 123,32 €, 259 $ → 241,97 € |
-| Klipfolio | USD | 120 $ → 112,11 €, 140 $ → 130,79 €, 190 $ → 177,50 €, 220 $ → 205,53 €, 310 $ → 289,61 € |
-| Geckoboard | USD | 20 $ → 18,68 €, 24 $ → 22,42 €, 79 $ → 73,80 €, 319 $ → 298,02 € |
-| Sketch | USD | 12 $ → 11,21 €, 24 $ → 22,42 €, 44 $ → 41,11 €, 120 $ → 112,11 € |
+| Coupler.io | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Free $0 after trial; Starter $24/month billed annually ($32 monthly); Active $99 billed annually ($132 monthly); Pro $199 billed annually ($259 monthly). → EN : Free plan (0 €) after trial; free trial available; Starter 22.42 €/month billed annually (29.90 €/month billed monthly); Active 92.49 €/month billed annually (123.32 €/month billed monthly); Pro 185.91 €/month billed annually (241.97 €/month billed monthly). |
+| Klipfolio | USD | corrigé (delta QA #91) : Official pricing (USD): Base $120/month billed annually ($140 monthly); Grow $190 billed annually ($220 monthly); Team $310 billed annually ($350 monthly). → EN : Base 112.11 €/month billed annually (130.79 €/month billed monthly); Grow 177.50 €/month billed annually (205.53 €/month billed monthly); Team 289.61 €/month billed annually (326.98 €/month billed monthly). |
+| Geckoboard | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Essentials from $79/month billed annually; Performance from $319/month billed annually; Enterprise custom. ($20/$24 per extra are add-ons, not plans.) → EN : Free trial available; Essentials from 73.80 €/month billed annually; Performance from 298.02 €/month billed annually; custom Enterprise plan. |
+| Sketch | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Standard $12, Professional $24, Enterprise $44 per editor/month, billed yearly; Mac-only license $120 per seat (one-time, one year of updates). → EN : Free trial available; Standard 11.21 €/editor/month billed annually; Professional 22.42 €/editor/month billed annually; Enterprise 41.11 €/editor/month billed annually; Mac-only license 112.11 € per seat (one-time payment, includes one year of updates). |
 | Zeplin | USD | 13 $ → 12,14 €, 35 $ → 32,70 €, 90 $ → 84,08 € |
-| Zeroheight | USD | 49 $ → 45,78 €, 59 $ → 55,12 € |
+| Zeroheight | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Free plan $0; Starter $49/editor/month billed yearly ($588/year) or $59/editor/month billed monthly. → EN : Free plan (0 €); free trial available; Starter 45.78 €/editor/month billed annually (549.33 €/editor/year) or 55.12 €/editor/month billed monthly. |
 | Supernova | USD | 199 $ → 185,91 € |
 | Vectary | USD | 25 $ → 23,36 € |
-| Shapr3D | USD | 16.67 $ → 15,57 €, 37.5 $ → 35,03 €, 199.99 $ → 186,84 €, 449.99 $ → 420,39 € |
+| Shapr3D | USD | corrigé (delta QA #91) : Official pricing (USD): Free $0/month; Solo $16.67/month ($199.99/year) billed annually; Studio $37.50/month per editor ($449.99/year) billed annually. → EN : Free plan (0 €/month); Solo 15.57 €/month billed annually (186.84 €/year); Studio 35.03 €/month per editor billed annually (420.39 €/year). |
 | Onshape | USD | 1500 $ → 1401,35 €, 2500 $ → 2335,58 € |
 | RoomSketcher | USD | 12 $ → 11,21 €, 24 $ → 22,42 €, 70 $ → 65,40 €, 144 $ → 134,53 € |
 | Marq | USD | 15 $ → 14,01 €, 20 $ → 18,68 €, 120 $ → 112,11 € |
-| Teachable | USD | 39 $ → 36,43 €, 89 $ → 83,15 € |
-| Kajabi | USD | 10 $ → 9,34 €, 50 $ → 46,71 €, 179 $ → 167,23 € |
-| Podia | USD | 42 $ → 39,24 €, 84 $ → 78,48 €, 504 $ → 470,85 € |
-| Mighty Networks | USD | 79 $ → 73,80 €, 209 $ → 195,25 €, 419 $ → 391,44 € |
-| Circle | USD | 89 $ → 83,15 €, 199 $ → 185,91 €, 419 $ → 391,44 € |
-| TalentLMS | USD | 119 $ → 111,17 €, 229 $ → 213,94 €, 449 $ → 419,47 € |
+| Teachable | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Starter $29/month billed annually ($39 monthly); Builder $69 billed annually ($89 monthly); Growth $139 billed annually ($189 monthly). → EN : Free trial available; Starter 27.09 €/month billed annually (36.43 €/month billed monthly); Builder 64.46 €/month billed annually (83.15 €/month billed monthly); Growth 129.86 €/month billed annually (176.57 €/month billed monthly). |
+| Kajabi | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Basic $143/month billed annually ($179 monthly); Growth $199 billed annually ($249 monthly); Pro $399 billed annually ($499 monthly). → EN : Free trial available; Basic 133.59 €/month billed annually (167.23 €/month billed monthly); Growth 185.91 €/month billed annually (232.62 €/month billed monthly); Pro 372.76 €/month billed annually (466.18 €/month billed monthly). |
+| Podia | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Mover $42/month billed annually ($504/year; $49 monthly); Shaker $84/month billed annually ($1,008/year; $99 monthly). → EN : Free trial available; Mover 39.24 €/month billed annually (470.85 €/year; 45.78 €/month billed monthly); Shaker 78.48 €/month billed annually (941.70 €/year; 92.49 €/month billed monthly). |
+| Mighty Networks | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Starter $79/month, Momentum $209/month, Path to Pro $419/month, all billed annually. → EN : Free trial available; Starter 73.80 €/month billed annually; Momentum 195.25 €/month billed annually; Path to Pro 391.44 €/month billed annually. |
+| Circle | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Professional $89/month, Business $199/month, Scale $419/month, prices based on annual billing. → EN : Free trial available; Professional 83.15 €/month billed annually; Business 185.91 €/month billed annually; Scale 391.44 €/month billed annually. |
+| TalentLMS | USD | corrigé (delta QA #91) : Official pricing (USD): Free plan $0; Core $119/month, Grow $229/month, Pro $449/month, billed yearly. → EN : Free plan (0 €); Core 111.17 €/month billed annually; Grow 213.94 €/month billed annually; Pro 419.47 €/month billed annually. |
 | Nearpod | USD | 159 $ → 148,54 €, 397 $ → 370,89 € |
 | Kami | USD | 12 $ → 11,21 €, 25 $ → 23,36 €, 85 $ → 79,41 €, 149 $ → 139,20 € |
 | Cloudinary | USD | 89 $ → 83,15 €, 99 $ → 92,49 €, 249 $ → 232,62 € |
-| Imgix | USD | 0.21 $ → 0,20 €, 0.25 $ → 0,23 €, 25 $ → 23,36 €, 250 $ → 233,56 € |
-| Uploadcare | USD | 66 $ → 61,66 €, 79 $ → 73,80 €, 166 $ → 155,08 € |
+| Imgix | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Starter $25/mo ($250/yr annual); Basic $75/mo ($750/yr annual). → EN : Free trial available; Starter 23.36 €/month billed monthly (233.56 €/year billed annually); Basic 70.07 €/month billed monthly (700.67 €/year billed annually). |
+| Uploadcare | USD | corrigé (delta QA #91) : Official pricing (USD): Free tier $0; Pro $66/month yearly ($79 monthly); Business $166/month yearly ($199 monthly). → EN : Free tier (0 €); Pro 61.66 €/month billed annually (73.80 €/month billed monthly); Business 155.08 €/month billed annually (185.91 €/month billed monthly). |
 | Filestack | USD | 69 $ → 64,46 €, 199 $ → 185,91 € |
-| Abyssale | USD | 12 $ → 11,21 €, 15 $ → 14,01 € |
-| Artboard Studio | USD | 9 $ → 8,41 €, 19 $ → 17,75 €, 129 $ → 120,52 € |
-| Pixieset | USD | 8 $ → 7,47 €, 10 $ → 9,34 €, 16 $ → 14,95 € |
+| Abyssale | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Start $12/seat/month billed annually ($15 monthly); Pro $36 billed annually ($45 monthly); Suite $60 billed annually ($75 monthly). → EN : Free trial available; Start 11.21 €/seat/month billed annually (14.01 €/seat/month billed monthly); Pro 33.63 €/seat/month billed annually (42.04 €/seat/month billed monthly); Suite 56.05 €/seat/month billed annually (70.07 €/seat/month billed monthly). |
+| Artboard Studio | USD | corrigé (delta QA #91) : Official pricing (USD): Lite $9/month billed annually; Pro $19/month billed annually; Lifetime Mockup $129 one-time. → EN : Lite 8.41 €/month billed annually; Pro 17.75 €/month billed annually; Lifetime Mockup 120.52 € (one-time payment). |
+| Pixieset | USD | corrigé (delta QA #91) : Official pricing (USD): Free plan $0/month; Basic $8/month billed annually ($10 monthly); Plus $16/month billed annually ($20 monthly). → EN : Free plan (0 €/month); Basic 7.47 €/month billed annually (9.34 €/month billed monthly); Plus 14.95 €/month billed annually (18.68 €/month billed monthly). |
 | Pic-Time | USD | 7 $ → 6,54 €, 8 $ → 7,47 €, 21 $ → 19,62 €, 25 $ → 23,36 € |
-| Customer.io | USD | 30 $ → 28,03 €, 250 $ → 233,56 €, 1000 $ → 934,23 € |
-| Kit | USD | 33 $ → 30,83 €, 78 $ → 72,87 €, 390 $ → 364,35 € |
+| Customer.io | USD | corrigé (delta QA #91) : Official pricing (USD): Flex free to start / pay as you go (250 active profiles included); Premium starts at $1,000/month billed yearly; Enterprise custom. ($30/mo = add-ons.) → EN : Flex plan free to start (0 €, up to 250 active profiles) then pay as you go; Premium from 934.23 €/month billed annually; Enterprise custom pricing. |
+| Kit | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Newsletter Free $0/month; Creator $33/month ($390 billed annually); Pro $66/month ($790 billed annually). ($78 = savings badge, not a price.) → EN : Newsletter Free plan (0 €/month); free trial available; Creator 30.83 €/month billed annually (364.35 €/year); Pro 61.66 €/month billed annually (738.04 €/year). |
 | SocialBee | USD | 24.2 $ → 22,61 €, 29 $ → 27,09 €, 40.8 $ → 38,12 €, 49 $ → 45,78 €, 99 $ → 92,49 € |
-| Proposify | USD | 39 $ → 36,43 €, 49 $ → 45,78 €, 1500 $ → 1401,35 € |
-| Qwilr | USD | 35 $ → 32,70 €, 55 $ → 51,38 €, 75 $ → 70,07 € |
-| Better Proposals | USD | 13 $ → 12,14 €, 21 $ → 19,62 €, 42 $ → 39,24 € |
+| Proposify | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Build $39/user/month billed annually ($468/user/year) / $49 monthly; Grow $65/user/month billed annually; Scale $107/user/month, $12,800/year platform fee including 10 users. ($1,500 = custom template design service.) → EN : Free trial available; Build 36.43 €/user/month billed annually (437.22 €/user/year) (45.78 €/user/month billed monthly); Grow 60.72 €/user/month billed annually; Scale 99.96 €/user/month billed annually (11,958.15 €/year platform fee including 10 users). |
+| Qwilr | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Starter $35/user/month annual ($49 monthly); Growth $55 annual only, min 5 users; Scale $75 annual only, min 10 users. → EN : Free trial available; Starter 32.70 €/user/month billed annually (45.78 €/user/month billed monthly); Growth 51.38 €/user/month, annual billing only, minimum 5 users; Scale 70.07 €/user/month, annual billing only, minimum 10 users. |
+| Better Proposals | USD | corrigé (delta QA #91) : Official pricing (USD): Starter $13/month annually ($19 monthly, 1 user only); Premium $21/user/month annually ($29 monthly); Enterprise $42/user/month annually ($49 monthly). → EN : Starter 12.14 €/month billed annually (1 user only; 17.75 €/month billed monthly); Premium 19.62 €/user/month billed annually (27.09 €/user/month billed monthly); Enterprise 39.24 €/user/month billed annually (45.78 €/user/month billed monthly). |
 | Loomly | USD | 49 $ → 45,78 €, 65 $ → 60,72 €, 249 $ → 232,62 €, 332 $ → 310,16 €, 588 $ → 549,33 € |
-| Toggl Track | USD | 9 $ → 8,41 €, 16 $ → 14,95 €, 18 $ → 16,82 € |
+| Toggl Track | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Free $0; Starter $9/user/month annual ($12 monthly); Premium $16/user/month annual ($24 monthly). → EN : Free plan (0 €); free trial available; Starter 8.41 €/user/month billed annually (11.21 €/user/month billed monthly); Premium 14.95 €/user/month billed annually (22.42 €/user/month billed monthly). |
 | Timely | USD | 9 $ → 8,41 €, 11 $ → 10,28 €, 16 $ → 14,95 €, 20 $ → 18,68 € |
 | Deel | USD | 14 $ → 13,08 €, 49 $ → 45,78 €, 599 $ → 559,60 € |
 | Rippling | USD | 8 $ → 7,47 € |
 | Workflowy | USD | 6.99 $ → 6,53 €, 8.99 $ → 8,40 € |
-| GitBook | USD | 12 $ → 11,21 €, 65 $ → 60,72 €, 249 $ → 232,62 € |
+| GitBook | USD | corrigé (delta QA #91) : Official pricing (USD): Free plan $0; Essential $65/site/month + $12/user/month billed annually ($79 + $15 monthly); Ultimate $249/site/month billed annually ($299 monthly). → EN : Free plan (0 €); Essential 60.72 €/site/month plus 11.21 €/user/month billed annually (73.80 €/site/month plus 14.01 €/user/month billed monthly); Ultimate 232.62 €/site/month plus 11.21 €/user/month billed annually (279.33 €/site/month plus 14.01 €/user/month billed monthly). |
 | Archbee | USD | 49 $ → 45,78 € |
-| StreamYard | USD | 14 $ → 13,08 €, 18 $ → 16,82 €, 35 $ → 32,70 €, 44 $ → 41,11 € |
-| Mux | USD | 20 $ → 18,68 €, 100 $ → 93,42 €, 500 $ → 467,12 €, 1000 $ → 934,23 € |
+| StreamYard | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Free basic tier; Essential $18.99/month billed monthly ($14.99 billed yearly); Core $44.99/month billed monthly ($35.99 billed yearly). → EN : Free basic tier (0 €); free trial available; Essential 17.74 €/month billed monthly (14.00 €/month billed annually); Core 42.03 €/month billed monthly (33.62 €/month billed annually). |
+| Mux | USD | corrigé (delta QA #91) : Official pricing (USD): Free; Pay as you go; Launch $20/mo; Scale $500/mo; Enterprise custom. ($100/$1,000 are included credits, not prices.) → EN : Free plan (0 €); Pay as you go usage-based pricing; Launch 18.68 €/month and Scale 467.12 €/month plans; Enterprise custom pricing. |
 | WeVideo | USD | 4.99 $ → 4,66 €, 59.88 $ → 55,94 €, 240 $ → 224,22 €, 624 $ → 582,96 € |
-| Rotato | USD | 10 $ → 9,34 €, 22.99 $ → 21,48 €, 839 $ → 783,82 € |
+| Rotato | USD | corrigé (delta QA #91) : Official pricing (USD): Rotato Web $15/month per seat (monthly subscription); Mac one-time licenses Basic $79, Standard $89, Premium $199. → EN : Free to use with watermarked exports; Rotato Web 14.01 €/month per seat billed monthly; Rotato for Mac one-time licenses: Basic 73.80 €, Standard 83.15 €, Premium 185.91 €. |
+
+## Delta QA #91 (30/12/2026)
+
+Corrections B1–B22 (32 fiches) et M3 (`shapr3d`, paliers Solo / Studio), taux BCE du 18/12/2026 conservé (1 € = 1.0704 USD, half-up, 2 décimales). Facturation annuelle ou mensuelle précisée sur chaque tarif ; aucune promo ni crédit gratuit de départ. `fivetran` passe en palier seul (exemples du simulateur retirés). Libellés ajustés : Coupler.io Premium → Freemium (plan gratuit durable après l'essai), Teachable Freemium → Premium (aucun plan gratuit, FAQ officielle), Circle Freemium → Premium (aucun plan gratuit listé). Podbean : le palier à 79 $/mois en annuel est désormais nommé Network sur la page officielle ; Business y coûte 99 $/mois en annuel (129 $ en mensuel). Amadeus Code (v2) : noms officiels Creator Studio et Business, montants inchangés et rattachés aux mêmes paliers.
