@@ -44,3 +44,23 @@
 - `check_titles.mjs` : 360 étapes, **0 titre tronqué / 0 anomalie**.
 - **10 gardes PR #71** (`45, 50, 52, 53, 54, 58, 59, 60, 65, 70`) sur copie dédiée `/tmp/r3n-1230-f7-sim` : **`ALLOK True`**.
 - `md5.json` : 60 logos + 60 captures vérifiés, **0 écart**.
+
+## 5. Corrections QA #92 (30/12/2026)
+Version précédente archivée dans work/alt/qa92/ (pack livré cb24b1c50bb77ce70acbb415944c24c0). Conversions au taux BCE du 29/12/2026 (1 € = 1,0662 USD, half-up).
+
+### Tests de devise et de géolocalisation
+Tests réalisés le 30/12/2026 dans Chrome headless, avec cookies effacés entre les chargements. Cinq combinaisons pour oxolo, codescene, dixa et envato : `en-US,en;q=0.9` / America/New_York, `de-DE,de;q=0.9` / Europe/Berlin, `ja-JP,ja;q=0.9` / Asia/Tokyo, `en-IN,en;q=0.9,hi;q=0.8` / Asia/Kolkata, `en-GB,en;q=0.9` / Europe/London. Tous les tests partent de la même connexion réseau ; seul le paramétrage du navigateur varie.
+
+- **prepai — convertir depuis les USD.** https://www.prepai.io/pricing/ redirige vers https://www.prepai.io/eu-pricing/ en en-US et en de-DE, et affiche 299 €/an et 699 € à vie, sans sélecteur de devise visible. Décision : utiliser https://www.prepai.io/us-pricing/ (349 $/an et 799 $ en paiement unique) et convertir. hqCountry : IN, d'après https://www.prepai.io/privacy-policy/ (DataToBiz Private Limited, Mohali, Punjab, India).
+- **envato — convertir depuis la grille USD officielle.** https://elements.envato.com/pricing affiche les mêmes EUR dans les cinq combinaisons (la version de-DE redirige vers /de/pricing) et indique « Price in EUR, excludes local tax ». Aucun sélecteur de devise. Les tentatives ?currency=USD&country=US et les cookies de préférence USD restent en EUR ; /us/pricing renvoie une page introuvable. L'aide officielle d'Envato précise que les prix peuvent varier selon la localisation. La page officielle https://elements.envato.com/llm-info (mise à jour le 21/12/2026) publie la grille USD complète Core / Plus / Ultimate en facturation annuelle et mensuelle : ces montants sont convertis.
+- **oxolo — conserver les EUR.** https://www.oxolo.com/pricing affiche Basic à 99 €/mois et Pro à 199 €/mois en facturation annuelle dans les cinq combinaisons, ainsi qu'avec `fr-FR,fr;q=0.9` / Europe/Paris, `zh-CN,zh;q=0.9` / Asia/Shanghai. Le seul changement en de-DE est la redirection linguistique vers /de/pricing. Pas de sélecteur de devise ; l'EUR est servi à toutes les variantes testées. hqCountry : DE, d'après https://www.oxolo.com/legal/notice (Oxolo GmbH, Bohnenstr. 2, 1 OG, 20457 Hamburg, Germany).
+- **codescene — conserver les EUR.** Les cinq combinaisons affichent par défaut 18 € (Standard) et 27 € (Pro) par mois en facturation annuelle. La page https://codescene.com/pricing présélectionne la région selon l'adresse IP, mais propose un sélecteur visible **International / United States**. Le clic sur United States affiche 19 $ et 29 $ ; le retour sur International puis Monthly affiche 20 € et 30 €. L'EUR est donc un choix explicite du visiteur.
+- **dixa — conserver les EUR.** Les cinq combinaisons affichent Team à 49 € et Professional à 139 € par agent/mois en facturation annuelle, et 0,40 € par conversation d'agent IA. https://www.dixa.com/pricing propose un sélecteur visible **€ EUR / £ GBP**. Le clic sur £ GBP fait passer Team à 40 £ ; le retour sur € EUR rétablit 49 €.
+
+### Autres corrections
+- **bearly** : 60 $/mois rattaché à Analyst, ajout de Research à 100 $/mois et des trois tarifs annuels.
+- **opexams** : abonnements web Pro et Business et essai gratuit de 3 générations par jour ajoutés ; packs API conservés ; modèle Freemium, car l'accès gratuit se renouvelle chaque jour.
+- **omneky** : tarifs annuels ajoutés après vérification de l'onglet Yearly ; tarifs mensuels conservés.
+- **URL** : url et official_url_final remplacés par la racine pour cosine (https://cosine.sh/), prepai (https://www.prepai.io/) et numerade (https://www.numerade.com/), dans le JSON et le CSV ; champs source alignés.
+- **speechelo.webp** : capture reprise en remplaçant la zone vidéo noire par la vignette officielle de la vidéo du hero ; hero en anglais, sans cookies, popup ni promotion ; image relue.
+- **Tags FR** : aucune modification.

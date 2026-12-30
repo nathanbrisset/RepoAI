@@ -7,8 +7,8 @@
 - **Arrondi :** `ROUND_HALF_UP`, 2 décimales exactes, jamais arrondi à l'euro entier.
 
 ## 2. Répartition des 60 fiches
-- **€ officiels conservés tels quels (5) :** `codescene`, `prepai`, `envato`, `dixa`, `oxolo`
-- **Conversions USD → € au taux BCE du 29/12/2026 (44) :** 44 outils
+- **€ officiels conservés tels quels (3) :** `codescene`, `dixa`, `oxolo`
+- **Conversions USD → € au taux BCE du 29/12/2026 (46) :** 46 outils
 - **Palier seul / géolocalisé / devis entreprise (11) :** `aimi`, `clickhouse`, `labelbox`, `matterport`, `numerade`, `century-tech`, `bigjpg`, `lightx`, `leadpages`, `edesk`, `maven-agi`
 
 ## 3. Écarts tarifaires relevés entre le 18/12/2026 et le 30/12/2026
@@ -24,7 +24,7 @@
 - **`omneky`** & **`chibi-ai`** : grilles publiques complètes relevées (`omneky.com/pricing-plans` : Lite 29 $, Standard 99 $, Pro 249 $/mois ; `chibi.ai/pricing` : 29 $/mois ou 290 $/an).
 - **`plask`** : offre `Freemium` (0 €) confirmée en direct → modèle passé en `Freemium` (Standard 18 $/40 $, Pro 50 $/140 $).
 - **`oxolo`** : produit recentré sur la dictée de chantier avec paliers EUR officiels Basic 99,00 €/mois (1 188,00 €/an) et Pro 199,00 €/mois (2 388,00 €/an).
-- **`bearly`** : paliers mis à jour en direct (Free 0 $, Pro 20 $, Research 60 $, Business 25 $/siège/mois).
+- **`bearly`** : paliers corrigés lors de la QA #92 (Free 0 $ ; Pro 20 $/mois ou 200 $/an ; Analyst 60 $/mois ou 600 $/an ; Research 100 $/mois ou 1 000 $/an ; Business 25 $/siège/mois).
 
 ## 4. Tableau des 60 fiches
 | # | Slug | Modèle | Devise off. | Palier seul | Tarif FR (EUR) |
@@ -59,10 +59,10 @@
 | 28 | `century-tech` | Premium | GBP | Oui | Tarification sur devis pour établissements scolaires et organismes de soutien ; pas de grille fixe publique actuelle. |
 | 29 | `magicform` | Freemium | USD | Non | Free (0 €, 5 quiz/mois) ; Pro à 6,96 €/mois en facturation annuelle (83,47 €/an, quiz illimités). |
 | 30 | `questgen` | Freemium | USD | Non | Free (0 €) ; Lite à 14,07 €/mois en facturation mensuelle ou 93,79 €/an en facturation annuelle ; Standard à 46,90 €/mois en facturation mensuelle ou 328,27 €/an en facturation annuelle. |
-| 31 | `prepai` | Freemium | EUR | Non | Free Plan (0 €) ; Annual Subscription à 299,00 €/an en facturation annuelle ; Lifetime Access à 699,00 € en paiement unique. |
-| 32 | `opexams` | Premium | USD | Non | Packs de crédits API à l'usage dès 4,69 € pour 1 000 questions, 37,52 € pour 10 000 questions et 140,69 € pour 50 000 questions (packs gros volumes jusqu'à 35 171,64 €). |
+| 31 | `prepai` | Freemium | USD | Non | Free Plan (0 €) ; Annual Subscription à 327,33 €/an en facturation annuelle ; Lifetime Access à 749,39 € en paiement unique. |
+| 32 | `opexams` | Freemium | USD | Non | Essai gratuit : 3 générations par jour ; abonnements web : Pro à 9,38 €/mois et Business à 14,06 €/mois en facturation mensuelle ; packs de crédits API à l'usage dès 4,69 € pour 1 000 questions, 37,52 € pour 10 000 questions et 140,69 € pour 50 000 questions (packs gros volumes jusqu'à 35 171,64 €). |
 | 33 | `articulate` | Premium | USD | Non | Articulate 360 Teams avec IA à 1 640,41 €/siège/an en facturation annuelle ; option Localisation dès 234,48 € (50 000 crédits) et diffusion Reach dès 468,96 €/an en facturation annuelle. |
-| 34 | `envato` | Premium | EUR | Non | Core à 14,50 €/mois en facturation annuelle (29,00 €/mois en facturation mensuelle), Plus à 33,00 €/mois en facturation annuelle (49,00 €/mois en facturation mensuelle) et Ultimate à 145,00 €/mois en facturation annuelle (225,00 €/mois en facturation mensuelle) ; Enterprise sur devis. |
+| 34 | `envato` | Premium | USD | Non | Core dès 15,48 €/mois en facturation annuelle (36,58 €/mois en facturation mensuelle), Plus dès 36,58 €/mois en facturation annuelle (55,34 €/mois en facturation mensuelle) et Ultimate dès 157,57 €/mois en facturation annuelle (242,92 €/mois en facturation mensuelle) ; Enterprise sur devis. |
 | 35 | `deepai` | Freemium | USD | Non | Free (0 €) ; Pro à 7,03 €/mois en facturation annuelle (84,40 €/an) ou 9,37 €/mois en facturation mensuelle ; Mega à 21,10 €/mois en facturation annuelle (253,23 €/an) ou 28,13 €/mois en facturation mensuelle ; Giga à 70,34 €/mois en facturation annuelle (844,11 €/an) ou 93,78 €/mois en facturation mensuelle. |
 | 36 | `imgupscaler` | Freemium | USD | Non | Free (0 €) ; Premium à 9,29 €/mois (500 crédits/mois) et Business à 18,66 €/mois en facturation mensuelle (option de facturation annuelle disponible). |
 | 37 | `bigjpg` | Freemium | USD | Oui | Offre gratuite disponible ; abonnements payants 2, 6 et 12 mois pour quotas étendus et upscaling jusqu'à 16x (montants affichés dans l'application). |
@@ -70,7 +70,7 @@
 | 39 | `facetune` | Premium | USD | Non | Mensuel à 23,45 €/mois en facturation mensuelle, Trimestriel à 37,52 €/3 mois en facturation trimestrielle et Annuel à 73,15 €/an en facturation annuelle (essai gratuit 7 jours). |
 | 40 | `leadpages` | Premium | USD | Oui | Paliers payants Business, Grow, Optimize et Enterprise (facturation mensuelle ou annuelle) ; l'affichage des devises étant géolocalisé, les montants fixes ne sont pas détaillés. |
 | 41 | `optimonk` | Freemium | USD | Non | Free (0 €, gratuit à vie) ; Essential dès 17,82 €/mois en facturation annuelle (213,84 €/an) ou 27,20 €/mois en facturation mensuelle ; Growth dès 64,72 €/mois en facturation annuelle (776,59 €/an) ou 92,85 €/mois en facturation mensuelle ; Premium dès 167,89 €/mois en facturation annuelle (2 014,63 €/an) ou 233,54 €/mois en facturation mensuelle ; Master sur devis. |
-| 42 | `omneky` | Premium | USD | Non | Lite à 27,20 €/mois, Standard à 92,85 €/mois et Pro à 233,54 €/mois en facturation mensuelle (essai gratuit 7 jours ; facturation annuelle et recharges de crédits disponibles). |
+| 42 | `omneky` | Premium | USD | Non | Lite à 22,51 €/mois en facturation annuelle (27,20 €/mois en facturation mensuelle), Standard à 74,09 €/mois en facturation annuelle (92,85 €/mois en facturation mensuelle) et Pro à 186,64 €/mois en facturation annuelle (233,54 €/mois en facturation mensuelle) (essai gratuit 7 jours ; recharges de crédits disponibles). |
 | 43 | `textexpander` | Freemium | USD | Non | Free (0 €, gratuit à vie) ; Pro à 4,69 €/utilisateur/mois en facturation annuelle (56,27 €/utilisateur/an) ; Business à 9,38 €/utilisateur/mois en facturation annuelle (112,55 €/utilisateur/an) ; Enterprise sur devis. |
 | 44 | `mycase` | Premium | USD | Non | MyCase Basic à 46,90 €/utilisateur/mois en facturation annuelle (56,27 €/utilisateur/mois en facturation mensuelle), MyCase Pro à 93,79 €/utilisateur/mois en facturation annuelle (112,55 €/utilisateur/mois en facturation mensuelle) et MyCase Advanced à 121,93 €/utilisateur/mois en facturation annuelle (140,69 €/utilisateur/mois en facturation mensuelle). |
 | 45 | `dixa` | Premium | EUR | Non | Team à 49,00 €/agent/mois en facturation annuelle et Professional à 139,00 €/agent/mois en facturation annuelle (conversations agent IA à 0,40 €/conversation) ; Enterprise sur devis. |
@@ -81,7 +81,7 @@
 | 50 | `zimmwriter` | Premium | USD | Non | Forfait mensuel à 23,42 €/mois en facturation mensuelle ou Forfait annuel à 231,66 €/an en facturation annuelle (consommation API BYOK facturée séparément). |
 | 51 | `closerscopy` | Premium | USD | Non | Power à 46,89 €/mois (2 sièges), Superpower à 75,02 €/mois (3 sièges, rédaction IA illimitée) et Superpower Squad à 93,78 €/mois en facturation mensuelle (option annuelle disponible). |
 | 52 | `chibi-ai` | Premium | USD | Non | Forfait unique à 27,20 €/mois en facturation mensuelle ou 271,99 €/an en facturation annuelle (essai gratuit 3 jours ; consommation des modèles IA réglée à part via OpenRouter). |
-| 53 | `bearly` | Freemium | USD | Non | Free (0 €) ; Pro à 18,76 €/mois, Research à 56,27 €/mois et Business à 23,45 €/siège/mois en facturation mensuelle (option annuelle disponible) ; Enterprise sur devis. |
+| 53 | `bearly` | Freemium | USD | Non | Free (0 €) ; Pro à 187,58 €/an en facturation annuelle (18,76 €/mois en facturation mensuelle), Analyst à 562,75 €/an en facturation annuelle (56,27 €/mois en facturation mensuelle), Research à 937,91 €/an en facturation annuelle (93,79 €/mois en facturation mensuelle) et Business à 23,45 €/siège/mois en facturation mensuelle ; Enterprise sur devis. |
 | 54 | `sharly` | Freemium | USD | Non | Free (0 €) ; Pro à 11,72 €/mois en facturation annuelle et Team à 22,51 €/siège/mois en facturation annuelle ; Business sur devis. |
 | 55 | `plask` | Freemium | USD | Non | Freemium (0 €) ; Standard à 16,88 €/mois en facturation annuelle (37,52 €/mois en facturation mensuelle) et Pro à 46,90 €/mois en facturation annuelle (131,31 €/mois en facturation mensuelle). |
 | 56 | `rokoko` | Freemium | USD | Non | Starter (0 €, gratuit à vie) ; Basic à 9,38 €/mois en facturation annuelle, Plus à 18,76 €/mois en facturation annuelle et Pro à 46,90 €/mois en facturation annuelle ; Enterprise sur devis. |
@@ -89,3 +89,12 @@
 | 58 | `zeemo` | Freemium | USD | Non | Offre gratuite disponible (0 €) ; Pro à 7,50 €/mois en facturation annuelle (9,37 €/mois en facturation mensuelle), Expert à 12,56 €/mois en facturation annuelle (18,75 €/mois en facturation mensuelle) et Business à 15,07 €/mois en facturation annuelle (22,50 €/mois en facturation mensuelle, 2 sièges inclus). |
 | 59 | `vsub` | Premium | USD | Non | Premium à 92,85 €/mois en facturation mensuelle (ou 69,71 €/mois en facturation trimestrielle), Premium+ à 186,64 €/mois en facturation mensuelle (ou 140,06 €/mois en facturation trimestrielle) et Max à 468,02 €/mois en facturation mensuelle (ou 351,09 €/mois en facturation trimestrielle). |
 | 60 | `choppity` | Freemium | USD | Non | Free (0 €) ; Starter à 15,76 €/mois en facturation annuelle (189,08 €/an) ou 22,51 €/mois en facturation mensuelle ; Creator à 21,01 €/mois en facturation annuelle (30,01 €/mois en facturation mensuelle) ; Team à 31,51 €/mois en facturation annuelle (45,02 €/mois en facturation mensuelle). |
+
+## 5. Corrections QA #92 (30/12/2026)
+Taux inchangé : **BCE du 29/12/2026, 1 € = 1,0662 USD**, arrondi half-up à 2 décimales.
+- **bearly** (https://bearly.ai/pricing) : Pro 20 $/mois ou 200 $/an ; Analyst 60 $/mois ou 600 $/an ; Research 100 $/mois ou 1 000 $/an.
+- **opexams** (https://opexams.com/pricing/) : abonnements web Pro 10 $/mois et Business 14,99 $/mois ajoutés, avec l'essai gratuit de 3 générations par jour ; packs API conservés. L'accès gratuit quotidien est permanent → modèle Freemium.
+- **prepai** (https://www.prepai.io/us-pricing/) : tarifs EUR géolocalisés remplacés par la conversion de 349 $/an et 799 $ en paiement unique.
+- **envato** (https://elements.envato.com/llm-info, page officielle mise à jour le 21/12/2026) : tarifs EUR géolocalisés remplacés par la conversion de la grille USD — Core dès 16,50 $/mois en facturation annuelle ou 39 $/mois en facturation mensuelle ; Plus dès 39 $ ou 59 $ ; Ultimate dès 168 $ ou 259 $.
+- **omneky** (https://www.omneky.com/pricing-plans) : tarifs Lite 24 $, Standard 79 $ et Pro 199 $/mois en facturation annuelle ajoutés ; tarifs mensuels conservés.
+- **oxolo**, **codescene**, **dixa** : EUR officiels conservés après les tests de locales et de fuseaux ; preuves dans review.md.

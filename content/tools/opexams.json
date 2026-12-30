@@ -17,9 +17,9 @@
   ],
   "pricing": {
     "verified": true,
-    "details": "Pay-as-you-go API credit packs starting at 4.69 € for 1,000 questions, 37.52 € for 10,000 questions, and 140.69 € for 50,000 questions (higher volume packs up to 35,171.64 €).",
-    "model": "paid",
-    "label": "Premium"
+    "details": "Free trial: 3 generations per day; web subscriptions: Pro at 9.38 €/month and Business at 14.06 €/month billed monthly; pay-as-you-go API credit packs starting at 4.69 € for 1,000 questions, 37.52 € for 10,000 questions, and 140.69 € for 50,000 questions (higher volume packs up to 35,171.64 €).",
+    "model": "freemium",
+    "label": "Freemium"
   },
   "logo": "/logos/opexams.png",
   "image": "/screenshots/opexams.webp",

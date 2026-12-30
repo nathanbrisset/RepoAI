@@ -379,8 +379,8 @@
     "converted_from_usd": true,
     "official_currency": "USD",
     "official_url": "https://cosine.sh/",
-    "official_url_final": "https://cosine.sh/es",
-    "url": "https://cosine.sh/es",
+    "official_url_final": "https://cosine.sh/",
+    "url": "https://cosine.sh/",
     "source_csv": "2026-12-18-lotF7.csv",
     "pricing_verified_on": "2026-12-30",
     "publishable": true,
@@ -421,7 +421,7 @@
       "developer-tools",
       "automation"
     ],
-    "source": "Official pages: cosine.sh/es/pricing and cosine.sh/legal/terms",
+    "source": "Official pages: cosine.sh/pricing and cosine.sh/legal/terms",
     "fx": {
       "ecb_date": "2026-12-29",
       "usd_per_eur": "1.0662",
@@ -1557,8 +1557,8 @@
     "converted_from_usd": false,
     "official_currency": "EUR",
     "official_url": "https://www.numerade.com/",
-    "official_url_final": "https://www.numerade.com/home/",
-    "url": "https://www.numerade.com/home/",
+    "official_url_final": "https://www.numerade.com/",
+    "url": "https://www.numerade.com/",
     "source_csv": "2026-12-18-lotF7.csv",
     "pricing_verified_on": "2026-12-30",
     "publishable": true,
@@ -1864,11 +1864,11 @@
     "name": "PrepAI",
     "category": "Education & Learning",
     "category_note": "Catégorie publique : Education & Learning (CSV : Education).",
-    "converted_from_usd": false,
-    "official_currency": "EUR",
+    "converted_from_usd": true,
+    "official_currency": "USD",
     "official_url": "https://www.prepai.io/",
-    "official_url_final": "https://www.prepai.io/eu/",
-    "url": "https://www.prepai.io/eu/",
+    "official_url_final": "https://www.prepai.io/",
+    "url": "https://www.prepai.io/",
     "source_csv": "2026-12-18-lotF7.csv",
     "pricing_verified_on": "2026-12-30",
     "publishable": true,
@@ -1898,10 +1898,10 @@
       "Choisis les niveaux de Bloom et types de questions puis génère ton test",
       "Relis les questions, partage le quiz aux élèves ou exporte vers ton LMS"
     ],
-    "pricing_en": "Free Plan (0 €); Annual Subscription at 299.00 €/year billed annually; Lifetime Access at 699.00 € one-time payment.",
-    "pricing_fr": "Free Plan (0 €) ; Annual Subscription à 299,00 €/an en facturation annuelle ; Lifetime Access à 699,00 € en paiement unique.",
-    "pricing_usd_official": "Official EU pricing (EUR): Free Plan €0; Annual Subscription €299/year billed annually; Lifetime Access €699 one-time.",
-    "hqCountry": "United States",
+    "pricing_en": "Free Plan (0 €); Annual Subscription at 327.33 €/year billed annually; Lifetime Access at 749.39 € one-time payment.",
+    "pricing_fr": "Free Plan (0 €) ; Annual Subscription à 327,33 €/an en facturation annuelle ; Lifetime Access à 749,39 € en paiement unique.",
+    "pricing_usd_official": "Official US pricing (USD): Free Plan $0; Annual Subscription $349/year billed annually; Lifetime Access $799 one-time.",
+    "hqCountry": "IN",
     "tier_only": false,
     "tags": [
       "education",
@@ -1909,7 +1909,7 @@
       "learning",
       "students"
     ],
-    "source": "Official pages: www.prepai.io/eu-pricing and www.prepai.io/about",
+    "source": "Official pages: www.prepai.io/us-pricing and www.prepai.io/privacy-policy",
     "fx": {
       "ecb_date": "2026-12-29",
       "usd_per_eur": "1.0662",
@@ -1935,7 +1935,7 @@
     "pricing_verified_on": "2026-12-30",
     "publishable": true,
     "hold_reason": null,
-    "pricing_label": "Premium",
+    "pricing_label": "Freemium",
     "short_en": "AI exam and question generation platform with grading rubrics, LMS exports, and scalable pay-as-you-go API packs for schools and edtech.",
     "short_fr": "Plateforme IA de création d'examens et de questions avec grilles de notation, exports LMS et packs API à l'usage pour écoles et edtech.",
     "features_en": [
@@ -1960,9 +1960,9 @@
       "Saisis ton contenu de cours ou ton sujet puis choisis les formats",
       "Vérifie les questions générées et exporte vers Moodle, Canvas, QTI ou PDF"
     ],
-    "pricing_en": "Pay-as-you-go API credit packs starting at 4.69 € for 1,000 questions, 37.52 € for 10,000 questions, and 140.69 € for 50,000 questions (higher volume packs up to 35,171.64 €).",
-    "pricing_fr": "Packs de crédits API à l'usage dès 4,69 € pour 1 000 questions, 37,52 € pour 10 000 questions et 140,69 € pour 50 000 questions (packs gros volumes jusqu'à 35 171,64 €).",
-    "pricing_usd_official": "Official pricing (USD): API credit packs from $5 (1,000 questions), $40 (10,000), $150 (50,000), up to $37,500 (50,000,000).",
+    "pricing_en": "Free trial: 3 generations per day; web subscriptions: Pro at 9.38 €/month and Business at 14.06 €/month billed monthly; pay-as-you-go API credit packs starting at 4.69 € for 1,000 questions, 37.52 € for 10,000 questions, and 140.69 € for 50,000 questions (higher volume packs up to 35,171.64 €).",
+    "pricing_fr": "Essai gratuit : 3 générations par jour ; abonnements web : Pro à 9,38 €/mois et Business à 14,06 €/mois en facturation mensuelle ; packs de crédits API à l'usage dès 4,69 € pour 1 000 questions, 37,52 € pour 10 000 questions et 140,69 € pour 50 000 questions (packs gros volumes jusqu'à 35 171,64 €).",
+    "pricing_usd_official": "Official pricing (USD): Free trial 3 generations per day; web subscriptions: Pro $10/month, Business $14.99/month billed monthly; API credit packs from $5 (1,000 questions), $40 (10,000), $150 (50,000), up to $37,500 (50,000,000).",
     "hqCountry": "",
     "tier_only": false,
     "tags": [
@@ -2050,8 +2050,8 @@
     "name": "Envato",
     "category": "Image Generation & Editing",
     "category_note": "Catégorie publique : Image Generation & Editing (CSV : Image).",
-    "converted_from_usd": false,
-    "official_currency": "EUR",
+    "converted_from_usd": true,
+    "official_currency": "USD",
     "official_url": "https://elements.envato.com/",
     "official_url_final": "https://elements.envato.com/",
     "url": "https://elements.envato.com/",
@@ -2084,9 +2084,9 @@
       "Parcours les ressources illimitées ou ouvre les outils IA pour créer tes visuels",
       "Enregistre la licence de ton projet et télécharge les fichiers prêts à l'emploi"
     ],
-    "pricing_en": "Core at 14.50 €/month billed annually (29.00 €/month billed monthly), Plus at 33.00 €/month billed annually (49.00 €/month billed monthly), and Ultimate at 145.00 €/month billed annually (225.00 €/month billed monthly); Enterprise custom.",
-    "pricing_fr": "Core à 14,50 €/mois en facturation annuelle (29,00 €/mois en facturation mensuelle), Plus à 33,00 €/mois en facturation annuelle (49,00 €/mois en facturation mensuelle) et Ultimate à 145,00 €/mois en facturation annuelle (225,00 €/mois en facturation mensuelle) ; Enterprise sur devis.",
-    "pricing_usd_official": "Official pricing (EUR): Core €14.50/month billed annually (€29/month monthly); Plus €33/month billed annually (€49/month monthly); Ultimate €145/month billed annually (€225/month monthly); Enterprise custom.",
+    "pricing_en": "Core from 15.48 €/month billed annually (36.58 €/month billed monthly), Plus from 36.58 €/month billed annually (55.34 €/month billed monthly), and Ultimate from 157.57 €/month billed annually (242.92 €/month billed monthly); Enterprise custom.",
+    "pricing_fr": "Core dès 15,48 €/mois en facturation annuelle (36,58 €/mois en facturation mensuelle), Plus dès 36,58 €/mois en facturation annuelle (55,34 €/mois en facturation mensuelle) et Ultimate dès 157,57 €/mois en facturation annuelle (242,92 €/mois en facturation mensuelle) ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Core from $16.50/month billed annually ($39/month billed monthly); Plus from $39/month billed annually ($59/month billed monthly); Ultimate from $168/month billed annually ($259/month billed monthly); Enterprise custom.",
     "hqCountry": "",
     "tier_only": false,
     "tags": [
@@ -2095,7 +2095,7 @@
       "video",
       "creative"
     ],
-    "source": "Official pages: elements.envato.com/pricing and elements.envato.com",
+    "source": "Official pages: elements.envato.com/llm-info and elements.envato.com/pricing",
     "fx": {
       "ecb_date": "2026-12-29",
       "usd_per_eur": "1.0662",
@@ -2580,9 +2580,9 @@
       "Génère des variantes d'annonces image, vidéo ou UGC selon ton brief",
       "Lance tes meilleures créations sur Meta, Google ou TikTok et suis le ROAS"
     ],
-    "pricing_en": "Lite at 27.20 €/month, Standard at 92.85 €/month, and Pro at 233.54 €/month billed monthly (7-day free trial; annual billing and credit top-ups available).",
-    "pricing_fr": "Lite à 27,20 €/mois, Standard à 92,85 €/mois et Pro à 233,54 €/mois en facturation mensuelle (essai gratuit 7 jours ; facturation annuelle et recharges de crédits disponibles).",
-    "pricing_usd_official": "Official pricing (USD): Lite $29/month, Standard $99/month, Pro $249/month billed monthly.",
+    "pricing_en": "Lite at 22.51 €/month billed annually (27.20 €/month billed monthly), Standard at 74.09 €/month billed annually (92.85 €/month billed monthly), and Pro at 186.64 €/month billed annually (233.54 €/month billed monthly) (7-day free trial; credit top-ups available).",
+    "pricing_fr": "Lite à 22,51 €/mois en facturation annuelle (27,20 €/mois en facturation mensuelle), Standard à 74,09 €/mois en facturation annuelle (92,85 €/mois en facturation mensuelle) et Pro à 186,64 €/mois en facturation annuelle (233,54 €/mois en facturation mensuelle) (essai gratuit 7 jours ; recharges de crédits disponibles).",
+    "pricing_usd_official": "Official pricing (USD): Lite $24/month billed annually ($29/month billed monthly); Standard $79/month billed annually ($99/month billed monthly); Pro $199/month billed annually ($249/month billed monthly).",
     "hqCountry": "United States",
     "tier_only": false,
     "tags": [
@@ -3262,9 +3262,9 @@
       "Choisis un modèle ou active recherche approfondie, notes ou connecteurs MCP",
       "Échange avec tes documents, résume tes réunions et automatise tes tâches"
     ],
-    "pricing_en": "Free (0 €); Pro at 18.76 €/month, Research at 56.27 €/month, and Business at 23.45 €/seat/month billed monthly (annual billing option available); Enterprise custom.",
-    "pricing_fr": "Free (0 €) ; Pro à 18,76 €/mois, Research à 56,27 €/mois et Business à 23,45 €/siège/mois en facturation mensuelle (option annuelle disponible) ; Enterprise sur devis.",
-    "pricing_usd_official": "Official pricing (USD): Free $0; Pro $20/month; Research $60/month; Business $25/seat/month billed monthly; Enterprise custom.",
+    "pricing_en": "Free (0 €); Pro at 187.58 €/year billed annually (18.76 €/month billed monthly), Analyst at 562.75 €/year billed annually (56.27 €/month billed monthly), Research at 937.91 €/year billed annually (93.79 €/month billed monthly), and Business at 23.45 €/seat/month billed monthly; Enterprise custom.",
+    "pricing_fr": "Free (0 €) ; Pro à 187,58 €/an en facturation annuelle (18,76 €/mois en facturation mensuelle), Analyst à 562,75 €/an en facturation annuelle (56,27 €/mois en facturation mensuelle), Research à 937,91 €/an en facturation annuelle (93,79 €/mois en facturation mensuelle) et Business à 23,45 €/siège/mois en facturation mensuelle ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Free $0; Pro $200/year billed annually ($20/month billed monthly); Analyst $600/year billed annually ($60/month billed monthly); Research $1,000/year billed annually ($100/month billed monthly); Business $25/seat/month billed monthly; Enterprise custom.",
     "hqCountry": "",
     "tier_only": false,
     "tags": [
@@ -3513,7 +3513,7 @@
     "pricing_en": "Basic at 99.00 €/month billed annually (1,188.00 €/year, up to 5 licenses) and Pro at 199.00 €/month billed annually (2,388.00 €/year, up to 20 licenses); Enterprise custom.",
     "pricing_fr": "Basic à 99,00 €/mois en facturation annuelle (1 188,00 €/an, jusqu'à 5 licences) et Pro à 199,00 €/mois en facturation annuelle (2 388,00 €/an, jusqu'à 20 licences) ; Enterprise sur devis.",
     "pricing_usd_official": "Official EUR pricing: Basic €99.00/month billed annually (€1,188.00/year, up to 5 licenses); Pro €199.00/month billed annually (€2,388.00/year, up to 20 licenses); Enterprise custom.",
-    "hqCountry": "United States",
+    "hqCountry": "DE",
     "tier_only": false,
     "tags": [
       "voice",
@@ -3521,7 +3521,7 @@
       "productivity",
       "automation"
     ],
-    "source": "Official pages: www.oxolo.com/pricing and www.oxolo.com/about",
+    "source": "Official pages: www.oxolo.com/pricing and www.oxolo.com/legal/notice",
     "fx": {
       "ecb_date": "2026-12-29",
       "usd_per_eur": "1.0662",
