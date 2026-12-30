@@ -1,0 +1,85 @@
+{
+  "id": "rootly",
+  "name": "Rootly",
+  "url": "https://rootly.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI-native incident response and on-call platform automating war rooms, root-cause summaries, and reliability workflows.",
+  "description": "AI-native incident response and on-call platform automating war rooms, root-cause summaries, and reliability workflows.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "devops",
+    "automation",
+    "slack",
+    "observability",
+    "engineering"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "On-Call and Core plans from 18.68 €/user/month; Scale 46.71 €/user/month.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/rootly.png",
+  "image": "/screenshots/rootly.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Automated incident management and on-call alerting directly inside Slack",
+    "AI-generated incident retrospectives, root-cause summaries, and suggested follow-ups",
+    "Visual no-code workflow builder to automate Jira tickets, Zoom rooms, and status updates",
+    "Reliability analytics tracking MTTR, incident frequency, and service health"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the Rootly Slack app and link your monitoring and ticketing integrations.",
+      "description": "Install the Rootly Slack app and link your monitoring and ticketing integrations.",
+      "links": [
+        {
+          "label": "Rootly",
+          "url": "https://rootly.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure incident roles, on-call schedules, and automated response workflows.",
+      "description": "Configure incident roles, on-call schedules, and automated response workflows."
+    },
+    {
+      "title": "Trigger incidents via Slack commands and publish AI-drafted retrospectives.",
+      "description": "Trigger incidents via Slack commands and publish AI-drafted retrospectives."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme IA de gestion d’incidents et d’astreintes automatisant salles de crise, résumés et workflows de fiabilité.",
+  "description_fr": "Plateforme IA de gestion d’incidents et d’astreintes automatisant salles de crise, résumés et workflows de fiabilité.",
+  "features_fr": [
+    "Gestion automatisée des incidents et alertes d'astreinte directement dans Slack",
+    "Rétrospectives d'incidents, résumés de cause racine et actions suggérées par IA",
+    "Constructeur visuel sans code pour automatiser tickets Jira, appels Zoom et pages de statut",
+    "Analytique de fiabilité mesurant le MTTR, la fréquence des incidents et la santé des services"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe l'application Slack Rootly et relie tes outils de supervision et de ticketing.",
+      "description": "Installe l'application Slack Rootly et relie tes outils de supervision et de ticketing.",
+      "links": [
+        {
+          "label": "Rootly",
+          "url": "https://rootly.com/"
+        }
+      ]
+    },
+    {
+      "title": "Paramètre les rôles d'incident, les plannings d'astreinte et les workflows automatisés.",
+      "description": "Paramètre les rôles d'incident, les plannings d'astreinte et les workflows automatisés."
+    },
+    {
+      "title": "Déclenche les incidents depuis Slack et publie des rétrospectives pré-rédigées par IA.",
+      "description": "Déclenche les incidents depuis Slack et publie des rétrospectives pré-rédigées par IA."
+    }
+  ]
+}

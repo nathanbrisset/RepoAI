@@ -1,0 +1,83 @@
+{
+  "id": "supermetrics",
+  "name": "Supermetrics",
+  "url": "https://supermetrics.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Marketing data integration platform automating cross-channel reporting into Looker Studio, BigQuery, Excel, and AI tools.",
+  "description": "Marketing data integration platform automating cross-channel reporting into Looker Studio, BigQuery, Excel, and AI tools.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data",
+    "marketing",
+    "analytics",
+    "reporting",
+    "dashboards"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Starter from 39 €/month billed annually (52 €/month billed monthly); Growth 159 €/month billed annually (199 €/month billed monthly).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/supermetrics.png",
+  "image": "/screenshots/supermetrics.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Automated marketing data connectors pulling from 150+ ad, SEO, social, and analytics platforms",
+    "Direct sync into Looker Studio, Google Sheets, Excel, Power BI, and data warehouses",
+    "Scheduled data refreshes and blended cross-channel campaign reporting",
+    "AI-ready marketing data hub with governance and custom field transformations"
+  ],
+  "howToUse": [
+    {
+      "title": "Choose your reporting destination such as Looker Studio, Sheets, or a data warehouse.",
+      "description": "Choose your reporting destination such as Looker Studio, Sheets, or a data warehouse.",
+      "links": [
+        {
+          "label": "Supermetrics",
+          "url": "https://supermetrics.com/"
+        }
+      ]
+    },
+    {
+      "title": "Authenticate your marketing ad accounts and select the metrics and dimensions you need.",
+      "description": "Authenticate your marketing ad accounts and select the metrics and dimensions you need."
+    },
+    {
+      "title": "Schedule automatic refreshes to keep your marketing dashboards continuously up to date.",
+      "description": "Schedule automatic refreshes to keep your marketing dashboards continuously up to date."
+    }
+  ],
+  "summary_fr": "Plateforme d’intégration de données marketing automatisant les exports vers Looker Studio, BigQuery, Excel et outils IA.",
+  "description_fr": "Plateforme d’intégration de données marketing automatisant les exports vers Looker Studio, BigQuery, Excel et outils IA.",
+  "features_fr": [
+    "Connecteurs marketing automatisés couvrant plus de 150 plateformes pub, SEO, sociales et analytiques",
+    "Synchronisation directe vers Looker Studio, Google Sheets, Excel, Power BI et entrepôts de données",
+    "Actualisations planifiées et rapports de campagnes croisés multi-canaux",
+    "Hub de données marketing prêt pour l'IA avec gouvernance et transformations de champs"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Choisis ta destination de reporting comme Looker Studio, Sheets ou un entrepôt de données.",
+      "description": "Choisis ta destination de reporting comme Looker Studio, Sheets ou un entrepôt de données.",
+      "links": [
+        {
+          "label": "Supermetrics",
+          "url": "https://supermetrics.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes comptes publicitaires et sélectionne les métriques et dimensions utiles.",
+      "description": "Connecte tes comptes publicitaires et sélectionne les métriques et dimensions utiles."
+    },
+    {
+      "title": "Planifie des actualisations automatiques pour garder tes tableaux de bord toujours à jour.",
+      "description": "Planifie des actualisations automatiques pour garder tes tableaux de bord toujours à jour."
+    }
+  ]
+}

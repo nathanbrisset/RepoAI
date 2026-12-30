@@ -1,0 +1,82 @@
+{
+  "id": "grafana",
+  "name": "Grafana",
+  "url": "https://grafana.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Open observability and dashboarding platform with Grafana Assistant AI for PromQL/LogQL queries and root-cause triage.",
+  "description": "Open observability and dashboarding platform with Grafana Assistant AI for PromQL/LogQL queries and root-cause triage.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "observability",
+    "dashboards",
+    "open-source",
+    "devops"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free forever tier (0 €); Pro 17.75 €/month plus usage; Enterprise from 23,355.75 €/year.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/grafana.png",
+  "image": "/screenshots/grafana.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Open and composable observability dashboards for metrics, logs, and distributed traces",
+    "AI-powered query assistance and automated incident insights in Grafana Cloud",
+    "Native connectivity to Prometheus, Loki, Tempo, Elasticsearch, and SQL data sources",
+    "Unified alerting rules with routing to Slack, PagerDuty, and webhooks"
+  ],
+  "howToUse": [
+    {
+      "title": "Start a Grafana Cloud stack or deploy open-source Grafana on your infrastructure.",
+      "description": "Start a Grafana Cloud stack or deploy open-source Grafana on your infrastructure.",
+      "links": [
+        {
+          "label": "Grafana",
+          "url": "https://grafana.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your metrics, log, and trace data sources from the configuration menu.",
+      "description": "Connect your metrics, log, and trace data sources from the configuration menu."
+    },
+    {
+      "title": "Import community dashboards or build custom panels with alert thresholds.",
+      "description": "Import community dashboards or build custom panels with alert thresholds."
+    }
+  ],
+  "summary_fr": "Plateforme d’observabilité et tableaux de bord dotée de Grafana Assistant AI pour requêtes PromQL/LogQL et diagnostic.",
+  "description_fr": "Plateforme d’observabilité et tableaux de bord dotée de Grafana Assistant AI pour requêtes PromQL/LogQL et diagnostic.",
+  "features_fr": [
+    "Tableaux de bord d'observabilité ouverts et composables pour métriques, journaux et traces",
+    "Aide aux requêtes par IA et analyses d'incidents automatisées dans Grafana Cloud",
+    "Connexion native à Prometheus, Loki, Tempo, Elasticsearch et aux bases SQL",
+    "Système d'alertes unifié avec routage vers Slack, PagerDuty et webhooks"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Démarre une instance Grafana Cloud ou déploie Grafana open-source sur ton infrastructure.",
+      "description": "Démarre une instance Grafana Cloud ou déploie Grafana open-source sur ton infrastructure.",
+      "links": [
+        {
+          "label": "Grafana",
+          "url": "https://grafana.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes sources de métriques, journaux et traces depuis le menu de configuration.",
+      "description": "Connecte tes sources de métriques, journaux et traces depuis le menu de configuration."
+    },
+    {
+      "title": "Importe des tableaux de bord communautaires ou crée tes propres panneaux et alertes.",
+      "description": "Importe des tableaux de bord communautaires ou crée tes propres panneaux et alertes."
+    }
+  ]
+}

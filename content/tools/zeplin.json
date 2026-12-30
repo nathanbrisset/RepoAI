@@ -1,0 +1,83 @@
+{
+  "id": "zeplin",
+  "name": "Zeplin",
+  "url": "https://zeplin.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Design-to-development handoff workspace translating Figma and Sketch screens into specs, design tokens, and AI-ready code context.",
+  "description": "Design-to-development handoff workspace translating Figma and Sketch screens into specs, design tokens, and AI-ready code context.",
+  "categories": [
+    "design"
+  ],
+  "tags": [
+    "design",
+    "handoff",
+    "collaboration",
+    "design-system",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free plan (0 €); Team 12.14 €/seat/month; Organization plans from 32.70 € to 84.08 €/seat/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/zeplin.png",
+  "image": "/screenshots/zeplin.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Structured design-to-development handoff workspace synced with Figma, Sketch, and Adobe XD",
+    "Visual user flows, screen versioning, and locked final specs for engineering teams",
+    "Automatic code snippets, design token exports, and asset slicing for web, iOS, and Android",
+    "Two-way integrations with Jira, Slack, Storybook, and GitHub"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the Zeplin plugin in Figma or Sketch and publish finalized screens.",
+      "description": "Install the Zeplin plugin in Figma or Sketch and publish finalized screens.",
+      "links": [
+        {
+          "label": "Zeplin",
+          "url": "https://zeplin.io/"
+        }
+      ]
+    },
+    {
+      "title": "Organize screens into user flows and link reusable styleguides and components.",
+      "description": "Organize screens into user flows and link reusable styleguides and components."
+    },
+    {
+      "title": "Invite developers to inspect specs, copy code snippets, and track Jira tasks.",
+      "description": "Invite developers to inspect specs, copy code snippets, and track Jira tasks."
+    }
+  ],
+  "summary_fr": "Espace de passation design-développement traduisant écrans Figma et Sketch en spécifications, design tokens et contexte de code.",
+  "description_fr": "Espace de passation design-développement traduisant écrans Figma et Sketch en spécifications, design tokens et contexte de code.",
+  "features_fr": [
+    "Espace structuré de passage design-développement synchronisé avec Figma, Sketch et Adobe XD",
+    "Parcours utilisateurs visuels, gestion de versions d'écrans et spécifications validées pour les devs",
+    "Extraits de code automatiques, export de design tokens et découpe d'assets pour web, iOS et Android",
+    "Intégrations bidirectionnelles avec Jira, Slack, Storybook et GitHub"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe le plugin Zeplin dans Figma ou Sketch et publie tes écrans validés.",
+      "description": "Installe le plugin Zeplin dans Figma ou Sketch et publie tes écrans validés.",
+      "links": [
+        {
+          "label": "Zeplin",
+          "url": "https://zeplin.io/"
+        }
+      ]
+    },
+    {
+      "title": "Organise les écrans en parcours utilisateurs et relie tes guides de style et composants.",
+      "description": "Organise les écrans en parcours utilisateurs et relie tes guides de style et composants."
+    },
+    {
+      "title": "Invite les développeurs à inspecter les specs, copier le code et suivre les tickets Jira.",
+      "description": "Invite les développeurs à inspecter les specs, copier le code et suivre les tickets Jira."
+    }
+  ]
+}

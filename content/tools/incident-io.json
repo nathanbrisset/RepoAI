@@ -1,0 +1,83 @@
+{
+  "id": "incident-io",
+  "name": "Incident.io",
+  "url": "https://incident.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Modern incident management platform for Slack and Teams with AI SRE investigation, automated status updates, and postmortems.",
+  "description": "Modern incident management platform for Slack and Teams with AI SRE investigation, automated status updates, and postmortems.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "devops",
+    "automation",
+    "slack",
+    "observability",
+    "engineering"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free forever plan (0 €); Team 17.75 €/user/month billed monthly (14.01 €/user/month billed annually); Pro 23.36 €/user/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/incident-io.png",
+  "image": "/screenshots/incident-io.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "End-to-end incident response, on-call scheduling, and status pages inside Slack and Teams",
+    "AI-assisted incident summaries, timeline generation, and draft post-mortems",
+    "Automated alert triage and escalation policies linked to Datadog, Sentry, and Grafana",
+    "Action item tracking synced with Jira and Linear after every incident"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect incident.io to your Slack or Microsoft Teams workspace and alerting tools.",
+      "description": "Connect incident.io to your Slack or Microsoft Teams workspace and alerting tools.",
+      "links": [
+        {
+          "label": "Incident.io",
+          "url": "https://incident.io/"
+        }
+      ]
+    },
+    {
+      "title": "Set up on-call rotations, severity levels, and automated response workflows.",
+      "description": "Set up on-call rotations, severity levels, and automated response workflows."
+    },
+    {
+      "title": "Declare incidents from chat and let AI compile timelines and post-mortem drafts.",
+      "description": "Declare incidents from chat and let AI compile timelines and post-mortem drafts."
+    }
+  ],
+  "summary_fr": "Plateforme moderne de gestion d’incidents pour Slack et Teams avec agent SRE IA, suivis de statut et post-mortems automatisés.",
+  "description_fr": "Plateforme moderne de gestion d’incidents pour Slack et Teams avec agent SRE IA, suivis de statut et post-mortems automatisés.",
+  "features_fr": [
+    "Gestion complète des incidents, astreintes et pages de statut dans Slack et Teams",
+    "Résumés d'incidents, chronologies et brouillons de post-mortems générés par IA",
+    "Tri automatique des alertes et politiques d'escalade liées à Datadog, Sentry et Grafana",
+    "Suivi des actions correctives synchronisé avec Jira et Linear après chaque incident"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte incident.io à ton espace Slack ou Microsoft Teams et à tes outils d'alerte.",
+      "description": "Connecte incident.io à ton espace Slack ou Microsoft Teams et à tes outils d'alerte.",
+      "links": [
+        {
+          "label": "Incident.io",
+          "url": "https://incident.io/"
+        }
+      ]
+    },
+    {
+      "title": "Configure les rotations d'astreinte, les niveaux de gravité et les workflows de réponse.",
+      "description": "Configure les rotations d'astreinte, les niveaux de gravité et les workflows de réponse."
+    },
+    {
+      "title": "Déclare les incidents dans le chat et laisse l'IA rédiger le post-mortem.",
+      "description": "Déclare les incidents dans le chat et laisse l'IA rédiger le post-mortem."
+    }
+  ]
+}

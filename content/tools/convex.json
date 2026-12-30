@@ -1,0 +1,83 @@
+{
+  "id": "convex",
+  "name": "Convex",
+  "url": "https://www.convex.dev/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Reactive TypeScript backend-as-a-service with built-in vector search and AI agent state management for full-stack apps.",
+  "description": "Reactive TypeScript backend-as-a-service with built-in vector search and AI agent state management for full-stack apps.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "databases",
+    "developer-tools",
+    "coding",
+    "cloud",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Starter Free (0 €/month); Professional 23.36 €/member/month plus usage.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/convex.png",
+  "image": "/screenshots/convex.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Reactive TypeScript backend combining database, serverless functions, and real-time sync",
+    "Built-in authentication, file storage, cron jobs, and vector search for AI apps",
+    "End-to-end type safety between backend queries and React, Next.js, or mobile clients",
+    "Automatic caching and ACID transactions without manual cache invalidation"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the Convex package in your TypeScript project and run the dev CLI.",
+      "description": "Install the Convex package in your TypeScript project and run the dev CLI.",
+      "links": [
+        {
+          "label": "Convex",
+          "url": "https://www.convex.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Define your database schema, queries, and mutations directly in TypeScript files.",
+      "description": "Define your database schema, queries, and mutations directly in TypeScript files."
+    },
+    {
+      "title": "Bind reactive hooks in your frontend and deploy to production with one command.",
+      "description": "Bind reactive hooks in your frontend and deploy to production with one command."
+    }
+  ],
+  "summary_fr": "Backend-as-a-service TypeScript réactif intégrant recherche vectorielle et gestion d’état pour applications IA full-stack.",
+  "description_fr": "Backend-as-a-service TypeScript réactif intégrant recherche vectorielle et gestion d’état pour applications IA full-stack.",
+  "features_fr": [
+    "Backend TypeScript réactif réunissant base de données, fonctions serverless et synchronisation temps réel",
+    "Authentification, stockage de fichiers, tâches planifiées et recherche vectorielle intégrés pour l'IA",
+    "Typage strict de bout en bout entre tes requêtes backend et tes clients React, Next.js ou mobiles",
+    "Mise en cache automatique et transactions ACID sans invalidation manuelle"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe le paquet Convex dans ton projet TypeScript et lance la CLI de développement.",
+      "description": "Installe le paquet Convex dans ton projet TypeScript et lance la CLI de développement.",
+      "links": [
+        {
+          "label": "Convex",
+          "url": "https://www.convex.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Définis ton schéma, tes requêtes et tes mutations directement en TypeScript.",
+      "description": "Définis ton schéma, tes requêtes et tes mutations directement en TypeScript."
+    },
+    {
+      "title": "Branche les hooks réactifs dans ton frontend et déploie en production en une commande.",
+      "description": "Branche les hooks réactifs dans ton frontend et déploie en production en une commande."
+    }
+  ]
+}

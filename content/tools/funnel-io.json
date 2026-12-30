@@ -1,0 +1,84 @@
+{
+  "id": "funnel-io",
+  "name": "Funnel.io",
+  "url": "https://funnel.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Marketing intelligence hub unifying ad, CRM, and e-commerce data with AI measurement and attribution modeling.",
+  "description": "Marketing intelligence hub unifying ad, CRM, and e-commerce data with AI measurement and attribution modeling.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data",
+    "marketing",
+    "analytics",
+    "reporting"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Starter from 280 €/month billed annually; Business from 560 €/month billed annually.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/funnel-io.png",
+  "image": "/screenshots/funnel-io.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Marketing intelligence hub connecting 500+ advertising, analytics, and CRM data sources",
+    "No-code metric harmonization, currency conversion, and custom attribution rules",
+    "Automated exports to BigQuery, Snowflake, Looker Studio, Power BI, and Tableau",
+    "Built-in AI measurement and marketing mix modeling for budget optimization"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your paid media, analytics, and CRM accounts into a Funnel workspace.",
+      "description": "Connect your paid media, analytics, and CRM accounts into a Funnel workspace.",
+      "links": [
+        {
+          "label": "Funnel.io",
+          "url": "https://funnel.io/"
+        }
+      ]
+    },
+    {
+      "title": "Apply naming conventions, custom dimensions, and currency normalization rules.",
+      "description": "Apply naming conventions, custom dimensions, and currency normalization rules."
+    },
+    {
+      "title": "Send clean marketing datasets to your BI tool or data warehouse on a schedule.",
+      "description": "Send clean marketing datasets to your BI tool or data warehouse on a schedule."
+    }
+  ],
+  "hqCountry": "SE",
+  "hqCountrySource": "import",
+  "summary_fr": "Hub d’intelligence marketing unifiant données publicitaires, CRM et e-commerce avec mesure et attribution IA.",
+  "description_fr": "Hub d’intelligence marketing unifiant données publicitaires, CRM et e-commerce avec mesure et attribution IA.",
+  "features_fr": [
+    "Hub d'intelligence marketing connectant plus de 500 sources publicitaires, analytiques et CRM",
+    "Harmonisation sans code des métriques, conversion de devises et règles d'attribution personnalisées",
+    "Exports automatisés vers BigQuery, Snowflake, Looker Studio, Power BI et Tableau",
+    "Mesure assistée par IA et modélisation du mix marketing pour optimiser les budgets"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte tes comptes média payants, analytiques et CRM dans un espace Funnel.",
+      "description": "Connecte tes comptes média payants, analytiques et CRM dans un espace Funnel.",
+      "links": [
+        {
+          "label": "Funnel.io",
+          "url": "https://funnel.io/"
+        }
+      ]
+    },
+    {
+      "title": "Applique tes règles de nommage, dimensions personnalisées et normalisation de devises.",
+      "description": "Applique tes règles de nommage, dimensions personnalisées et normalisation de devises."
+    },
+    {
+      "title": "Envoie des jeux de données propres vers ton outil BI ou ton entrepôt de façon planifiée.",
+      "description": "Envoie des jeux de données propres vers ton outil BI ou ton entrepôt de façon planifiée."
+    }
+  ]
+}

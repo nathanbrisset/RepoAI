@@ -1,0 +1,83 @@
+{
+  "id": "render",
+  "name": "Render",
+  "url": "https://render.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Cloud application hosting platform for deploying full-stack apps, background workers, and AI agent backends with zero DevOps.",
+  "description": "Cloud application hosting platform for deploying full-stack apps, background workers, and AI agent backends with zero DevOps.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "cloud",
+    "deploy",
+    "hosting",
+    "devops",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Hobby Free (0 €/month); Professional 23.36 €/user/month; Organization 93.42 € to 466.18 €/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/render.png",
+  "image": "/screenshots/render.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Unified cloud hosting for web services, static sites, background workers, and cron jobs",
+    "Managed PostgreSQL and Key Value datastores with automated backups and private networking",
+    "Zero-downtime Git-based deployments with instant preview environments per pull request",
+    "Auto-scaling infrastructure-as-code via render.yaml blueprints"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your GitHub or GitLab repository to Render and select a service type.",
+      "description": "Connect your GitHub or GitLab repository to Render and select a service type.",
+      "links": [
+        {
+          "label": "Render",
+          "url": "https://render.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure build commands, environment variables, and optional managed databases.",
+      "description": "Configure build commands, environment variables, and optional managed databases."
+    },
+    {
+      "title": "Push to your branch to trigger automatic zero-downtime cloud deployments.",
+      "description": "Push to your branch to trigger automatic zero-downtime cloud deployments."
+    }
+  ],
+  "summary_fr": "Plateforme d’hébergement cloud pour déployer applications full-stack, workers et backends d’agents IA sans gestion DevOps.",
+  "description_fr": "Plateforme d’hébergement cloud pour déployer applications full-stack, workers et backends d’agents IA sans gestion DevOps.",
+  "features_fr": [
+    "Hébergement cloud unifié pour services web, sites statiques, workers et tâches planifiées",
+    "Bases PostgreSQL et Key Value managées avec sauvegardes automatiques et réseau privé",
+    "Déploiements Git sans interruption avec environnements de prévisualisation par pull request",
+    "Infrastructure-as-code auto-scalable pilotée par des fichiers render.yaml"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte ton dépôt GitHub ou GitLab à Render et choisis le type de service.",
+      "description": "Connecte ton dépôt GitHub ou GitLab à Render et choisis le type de service.",
+      "links": [
+        {
+          "label": "Render",
+          "url": "https://render.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure les commandes de build, les variables d'environnement et tes bases managées.",
+      "description": "Configure les commandes de build, les variables d'environnement et tes bases managées."
+    },
+    {
+      "title": "Pousse ton code sur ta branche pour déclencher un déploiement cloud sans coupure.",
+      "description": "Pousse ton code sur ta branche pour déclencher un déploiement cloud sans coupure."
+    }
+  ]
+}

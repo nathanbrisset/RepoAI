@@ -1,0 +1,422 @@
+{
+  "buzzsprout": [
+    "Podcast hosting with one-click distribution to Apple Podcasts, Spotify, and major directories",
+    "Magic Mastering audio processing to balance volume and reduce background noise",
+    "Optional AI episode transcripts, chapter markers, and show notes generation",
+    "Listener analytics dashboard and customizable embeddable audio players"
+  ],
+  "podbean": [
+    "Unlimited podcast audio hosting with automated RSS distribution to listening apps",
+    "Built-in monetization tools including dynamic ad insertion and listener subscriptions",
+    "AI audio enhancement, noise reduction, and automatic episode transcription",
+    "Live audio streaming and private internal podcast feeds for teams"
+  ],
+  "amadeus-code": [
+    "AI melody and chord progression generator built for songwriters and producers",
+    "Customizable era, mood, and tempo controls to spark fresh musical hooks",
+    "Instant MIDI and audio stem exports compatible with major DAWs",
+    "Royalty-free commercial usage rights on generated tracks under paid plans"
+  ],
+  "klangio": [
+    "AI audio-to-sheet-music transcription for piano, guitar, vocals, drums, and ensembles",
+    "Exports to PDF sheet music, Guitar Pro tabs, MusicXML, and MIDI files",
+    "Supports direct audio file uploads, microphone recording, and online links",
+    "Built-in interactive playback editor to review and refine detected notes"
+  ],
+  "readspeaker": [
+    "Lifelike neural text-to-speech voices across dozens of languages and accents",
+    "Web reading plugins that make websites, LMS platforms, and documents accessible",
+    "Custom brand voice creation and pronunciation dictionaries for enterprise teams",
+    "Cloud API and on-premise SDK deployment options for strict compliance needs"
+  ],
+  "datadog": [
+    "Unified cloud monitoring across infrastructure, APM traces, logs, and real user metrics",
+    "Bits AI assistant for root-cause investigation, anomaly detection, and incident summaries",
+    "Built-in cloud security posture management and runtime threat detection",
+    "Over 800 turnkey integrations with AWS, Azure, GCP, Kubernetes, and databases"
+  ],
+  "grafana": [
+    "Open and composable observability dashboards for metrics, logs, and distributed traces",
+    "AI-powered query assistance and automated incident insights in Grafana Cloud",
+    "Native connectivity to Prometheus, Loki, Tempo, Elasticsearch, and SQL data sources",
+    "Unified alerting rules with routing to Slack, PagerDuty, and webhooks"
+  ],
+  "incident-io": [
+    "End-to-end incident response, on-call scheduling, and status pages inside Slack and Teams",
+    "AI-assisted incident summaries, timeline generation, and draft post-mortems",
+    "Automated alert triage and escalation policies linked to Datadog, Sentry, and Grafana",
+    "Action item tracking synced with Jira and Linear after every incident"
+  ],
+  "rootly": [
+    "Automated incident management and on-call alerting directly inside Slack",
+    "AI-generated incident retrospectives, root-cause summaries, and suggested follow-ups",
+    "Visual no-code workflow builder to automate Jira tickets, Zoom rooms, and status updates",
+    "Reliability analytics tracking MTTR, incident frequency, and service health"
+  ],
+  "insomnia": [
+    "Desktop API client supporting REST, GraphQL, gRPC, WebSockets, and Server-Sent Events",
+    "OpenAPI specification design, linting, and automated mock server generation",
+    "Git-synced collections, local scratch pad, and secure end-to-end encrypted cloud sync",
+    "AI-assisted test generation and native Kong Gateway integration"
+  ],
+  "speakeasy": [
+    "Automated generation of idiomatic SDKs in TypeScript, Python, Go, Java, and more from OpenAPI",
+    "MCP server generation to expose APIs cleanly to AI agents and assistants",
+    "Built-in OpenAPI validation, Terraform provider generation, and CI/CD publishing",
+    "Interactive API documentation portals synced automatically with schema changes"
+  ],
+  "render": [
+    "Unified cloud hosting for web services, static sites, background workers, and cron jobs",
+    "Managed PostgreSQL and Key Value datastores with automated backups and private networking",
+    "Zero-downtime Git-based deployments with instant preview environments per pull request",
+    "Auto-scaling infrastructure-as-code via render.yaml blueprints"
+  ],
+  "neon": [
+    "Serverless PostgreSQL with instant database branching for dev, preview, and AI agents",
+    "Autoscaling compute and scale-to-zero to eliminate idle database costs",
+    "Point-in-time recovery and instant read replicas decoupled from storage",
+    "Built-in connection pooling and native pgvector support for AI embeddings"
+  ],
+  "convex": [
+    "Reactive TypeScript backend combining database, serverless functions, and real-time sync",
+    "Built-in authentication, file storage, cron jobs, and vector search for AI apps",
+    "End-to-end type safety between backend queries and React, Next.js, or mobile clients",
+    "Automatic caching and ACID transactions without manual cache invalidation"
+  ],
+  "fivetran": [
+    "Automated ELT data pipelines with over 500 pre-built SaaS, database, and event connectors",
+    "Automatic schema drift handling and incremental syncs into Snowflake, BigQuery, and Databricks",
+    "Built-in dbt transformations and data governance controls for enterprise teams",
+    "High-reliability change data capture with alerting and lineage visibility"
+  ],
+  "airbyte": [
+    "Open-source and cloud data movement platform with 550+ connectors for warehouses and vector DBs",
+    "AI-assisted Connector Builder to create custom API connectors in minutes",
+    "Supports structured ELT pipelines and unstructured data ingestion for RAG and AI agents",
+    "Flexible deployment across Airbyte Cloud, self-hosted Kubernetes, or hybrid setups"
+  ],
+  "hevo-data": [
+    "No-code automated data pipeline platform with 150+ pre-built SaaS and database connectors",
+    "Real-time CDC streaming and automated schema mapping into cloud data warehouses",
+    "Built-in Python and SQL transformations plus dbt Core integration",
+    "Fault-tolerant architecture with proactive error alerts and replayable events"
+  ],
+  "dbt-cloud": [
+    "Managed SQL and Python transformation platform for modern cloud data warehouses",
+    "Built-in version control, automated data testing, CI/CD jobs, and lineage graphs",
+    "Semantic Layer to define consistent business metrics across BI and AI tools",
+    "Browser-based IDE and CLI workflows for collaborative analytics engineering"
+  ],
+  "supermetrics": [
+    "Automated marketing data connectors pulling from 150+ ad, SEO, social, and analytics platforms",
+    "Direct sync into Looker Studio, Google Sheets, Excel, Power BI, and data warehouses",
+    "Scheduled data refreshes and blended cross-channel campaign reporting",
+    "AI-ready marketing data hub with governance and custom field transformations"
+  ],
+  "coupler-io": [
+    "No-code data integration and reporting platform linking 60+ marketing, CRM, and finance apps",
+    "Pre-built dashboard templates for Looker Studio, Power BI, Google Sheets, and Tableau",
+    "Data blending, filtering, and formula transformations before loading to destinations",
+    "Automated scheduled refreshes and AI insights over connected business metrics"
+  ],
+  "funnel-io": [
+    "Marketing intelligence hub connecting 500+ advertising, analytics, and CRM data sources",
+    "No-code metric harmonization, currency conversion, and custom attribution rules",
+    "Automated exports to BigQuery, Snowflake, Looker Studio, Power BI, and Tableau",
+    "Built-in AI measurement and marketing mix modeling for budget optimization"
+  ],
+  "klipfolio": [
+    "Custom KPI dashboard builder with spreadsheet-like formulas and flexible visual widgets",
+    "Direct connectors for hundreds of cloud apps, SQL databases, REST APIs, and spreadsheets",
+    "Automated scheduled PDF/email reports and white-label client dashboard sharing",
+    "AI metric exploration and self-serve analytics via PowerMetrics"
+  ],
+  "geckoboard": [
+    "Real-time KPI dashboards designed for office TV screens, Slack updates, and team visibility",
+    "90+ plug-and-play integrations including HubSpot, Zendesk, Shopify, Stripe, and Google Sheets",
+    "Clean status indicators, goal trackers, and leaderboard widgets with zero coding",
+    "Scheduled dashboard snapshots sent automatically to Slack channels or email"
+  ],
+  "sketch": [
+    "Native macOS vector UI design and interactive prototyping application",
+    "Real-time multi-user collaboration, shared component libraries, and design tokens",
+    "Browser-based workspace for developer handoff, CSS inspection, and stakeholder comments",
+    "Offline-capable local files paired with a rich ecosystem of design plugins"
+  ],
+  "zeplin": [
+    "Structured design-to-development handoff workspace synced with Figma, Sketch, and Adobe XD",
+    "Visual user flows, screen versioning, and locked final specs for engineering teams",
+    "Automatic code snippets, design token exports, and asset slicing for web, iOS, and Android",
+    "Two-way integrations with Jira, Slack, Storybook, and GitHub"
+  ],
+  "zeroheight": [
+    "Dedicated design system documentation portal synced live with Figma, Sketch, and Storybook",
+    "Centralized design token management with automated exports to GitHub and style dictionaries",
+    "Interactive component previews, usage guidelines, and adoption analytics",
+    "AI-ready structured documentation accessible to both product teams and coding agents"
+  ],
+  "supernova": [
+    "End-to-end design system platform syncing Figma tokens and components directly to code",
+    "Automated multi-platform code pipelines generating React, CSS, Swift, and Flutter outputs",
+    "Customizable interactive documentation portals with live component sandboxes",
+    "AI-assisted design system governance and agent-ready token delivery"
+  ],
+  "vectary": [
+    "Browser-based 3D design, modeling, and interactive product presentation studio",
+    "Real-time WebGL and AR embeds for websites, product configurators, and pitches",
+    "AI-assisted 3D ideation, material libraries, and lighting presets",
+    "Collaborative cloud workspace with Figma, 3D engineering, and glTF import/export"
+  ],
+  "shapr3d": [
+    "History-based parametric 3D modeling running natively on macOS, Windows, and iPad",
+    "Intuitive direct modeling with Apple Pencil, mouse, and keyboard workflows",
+    "Real-time photorealistic visualization and 2D technical drawing generation",
+    "Full 3D engineering interoperability supporting STEP, IGES, STL, OBJ, and 3D printing exports"
+  ],
+  "onshape": [
+    "Cloud-native parametric 3D engineering platform running directly in any modern web browser",
+    "Real-time multi-user editing with Git-style branching, merging, and built-in PDM",
+    "Integrated simulation, rendering, CAM studio, and automated bill of materials",
+    "Zero local installations with instant access across desktop, Mac, Linux, and mobile"
+  ],
+  "roomsketcher": [
+    "Easy-to-use 2D and 3D floor plan creator for real estate, remodeling, and interior design",
+    "Instant 3D photos, interactive 360-degree views, and live 3D walkthroughs",
+    "Large furniture, fixture, and material catalog with custom branding options",
+    "Blueprint-to-floor-plan conversion service for fast project turnarounds"
+  ],
+  "marq": [
+    "Brand templating platform letting non-designers customize marketing assets on brand",
+    "Granular template locking for logos, fonts, colors, and approved brand layouts",
+    "Smart data automation pulling MLS, CRM, or spreadsheet feeds directly into templates",
+    "Multi-format export for print-ready PDFs, social graphics, and digital brochures"
+  ],
+  "teachable": [
+    "All-in-one platform to create, market, and sell online courses, coaching, and digital downloads",
+    "AI curriculum generator, quiz builder, and automated student completion certificates",
+    "Built-in checkout, tax handling, upsells, and affiliate management tools",
+    "Branded student portals, community spaces, and mobile learning app access"
+  ],
+  "thinkific": [
+    "Online course, community, and digital product platform with zero transaction fees on plans",
+    "Drag-and-drop course builder supporting video, live lessons, assignments, and SCORM content",
+    "Integrated commerce tools with subscriptions, bundles, coupons, and order bumps",
+    "AI-assisted course outlines, landing page copy, and learner engagement analytics"
+  ],
+  "kajabi": [
+    "All-in-one creator commerce platform combining courses, coaching, podcasts, and memberships",
+    "Built-in website builder, email marketing automations, and sales funnels",
+    "AI Creator Hub for drafting course outlines, lesson scripts, landing pages, and emails",
+    "Integrated payments, mobile apps, and contact CRM with zero platform revenue share"
+  ],
+  "podia": [
+    "Creator storefront for selling online courses, digital downloads, coaching, and webinars",
+    "Integrated website builder, blog, and email marketing with automated campaigns",
+    "Zero coding setup with built-in checkout, coupons, upsells, and affiliate tracking",
+    "Clean student dashboard with embedded comments, drip schedules, and quizzes"
+  ],
+  "mighty-networks": [
+    "Community-first platform combining memberships, courses, live events, and member chat",
+    "Mighty Co-Host AI to generate community structure, discussion prompts, and member matching",
+    "Native iOS and Android apps with optional fully white-labeled branded mobile apps",
+    "Flexible monetization with tiered subscriptions, bundles, and one-time payments"
+  ],
+  "circle": [
+    "All-in-one community platform combining discussions, courses, live streams, and events",
+    "AI Agents and smart workflows to onboard members, answer questions, and summarize threads",
+    "Built-in email marketing, member CRM, paywalls, and automated gamification",
+    "Branded web portal and dedicated mobile apps for high member retention"
+  ],
+  "talentlms": [
+    "Cloud LMS for employee onboarding, compliance training, and customer education",
+    "TalentCraft AI course creator to generate lessons, images, quizzes, and tests quickly",
+    "Full SCORM, xAPI, and cmi5 support with automated certifications and learning paths",
+    "Multi-branch portals, SSO integrations, and granular learner progress reporting"
+  ],
+  "slido": [
+    "Live audience Q&A, polls, word clouds, and interactive quizzes for meetings and classes",
+    "Native integrations with PowerPoint, Google Slides, Webex, Microsoft Teams, and Zoom",
+    "Instant participant access via QR code or short join code with no app download required",
+    "Post-event engagement analytics, moderated Q&A queues, and exportable results"
+  ],
+  "nearpod": [
+    "Interactive classroom lesson platform with polls, quizzes, Draw It boards, and virtual field trips",
+    "Library of thousands of standards-aligned K-12 lessons and interactive videos",
+    "Real-time formative assessment dashboards showing every student's response instantly",
+    "Seamless integrations with Google Slides, PowerPoint, Canvas, and Schoology"
+  ],
+  "kami": [
+    "Interactive PDF and document annotation canvas built for teachers and students",
+    "Accessibility tools including read-aloud text-to-speech, voice typing, and equation editors",
+    "AI-assisted question generation, grading helpers, and real-time collaborative markups",
+    "Direct assignment workflows inside Google Classroom, Canvas, Schoology, and Microsoft Teams"
+  ],
+  "cloudinary": [
+    "Programmable image and video management platform with automatic format and quality optimization",
+    "Generative AI transformations for background removal, smart cropping, upscaling, and fill",
+    "Global multi-CDN delivery with responsive URL-based resizing and transcoding",
+    "SDKs and APIs for web, mobile, headless CMS, and e-commerce storefronts"
+  ],
+  "imgix": [
+    "Real-time URL-based image and video processing pipeline backed by a global CDN",
+    "Automatic AVIF/WebP negotiation, lossless compression, and responsive srcset generation",
+    "AI-powered background removal, super-resolution upscaling, and smart focal-point cropping",
+    "Direct connections to Amazon S3, Google Cloud Storage, Azure, and web folders without migration"
+  ],
+  "uploadcare": [
+    "End-to-end file uploading, media processing, and global CDN delivery infrastructure",
+    "Customizable file uploader widget supporting drag-and-drop, camera, and cloud sources",
+    "On-the-fly image optimization, adaptive delivery, background removal, and virus scanning",
+    "Developer-friendly REST APIs, webhooks, and framework integrations for React, Vue, and Next.js"
+  ],
+  "filestack": [
+    "Unified file upload API and picker connecting local devices plus 20+ cloud storage providers",
+    "Automated image transformations, document-to-PDF conversion, and audio/video transcoding",
+    "AI Intelligence workflows for OCR text extraction, image tagging, and content moderation",
+    "Fast global CDN delivery with virus detection and signed security policies"
+  ],
+  "abyssale": [
+    "Creative automation platform generating multi-format ad banners and social visuals from one template",
+    "Spreadsheet, Airtable, Zapier, and REST API connections for bulk visual generation",
+    "Brand-safe layout controls keeping fonts, logos, and safe zones consistent across sizes",
+    "AI-assisted resizing, animation exports, and HTML5/video banner rendering"
+  ],
+  "artboard-studio": [
+    "Browser-based mockup generator and motion design studio with thousands of editable scenes",
+    "Real-time smart objects for packaging, devices, apparel, and print presentations",
+    "Timeline animation editor with keyframes, audio sync, and video export",
+    "AI image and background generation directly inside the infinite design canvas"
+  ],
+  "pixieset": [
+    "Online client photo gallery delivery with custom branding, PIN downloads, and proofing",
+    "Built-in print store connected to professional photo labs for automated fulfillment",
+    "Portfolio website builder, booking calendar, contracts, and invoicing via Studio Manager",
+    "Mobile gallery apps and fast cloud storage designed specifically for photographers"
+  ],
+  "pic-time": [
+    "Client photo galleries with integrated print shop, album designer, and worldwide lab fulfillment",
+    "AI-powered smart search letting clients find photos by face, scene, or keyword",
+    "Automated marketing campaigns, slideshow creator, and blog-ready gallery embeds",
+    "Fast RAW and JPEG cloud backup with multi-language client storefronts"
+  ],
+  "customer-io": [
+    "Data-driven customer engagement platform across email, SMS, push notifications, and in-app messages",
+    "Visual workflow builder triggered by real-time product events and behavioral segments",
+    "Built-in customer data pipelines syncing warehouse and app events without manual CSVs",
+    "A/B testing, conversion tracking, and deliverability analytics for lifecycle teams"
+  ],
+  "kit": [
+    "Email marketing and newsletter platform built specifically for independent creators",
+    "Visual automation builder, subscriber tagging, and clean landing page forms",
+    "Creator Network recommendations, paid newsletters, and built-in digital product checkout",
+    "Sponsor Network tools and high-deliverability broadcast analytics"
+  ],
+  "socialbee": [
+    "AI-powered social media scheduler covering LinkedIn, X, Instagram, Facebook, TikTok, and YouTube",
+    "Category-based content queues with evergreen post recycling and automated variations",
+    "AI Copilot for generating captions, hashtags, visual ideas, and posting schedules",
+    "Unified social inbox, Canva integration, and multi-workspace client approval workflows"
+  ],
+  "proposify": [
+    "Sales proposal, quote, and contract platform with locked brand templates and content libraries",
+    "Interactive pricing tables with optional add-ons, e-signatures, and Stripe payment collection",
+    "Real-time buyer engagement analytics showing which proposal sections prospects read longest",
+    "Two-way CRM integrations with HubSpot, Salesforce, and Pipedrive"
+  ],
+  "qwilr": [
+    "Interactive web-based sales proposals and buyer rooms replacing static PDF attachments",
+    "Interactive ROI calculators, customizable pricing quotes, e-sign, and instant payment acceptance",
+    "AI proposal creation and deep CRM sync with HubSpot and Salesforce",
+    "Granular page-level buyer analytics and instant notifications when prospects view deals"
+  ],
+  "better-proposals": [
+    "Fast web-based proposal editor with 200+ industry-tested templates for agencies and consultants",
+    "Legally binding digital signatures paired with Stripe, PayPal, and GoCardless payment buttons",
+    "Real-time read receipts, section timing reports, and live chat widgets inside proposals",
+    "Custom domains, brand styling, and automated CRM/project management triggers"
+  ],
+  "loomly": [
+    "Collaborative social media calendar for planning, previewing, and auto-publishing posts",
+    "Structured team and client approval workflows with version history and inline comments",
+    "Centralized media asset library with post optimization tips and hashtag suggestions",
+    "Cross-channel performance analytics and unified community comment management"
+  ],
+  "toggl-track": [
+    "One-click time tracking across web, desktop, mobile apps, and browser extensions",
+    "Automated background timeline tracking, idle detection, and calendar integrations",
+    "Project profitability reports, billable rates, and team capacity forecasting",
+    "100+ native integrations with Jira, Asana, Notion, Linear, and accounting tools"
+  ],
+  "timely": [
+    "Automatic AI time tracking that records work across apps, docs, and meetings privately",
+    "AI-drafted timesheets requiring only quick approval instead of manual timers",
+    "Real-time project budget tracking, billable hour summaries, and team workload views",
+    "Integrations with Google Calendar, Outlook, Jira, Asana, QuickBooks, and Xero"
+  ],
+  "deel": [
+    "Global hiring, Employer of Record (EOR), and international contractor management in 150+ countries",
+    "Automated multi-country payroll, local tax compliance, and compliant contract generation",
+    "Integrated HRIS, visa immigration support, equipment provisioning, and expense approvals",
+    "AI compliance assistant answering local labor law and payroll questions across jurisdictions"
+  ],
+  "rippling": [
+    "Unified workforce platform connecting HR, global payroll, IT device management, and spend",
+    "Automated 90-second employee onboarding provisioning apps, laptops, payroll, and benefits",
+    "No-code Workflow Studio automating approvals, alerts, and policies across employee data",
+    "600+ pre-built integrations with Slack, Google Workspace, Okta, GitHub, and accounting tools"
+  ],
+  "workflowy": [
+    "Infinitely nested bullet-list outliner for notes, project plans, and long-form writing",
+    "Instant zoom into any bullet, Kanban board views, and live mirrored nodes across lists",
+    "Fast global search, tags, dates, and keyboard-first navigation across desktop and mobile",
+    "File attachments, backlinks, and frictionless sharing for personal or team knowledge"
+  ],
+  "gitbook": [
+    "Modern technical documentation platform with block-based editing and clean public portals",
+    "Bidirectional GitHub and GitLab Git Sync for docs-as-code engineering workflows",
+    "Built-in OpenAPI interactive API reference blocks and AI-powered documentation search",
+    "Change requests, live multiplayer editing, custom domains, and reader feedback analytics"
+  ],
+  "archbee": [
+    "Product and developer documentation platform for API docs, user guides, and internal wikis",
+    "Built-in AI assistant turning static documentation into instant conversational answers",
+    "Native OpenAPI/Swagger imports, code blocks, Mermaid diagrams, and GitHub sync",
+    "Custom domains, authentication gates, SEO controls, and multi-version documentation"
+  ],
+  "streamyard": [
+    "Browser-based live streaming and podcast recording studio with zero downloads for guests",
+    "Multistreaming simultaneously to YouTube, LinkedIn, Facebook, Twitch, and X",
+    "Local separate audio and video track recording plus AI clip generation for social shorts",
+    "Custom brand overlays, lower-thirds, screen sharing, and live viewer comment display"
+  ],
+  "mux": [
+    "Developer-first Video API for on-demand streaming, live broadcasting, and instant transcoding",
+    "Automatic adaptive bitrate HLS delivery, thumbnail generation, and AI auto-captions",
+    "Mux Data real-time QoE monitoring tracking startup time, rebuffering, and playback errors",
+    "Drop-in Mux Player components for React, web, iOS, and Android apps"
+  ],
+  "filestage": [
+    "Online proofing and creative approval platform for videos, PDFs, designs, audio, and websites",
+    "Frame-accurate timecoded video comments, visual annotations, and side-by-side version comparison",
+    "Structured multi-step reviewer groups with automated reminders and audit-ready approval logs",
+    "AI review agents and integrations with Slack, Asana, Monday, and Adobe Premiere Pro"
+  ],
+  "wevideo": [
+    "Cloud-based multi-track video editor accessible from Chromebook, Mac, Windows, and mobile",
+    "Built-in screen recording, green screen effects, stock media library, and podcast editing",
+    "Interactive video quizzes and collaborative classroom workflows for schools and teams",
+    "Fast cloud rendering up to 4K with direct export to Google Drive, YouTube, and LMS tools"
+  ],
+  "promo-com": [
+    "AI marketing video creator turning product photos, URLs, and scripts into studio-grade ads",
+    "Thousands of customizable social, e-commerce, and promo video templates in multiple aspect ratios",
+    "Licensed stock footage, royalty-free music tracks, automated captions, and brand kits",
+    "Direct resizing and publishing workflows for Instagram, TikTok, Facebook, LinkedIn, and YouTube"
+  ],
+  "rotato": [
+    "3D device mockup and product demo animator for iPhones, laptops, tablets, and web apps",
+    "Drag-and-drop screen recordings or Figma designs directly onto photorealistic 3D devices",
+    "Pre-built cinematic camera presets, keyframe animations, and transparent-background exports",
+    "Fast local macOS and browser rendering for app store previews, launch videos, and landing pages"
+  ]
+}

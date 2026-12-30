@@ -1,0 +1,83 @@
+{
+  "id": "airbyte",
+  "name": "Airbyte",
+  "url": "https://airbyte.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Open-source data integration and AI vector-store pipeline platform connecting 500+ sources to warehouses and RAG databases.",
+  "description": "Open-source data integration and AI vector-store pipeline platform connecting 500+ sources to warehouses and RAG databases.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data",
+    "etl",
+    "open-source",
+    "automation",
+    "analytics"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Cloud and Teams plans from 18.68 €/month (Starter and Pro tiers at 176.57 €/month, 419.47 €/month, and 933.30 €/month).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/airbyte.png",
+  "image": "/screenshots/airbyte.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Open-source and cloud data movement platform with 550+ connectors for warehouses and vector DBs",
+    "AI-assisted Connector Builder to create custom API connectors in minutes",
+    "Supports structured ELT pipelines and unstructured data ingestion for RAG and AI agents",
+    "Flexible deployment across Airbyte Cloud, self-hosted Kubernetes, or hybrid setups"
+  ],
+  "howToUse": [
+    {
+      "title": "Choose Airbyte Cloud or deploy Airbyte self-hosted, then add your data sources.",
+      "description": "Choose Airbyte Cloud or deploy Airbyte self-hosted, then add your data sources.",
+      "links": [
+        {
+          "label": "Airbyte",
+          "url": "https://airbyte.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure your target warehouse, data lake, or vector database destination.",
+      "description": "Configure your target warehouse, data lake, or vector database destination."
+    },
+    {
+      "title": "Set sync schedules and monitor pipeline health and schema updates from the UI.",
+      "description": "Set sync schedules and monitor pipeline health and schema updates from the UI."
+    }
+  ],
+  "summary_fr": "Plateforme open source d’intégration de données et pipelines vectoriels reliant plus de 500 sources aux entrepôts et bases RAG.",
+  "description_fr": "Plateforme open source d’intégration de données et pipelines vectoriels reliant plus de 500 sources aux entrepôts et bases RAG.",
+  "features_fr": [
+    "Plateforme open-source et cloud de transfert de données avec plus de 550 connecteurs entrepôts et vectoriels",
+    "Constructeur de connecteurs assisté par IA pour créer des intégrations API sur mesure en quelques minutes",
+    "Prise en charge des pipelines ELT structurés et de l'ingestion non structurée pour le RAG et les agents IA",
+    "Déploiement flexible sur Airbyte Cloud, Kubernetes auto-hébergé ou architecture hybride"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Choisis Airbyte Cloud ou un déploiement auto-hébergé, puis ajoute tes sources de données.",
+      "description": "Choisis Airbyte Cloud ou un déploiement auto-hébergé, puis ajoute tes sources de données.",
+      "links": [
+        {
+          "label": "Airbyte",
+          "url": "https://airbyte.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure ta destination entrepôt, data lake ou base vectorielle.",
+      "description": "Configure ta destination entrepôt, data lake ou base vectorielle."
+    },
+    {
+      "title": "Planifie tes synchronisations et suis la santé des pipelines depuis l'interface.",
+      "description": "Planifie tes synchronisations et suis la santé des pipelines depuis l'interface."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "hevo-data",
+  "name": "Hevo Data",
+  "url": "https://hevodata.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "No-code automated data pipeline platform moving real-time SaaS and database streams into analytics warehouses.",
+  "description": "No-code automated data pipeline platform moving real-time SaaS and database streams into analytics warehouses.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data",
+    "etl",
+    "automation",
+    "analytics",
+    "no-code"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Starter 279.33 €/month billed monthly (247.57 €/month billed annually); Business 793.16 €/month billed monthly (700.67 €/month billed annually).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/hevo-data.png",
+  "image": "/screenshots/hevo-data.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "No-code automated data pipeline platform with 150+ pre-built SaaS and database connectors",
+    "Real-time CDC streaming and automated schema mapping into cloud data warehouses",
+    "Built-in Python and SQL transformations plus dbt Core integration",
+    "Fault-tolerant architecture with proactive error alerts and replayable events"
+  ],
+  "howToUse": [
+    {
+      "title": "Sign in to Hevo Data and select a source database or SaaS application.",
+      "description": "Sign in to Hevo Data and select a source database or SaaS application.",
+      "links": [
+        {
+          "label": "Hevo Data",
+          "url": "https://hevodata.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your destination warehouse such as Snowflake, BigQuery, or Redshift.",
+      "description": "Connect your destination warehouse such as Snowflake, BigQuery, or Redshift."
+    },
+    {
+      "title": "Configure transformation rules and monitor real-time ingestion from the pipeline view.",
+      "description": "Configure transformation rules and monitor real-time ingestion from the pipeline view."
+    }
+  ],
+  "summary_fr": "Plateforme no-code de pipelines de données transférant en temps réel flux SaaS et bases vers tes entrepôts analytiques.",
+  "description_fr": "Plateforme no-code de pipelines de données transférant en temps réel flux SaaS et bases vers tes entrepôts analytiques.",
+  "features_fr": [
+    "Plateforme de pipelines de données sans code avec plus de 150 connecteurs SaaS et bases de données",
+    "Streaming CDC en temps réel et mappage de schémas automatisé vers les entrepôts cloud",
+    "Transformations Python et SQL intégrées ainsi qu'une intégration dbt Core",
+    "Architecture tolérante aux pannes avec alertes proactives et rejeu des événements"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte-toi à Hevo Data et sélectionne une base source ou une application SaaS.",
+      "description": "Connecte-toi à Hevo Data et sélectionne une base source ou une application SaaS.",
+      "links": [
+        {
+          "label": "Hevo Data",
+          "url": "https://hevodata.com/"
+        }
+      ]
+    },
+    {
+      "title": "Relie ton entrepôt cible comme Snowflake, BigQuery ou Redshift.",
+      "description": "Relie ton entrepôt cible comme Snowflake, BigQuery ou Redshift."
+    },
+    {
+      "title": "Configure tes règles de transformation et surveille l'ingestion en temps réel.",
+      "description": "Configure tes règles de transformation et surveille l'ingestion en temps réel."
+    }
+  ]
+}

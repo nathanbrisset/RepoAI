@@ -1,0 +1,84 @@
+{
+  "id": "datadog",
+  "name": "Datadog",
+  "url": "https://www.datadoghq.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Cloud observability and security platform featuring Bits AI for automated incident investigation, log queries, and LLM monitoring.",
+  "description": "Cloud observability and security platform featuring Bits AI for automated incident investigation, log queries, and LLM monitoring.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "observability",
+    "devops",
+    "cloud",
+    "security"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free trial available; Infrastructure and APM modules from 18.68 € to 32.70 €/host/month depending on tier.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/datadog.png",
+  "image": "/screenshots/datadog.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Unified cloud monitoring across infrastructure, APM traces, logs, and real user metrics",
+    "Bits AI assistant for root-cause investigation, anomaly detection, and incident summaries",
+    "Built-in cloud security posture management and runtime threat detection",
+    "Over 800 turnkey integrations with AWS, Azure, GCP, Kubernetes, and databases"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Datadog workspace and install the lightweight Datadog Agent on your hosts.",
+      "description": "Create a Datadog workspace and install the lightweight Datadog Agent on your hosts.",
+      "links": [
+        {
+          "label": "Datadog",
+          "url": "https://www.datadoghq.com/"
+        }
+      ]
+    },
+    {
+      "title": "Enable integrations for your cloud providers, containers, and application runtimes.",
+      "description": "Enable integrations for your cloud providers, containers, and application runtimes."
+    },
+    {
+      "title": "Build custom dashboards and configure AI-assisted alert monitors for your team.",
+      "description": "Build custom dashboards and configure AI-assisted alert monitors for your team."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme d’observabilité cloud et sécurité intégrant Bits AI pour l’analyse d’incidents, requêtes de logs et monitoring LLM.",
+  "description_fr": "Plateforme d’observabilité cloud et sécurité intégrant Bits AI pour l’analyse d’incidents, requêtes de logs et monitoring LLM.",
+  "features_fr": [
+    "Supervision cloud unifiée couvrant infrastructure, traces APM, journaux et métriques utilisateurs",
+    "Assistant Bits AI pour l'analyse de cause racine, la détection d'anomalies et les résumés d'incidents",
+    "Gestion de la posture de sécurité cloud et détection de menaces en temps réel",
+    "Plus de 800 intégrations prêtes à l'emploi avec AWS, Azure, GCP, Kubernetes et les bases de données"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un espace Datadog et installe l'agent Datadog sur tes serveurs ou clusters.",
+      "description": "Crée un espace Datadog et installe l'agent Datadog sur tes serveurs ou clusters.",
+      "links": [
+        {
+          "label": "Datadog",
+          "url": "https://www.datadoghq.com/"
+        }
+      ]
+    },
+    {
+      "title": "Active les intégrations de tes fournisseurs cloud, conteneurs et applications.",
+      "description": "Active les intégrations de tes fournisseurs cloud, conteneurs et applications."
+    },
+    {
+      "title": "Construis tes tableaux de bord et configure des alertes assistées par IA pour ton équipe.",
+      "description": "Construis tes tableaux de bord et configure des alertes assistées par IA pour ton équipe."
+    }
+  ]
+}

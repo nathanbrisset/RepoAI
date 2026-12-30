@@ -1,0 +1,85 @@
+{
+  "id": "filestack",
+  "name": "Filestack",
+  "url": "https://www.filestack.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Developer file upload and image transformation API with AI tagging, OCR, NSFW moderation, and enhancement filters.",
+  "description": "Developer file upload and image transformation API with AI tagging, OCR, NSFW moderation, and enhancement filters.",
+  "categories": [
+    "image"
+  ],
+  "tags": [
+    "image",
+    "api",
+    "documents",
+    "developer-tools",
+    "ocr"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free forever plan (0 €); free trial available; Start 64.46 €/month; Grow 185.91 €/month.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/filestack.png",
+  "image": "/screenshots/filestack.webp",
+  "dateAdded": "2026-12-18",
+  "lastVerified": "2026-12-18",
+  "features": [
+    "Unified file upload API and picker connecting local devices plus 20+ cloud storage providers",
+    "Automated image transformations, document-to-PDF conversion, and audio/video transcoding",
+    "AI Intelligence workflows for OCR text extraction, image tagging, and content moderation",
+    "Fast global CDN delivery with virus detection and signed security policies"
+  ],
+  "howToUse": [
+    {
+      "title": "Grab your Filestack API key and embed the file picker snippet into your web app.",
+      "description": "Grab your Filestack API key and embed the file picker snippet into your web app.",
+      "links": [
+        {
+          "label": "Filestack",
+          "url": "https://www.filestack.com/"
+        }
+      ]
+    },
+    {
+      "title": "Chain automated transformation or OCR workflows on uploaded images and documents.",
+      "description": "Chain automated transformation or OCR workflows on uploaded images and documents."
+    },
+    {
+      "title": "Serve the processed files securely through Filestack CDN links.",
+      "description": "Serve the processed files securely through Filestack CDN links."
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "API développeur d’upload et transformation d’images incluant tagging IA, OCR, modération automatique et amélioration.",
+  "description_fr": "API développeur d’upload et transformation d’images incluant tagging IA, OCR, modération automatique et amélioration.",
+  "features_fr": [
+    "API d'upload et sélecteur de fichiers reliant appareils locaux et plus de 20 stockages cloud",
+    "Transformations d'images automatisées, conversion de documents en PDF et transcodage audio/vidéo",
+    "Workflows intelligents pour l'OCR, l'étiquetage d'images et la modération de contenus",
+    "Diffusion CDN mondiale rapide avec détection antivirus et politiques de sécurité signées"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Récupère ta clé API Filestack et intègre le sélecteur de fichiers dans ton app.",
+      "description": "Récupère ta clé API Filestack et intègre le sélecteur de fichiers dans ton app.",
+      "links": [
+        {
+          "label": "Filestack",
+          "url": "https://www.filestack.com/"
+        }
+      ]
+    },
+    {
+      "title": "Enchaîne des workflows automatisés de transformation ou d'OCR sur les fichiers importés.",
+      "description": "Enchaîne des workflows automatisés de transformation ou d'OCR sur les fichiers importés."
+    },
+    {
+      "title": "Diffuse les fichiers traités en toute sécurité via les liens CDN Filestack.",
+      "description": "Diffuse les fichiers traités en toute sécurité via les liens CDN Filestack."
+    }
+  ]
+}
