@@ -1,0 +1,82 @@
+{
+  "id": "codeant-ai",
+  "name": "CodeAnt AI",
+  "url": "https://codeant.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI code review and continuous security platform that flags bugs, vulnerabilities, and code quality issues with one-click fixes on every PR.",
+  "description": "AI code review and continuous security platform that flags bugs, vulnerabilities, and code quality issues with one-click fixes on every PR.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "code-review",
+    "security",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "CodeAnt Free (0 €, up to 10 developers); AI Code Review at 22.51 €/developer/month billed annually (270.12 €/developer/year) or 28.14 €/developer/month billed monthly; Enterprise custom.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/codeant-ai.png",
+  "image": "/screenshots/codeant-ai.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Automated AI code reviews on every pull request with custom review rules",
+    "Continuous SAST, secrets detection, and automated CVE fix pull requests",
+    "One-click refactoring suggestions across 30+ languages and major Git hosts",
+    "Free tier for small engineering teams of up to 10 developers"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect GitHub, GitLab, Bitbucket, or Azure DevOps to CodeAnt AI",
+      "description": "Connect GitHub, GitLab, Bitbucket, or Azure DevOps to CodeAnt AI",
+      "links": [
+        {
+          "label": "CodeAnt AI",
+          "url": "https://codeant.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Configure custom review prompts and security scanning policies",
+      "description": "Configure custom review prompts and security scanning policies"
+    },
+    {
+      "title": "Review inline AI findings and apply one-click fixes directly on PRs",
+      "description": "Review inline AI findings and apply one-click fixes directly on PRs"
+    }
+  ],
+  "summary_fr": "Plateforme IA de revue de code et sécurité continue qui détecte bugs, failles et problèmes de qualité avec correctifs en un clic sur chaque PR.",
+  "description_fr": "Plateforme IA de revue de code et sécurité continue qui détecte bugs, failles et problèmes de qualité avec correctifs en un clic sur chaque PR.",
+  "features_fr": [
+    "Revues de code IA automatiques sur chaque pull request avec règles personnalisées",
+    "Analyse SAST continue, détection de secrets et PR automatiques de correctifs CVE",
+    "Suggestions de refactoring en un clic sur plus de 30 langages",
+    "Offre gratuite pour les petites équipes jusqu'à 10 développeurs"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte GitHub, GitLab, Bitbucket ou Azure DevOps à CodeAnt AI",
+      "description": "Connecte GitHub, GitLab, Bitbucket ou Azure DevOps à CodeAnt AI",
+      "links": [
+        {
+          "label": "CodeAnt AI",
+          "url": "https://codeant.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Configure tes prompts de revue personnalisés et tes règles de sécurité",
+      "description": "Configure tes prompts de revue personnalisés et tes règles de sécurité"
+    },
+    {
+      "title": "Examine les alertes IA en ligne et applique les correctifs en un clic",
+      "description": "Examine les alertes IA en ligne et applique les correctifs en un clic"
+    }
+  ]
+}

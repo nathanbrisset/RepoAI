@@ -1,0 +1,82 @@
+{
+  "id": "clickhouse",
+  "name": "ClickHouse",
+  "url": "https://clickhouse.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "High-speed columnar database and managed cloud analytics platform powering real-time dashboards, observability, and AI/vector workloads at scale.",
+  "description": "High-speed columnar database and managed cloud analytics platform powering real-time dashboards, observability, and AI/vector workloads at scale.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "analytics",
+    "data",
+    "database",
+    "open-source"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Usage-based ClickHouse Cloud tiers (Basic, Scale, and Enterprise) metered by compute, storage, and transfer; fixed flat amounts are not listed.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/clickhouse.png",
+  "image": "/screenshots/clickhouse.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Sub-second analytical SQL queries over petabyte-scale event streams",
+    "Managed ClickHouse Cloud across AWS, GCP, and Azure with auto-scaling",
+    "Built-in vector search and high-throughput ingestion for AI observability",
+    "Open-source core with separated storage and compute architecture"
+  ],
+  "howToUse": [
+    {
+      "title": "Provision a ClickHouse Cloud service in your preferred AWS, GCP, or Azure region",
+      "description": "Provision a ClickHouse Cloud service in your preferred AWS, GCP, or Azure region",
+      "links": [
+        {
+          "label": "ClickHouse",
+          "url": "https://clickhouse.com/"
+        }
+      ]
+    },
+    {
+      "title": "Stream data from Kafka, S3, Postgres, or OpenTelemetry into your tables",
+      "description": "Stream data from Kafka, S3, Postgres, or OpenTelemetry into your tables"
+    },
+    {
+      "title": "Run real-time analytical SQL queries and connect your BI or AI stack",
+      "description": "Run real-time analytical SQL queries and connect your BI or AI stack"
+    }
+  ],
+  "summary_fr": "Base de données analytique en colonnes haute vitesse et plateforme cloud managée pour tableaux de bord temps réel, observabilité et charges IA.",
+  "description_fr": "Base de données analytique en colonnes haute vitesse et plateforme cloud managée pour tableaux de bord temps réel, observabilité et charges IA.",
+  "features_fr": [
+    "Requêtes SQL analytiques sous la seconde sur des volumes pétaoctets",
+    "Cloud managé sur AWS, GCP et Azure avec mise à l'échelle automatique",
+    "Recherche vectorielle intégrée et ingestion rapide pour l'observabilité IA",
+    "Cœur open source avec séparation du stockage et du calcul"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Déploie un service ClickHouse Cloud dans ta région AWS, GCP ou Azure",
+      "description": "Déploie un service ClickHouse Cloud dans ta région AWS, GCP ou Azure",
+      "links": [
+        {
+          "label": "ClickHouse",
+          "url": "https://clickhouse.com/"
+        }
+      ]
+    },
+    {
+      "title": "Ingère tes données depuis Kafka, S3, Postgres ou OpenTelemetry",
+      "description": "Ingère tes données depuis Kafka, S3, Postgres ou OpenTelemetry"
+    },
+    {
+      "title": "Exécute tes requêtes SQL analytiques temps réel et relie ta stack BI ou IA",
+      "description": "Exécute tes requêtes SQL analytiques temps réel et relie ta stack BI ou IA"
+    }
+  ]
+}

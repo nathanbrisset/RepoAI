@@ -1,0 +1,82 @@
+{
+  "id": "aimi",
+  "name": "Aimi",
+  "url": "https://www.aimi.fm/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Generative AI music platform built for production catalogs, enabling producers to create continuous, stem-controlled electronic and ambient arrangements.",
+  "description": "Generative AI music platform built for production catalogs, enabling producers to create continuous, stem-controlled electronic and ambient arrangements.",
+  "categories": [
+    "music"
+  ],
+  "tags": [
+    "audio",
+    "music",
+    "ai-music",
+    "sound-design"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Custom plans for producers and sync teams; public amounts are not listed.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/aimi.png",
+  "image": "/screenshots/aimi.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Generative AI composer trained on production music catalogs for sync teams",
+    "Real-time stem and loop arrangement control inside Aimi Session",
+    "Browser-based studio workflow alongside external synths and samples",
+    "Continuous non-repeating soundscape generation for media and broadcast"
+  ],
+  "howToUse": [
+    {
+      "title": "Open aimi.fm and request access to Aimi Session or Aimi Composer",
+      "description": "Open aimi.fm and request access to Aimi Session or Aimi Composer",
+      "links": [
+        {
+          "label": "Aimi",
+          "url": "https://www.aimi.fm/"
+        }
+      ]
+    },
+    {
+      "title": "Select a prompt or catalog loops to generate a multi-stem arrangement",
+      "description": "Select a prompt or catalog loops to generate a multi-stem arrangement"
+    },
+    {
+      "title": "Adjust individual tracks, stems, and effects before exporting your session",
+      "description": "Adjust individual tracks, stems, and effects before exporting your session"
+    }
+  ],
+  "summary_fr": "Plateforme musicale générative IA conçue pour les catalogues de production afin de créer des arrangements électroniques et ambiants contrôlables par pistes.",
+  "description_fr": "Plateforme musicale générative IA conçue pour les catalogues de production afin de créer des arrangements électroniques et ambiants contrôlables par pistes.",
+  "features_fr": [
+    "Compositeur IA génératif entraîné sur des catalogues de musique de production",
+    "Contrôle en temps réel des pistes et boucles dans Aimi Session",
+    "Flux studio dans le navigateur compatible avec tes synthés et samples",
+    "Génération d'ambiances sonores continues sans répétition pour les médias"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre aimi.fm et demande l'accès à Aimi Session ou Aimi Composer",
+      "description": "Ouvre aimi.fm et demande l'accès à Aimi Session ou Aimi Composer",
+      "links": [
+        {
+          "label": "Aimi",
+          "url": "https://www.aimi.fm/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis un prompt ou des boucles catalogue pour générer un arrangement multipiste",
+      "description": "Choisis un prompt ou des boucles catalogue pour générer un arrangement multipiste"
+    },
+    {
+      "title": "Ajuste chaque piste, stem et effet avant d'exporter ta session",
+      "description": "Ajuste chaque piste, stem et effet avant d'exporter ta session"
+    }
+  ]
+}

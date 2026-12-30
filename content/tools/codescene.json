@@ -1,0 +1,82 @@
+{
+  "id": "codescene",
+  "name": "CodeScene",
+  "url": "https://codescene.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Behavioral code analysis and AI code-health platform that detects technical debt, safeguards AI-generated code, and guides refactoring.",
+  "description": "Behavioral code analysis and AI code-health platform that detects technical debt, safeguards AI-generated code, and guides refactoring.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "code-review",
+    "developer-tools",
+    "analytics"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Standard at 18.00 €/author/month billed annually (20.00 €/author/month billed monthly) and Pro at 27.00 €/author/month billed annually (30.00 €/author/month billed monthly); Enterprise custom.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/codescene.png",
+  "image": "/screenshots/codescene.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Deterministic CodeHealth scoring across 30+ programming languages",
+    "Automated pull-request quality gates for human and AI-assisted code",
+    "Hotspot detection combining Git history with code complexity metrics",
+    "IDE and CI/CD integrations with engineering-to-business impact dashboards"
+  ],
+  "howToUse": [
+    {
+      "title": "Link your GitHub, GitLab, or Bitbucket repositories to CodeScene",
+      "description": "Link your GitHub, GitLab, or Bitbucket repositories to CodeScene",
+      "links": [
+        {
+          "label": "CodeScene",
+          "url": "https://codescene.com/"
+        }
+      ]
+    },
+    {
+      "title": "Review CodeHealth scores and prioritized technical debt hotspots",
+      "description": "Review CodeHealth scores and prioritized technical debt hotspots"
+    },
+    {
+      "title": "Enable automated pull-request gates to keep new and AI code maintainable",
+      "description": "Enable automated pull-request gates to keep new and AI code maintainable"
+    }
+  ],
+  "summary_fr": "Plateforme d'analyse comportementale du code et de qualité IA qui détecte la dette technique, sécurise le code généré et guide le refactoring.",
+  "description_fr": "Plateforme d'analyse comportementale du code et de qualité IA qui détecte la dette technique, sécurise le code généré et guide le refactoring.",
+  "features_fr": [
+    "Score déterministe CodeHealth couvrant plus de 30 langages de programmation",
+    "Contrôles automatiques de qualité sur pull requests humaines et IA",
+    "Détection des zones critiques croisant historique Git et complexité du code",
+    "Intégrations IDE et CI/CD avec tableaux de bord d'impact technique"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte tes dépôts GitHub, GitLab ou Bitbucket à CodeScene",
+      "description": "Connecte tes dépôts GitHub, GitLab ou Bitbucket à CodeScene",
+      "links": [
+        {
+          "label": "CodeScene",
+          "url": "https://codescene.com/"
+        }
+      ]
+    },
+    {
+      "title": "Consulte les scores CodeHealth et les zones prioritaires de dette technique",
+      "description": "Consulte les scores CodeHealth et les zones prioritaires de dette technique"
+    },
+    {
+      "title": "Active les contrôles automatiques sur pull requests pour préserver la maintenabilité",
+      "description": "Active les contrôles automatiques sur pull requests pour préserver la maintenabilité"
+    }
+  ]
+}

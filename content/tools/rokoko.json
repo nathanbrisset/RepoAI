@@ -1,0 +1,82 @@
+{
+  "id": "rokoko",
+  "name": "Rokoko",
+  "url": "https://www.rokoko.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "3D motion capture software and AI video mocap platform combining Rokoko Vision, text-to-motion generation, and real-time studio streaming.",
+  "description": "3D motion capture software and AI video mocap platform combining Rokoko Vision, text-to-motion generation, and real-time studio streaming.",
+  "categories": [
+    "video"
+  ],
+  "tags": [
+    "video",
+    "3d",
+    "animation",
+    "creative"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Starter (0 €, free forever); Basic at 9.38 €/month billed annually, Plus at 18.76 €/month billed annually, and Pro at 46.90 €/month billed annually; Enterprise custom.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/rokoko.png",
+  "image": "/screenshots/rokoko.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Rokoko Vision AI video-to-mocap from single or dual standard cameras",
+    "Unlimited text-to-motion clip generation and custom character retargeting",
+    "Real-time live streaming into Blender, Unreal Engine, Unity, and Maya",
+    "Free forever Starter tier plus Basic, Plus, and Pro studio plans"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a free Rokoko account and launch Rokoko Vision or Rokoko Studio",
+      "description": "Create a free Rokoko account and launch Rokoko Vision or Rokoko Studio",
+      "links": [
+        {
+          "label": "Rokoko",
+          "url": "https://www.rokoko.com/"
+        }
+      ]
+    },
+    {
+      "title": "Upload a video clip or generate a text-to-motion animation sequence",
+      "description": "Upload a video clip or generate a text-to-motion animation sequence"
+    },
+    {
+      "title": "Retarget the motion onto your 3D character and export FBX, BVH, or GLB",
+      "description": "Retarget the motion onto your 3D character and export FBX, BVH, or GLB"
+    }
+  ],
+  "summary_fr": "Logiciel de capture de mouvement 3D et mocap vidéo IA réunissant Rokoko Vision, génération texte-vers-mouvement et streaming temps réel.",
+  "description_fr": "Logiciel de capture de mouvement 3D et mocap vidéo IA réunissant Rokoko Vision, génération texte-vers-mouvement et streaming temps réel.",
+  "features_fr": [
+    "Rokoko Vision convertissant tes vidéos caméra standard en capture de mouvement IA",
+    "Génération texte-vers-mouvement illimitée et retargeting de personnages",
+    "Streaming temps réel vers Blender, Unreal Engine, Unity et Maya",
+    "Offre Starter gratuite à vie complétée par les plans Basic, Plus et Pro"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte Rokoko gratuit et lance Rokoko Vision ou Rokoko Studio",
+      "description": "Crée un compte Rokoko gratuit et lance Rokoko Vision ou Rokoko Studio",
+      "links": [
+        {
+          "label": "Rokoko",
+          "url": "https://www.rokoko.com/"
+        }
+      ]
+    },
+    {
+      "title": "Importe une vidéo ou génère une séquence d'animation texte-vers-mouvement",
+      "description": "Importe une vidéo ou génère une séquence d'animation texte-vers-mouvement"
+    },
+    {
+      "title": "Applique le mouvement sur ton personnage 3D et exporte en FBX, BVH ou GLB",
+      "description": "Applique le mouvement sur ton personnage 3D et exporte en FBX, BVH ou GLB"
+    }
+  ]
+}

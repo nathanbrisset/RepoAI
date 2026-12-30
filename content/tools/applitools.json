@@ -1,0 +1,82 @@
+{
+  "id": "applitools",
+  "name": "Applitools",
+  "url": "https://applitools.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Visual AI testing platform that detects UI regressions, layout bugs, and accessibility issues across browsers and devices automatically.",
+  "description": "Visual AI testing platform that detects UI regressions, layout bugs, and accessibility issues across browsers and devices automatically.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "testing",
+    "coding",
+    "automation",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Starter at 625.59 €/month billed annually (unlimited users); Professional and Enterprise custom.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/applitools.png",
+  "image": "/screenshots/applitools.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Visual AI comparison engine checking full pages and UI components",
+    "Ultrafast cross-browser and multi-device rendering validation",
+    "Native SDKs for Playwright, Cypress, Selenium, Storybook, and Appium",
+    "Automated accessibility and responsive layout checks in CI/CD pipelines"
+  ],
+  "howToUse": [
+    {
+      "title": "Add the Applitools Eyes SDK to your existing Playwright, Cypress, or Selenium suite",
+      "description": "Add the Applitools Eyes SDK to your existing Playwright, Cypress, or Selenium suite",
+      "links": [
+        {
+          "label": "Applitools",
+          "url": "https://applitools.com/"
+        }
+      ]
+    },
+    {
+      "title": "Run your test suite to capture baseline UI snapshots across viewports",
+      "description": "Run your test suite to capture baseline UI snapshots across viewports"
+    },
+    {
+      "title": "Review highlighted visual diffs and approve intended design changes",
+      "description": "Review highlighted visual diffs and approve intended design changes"
+    }
+  ],
+  "summary_fr": "Plateforme de test visuel IA qui détecte automatiquement les régressions d'interface, bugs de mise en page et problèmes d'accessibilité.",
+  "description_fr": "Plateforme de test visuel IA qui détecte automatiquement les régressions d'interface, bugs de mise en page et problèmes d'accessibilité.",
+  "features_fr": [
+    "Moteur de comparaison visuelle IA contrôlant pages complètes et composants UI",
+    "Validation ultra-rapide multi-navigateurs et multi-appareils",
+    "SDK natifs pour Playwright, Cypress, Selenium, Storybook et Appium",
+    "Contrôles automatiques d'accessibilité et de responsive en CI/CD"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ajoute le SDK Applitools Eyes à ta suite Playwright, Cypress ou Selenium",
+      "description": "Ajoute le SDK Applitools Eyes à ta suite Playwright, Cypress ou Selenium",
+      "links": [
+        {
+          "label": "Applitools",
+          "url": "https://applitools.com/"
+        }
+      ]
+    },
+    {
+      "title": "Exécute tes tests pour capturer les écrans de référence sur chaque résolution",
+      "description": "Exécute tes tests pour capturer les écrans de référence sur chaque résolution"
+    },
+    {
+      "title": "Examine les écarts visuels détectés et valide les changements voulus",
+      "description": "Examine les écarts visuels détectés et valide les changements voulus"
+    }
+  ]
+}

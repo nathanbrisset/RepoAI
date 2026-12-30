@@ -1,0 +1,82 @@
+{
+  "id": "cassetteai",
+  "name": "CassetteAI",
+  "url": "https://cassetteai.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Real-time generative audio API and text-to-music platform producing 44.1 kHz stereo instrumentals, sound effects, and soundtracks on demand.",
+  "description": "Real-time generative audio API and text-to-music platform producing 44.1 kHz stereo instrumentals, sound effects, and soundtracks on demand.",
+  "categories": [
+    "music"
+  ],
+  "tags": [
+    "audio",
+    "music",
+    "api",
+    "sound-design"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Pay-per-use API: 0.02 €/output minute for music generation and 0.01 €/SFX generation (no monthly seat fees; custom enterprise volumes available).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/cassetteai.png",
+  "image": "/screenshots/cassetteai.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Text-to-music generation up to 3-minute 44.1 kHz stereo tracks",
+    "Sound effects (SFX) and text-to-speech modalities from one API key",
+    "Metered pay-per-use billing with no monthly commitment or seat fees",
+    "Low-latency inference built for games, mobile apps, and creator tools"
+  ],
+  "howToUse": [
+    {
+      "title": "Create an API key on cassetteai.com and pick music or SFX mode",
+      "description": "Create an API key on cassetteai.com and pick music or SFX mode",
+      "links": [
+        {
+          "label": "CassetteAI",
+          "url": "https://cassetteai.com/"
+        }
+      ]
+    },
+    {
+      "title": "Send a text prompt with tempo, mood, and duration parameters",
+      "description": "Send a text prompt with tempo, mood, and duration parameters"
+    },
+    {
+      "title": "Stream or download the generated stereo audio directly into your app",
+      "description": "Stream or download the generated stereo audio directly into your app"
+    }
+  ],
+  "summary_fr": "API audio générative temps réel et générateur texte-vers-musique produisant instrumentales stéréo 44,1 kHz, bruitages et bandes-son à la demande.",
+  "description_fr": "API audio générative temps réel et générateur texte-vers-musique produisant instrumentales stéréo 44,1 kHz, bruitages et bandes-son à la demande.",
+  "features_fr": [
+    "Génération texte-vers-musique jusqu'à 3 minutes en stéréo 44,1 kHz",
+    "Bruitages (SFX) et synthèse vocale accessibles depuis une seule clé API",
+    "Facturation à l'usage sans abonnement mensuel fixe ni frais par siège",
+    "Inférence faible latence pensée pour les jeux, apps mobiles et créateurs"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée une clé API sur cassetteai.com et choisis le mode musique ou SFX",
+      "description": "Crée une clé API sur cassetteai.com et choisis le mode musique ou SFX",
+      "links": [
+        {
+          "label": "CassetteAI",
+          "url": "https://cassetteai.com/"
+        }
+      ]
+    },
+    {
+      "title": "Envoie un prompt texte avec tempo, ambiance et durée souhaitée",
+      "description": "Envoie un prompt texte avec tempo, ambiance et durée souhaitée"
+    },
+    {
+      "title": "Diffuse ou télécharge l'audio stéréo généré directement dans ton projet",
+      "description": "Diffuse ou télécharge l'audio stéréo généré directement dans ton projet"
+    }
+  ]
+}

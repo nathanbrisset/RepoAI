@@ -1,0 +1,82 @@
+{
+  "id": "bigjpg",
+  "name": "Bigjpg",
+  "url": "https://bigjpg.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Deep convolutional neural network image enlarger specialized in upscaling anime, artwork, illustrations, and photos up to 16x without blur.",
+  "description": "Deep convolutional neural network image enlarger specialized in upscaling anime, artwork, illustrations, and photos up to 16x without blur.",
+  "categories": [
+    "image"
+  ],
+  "tags": [
+    "image-editing",
+    "upscaling",
+    "photo",
+    "illustration"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free tier available; paid 2-month, 6-month, and 12-month subscription plans unlock higher quotas and up to 16x upscaling (amounts shown inside the app).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/bigjpg.png",
+  "image": "/screenshots/bigjpg.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Neural network enlargement supporting 2x, 4x, 8x, and 16x upscale factors",
+    "Dedicated noise reduction preserving crisp line art, colors, and ICC profiles",
+    "CMYK JPEG support for print-ready artwork and batch processing via API",
+    "Web, desktop, and mobile apps with a free tier for standard upscaling"
+  ],
+  "howToUse": [
+    {
+      "title": "Upload an illustration or photo on bigjpg.com",
+      "description": "Upload an illustration or photo on bigjpg.com",
+      "links": [
+        {
+          "label": "Bigjpg",
+          "url": "https://bigjpg.com/"
+        }
+      ]
+    },
+    {
+      "title": "Select image type, upscale factor, and noise-reduction strength",
+      "description": "Select image type, upscale factor, and noise-reduction strength"
+    },
+    {
+      "title": "Wait for neural processing to finish and download the enlarged file",
+      "description": "Wait for neural processing to finish and download the enlarged file"
+    }
+  ],
+  "summary_fr": "Agrandisseur d'images par réseau neuronal convolutif spécialisé dans l'upscaling d'illustrations, anime et photos jusqu'à 16x sans flou.",
+  "description_fr": "Agrandisseur d'images par réseau neuronal convolutif spécialisé dans l'upscaling d'illustrations, anime et photos jusqu'à 16x sans flou.",
+  "features_fr": [
+    "Agrandissement par réseau neuronal aux facteurs 2x, 4x, 8x et 16x",
+    "Réduction du bruit préservant traits nets, couleurs et profils ICC",
+    "Support des JPEG CMJN pour l'impression et traitement par lots via API",
+    "Applications web, desktop et mobile avec offre gratuite pour usages courants"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Importe une illustration ou une photo sur bigjpg.com",
+      "description": "Importe une illustration ou une photo sur bigjpg.com",
+      "links": [
+        {
+          "label": "Bigjpg",
+          "url": "https://bigjpg.com/"
+        }
+      ]
+    },
+    {
+      "title": "Choisis le type d'image, le facteur d'agrandissement et la réduction de bruit",
+      "description": "Choisis le type d'image, le facteur d'agrandissement et la réduction de bruit"
+    },
+    {
+      "title": "Laisse le traitement neuronal se terminer et télécharge l'image agrandie",
+      "description": "Laisse le traitement neuronal se terminer et télécharge l'image agrandie"
+    }
+  ]
+}

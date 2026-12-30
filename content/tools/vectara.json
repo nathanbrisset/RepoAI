@@ -1,0 +1,82 @@
+{
+  "id": "vectara",
+  "name": "Vectara",
+  "url": "https://www.vectara.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Enterprise RAG and trusted AI agent platform delivering grounded semantic search, hallucination scoring, and governed retrieval across company data.",
+  "description": "Enterprise RAG and trusted AI agent platform delivering grounded semantic search, hallucination scoring, and governed retrieval across company data.",
+  "categories": [
+    "search"
+  ],
+  "tags": [
+    "rag",
+    "search",
+    "ai-agents",
+    "enterprise"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Enterprise annual tiers starting at 93,791.03 €/year, 234,477.58 €/year, and 468,955.17 €/year billed annually (30-day free trial available).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/vectara.png",
+  "image": "/screenshots/vectara.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "End-to-end hybrid semantic search and RAG-optimized grounded generation",
+    "Built-in hallucination evaluation and factual citation guardrails",
+    "Enterprise access controls, audit trails, and private deployment options",
+    "Document ingestion APIs supporting tables, images, and multimodal corpora"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Vectara corpus and upload your enterprise documents via API",
+      "description": "Create a Vectara corpus and upload your enterprise documents via API",
+      "links": [
+        {
+          "label": "Vectara",
+          "url": "https://www.vectara.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure retrieval, citation, and hallucination guardrails for your use case",
+      "description": "Configure retrieval, citation, and hallucination guardrails for your use case"
+    },
+    {
+      "title": "Query the grounded RAG endpoint from your internal apps or AI agents",
+      "description": "Query the grounded RAG endpoint from your internal apps or AI agents"
+    }
+  ],
+  "summary_fr": "Plateforme entreprise de RAG et d'agents IA fiables offrant recherche sémantique ancrée, détection d'hallucinations et gouvernance des données.",
+  "description_fr": "Plateforme entreprise de RAG et d'agents IA fiables offrant recherche sémantique ancrée, détection d'hallucinations et gouvernance des données.",
+  "features_fr": [
+    "Recherche sémantique hybride de bout en bout et génération ancrée RAG",
+    "Évaluation intégrée des hallucinations et citations vérifiables",
+    "Contrôles d'accès entreprise, pistes d'audit et déploiement privé",
+    "API d'ingestion documentaire prenant en charge tableaux et contenus multimodaux"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un corpus Vectara et importe tes documents d'entreprise via l'API",
+      "description": "Crée un corpus Vectara et importe tes documents d'entreprise via l'API",
+      "links": [
+        {
+          "label": "Vectara",
+          "url": "https://www.vectara.com/"
+        }
+      ]
+    },
+    {
+      "title": "Configure les garde-fous de recherche, citations et contrôle d'hallucinations",
+      "description": "Configure les garde-fous de recherche, citations et contrôle d'hallucinations"
+    },
+    {
+      "title": "Interroge le point d'accès RAG depuis tes applications ou agents IA",
+      "description": "Interroge le point d'accès RAG depuis tes applications ou agents IA"
+    }
+  ]
+}

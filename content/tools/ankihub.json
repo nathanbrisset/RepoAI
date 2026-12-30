@@ -1,0 +1,82 @@
+{
+  "id": "ankihub",
+  "name": "AnkiHub",
+  "url": "https://www.ankihub.net/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Collaborative flashcard platform for Anki with real-time deck syncing and AI-powered study tools for medical and university learners.",
+  "description": "Collaborative flashcard platform for Anki with real-time deck syncing and AI-powered study tools for medical and university learners.",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "education",
+    "learning",
+    "students",
+    "productivity"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free (0 €); Core at 5.63 €/month billed monthly, Premium at 9.38 €/month billed monthly, and Lifetime at 422.06 € one-time payment.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/ankihub.png",
+  "image": "/screenshots/ankihub.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Real-time collaborative Anki deck updates across thousands of learners",
+    "AI-powered flashcard search, smart study assistance, and content tagging",
+    "Community decks including curated medical and exam-prep collections",
+    "Direct Anki desktop add-on integration with automatic conflict handling"
+  ],
+  "howToUse": [
+    {
+      "title": "Create an AnkiHub account and install the official AnkiHub Anki add-on",
+      "description": "Create an AnkiHub account and install the official AnkiHub Anki add-on",
+      "links": [
+        {
+          "label": "AnkiHub",
+          "url": "https://www.ankihub.net/"
+        }
+      ]
+    },
+    {
+      "title": "Subscribe to community or exam-prep decks directly from the web catalog",
+      "description": "Subscribe to community or exam-prep decks directly from the web catalog"
+    },
+    {
+      "title": "Sync Anki to receive live card updates and use AI study tools",
+      "description": "Sync Anki to receive live card updates and use AI study tools"
+    }
+  ],
+  "summary_fr": "Plateforme collaborative de flashcards pour Anki avec synchronisation en temps réel des paquets et outils de révision assistés par IA.",
+  "description_fr": "Plateforme collaborative de flashcards pour Anki avec synchronisation en temps réel des paquets et outils de révision assistés par IA.",
+  "features_fr": [
+    "Mises à jour collaboratives en temps réel de paquets Anki partagés",
+    "Recherche intelligente, assistance d'étude IA et étiquetage des cartes",
+    "Paquets communautaires incluant des collections médicales et d'examens",
+    "Extension directe pour Anki desktop avec gestion automatique des versions"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte AnkiHub et installe l'extension officielle dans Anki",
+      "description": "Crée un compte AnkiHub et installe l'extension officielle dans Anki",
+      "links": [
+        {
+          "label": "AnkiHub",
+          "url": "https://www.ankihub.net/"
+        }
+      ]
+    },
+    {
+      "title": "Abonne-toi aux paquets communautaires ou d'examens depuis le catalogue web",
+      "description": "Abonne-toi aux paquets communautaires ou d'examens depuis le catalogue web"
+    },
+    {
+      "title": "Synchronise Anki pour recevoir les mises à jour en direct et utiliser les outils IA",
+      "description": "Synchronise Anki pour recevoir les mises à jour en direct et utiliser les outils IA"
+    }
+  ]
+}

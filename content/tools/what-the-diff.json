@@ -1,0 +1,82 @@
+{
+  "id": "what-the-diff",
+  "name": "What The Diff",
+  "url": "https://whatthediff.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI pull-request assistant for GitHub and GitLab that writes plain-English PR summaries, refactoring suggestions, and weekly team changelogs.",
+  "description": "AI pull-request assistant for GitHub and GitLab that writes plain-English PR summaries, refactoring suggestions, and weekly team changelogs.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "code-review",
+    "developer-tools",
+    "productivity"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free (0 €); Pro at 17.82 €/month billed monthly (200,000 tokens/month, unlimited repositories).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/what-the-diff.png",
+  "image": "/screenshots/what-the-diff.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Automatic pull-request summaries written in clear language on every diff",
+    "Inline AI code refactoring suggestions directly inside PR comments",
+    "Automated weekly changelog digests for product and non-technical stakeholders",
+    "Supports unlimited repositories on both Free and Pro workspaces"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the What The Diff app on your GitHub or GitLab organization",
+      "description": "Install the What The Diff app on your GitHub or GitLab organization",
+      "links": [
+        {
+          "label": "What The Diff",
+          "url": "https://whatthediff.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Open a pull request to receive an automatic summary of code changes",
+      "description": "Open a pull request to receive an automatic summary of code changes"
+    },
+    {
+      "title": "Enable weekly digest notifications to keep stakeholders updated",
+      "description": "Enable weekly digest notifications to keep stakeholders updated"
+    }
+  ],
+  "summary_fr": "Assistant IA de pull requests pour GitHub et GitLab qui rédige résumés clairs, suggestions de refactoring et journaux de changements hebdomadaires.",
+  "description_fr": "Assistant IA de pull requests pour GitHub et GitLab qui rédige résumés clairs, suggestions de refactoring et journaux de changements hebdomadaires.",
+  "features_fr": [
+    "Résumés automatiques de pull requests rédigés en langage clair sur chaque diff",
+    "Suggestions de refactoring IA directement dans les commentaires de PR",
+    "Synthèses hebdomadaires automatiques pour les équipes produit et métier",
+    "Prise en charge de dépôts illimités sur les espaces Free et Pro"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe l'application What The Diff sur ton organisation GitHub ou GitLab",
+      "description": "Installe l'application What The Diff sur ton organisation GitHub ou GitLab",
+      "links": [
+        {
+          "label": "What The Diff",
+          "url": "https://whatthediff.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Ouvre une pull request pour recevoir un résumé automatique des changements",
+      "description": "Ouvre une pull request pour recevoir un résumé automatique des changements"
+    },
+    {
+      "title": "Active les synthèses hebdomadaires pour tenir les parties prenantes informées",
+      "description": "Active les synthèses hebdomadaires pour tenir les parties prenantes informées"
+    }
+  ]
+}
