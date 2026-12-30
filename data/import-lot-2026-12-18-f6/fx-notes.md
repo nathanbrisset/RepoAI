@@ -1,9 +1,9 @@
 # Conversion des prix — Lot F6 du 18 décembre 2026 (70 outils)
 
 - **Source :** BCE eurofxref-daily (https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml), relevé le 18/12/2026 à 19:48 (CET). Flux officiel daté du **18/12/2026** (taux final du jour du lot).
-- **Taux utilisés :** 1 € = 1.0704 $ (USD, 64 outils) · 1 € = 0.83648 £ (GBP, non utilisé dans ce lot) · 1 € = 1.5453 C$ (CAD, non utilisé dans ce lot).
+- **Taux utilisés :** 1 € = 1.0704 $ (USD, 64 outils après delta QA #91 v4) · 1 € = 0.83648 £ (GBP, non utilisé dans ce lot) · 1 € = 1.5453 C$ (CAD, non utilisé dans ce lot).
 - **Méthode :** montant officiel ÷ taux BCE, arrondi **à 2 décimales, half-up**, jamais à l’euro entier. Format EN 18.68 € / 1,770.24 €, FR 18,68 € / 1 770,24 €.
-- **€ officiels conservés tels quels (6) :** Supermetrics, Funnel.io, Thinkific, Slido, Filestage, Promo.com (grilles officielles en € vérifiées directement sur leurs pages tarifs le 18/12/2026 ; aucun autre site du lot n’expose de sélecteur EUR fixe officiel).
+- **€ officiels conservés tels quels (6) :** Supermetrics, Funnel.io, Thinkific, Slido, Filestage, Promo.com (grilles officielles en € vérifiées directement sur leurs pages tarifs le 18/12/2026).
 - **Outils 100 % gratuits (0) :** aucun (36 Freemium, 34 Premium ; après delta QA #91 : 35 Freemium, 35 Premium).
 - **Palier seul (1) :** Fivetran (delta QA #91, tarification purement à l'usage).
 - **Montants ≥ 1 000 € (uniquement dans les champs prix, garde 58) :** Grafana, Onshape, Proposify, Promo.com.
@@ -33,8 +33,8 @@
 | dbt Cloud | USD | 0.09 $ → 0,08 €, 100 $ → 93,42 € |
 | Coupler.io | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Free $0 after trial; Starter $24/month billed annually ($32 monthly); Active $99 billed annually ($132 monthly); Pro $199 billed annually ($259 monthly). → EN : Free plan (0 €) after trial; free trial available; Starter 22.42 €/month billed annually (29.90 €/month billed monthly); Active 92.49 €/month billed annually (123.32 €/month billed monthly); Pro 185.91 €/month billed annually (241.97 €/month billed monthly). |
 | Klipfolio | USD | corrigé (delta QA #91) : Official pricing (USD): Base $120/month billed annually ($140 monthly); Grow $190 billed annually ($220 monthly); Team $310 billed annually ($350 monthly). → EN : Base 112.11 €/month billed annually (130.79 €/month billed monthly); Grow 177.50 €/month billed annually (205.53 €/month billed monthly); Team 289.61 €/month billed annually (326.98 €/month billed monthly). |
-| Geckoboard | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Essentials from $79/month billed annually; Performance from $319/month billed annually; Enterprise custom. ($20/$24 per extra are add-ons, not plans.) → EN : Free trial available; Essentials from 73.80 €/month billed annually; Performance from 298.02 €/month billed annually; custom Enterprise plan. |
-| Sketch | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Standard $12, Professional $24, Enterprise $44 per editor/month, billed yearly; Mac-only license $120 per seat (one-time, one year of updates). → EN : Free trial available; Standard 11.21 €/editor/month billed annually; Professional 22.42 €/editor/month billed annually; Enterprise 41.11 €/editor/month billed annually; Mac-only license 112.11 € per seat (one-time payment, includes one year of updates). |
+| Geckoboard | USD | corrigé (delta QA #91 v4) : Official pricing (USD, free trial available): Essentials from $79/month billed annually; Performance from $319/month billed annually; Enterprise custom. ($20/$24 per extra are add-ons, not plans.) → EN : Free trial available; Essentials from 73.80 €/month billed annually; Performance from 298.02 €/month billed annually; custom Enterprise plan. |
+| Sketch | USD | corrigé (delta QA #91 v4) : Official pricing (USD, free trial available): Standard $12, Professional $24, Enterprise $44 per editor/month, billed yearly; Mac-only license $120 per seat (one-time, one year of updates). → EN : Free trial available; Standard 11.21 €/editor/month billed annually; Professional 22.42 €/editor/month billed annually; Enterprise 41.11 €/editor/month billed annually; Mac-only license 112.11 € per seat (one-time payment, includes one year of updates). |
 | Zeplin | USD | 13 $ → 12,14 €, 35 $ → 32,70 €, 90 $ → 84,08 € |
 | Zeroheight | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Free plan $0; Starter $49/editor/month billed yearly ($588/year) or $59/editor/month billed monthly. → EN : Free plan (0 €); free trial available; Starter 45.78 €/editor/month billed annually (549.33 €/editor/year) or 55.12 €/editor/month billed monthly. |
 | Supernova | USD | 199 $ → 185,91 € |
@@ -71,7 +71,7 @@
 | Deel | USD | 14 $ → 13,08 €, 49 $ → 45,78 €, 599 $ → 559,60 € |
 | Rippling | USD | 8 $ → 7,47 € |
 | Workflowy | USD | 6.99 $ → 6,53 €, 8.99 $ → 8,40 € |
-| GitBook | USD | corrigé (delta QA #91) : Official pricing (USD): Free plan $0; Essential $65/site/month + $12/user/month billed annually ($79 + $15 monthly); Ultimate $249/site/month billed annually ($299 monthly). → EN : Free plan (0 €); Essential 60.72 €/site/month plus 11.21 €/user/month billed annually (73.80 €/site/month plus 14.01 €/user/month billed monthly); Ultimate 232.62 €/site/month plus 11.21 €/user/month billed annually (279.33 €/site/month plus 14.01 €/user/month billed monthly). |
+| GitBook | USD | corrigé (delta QA #91 v3) : Official pricing (USD): Free plan $0; Premium $125/site/month + $12/user/month billed annually ($150/site/month + $15/user/month billed monthly); Ultimate $250/site/month + $12/user/month billed annually ($300/site/month + $15/user/month billed monthly). → EN : Free plan (0 €); Premium 116.78 €/site/month plus 11.21 €/user/month billed annually (140.13 €/site/month plus 14.01 €/user/month billed monthly); Ultimate 233.56 €/site/month plus 11.21 €/user/month billed annually (280.27 €/site/month plus 14.01 €/user/month billed monthly). |
 | Archbee | USD | 49 $ → 45,78 € |
 | StreamYard | USD | corrigé (delta QA #91) : Official pricing (USD, free trial available): Free basic tier; Essential $18.99/month billed monthly ($14.99 billed yearly); Core $44.99/month billed monthly ($35.99 billed yearly). → EN : Free basic tier (0 €); free trial available; Essential 17.74 €/month billed monthly (14.00 €/month billed annually); Core 42.03 €/month billed monthly (33.62 €/month billed annually). |
 | Mux | USD | corrigé (delta QA #91) : Official pricing (USD): Free; Pay as you go; Launch $20/mo; Scale $500/mo; Enterprise custom. ($100/$1,000 are included credits, not prices.) → EN : Free plan (0 €); Pay as you go usage-based pricing; Launch 18.68 €/month and Scale 467.12 €/month plans; Enterprise custom pricing. |
@@ -81,3 +81,16 @@
 ## Delta QA #91 (30/12/2026)
 
 Corrections B1–B22 (32 fiches) et M3 (`shapr3d`, paliers Solo / Studio), taux BCE du 18/12/2026 conservé (1 € = 1.0704 USD, half-up, 2 décimales). Facturation annuelle ou mensuelle précisée sur chaque tarif ; aucune promo ni crédit gratuit de départ. `fivetran` passe en palier seul (exemples du simulateur retirés). Libellés ajustés : Coupler.io Premium → Freemium (plan gratuit durable après l'essai), Teachable Freemium → Premium (aucun plan gratuit, FAQ officielle), Circle Freemium → Premium (aucun plan gratuit listé). Podbean : le palier à 79 $/mois en annuel est désormais nommé Network sur la page officielle ; Business y coûte 99 $/mois en annuel (129 $ en mensuel). Amadeus Code (v2) : noms officiels Creator Studio et Business, montants inchangés et rattachés aux mêmes paliers.
+
+## Delta QA #91 v3 (30/12/2026)
+
+- **GitBook :** page https://www.gitbook.com/pricing vérifiée le **30/12/2026** (heure de Paris, UTC+1) : Premium 125 $/site/mois en facturation annuelle (150 $ en mensuelle), Ultimate 250 $/site/mois en facturation annuelle (300 $ en mensuelle), plus 12 $/utilisateur/mois en facturation annuelle (15 $ en mensuelle). Nouvelle grille convertie avec le taux BCE du **18/12/2026**, conservé pour tout le lot F6 : **1 € = 1,0704 USD**, half-up à 2 décimales → 125 $ = 116,78 € ; 150 $ = 140,13 € ; 250 $ = 233,56 € ; 300 $ = 280,27 € ; 12 $ = 11,21 € ; 15 $ = 14,01 €. Ancienne grille Essential / Ultimate retirée.
+- **Geckoboard et Sketch :** en v3, € affichés conservés tels quels, sans conversion (pages vérifiées le 30/12/2026) ; décision remplacée en v4.
+- **Toggl Track et Rotato :** conversion depuis les $ officiels conservée au même taux BCE du 18/12/2026 (pages vérifiées le 30/12/2026). Rotato Web : 15 $/mois par siège en facturation mensuelle → 14,01 €.
+- Détail des mécanismes de devise par outil : voir review.md.
+
+## Delta QA #91 v4 (30/12/2026)
+
+Geckoboard et Sketch repassent en conversion depuis les $ officiels, comme Toggl Track et Rotato (arbitrage PM du 30/12 : € géolocalisés non retenus). Taux BCE du 18/12/2026 : 1 € = 1,0704 USD, half-up à 2 décimales.
+- **Geckoboard** (https://www.geckoboard.com/pricing/, version USD relevée le 30/12/2026) : Essentials 79 $/mois en facturation annuelle → 73,80 € ; Performance 319 $/mois en facturation annuelle → 298,02 €.
+- **Sketch** (https://www.sketch.com/pricing/, version USD relevée le 30/12/2026) : par éditeur et par mois en facturation annuelle, Standard 12 $ → 11,21 € ; Professional 24 $ → 22,42 € ; Enterprise 44 $ → 41,11 €. Licence Mac uniquement, paiement unique : 120 $ → 112,11 €.
