@@ -1,0 +1,83 @@
+{
+  "id": "gainflow",
+  "name": "Gainflow",
+  "url": "https://gainflow.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "A web data service for AI agents that converts web pages into Markdown or JSON, monitors pages for changes and provides brand data.",
+  "description": "A web data service for AI agents that converts web pages into Markdown or JSON, monitors pages for changes and provides brand data.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "ai-agents",
+    "api",
+    "data",
+    "integrations",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free 0 € (1,000 credits a month); Starter 17.82 €/month, Growth 83.47 €/month and Scale 280.44 €/month, billed monthly; one-time packs: 10,000 credits 18.76 € or 50,000 credits 92.85 €.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/gainflow.png",
+  "image": "/screenshots/gainflow.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Web pages converted into Markdown or JSON for AI agents",
+    "Monitoring of changes to web pages",
+    "Brand data for research and enrichment",
+    "REST API, SDKs and MCP connections to Claude and ChatGPT"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Gainflow account or connect it to Claude or ChatGPT.",
+      "description": "Create a Gainflow account or connect it to Claude or ChatGPT.",
+      "links": [
+        {
+          "label": "Gainflow",
+          "url": "https://gainflow.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Send a web page URL to retrieve it as Markdown or JSON.",
+      "description": "Send a web page URL to retrieve it as Markdown or JSON."
+    },
+    {
+      "title": "Set up monitoring to track changes to that page.",
+      "description": "Set up monitoring to track changes to that page."
+    }
+  ],
+  "summary_fr": "Un service de données web pour agents IA qui convertit les pages web en Markdown ou JSON, surveille leurs changements et fournit des données de marque.",
+  "description_fr": "Un service de données web pour agents IA qui convertit les pages web en Markdown ou JSON, surveille leurs changements et fournit des données de marque.",
+  "features_fr": [
+    "Pages web converties en Markdown ou JSON pour les agents IA",
+    "Surveillance des changements sur les pages web",
+    "Données de marque pour la recherche et l’enrichissement",
+    "API REST, SDK et connexions MCP à Claude et ChatGPT"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte Gainflow ou connecte-le à Claude ou ChatGPT.",
+      "description": "Crée un compte Gainflow ou connecte-le à Claude ou ChatGPT.",
+      "links": [
+        {
+          "label": "Gainflow",
+          "url": "https://gainflow.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Envoie l’URL d’une page web pour la récupérer en Markdown ou en JSON.",
+      "description": "Envoie l’URL d’une page web pour la récupérer en Markdown ou en JSON."
+    },
+    {
+      "title": "Configure une surveillance pour suivre les changements de cette page.",
+      "description": "Configure une surveillance pour suivre les changements de cette page."
+    }
+  ]
+}

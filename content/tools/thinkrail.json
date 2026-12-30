@@ -1,0 +1,82 @@
+{
+  "id": "thinkrail",
+  "name": "ThinkRail",
+  "url": "https://thinkrail.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "A free, open-source agentic IDE from JetBrains InnovationHub where coding agents work in isolated git worktrees and follow the project's specifications.",
+  "description": "A free, open-source agentic IDE from JetBrains InnovationHub where coding agents work in isolated git worktrees and follow the project's specifications.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "ai-code-editor",
+    "coding-agent",
+    "open-source",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free and open source under the Apache-2.0 license; requires Git and an authenticated pi provider.",
+    "model": "free",
+    "label": "Free"
+  },
+  "logo": "/logos/thinkrail.png",
+  "image": "/screenshots/thinkrail.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Agentic IDE from JetBrains InnovationHub for macOS, Windows and Linux",
+    "Coding agents working in isolated Git worktrees",
+    "Project specification graph that guides coding agents",
+    "Monaco editor, terminals, diffs and concurrent chats"
+  ],
+  "howToUse": [
+    {
+      "title": "Download ThinkRail for macOS, Windows or Linux.",
+      "description": "Download ThinkRail for macOS, Windows or Linux.",
+      "links": [
+        {
+          "label": "ThinkRail",
+          "url": "https://thinkrail.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Open a Git repository and connect your pi provider.",
+      "description": "Open a Git repository and connect your pi provider."
+    },
+    {
+      "title": "Create a worktree to work on your project with a coding agent.",
+      "description": "Create a worktree to work on your project with a coding agent."
+    }
+  ],
+  "summary_fr": "Un IDE agentique gratuit et open source de JetBrains InnovationHub, où les agents de code travaillent dans des worktrees Git isolés en suivant les spécifications du projet.",
+  "description_fr": "Un IDE agentique gratuit et open source de JetBrains InnovationHub, où les agents de code travaillent dans des worktrees Git isolés en suivant les spécifications du projet.",
+  "features_fr": [
+    "IDE agentique de JetBrains InnovationHub pour macOS, Windows et Linux",
+    "Agents de code travaillant dans des worktrees Git isolés",
+    "Graphe des spécifications du projet qui guide les agents de code",
+    "Éditeur Monaco, terminaux, différences de code et conversations simultanées"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Télécharge ThinkRail pour macOS, Windows ou Linux.",
+      "description": "Télécharge ThinkRail pour macOS, Windows ou Linux.",
+      "links": [
+        {
+          "label": "ThinkRail",
+          "url": "https://thinkrail.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Ouvre un dépôt Git et connecte ton fournisseur pi.",
+      "description": "Ouvre un dépôt Git et connecte ton fournisseur pi."
+    },
+    {
+      "title": "Crée un worktree pour travailler sur ton projet avec un agent de code.",
+      "description": "Crée un worktree pour travailler sur ton projet avec un agent de code."
+    }
+  ]
+}

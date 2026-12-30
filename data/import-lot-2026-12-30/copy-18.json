@@ -1,0 +1,1266 @@
+[
+  {
+    "slug": "lelu",
+    "name": "Lelu",
+    "category": "Security",
+    "category_note": "Catégorie publique : Security (CSV : Coding).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://lelu-ai.com",
+    "official_url_final": "https://lelu-ai.com/",
+    "url": "https://lelu-ai.com/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "An open-source authorization engine that checks every tool call made by Claude Code, Codex and other AI agents, with human approval and an audit log.",
+    "short_fr": "Un moteur d'autorisation open source qui contrôle chaque appel d'outil de Claude Code, Codex et d'autres agents IA, avec validation humaine et journal d'audit.",
+    "features_en": [
+      "Authorization checks for each tool call made by Claude Code, Codex and other AI agents",
+      "Recording mode that lets you review agent actions before enabling blocking",
+      "Human approval for risky actions and an audit log",
+      "Self-hosted engine or hosted service with a dashboard and sandbox"
+    ],
+    "features_fr": [
+      "Contrôle des autorisations à chaque appel d’outil de Claude Code, Codex et d’autres agents IA",
+      "Mode enregistrement pour examiner les actions des agents avant d’activer le blocage",
+      "Validation humaine des actions risquées et journal d’audit",
+      "Moteur auto-hébergé ou service hébergé avec tableau de bord et bac à sable"
+    ],
+    "howTo_en": [
+      "Run npx -y lelu-mcp setup on Linux or macOS to connect your coding agent.",
+      "Review the tool calls recorded by Lelu.",
+      "Enable blocking and require your approval for risky actions."
+    ],
+    "howTo_fr": [
+      "Lance npx -y lelu-mcp setup sous Linux ou macOS pour connecter ton agent.",
+      "Examine les appels d’outils enregistrés par Lelu.",
+      "Active le blocage et demande ton approbation pour les actions risquées."
+    ],
+    "pricing_en": "Open source 0 € forever (self-hosted); Free 0 €/month (1,000 authorize calls a month); Starter 18.76 €/month and Growth 92.85 €/month, both billed monthly; extra calls on paid plans 0.47 € per 1,000 calls; Enterprise custom pricing, billed annually.",
+    "pricing_fr": "Open source 0 € pour toujours (auto-hébergé) ; Free 0 €/mois (1 000 appels d’autorisation par mois) ; Starter 18,76 €/mois et Growth 92,85 €/mois, tous deux en facturation mensuelle ; appels supplémentaires sur les offres payantes 0,47 € pour 1 000 appels ; Enterprise sur devis, facturation annuelle.",
+    "pricing_usd_official": "Official pricing (USD): Open source $0 forever, self-hosted; Free $0/month; Starter $20/month billed monthly; Growth $99/month billed monthly; extra calls on paid plans $0.50 per 1,000 calls; Enterprise custom, annual billing.",
+    "hqCountry": "ET",
+    "tier_only": false,
+    "tags": [
+      "ai-agents",
+      "coding-agent",
+      "privacy",
+      "open-source",
+      "developer-tools"
+    ],
+    "tags_fr": [
+      "agents IA",
+      "agent de code",
+      "confidentialité",
+      "open source",
+      "outils développeur"
+    ],
+    "source": "Official pages: lelu-ai.com/pricing and lelu-ai.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://lelu-ai.com/favicon.png"
+  },
+  {
+    "slug": "neo",
+    "name": "neo",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO (CSV : Marketing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://neomcps.com",
+    "official_url_final": "https://neomcps.com/",
+    "url": "https://neomcps.com/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "A service that makes a business website readable and usable by AI agents, with a hosted MCP server that answers questions, gives quotes and captures leads.",
+    "short_fr": "Un service qui rend le site d'une entreprise utilisable par les agents IA, avec un serveur MCP hébergé qui répond aux questions, fournit des devis et recueille des prospects.",
+    "features_en": [
+      "Agent readiness scan for your business website",
+      "Hosted MCP server that answers questions and provides quotes",
+      "Agent-oriented website pages and lead capture",
+      "Analytics on visits from AI agents"
+    ],
+    "features_fr": [
+      "Analyse de la compatibilité de ton site professionnel avec les agents IA",
+      "Serveur MCP hébergé qui répond aux questions et fournit des devis",
+      "Pages web adaptées aux agents et collecte de prospects",
+      "Statistiques sur les visites des agents IA"
+    ],
+    "howTo_en": [
+      "Scan your website to see how ready it is for AI agents.",
+      "Create an account and publish your MCP server and agent pages.",
+      "Monitor the traffic that AI agents send to your site."
+    ],
+    "howTo_fr": [
+      "Analyse ton site pour évaluer sa compatibilité avec les agents IA.",
+      "Crée un compte et publie ton serveur MCP et tes pages pour agents.",
+      "Suis le trafic que les agents IA génèrent sur ton site."
+    ],
+    "pricing_en": "Free 0 € forever (1 domain, 5 agent pages, 100 agent answers a month); Pro 74.09 €/month billed annually (889.14 €/year) or 92.85 €/month billed monthly; Enterprise custom pricing.",
+    "pricing_fr": "Free 0 € pour toujours (1 domaine, 5 pages pour agents, 100 réponses d’agents par mois) ; Pro 74,09 €/mois en facturation annuelle (889,14 €/an) ou 92,85 €/mois en facturation mensuelle ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Free $0 forever; Pro $79/month billed annually ($948/year) or $99/month billed monthly; Enterprise priced per contract.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "websites",
+      "ai-agents",
+      "lead-generation",
+      "automation"
+    ],
+    "tags_fr": [
+      "sites web",
+      "agents IA",
+      "génération de prospects",
+      "automatisation"
+    ],
+    "source": "Official pages: neomcps.com/pricing and neomcps.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://neomcps.com/apple-touch-icon.png"
+  },
+  {
+    "slug": "thinkrail",
+    "name": "ThinkRail",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools (CSV : Coding).",
+    "converted_from_usd": false,
+    "official_currency": "none",
+    "official_url": "https://thinkrail.ai",
+    "official_url_final": "https://thinkrail.ai/",
+    "url": "https://thinkrail.ai/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Free",
+    "short_en": "A free, open-source agentic IDE from JetBrains InnovationHub where coding agents work in isolated git worktrees and follow the project's specifications.",
+    "short_fr": "Un IDE agentique gratuit et open source de JetBrains InnovationHub, où les agents de code travaillent dans des worktrees Git isolés en suivant les spécifications du projet.",
+    "features_en": [
+      "Agentic IDE from JetBrains InnovationHub for macOS, Windows and Linux",
+      "Coding agents working in isolated Git worktrees",
+      "Project specification graph that guides coding agents",
+      "Monaco editor, terminals, diffs and concurrent chats"
+    ],
+    "features_fr": [
+      "IDE agentique de JetBrains InnovationHub pour macOS, Windows et Linux",
+      "Agents de code travaillant dans des worktrees Git isolés",
+      "Graphe des spécifications du projet qui guide les agents de code",
+      "Éditeur Monaco, terminaux, différences de code et conversations simultanées"
+    ],
+    "howTo_en": [
+      "Download ThinkRail for macOS, Windows or Linux.",
+      "Open a Git repository and connect your pi provider.",
+      "Create a worktree to work on your project with a coding agent."
+    ],
+    "howTo_fr": [
+      "Télécharge ThinkRail pour macOS, Windows ou Linux.",
+      "Ouvre un dépôt Git et connecte ton fournisseur pi.",
+      "Crée un worktree pour travailler sur ton projet avec un agent de code."
+    ],
+    "pricing_en": "Free and open source under the Apache-2.0 license; requires Git and an authenticated pi provider.",
+    "pricing_fr": "Gratuit et open source sous licence Apache-2.0 ; nécessite Git et un fournisseur pi authentifié.",
+    "pricing_usd_official": "Official pricing: Free and open source under the Apache-2.0 license; requires Git and an authenticated pi provider.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "ai-code-editor",
+      "coding-agent",
+      "open-source",
+      "developer-tools"
+    ],
+    "tags_fr": [
+      "éditeur de code IA",
+      "agent de code",
+      "open source",
+      "outils développeur"
+    ],
+    "source": "Official page: thinkrail.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://thinkrail.ai/apple-touch-icon.png"
+  },
+  {
+    "slug": "conjuro",
+    "name": "Conjuro",
+    "category": "Productivity & Workspace",
+    "category_note": "Catégorie publique : Productivity & Workspace (CSV : Productivity).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://conjuro.app",
+    "official_url_final": "https://conjuro.app/",
+    "url": "https://conjuro.app/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "An AI workspace for service businesses that records client calls, turns commitments into assigned tasks and puts finished work on invoices.",
+    "short_fr": "Un espace de travail IA pour les entreprises de services qui enregistre les appels clients, transforme les engagements en tâches attribuées et facture le travail terminé.",
+    "features_en": [
+      "Client call recording and transcription",
+      "Client commitments turned into tasks assigned to team members",
+      "Project Wizard tracking of work that falls behind schedule",
+      "Invoicing for completed work",
+      "MCP connection for your own AI assistant"
+    ],
+    "features_fr": [
+      "Enregistrement et transcription des appels clients",
+      "Engagements clients transformés en tâches attribuées aux membres de l’équipe",
+      "Suivi des travaux en retard par Project Wizard",
+      "Facturation du travail terminé",
+      "Connexion MCP pour ton propre assistant IA"
+    ],
+    "howTo_en": [
+      "Create a Conjuro project and invite your team.",
+      "Record a client call and review the tasks it generates.",
+      "Add completed work to an invoice for your client."
+    ],
+    "howTo_fr": [
+      "Crée un projet Conjuro et invite ton équipe.",
+      "Enregistre un appel client et relis les tâches générées.",
+      "Ajoute le travail terminé à une facture pour ton client."
+    ],
+    "pricing_en": "13-day free trial, then priced per active project: first 2 projects (minimum) 14.07 € every 4 weeks or 154.76 €/year billed annually; projects 3–5: 14.07 € every 4 weeks or 154.76 €/year billed annually, per project; projects 6–20: 11.25 € every 4 weeks or 123.80 €/year billed annually, per project; projects 21+: 8.44 € every 4 weeks or 92.85 €/year billed annually, per project; extra prepaid AMP credits: 25 AMPs 23.45 €, 100 AMPs 93.79 €, 500 AMPs 468.96 €.",
+    "pricing_fr": "Essai gratuit de 13 jours, puis tarif par projet actif : 2 premiers projets (minimum) 14,07 € toutes les 4 semaines ou 154,76 €/an en facturation annuelle ; projets 3 à 5 : 14,07 € toutes les 4 semaines ou 154,76 €/an en facturation annuelle, par projet ; projets 6 à 20 : 11,25 € toutes les 4 semaines ou 123,80 €/an en facturation annuelle, par projet ; projets 21 et plus : 8,44 € toutes les 4 semaines ou 92,85 €/an en facturation annuelle, par projet ; crédits AMP prépayés supplémentaires : 25 AMP 23,45 €, 100 AMP 93,79 €, 500 AMP 468,96 €.",
+    "pricing_usd_official": "Official pricing (USD): 13-day free trial; first 2 projects (minimum) $15 every 4 weeks or $165/year together; projects 3–5 $15 every 4 weeks or $165/year each; projects 6–20 $12 every 4 weeks or $132/year each; projects 21+ $9 every 4 weeks or $99/year each; extra AMP credits: 25 AMPs $25, 100 AMPs $100, 500 AMPs $500.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "meeting-notes",
+      "task-management",
+      "workspace",
+      "accounting",
+      "sales"
+    ],
+    "tags_fr": [
+      "notes de réunion",
+      "gestion des tâches",
+      "espace de travail",
+      "comptabilité",
+      "ventes"
+    ],
+    "source": "Official pages: conjuro.app/pricing and conjuro.app",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://conjuro.app/favicon.svg?v=conjuro-2026"
+  },
+  {
+    "slug": "nuko",
+    "name": "Nuko",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique : Design & UI (CSV : Design).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://nuko.design",
+    "official_url_final": "https://nuko.design/",
+    "url": "https://nuko.design/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "A browser-based motion design tool where you animate by hand or connect your AI assistant over MCP to work on the same project.",
+    "short_fr": "Un outil de motion design dans le navigateur où tu animes à la main ou connectes ton assistant IA via MCP pour travailler sur le même projet.",
+    "features_en": [
+      "Browser-based motion design with manual animation tools",
+      "AI assistants connected over MCP to edit the same project",
+      "Animation templates and video export up to 4K with Pro",
+      "Live animations embedded on websites"
+    ],
+    "features_fr": [
+      "Motion design dans le navigateur avec des outils d’animation manuelle",
+      "Assistants IA connectés via MCP pour modifier le même projet",
+      "Modèles d’animation et export vidéo jusqu’en 4K avec Pro",
+      "Animations intégrées en direct sur des sites web"
+    ],
+    "howTo_en": [
+      "Open Nuko in your browser and sign in.",
+      "Start from a template or an empty composition.",
+      "Animate by hand or connect your AI assistant through MCP.",
+      "Export your animation as a video or embed it on your website."
+    ],
+    "howTo_fr": [
+      "Ouvre Nuko dans ton navigateur et connecte-toi.",
+      "Pars d’un modèle ou d’une composition vide.",
+      "Anime à la main ou connecte ton assistant IA via MCP.",
+      "Exporte ton animation en vidéo ou intègre-la à ton site."
+    ],
+    "pricing_en": "Free 0 € forever (100 MCP calls a week, export up to 720p with watermark); Pro 9.38 €/month billed annually (112.55 €/year) or 14.07 €/month billed monthly.",
+    "pricing_fr": "Free 0 € pour toujours (100 appels MCP par semaine, export jusqu’en 720p avec filigrane) ; Pro 9,38 €/mois en facturation annuelle (112,55 €/an) ou 14,07 €/mois en facturation mensuelle.",
+    "pricing_usd_official": "Official pricing (USD): Free $0 forever; Pro regular price $10/month billed annually ($120/year) or $15/month billed monthly.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "effects",
+      "video",
+      "browser",
+      "assistant",
+      "visuals"
+    ],
+    "tags_fr": [
+      "effets",
+      "vidéo",
+      "navigateur",
+      "assistant",
+      "visuels"
+    ],
+    "source": "Official pages: nuko.design/pricing and nuko.design",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://nuko.design/apple-touch-icon.png"
+  },
+  {
+    "slug": "jife",
+    "name": "Jife",
+    "category": "Video",
+    "category_note": "Catégorie publique : Video (CSV : Video).",
+    "converted_from_usd": false,
+    "official_currency": "USD",
+    "official_url": "https://jife.com",
+    "official_url_final": "https://jife.com/",
+    "url": "https://jife.com/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "A Google TV app that translates live Japanese television into English subtitles a few seconds behind the broadcast.",
+    "short_fr": "Une application Google TV qui traduit en direct la télévision japonaise en sous-titres anglais, avec quelques secondes de décalage.",
+    "features_en": [
+      "Live Japanese television translated into English subtitles",
+      "Subtitles appearing a few seconds behind the broadcast",
+      "Google TV app covering news, sumo and variety shows",
+      "Monthly viewing allowances that reset each billing period"
+    ],
+    "features_fr": [
+      "Télévision japonaise en direct traduite en sous-titres anglais",
+      "Sous-titres affichés quelques secondes après la diffusion",
+      "Application Google TV pour l’actualité, le sumo et les émissions de divertissement",
+      "Quota mensuel de visionnage renouvelé à chaque période de facturation"
+    ],
+    "howTo_en": [
+      "Install Jife from Google Play on your Google TV.",
+      "Choose a subscription and start watching Japanese television.",
+      "Turn on subtitles to follow the program in English."
+    ],
+    "howTo_fr": [
+      "Installe Jife depuis Google Play sur ta Google TV.",
+      "Choisis un abonnement et commence à regarder la télévision japonaise.",
+      "Active les sous-titres pour suivre l’émission en anglais."
+    ],
+    "pricing_en": "7-day free trial (up to 3 hours); monthly subscription with 15 viewing hours, or monthly subscription with 30 viewing hours; both billed monthly through Google Play, with prices varying by country.",
+    "pricing_fr": "Essai gratuit de 7 jours (3 heures maximum) ; abonnement mensuel de 15 heures de visionnage, ou abonnement mensuel de 30 heures de visionnage ; tous deux en facturation mensuelle via Google Play, avec des prix qui varient selon le pays.",
+    "pricing_usd_official": "Official pricing (USD, United States): $17.99/month billed monthly (30 viewing hours), 7-day free trial with up to 3 viewing hours; $9.99/month billed monthly (15 viewing hours), no free trial. Regional prices: Japan ¥2,980 and ¥1,480/month; United Kingdom £18.99 and £10.99/month.",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "captions",
+      "translation",
+      "real-time",
+      "languages",
+      "video"
+    ],
+    "tags_fr": [
+      "sous titres",
+      "traduction",
+      "temps réel",
+      "langues",
+      "vidéo"
+    ],
+    "source": "Official pages: jife.com/pricing and jife.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://jife.com/apple-touch-icon.png"
+  },
+  {
+    "slug": "briefstrategist",
+    "name": "BriefStrategist",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO (CSV : Marketing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://briefstrategist.ai",
+    "official_url_final": "https://briefstrategist.ai/",
+    "url": "https://briefstrategist.ai/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "An AI service that audits an online store from its URL, compares it with competitors and writes ready-to-shoot Meta and TikTok ad briefs.",
+    "short_fr": "Un service IA qui audite une boutique en ligne à partir de son URL, la compare à ses concurrents et rédige des briefs publicitaires prêts à tourner pour Meta et TikTok.",
+    "features_en": [
+      "AI audit of an online store's landing page from its URL",
+      "Comparison with the store's top two competitors",
+      "Ten ready-to-shoot ad briefs for Meta and TikTok",
+      "Optional weekly hooks, scripts and competitor checks"
+    ],
+    "features_fr": [
+      "Audit par IA de la page d’accueil d’une boutique en ligne à partir de son URL",
+      "Comparaison avec les deux principaux concurrents de la boutique",
+      "Dix briefs publicitaires prêts à tourner pour Meta et TikTok",
+      "Accroches, scripts et analyses concurrentielles hebdomadaires en option"
+    ],
+    "howTo_en": [
+      "Enter your online store's public URL and order the audit.",
+      "Receive your report by email.",
+      "Use the ad briefs to shoot your Meta and TikTok ads."
+    ],
+    "howTo_fr": [
+      "Saisis l’URL publique de ta boutique et commande l’audit.",
+      "Reçois ton rapport par e-mail.",
+      "Utilise les briefs publicitaires pour tourner tes publicités Meta et TikTok."
+    ],
+    "pricing_en": "Store Audit and Ad Briefs 92.85 € one-time; Weekly Ad Briefs 186.64 €/month billed monthly.",
+    "pricing_fr": "Store Audit and Ad Briefs 92,85 € en paiement unique ; Weekly Ad Briefs 186,64 €/mois en facturation mensuelle.",
+    "pricing_usd_official": "Official pricing (USD): Store Audit and Ad Briefs $99 one-time; Weekly Ad Briefs $199/month.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "ads",
+      "research",
+      "marketing",
+      "content"
+    ],
+    "tags_fr": [
+      "publicités",
+      "recherche",
+      "marketing",
+      "contenu"
+    ],
+    "source": "Official pages: briefstrategist.ai/pricing and briefstrategist.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://briefstrategist.ai/og-image.png"
+  },
+  {
+    "slug": "stagemint",
+    "name": "StageMint",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique : Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://stagemint.app",
+    "official_url_final": "https://stagemint.app/",
+    "url": "https://stagemint.app/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "An AI virtual staging tool for real estate agents that adds furniture to listing photos, with MLS and California disclosure support.",
+    "short_fr": "Un outil de home staging virtuel par IA pour agents immobiliers, qui ajoute des meubles aux photos d'annonces et prend en charge les mentions obligatoires MLS et californiennes.",
+    "features_en": [
+      "AI furniture added to real estate listing photos",
+      "Multiple furnishing styles for different rooms",
+      "Virtual staging disclosures for MLS and California",
+      "Vertical reels and AI walkthrough videos"
+    ],
+    "features_fr": [
+      "Ajout de meubles par IA sur les photos d’annonces immobilières",
+      "Plusieurs styles d’ameublement pour différentes pièces",
+      "Mentions de home staging virtuel pour le MLS et la Californie",
+      "Reels verticaux et vidéos de visite générés par IA"
+    ],
+    "howTo_en": [
+      "Upload a photo of a room to StageMint.",
+      "Choose a furnishing style and compare the preview with the original.",
+      "Buy credits to download your images without a watermark."
+    ],
+    "howTo_fr": [
+      "Importe la photo d’une pièce dans StageMint.",
+      "Choisis un style d’ameublement et compare l’aperçu à l’original.",
+      "Achète des crédits pour télécharger tes images sans filigrane."
+    ],
+    "pricing_en": "Starter Pack 11.25 € one-time (15 credits, never expire); Agent Pack 27.20 € one-time (50 credits, never expire); Brokerage Pro 45.96 €/month billed monthly (120 credits a month).",
+    "pricing_fr": "Starter Pack 11,25 € en paiement unique (15 crédits sans expiration) ; Agent Pack 27,20 € en paiement unique (50 crédits sans expiration) ; Brokerage Pro 45,96 €/mois en facturation mensuelle (120 crédits par mois).",
+    "pricing_usd_official": "Official pricing (USD): Free Trial $0; Starter Pack $12 one-time (15 credits); Agent Pack $29 one-time (50 credits); Brokerage Pro $49/month billed monthly (120 credits a month).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "image-editing",
+      "image-generation",
+      "visuals",
+      "image-to-video"
+    ],
+    "tags_fr": [
+      "retouche d'image",
+      "génération d'images",
+      "visuels",
+      "image vers vidéo"
+    ],
+    "source": "Official page: stagemint.app",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://stagemint.app/favicon.ico?favicon.0b3bf435.ico"
+  },
+  {
+    "slug": "shipquest",
+    "name": "ShipQuest",
+    "category": "Search & Research",
+    "category_note": "Catégorie publique : Search & Research (CSV : Marketing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://shipquest.app",
+    "official_url_final": "https://shipquest.app/",
+    "url": "https://shipquest.app/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "An AI research agent that scans Reddit and other communities for product problems, ranking opportunities by willingness to pay and linking to source discussions.",
+    "short_fr": "Un agent de recherche IA qui parcourt Reddit et d'autres communautés pour trouver des problèmes à résoudre, classe les opportunités selon la volonté de payer et cite les discussions sources.",
+    "features_en": [
+      "AI research across Reddit and other online communities",
+      "Product opportunities ranked by willingness to pay",
+      "Quotes and links to source discussions",
+      "Competitor gaps, distribution channels and an MCP server for coding agents"
+    ],
+    "features_fr": [
+      "Recherche par IA sur Reddit et d’autres communautés en ligne",
+      "Opportunités produit classées selon la volonté de payer",
+      "Citations et liens vers les discussions d’origine",
+      "Lacunes des concurrents, canaux de distribution et serveur MCP pour agents de code"
+    ],
+    "howTo_en": [
+      "Start a research quest on ShipQuest.",
+      "Review the ranked opportunities and their supporting discussions.",
+      "Subscribe to access full results or connect ShipQuest through MCP."
+    ],
+    "howTo_fr": [
+      "Lance une recherche sur ShipQuest.",
+      "Examine les opportunités classées et les discussions associées.",
+      "Abonne-toi pour accéder aux résultats complets ou connecte ShipQuest via MCP."
+    ],
+    "pricing_en": "Subscription plans: Builder 93.70 €/year billed annually, 9.37 €/month billed monthly or 5.63 €/week billed weekly; Pro 187.49 €/year billed annually, 18.75 €/month billed monthly or 8.44 €/week billed weekly; Studio 459.58 €/year billed annually, 45.96 €/month billed monthly or 17.82 €/week billed weekly.",
+    "pricing_fr": "Abonnements : Builder 93,70 €/an en facturation annuelle, 9,37 €/mois en facturation mensuelle ou 5,63 €/semaine en facturation hebdomadaire ; Pro 187,49 €/an en facturation annuelle, 18,75 €/mois en facturation mensuelle ou 8,44 €/semaine en facturation hebdomadaire ; Studio 459,58 €/an en facturation annuelle, 45,96 €/mois en facturation mensuelle ou 17,82 €/semaine en facturation hebdomadaire.",
+    "pricing_usd_official": "Official pricing (USD): First research quest free; Builder $99.90/year, $9.99/month or $6/week; Pro $199.90/year, $19.99/month or $9/week; Studio $490/year, $49/month or $19/week.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "research",
+      "citations",
+      "search",
+      "sales"
+    ],
+    "tags_fr": [
+      "recherche",
+      "citations",
+      "recherche",
+      "ventes"
+    ],
+    "source": "Official pages: shipquest.app/pricing and shipquest.app",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://shipquest.app/assets/shipquest-mark-XnTZE8z3.svg"
+  },
+  {
+    "slug": "goalkicker",
+    "name": "GoalKicker",
+    "category": "Productivity & Workspace",
+    "category_note": "Catégorie publique : Productivity & Workspace (CSV : Productivity).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://goalkicker.app/",
+    "official_url_final": "https://goalkicker.app/",
+    "url": "https://goalkicker.app/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "A goal-setting app that uses AI to break a goal into dated steps and shows the next step each day, with connections to Claude, ChatGPT and other assistants.",
+    "short_fr": "Une application de définition d'objectifs qui utilise l'IA pour découper un objectif en étapes datées et affiche chaque jour la prochaine étape, avec des connexions à Claude, ChatGPT et d'autres assistants.",
+    "features_en": [
+      "AI breakdown of a goal into dated steps",
+      "Daily next step, streaks and coaching nudges",
+      "Weekly and monthly progress reviews",
+      "Connections to Claude, ChatGPT and other assistants"
+    ],
+    "features_fr": [
+      "Découpage d’un objectif en étapes datées par l’IA",
+      "Prochaine étape quotidienne, séries de progression et encouragements",
+      "Bilans de progression hebdomadaires et mensuels",
+      "Connexions à Claude, ChatGPT et d’autres assistants"
+    ],
+    "howTo_en": [
+      "Create a GoalKicker account and enter your goal.",
+      "Adjust the roadmap generated by the AI.",
+      "Complete the daily priority shown in the app."
+    ],
+    "howTo_fr": [
+      "Crée un compte GoalKicker et saisis ton objectif.",
+      "Ajuste le plan généré par l’IA.",
+      "Réalise la priorité du jour affichée dans l’application."
+    ],
+    "pricing_en": "Free 0 € (1 active goal); Pro 45.96 €/year billed annually or 7.49 €/month billed monthly, with a 7-day free trial.",
+    "pricing_fr": "Free 0 € (1 objectif actif) ; Pro 45,96 €/an en facturation annuelle ou 7,49 €/mois en facturation mensuelle, avec essai gratuit de 7 jours.",
+    "pricing_usd_official": "Official pricing (USD): Free $0 (1 active goal); Pro $49/year billed annually or $7.99/month billed monthly, with a 7-day trial.",
+    "hqCountry": "AU",
+    "tier_only": false,
+    "tags": [
+      "productivity",
+      "task-management",
+      "assistant",
+      "integrations"
+    ],
+    "tags_fr": [
+      "productivité",
+      "gestion des tâches",
+      "assistant",
+      "intégrations"
+    ],
+    "source": "Official pages: goalkicker.app/pricing and goalkicker.app",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://goalkicker.app/apple-touch-icon.png?v=2"
+  },
+  {
+    "slug": "elyx",
+    "name": "Elyx",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique : Design & UI (CSV : Design).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://elyx.design/",
+    "official_url_final": "https://elyx.design/",
+    "url": "https://elyx.design/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "A design editor that keeps designs in your code repository so you and your coding agents can work on the same canvas.",
+    "short_fr": "Un éditeur de design qui conserve les maquettes dans ton dépôt de code, afin que toi et tes agents de code travailliez sur le même canevas.",
+    "features_en": [
+      "Designs stored directly in your code repository",
+      "Desktop editor for macOS, Windows and Linux",
+      "CLI and plugins for Claude Code and Codex coding agents",
+      "React components and real-time collaboration on the canvas"
+    ],
+    "features_fr": [
+      "Maquettes conservées directement dans ton dépôt de code",
+      "Éditeur de bureau pour macOS, Windows et Linux",
+      "CLI et plugins pour les agents de code Claude Code et Codex",
+      "Composants React et collaboration sur le canevas"
+    ],
+    "howTo_en": [
+      "Download Elyx for macOS, Windows or Linux.",
+      "Open your project and start designing on the canvas.",
+      "Connect your coding agent through the CLI or a plugin."
+    ],
+    "howTo_fr": [
+      "Télécharge Elyx pour macOS, Windows ou Linux.",
+      "Ouvre ton projet et commence à créer sur le canevas.",
+      "Connecte ton agent de code via la CLI ou un plugin."
+    ],
+    "pricing_en": "Free 0 €; Pro 20 €/user/month; taxes may apply.",
+    "pricing_fr": "Free 0 € ; Pro 20 €/utilisateur/mois ; taxes éventuelles en supplément.",
+    "pricing_usd_official": "Official pricing (EUR): Free €0; Pro €20 per seat per month; taxes may apply.",
+    "hqCountry": "NL",
+    "tier_only": false,
+    "tags": [
+      "prototyping",
+      "ui",
+      "coding-agent",
+      "editor",
+      "developer-tools"
+    ],
+    "tags_fr": [
+      "prototypage",
+      "interface",
+      "agent de code",
+      "éditeur",
+      "outils développeur"
+    ],
+    "source": "Official page: elyx.design",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://elyx.design/apple-icon.png?apple-icon.1ee_wngo7_ewi.png"
+  },
+  {
+    "slug": "openwaka",
+    "name": "OpenWaka",
+    "category": "AI Agents",
+    "category_note": "Catégorie publique : AI Agents (CSV : Productivity).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://openwaka.com/",
+    "official_url_final": "https://openwaka.com/",
+    "url": "https://openwaka.com/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "An open-source AI coworker for teams that prepares reports, briefs and updates in the browser, Slack, WhatsApp or Telegram, and asks for approval before sending external emails.",
+    "short_fr": "Un collaborateur IA open source pour les équipes, qui prépare rapports, synthèses et mises à jour dans le navigateur, Slack, WhatsApp ou Telegram et demande ton accord avant d'envoyer des e-mails externes.",
+    "features_en": [
+      "AI coworker available in the browser, Slack, WhatsApp and Telegram",
+      "Reports, briefs and recurring team updates",
+      "Approval required before sending external emails",
+      "Integrations, custom MCP servers, automations and shared docs"
+    ],
+    "features_fr": [
+      "Collaborateur IA disponible dans le navigateur, Slack, WhatsApp et Telegram",
+      "Rapports, synthèses et mises à jour récurrentes pour les équipes",
+      "Approbation requise avant l’envoi d’e-mails externes",
+      "Intégrations, serveurs MCP personnalisés, automatisations et documents partagés"
+    ],
+    "howTo_en": [
+      "Create an OpenWaka account or install it on your own infrastructure.",
+      "Connect your tools and your preferred chat app.",
+      "Ask Waka for a report or schedule a recurring update."
+    ],
+    "howTo_fr": [
+      "Crée un compte OpenWaka ou installe-le sur ta propre infrastructure.",
+      "Connecte tes outils et ta messagerie préférée.",
+      "Demande un rapport à Waka ou programme une mise à jour récurrente."
+    ],
+    "pricing_en": "Self-hosted 0 € in platform fees; Team billed monthly: 20,000 credits 23.45 €/month, 40,000 credits 46.90 €/month, 80,000 credits 93.79 €/month, 200,000 credits 234.48 €/month or 400,000 credits 468.96 €/month; one-time top-ups at the same credit prices.",
+    "pricing_fr": "Self-hosted 0 € de frais de plateforme ; Team en facturation mensuelle : 20 000 crédits 23,45 €/mois, 40 000 crédits 46,90 €/mois, 80 000 crédits 93,79 €/mois, 200 000 crédits 234,48 €/mois ou 400 000 crédits 468,96 €/mois ; recharges uniques aux mêmes tarifs par crédit.",
+    "pricing_usd_official": "Official pricing (USD): Self-hosted $0 in platform fees; Team monthly: 20,000 credits $25/month, 40,000 $50/month, 80,000 $100/month, 200,000 $250/month, 400,000 $500/month; one-time top-ups at the same prices.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "ai-agents",
+      "automation",
+      "integrations",
+      "self-hosted",
+      "workflows"
+    ],
+    "tags_fr": [
+      "agents IA",
+      "automatisation",
+      "intégrations",
+      "auto hébergé",
+      "flux de travail"
+    ],
+    "source": "Official pages: openwaka.com/pricing and openwaka.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://openwaka.com/apple-icon.png?apple-icon.1031i73wl8kvs.png"
+  },
+  {
+    "slug": "lucy-by-lss",
+    "name": "LUCY by LSS",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO (CSV : Marketing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://lucybylss.com",
+    "official_url_final": "https://lucybylss.com/",
+    "url": "https://lucybylss.com/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "An AI assistant for small businesses that turns your photos into branded social posts, carousels and reels, publishes them after approval and replies to customers.",
+    "short_fr": "Une assistante IA pour petites entreprises qui transforme tes photos en publications, carrousels et reels à ton image, les publie après ton accord et répond aux clients.",
+    "features_en": [
+      "Branded social posts, carousels and reels created from your photos",
+      "Publishing to social networks only after your approval",
+      "Publishing calendar for your content",
+      "Replies to customers on Instagram and Messenger"
+    ],
+    "features_fr": [
+      "Publications, carrousels et reels à ton image créés à partir de tes photos",
+      "Publication sur les réseaux sociaux uniquement après ton accord",
+      "Calendrier de publication de tes contenus",
+      "Réponses aux clients sur Instagram et Messenger"
+    ],
+    "howTo_en": [
+      "Start your trial and open a chat with LUCY on your phone.",
+      "Send your photos and describe the post you want.",
+      "Approve the posts and manage their publication in the calendar."
+    ],
+    "howTo_fr": [
+      "Commence ton essai et ouvre une conversation avec LUCY sur ton téléphone.",
+      "Envoie tes photos et décris la publication que tu souhaites.",
+      "Approuve les publications et gère leur diffusion dans le calendrier."
+    ],
+    "pricing_en": "7-day free trial; LUCY 50: 28.13 €/month (50 graphics a month); LUCY 100: 46.89 €/month (100 graphics a month); both plans billed monthly; extra graphic 0.94 €; 5-second AI video 4.69 €.",
+    "pricing_fr": "Essai gratuit de 7 jours ; LUCY 50: 28,13 €/mois (50 visuels par mois) ; LUCY 100: 46,89 €/mois (100 visuels par mois) ; les deux offres en facturation mensuelle ; visuel supplémentaire 0,94 € ; vidéo IA de 5 secondes 4,69 €.",
+    "pricing_usd_official": "Official pricing (USD): 7-day free trial; LUCY 50 $29.99/month (50 graphics); LUCY 100 $49.99/month (100 graphics); extra graphic $1; 5-second AI video $5.",
+    "hqCountry": "GB",
+    "tier_only": false,
+    "tags": [
+      "social-media",
+      "content",
+      "image-generation",
+      "assistant"
+    ],
+    "tags_fr": [
+      "réseaux sociaux",
+      "contenu",
+      "génération d'images",
+      "assistant"
+    ],
+    "source": "Official page: lucybylss.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://lucybylss.com/lbl/lucy/ikona-180.png"
+  },
+  {
+    "slug": "gainflow",
+    "name": "Gainflow",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://gainflow.ai/",
+    "official_url_final": "https://gainflow.ai/",
+    "url": "https://gainflow.ai/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "A web data service for AI agents that converts web pages into Markdown or JSON, monitors pages for changes and provides brand data.",
+    "short_fr": "Un service de données web pour agents IA qui convertit les pages web en Markdown ou JSON, surveille leurs changements et fournit des données de marque.",
+    "features_en": [
+      "Web pages converted into Markdown or JSON for AI agents",
+      "Monitoring of changes to web pages",
+      "Brand data for research and enrichment",
+      "REST API, SDKs and MCP connections to Claude and ChatGPT"
+    ],
+    "features_fr": [
+      "Pages web converties en Markdown ou JSON pour les agents IA",
+      "Surveillance des changements sur les pages web",
+      "Données de marque pour la recherche et l’enrichissement",
+      "API REST, SDK et connexions MCP à Claude et ChatGPT"
+    ],
+    "howTo_en": [
+      "Create a Gainflow account or connect it to Claude or ChatGPT.",
+      "Send a web page URL to retrieve it as Markdown or JSON.",
+      "Set up monitoring to track changes to that page."
+    ],
+    "howTo_fr": [
+      "Crée un compte Gainflow ou connecte-le à Claude ou ChatGPT.",
+      "Envoie l’URL d’une page web pour la récupérer en Markdown ou en JSON.",
+      "Configure une surveillance pour suivre les changements de cette page."
+    ],
+    "pricing_en": "Free 0 € (1,000 credits a month); Starter 17.82 €/month, Growth 83.47 €/month and Scale 280.44 €/month, billed monthly; one-time packs: 10,000 credits 18.76 € or 50,000 credits 92.85 €.",
+    "pricing_fr": "Free 0 € (1 000 crédits par mois) ; Starter 17,82 €/mois, Growth 83,47 €/mois et Scale 280,44 €/mois, en facturation mensuelle ; packs uniques : 10 000 crédits 18,76 € ou 50 000 crédits 92,85 €.",
+    "pricing_usd_official": "Official pricing (USD): Free $0 (1,000 credits a month); billed monthly: Starter $19/month, Growth $89/month, Scale $299/month; one-time packs: 10,000 credits $20 or 50,000 credits $99.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "ai-agents",
+      "api",
+      "data",
+      "integrations",
+      "developer-tools"
+    ],
+    "tags_fr": [
+      "agents IA",
+      "API",
+      "données",
+      "intégrations",
+      "outils développeur"
+    ],
+    "source": "Official pages: gainflow.ai/pricing and gainflow.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://gainflow.ai/icon.svg?icon.2zgqpo5-8kfs0.svg"
+  },
+  {
+    "slug": "pointy",
+    "name": "Pointy",
+    "category": "Productivity & Workspace",
+    "category_note": "Catégorie publique : Productivity & Workspace (CSV : Productivity).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://trypointy.online/",
+    "official_url_final": "https://trypointy.online/",
+    "url": "https://trypointy.online/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "A Mac app that lets you point at anything on your screen and ask AI a question about it without switching apps.",
+    "short_fr": "Une application Mac qui permet de pointer n'importe quel élément de l'écran et de poser une question à l'IA à son sujet sans changer d'application.",
+    "features_en": [
+      "Questions about anything on your Mac screen without switching apps",
+      "Short answers displayed next to the pointer",
+      "Works with the Claude or ChatGPT account you connect",
+      "Conversations stored locally on macOS 14 or later"
+    ],
+    "features_fr": [
+      "Questions sur tout élément de ton écran de Mac sans changer d’application",
+      "Réponses courtes affichées à côté du pointeur",
+      "Fonctionne avec le compte Claude ou ChatGPT que tu connectes",
+      "Conversations stockées localement sous macOS 14 ou version ultérieure"
+    ],
+    "howTo_en": [
+      "Download Pointy on a Mac running macOS 14 or later.",
+      "Press Control-Option, keep both keys down, and click an item on your screen.",
+      "Type your question and read the answer next to the pointer."
+    ],
+    "howTo_fr": [
+      "Télécharge Pointy sur un Mac sous macOS 14 ou version ultérieure.",
+      "Maintiens Contrôle-Option et clique ou glisse sur un élément de ton écran.",
+      "Tape ta question et lis la réponse à côté du pointeur."
+    ],
+    "pricing_en": "7-day free trial; Yearly 36.58 €/year billed annually; Monthly 4.68 €/month billed monthly; Once 92.85 € one-time payment with lifetime updates.",
+    "pricing_fr": "Essai gratuit de 7 jours ; Yearly 36,58 €/an en facturation annuelle ; Monthly 4,68 €/mois en facturation mensuelle ; Once 92,85 € en paiement unique avec mises à jour à vie.",
+    "pricing_usd_official": "Official pricing (USD): 7-day free trial; Yearly $39/year billed annually; Monthly $4.99/month billed monthly; Once $99 one-time.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "assistant",
+      "productivity",
+      "privacy",
+      "chatgpt"
+    ],
+    "tags_fr": [
+      "assistant",
+      "productivité",
+      "confidentialité",
+      "ChatGPT"
+    ],
+    "source": "Official page: trypointy.online",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://trypointy.online/brand/logo-192.png"
+  },
+  {
+    "slug": "prohostings",
+    "name": "Prohostings",
+    "category": "Productivity & Workspace",
+    "category_note": "Catégorie publique : Productivity & Workspace (CSV : Productivity).",
+    "converted_from_usd": true,
+    "official_currency": "USD, INR",
+    "official_url": "https://prohostings.com",
+    "official_url_final": "https://prohostings.com/",
+    "url": "https://prohostings.com/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "An AI co-host on WhatsApp for Airbnb and short-term rental hosts that answers guests, follows up for reviews and suggests prices.",
+    "short_fr": "Un cohôte IA sur WhatsApp pour les hôtes Airbnb et de location courte durée, qui répond aux voyageurs, sollicite des avis et suggère des prix.",
+    "features_en": [
+      "AI co-host on WhatsApp for Airbnb and short-term rental hosts",
+      "Drafted guest replies for the host to review and approve",
+      "Guest follow-ups to request reviews",
+      "Suggested nightly prices based on local demand"
+    ],
+    "features_fr": [
+      "Cohôte IA sur WhatsApp pour les hôtes Airbnb et de location courte durée",
+      "Brouillons de réponses aux voyageurs à relire et approuver par l’hôte",
+      "Relances des voyageurs pour recueillir des avis",
+      "Suggestions de prix par nuit selon la demande locale"
+    ],
+    "howTo_en": [
+      "Enter your listing on Prohostings to get a report.",
+      "Add Prohostings as a co-host and connect WhatsApp.",
+      "Review and approve the replies and actions it proposes."
+    ],
+    "howTo_fr": [
+      "Saisis ton annonce sur Prohostings pour obtenir un rapport.",
+      "Ajoute Prohostings comme cohôte et connecte WhatsApp.",
+      "Relis et approuve les réponses et actions qu’il te propose."
+    ],
+    "pricing_en": "30-day free trial; 14.07 €/home/month outside India; 10.02 €/home/month for homes in India; no commission on bookings.",
+    "pricing_fr": "Essai gratuit de 30 jours ; 14,07 €/logement/mois hors Inde ; 10,02 €/logement/mois pour les logements en Inde ; aucune commission sur les réservations.",
+    "pricing_usd_official": "Official pricing (USD, INR): First listing report free, then 30-day free trial; $15 per home per month outside India; ₹1,000 per home per month for homes in India; no commission on bookings.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "automation",
+      "assistant",
+      "ai-agents",
+      "chatbot"
+    ],
+    "tags_fr": [
+      "automatisation",
+      "assistant",
+      "agents IA",
+      "chatbot"
+    ],
+    "source": "Official page: prohostings.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://prohostings.com/apple-touch-icon.png"
+  },
+  {
+    "slug": "soterai",
+    "name": "SoterAI",
+    "category": "Security",
+    "category_note": "Catégorie publique : Security (CSV : Coding).",
+    "converted_from_usd": false,
+    "official_currency": "INR",
+    "official_url": "https://soterai.in/",
+    "official_url_final": "https://soterai.in/",
+    "url": "https://soterai.in/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "A security layer for LLM applications and AI agents that checks prompts and replies, redacts secrets and personal data, and holds risky actions for approval.",
+    "short_fr": "Une couche de sécurité pour applications LLM et agents IA qui contrôle les prompts et les réponses, masque les secrets et les données personnelles et suspend les actions risquées en attente d'approbation.",
+    "features_en": [
+      "Detection of prompt injection in LLM applications and AI agents",
+      "Redaction of personal data and secrets before they reach models",
+      "API and integrations for RAG systems and automated workflows",
+      "White-label reports and client management for agencies"
+    ],
+    "features_fr": [
+      "Détection des injections de prompt dans les applications LLM et les agents IA",
+      "Masquage des données personnelles et des secrets avant leur envoi aux modèles",
+      "API et intégrations pour les systèmes RAG et les flux automatisés",
+      "Rapports en marque blanche et gestion des clients pour les agences"
+    ],
+    "howTo_en": [
+      "Try the public playground on the SoterAI website.",
+      "Create an account and set up your first project.",
+      "Send your app's prompts and model replies through the SoterAI API."
+    ],
+    "howTo_fr": [
+      "Essaie l’espace de test public sur le site de SoterAI.",
+      "Crée un compte et configure ton premier projet.",
+      "Fais passer les prompts et réponses de ton application par l’API SoterAI."
+    ],
+    "pricing_en": "Free 0 € forever; Starter 10.01 €/month (5 projects); Pro 30.06 €/month (20 projects); Agency 100.22 €/month; Enterprise custom pricing.",
+    "pricing_fr": "Free 0 € pour toujours ; Starter 10,01 €/mois (5 projets) ; Pro 30,06 €/mois (20 projets) ; Agency 100,22 €/mois ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (INR): Free ₹0 forever; Starter ₹999/month (5 projects); Pro ₹2,999/month (20 projects); Agency ₹9,999/month; Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "privacy",
+      "detection",
+      "llm-apps",
+      "ai-agents",
+      "api"
+    ],
+    "tags_fr": [
+      "confidentialité",
+      "détection",
+      "applications LLM",
+      "agents IA",
+      "API"
+    ],
+    "source": "Official pages: soterai.in/pricing and soterai.in",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://soterai.in/brand/selected/apple-icon.png"
+  },
+  {
+    "slug": "airpress",
+    "name": "Airpress",
+    "category": "Voice & Speech",
+    "category_note": "Catégorie publique : Voice & Speech (CSV : Text).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://airpress.app",
+    "official_url_final": "https://airpress.app/",
+    "url": "https://airpress.app/",
+    "source_csv": "2026-12-30-lot.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "A private offline dictation app for Mac that types transcribed speech at your cursor in any app and can clean up or translate what you say.",
+    "short_fr": "Une application de dictée privée et hors ligne pour Mac qui écrit au niveau du curseur dans n'importe quelle application et peut nettoyer ou traduire tes paroles.",
+    "features_en": [
+      "Offline dictation that runs directly on your Mac",
+      "Raw, Clean, Concise and Email writing styles",
+      "Translation and dictation in any app",
+      "One license for all your Macs with Apple silicon and macOS 26 or later"
+    ],
+    "features_fr": [
+      "Dictée hors ligne qui fonctionne directement sur ton Mac",
+      "Styles de rédaction brut, nettoyé, concis et e-mail",
+      "Traduction et dictée dans n’importe quelle application",
+      "Une seule licence pour tous tes Mac Apple silicon sous macOS 26 ou version ultérieure"
+    ],
+    "howTo_en": [
+      "Download Airpress on a Mac with Apple silicon and macOS 26 or later.",
+      "Place your cursor in any app and keep the dictation key pressed.",
+      "Speak, then release the key to insert your text."
+    ],
+    "howTo_fr": [
+      "Télécharge Airpress sur un Mac Apple silicon sous macOS 26 ou version ultérieure.",
+      "Place ton curseur dans une application et maintiens la touche de dictée.",
+      "Parle, puis relâche la touche pour insérer ton texte."
+    ],
+    "pricing_en": "Airpress Pro 19.99 € one-time, VAT included, with one year of updates; optional further year of updates 9.99 € one-time, no automatic renewal.",
+    "pricing_fr": "Airpress Pro 19,99 € en paiement unique, TVA incluse, avec un an de mises à jour ; année supplémentaire de mises à jour en option 9,99 € en paiement unique, sans renouvellement automatique.",
+    "pricing_usd_official": "Official pricing (EUR): Airpress Pro €19.99 one-time, VAT included, one year of updates; optional further year of updates €9.99 one-time; no automatic renewal.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "dictation",
+      "speech-to-text",
+      "privacy",
+      "translation",
+      "writing"
+    ],
+    "tags_fr": [
+      "dictée",
+      "parole vers texte",
+      "confidentialité",
+      "traduction",
+      "écriture"
+    ],
+    "source": "Official page: airpress.app",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "inr_per_eur": "99.7670",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://airpress.app/apple-touch-icon.png"
+  }
+]
