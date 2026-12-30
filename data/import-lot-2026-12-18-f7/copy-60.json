@@ -1,0 +1,3722 @@
+[
+  {
+    "slug": "aimi",
+    "name": "Aimi",
+    "category": "Music & Audio",
+    "category_note": "Catégorie publique : Music & Audio (CSV : Audio).",
+    "converted_from_usd": false,
+    "official_currency": "USD",
+    "official_url": "https://www.aimi.fm/",
+    "official_url_final": "https://www.aimi.fm/",
+    "url": "https://www.aimi.fm/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Generative AI music platform built for production catalogs, enabling producers to create continuous, stem-controlled electronic and ambient arrangements.",
+    "short_fr": "Plateforme musicale générative IA conçue pour les catalogues de production afin de créer des arrangements électroniques et ambiants contrôlables par pistes.",
+    "features_en": [
+      "Generative AI composer trained on production music catalogs for sync teams",
+      "Real-time stem and loop arrangement control inside Aimi Session",
+      "Browser-based studio workflow alongside external synths and samples",
+      "Continuous non-repeating soundscape generation for media and broadcast"
+    ],
+    "features_fr": [
+      "Compositeur IA génératif entraîné sur des catalogues de musique de production",
+      "Contrôle en temps réel des pistes et boucles dans Aimi Session",
+      "Flux studio dans le navigateur compatible avec tes synthés et samples",
+      "Génération d'ambiances sonores continues sans répétition pour les médias"
+    ],
+    "howTo_en": [
+      "Open aimi.fm and request access to Aimi Session or Aimi Composer",
+      "Select a prompt or catalog loops to generate a multi-stem arrangement",
+      "Adjust individual tracks, stems, and effects before exporting your session"
+    ],
+    "howTo_fr": [
+      "Ouvre aimi.fm et demande l'accès à Aimi Session ou Aimi Composer",
+      "Choisis un prompt ou des boucles catalogue pour générer un arrangement multipiste",
+      "Ajuste chaque piste, stem et effet avant d'exporter ta session"
+    ],
+    "pricing_en": "Custom plans for producers and sync teams; public amounts are not listed.",
+    "pricing_fr": "Offres sur mesure pour producteurs et équipes sync ; tarification sur demande auprès de l'équipe.",
+    "pricing_usd_official": "Custom pricing for production music catalogs (no public fixed grid on aimi.fm as of 2026-12-30).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "audio",
+      "music",
+      "ai-music",
+      "sound-design"
+    ],
+    "source": "Official page: www.aimi.fm",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.aimi.fm/assets/logo.svg"
+  },
+  {
+    "slug": "cassetteai",
+    "name": "CassetteAI",
+    "category": "Music & Audio",
+    "category_note": "Catégorie publique : Music & Audio (CSV : Audio).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://cassetteai.com/",
+    "official_url_final": "https://cassetteai.com/",
+    "url": "https://cassetteai.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Real-time generative audio API and text-to-music platform producing 44.1 kHz stereo instrumentals, sound effects, and soundtracks on demand.",
+    "short_fr": "API audio générative temps réel et générateur texte-vers-musique produisant instrumentales stéréo 44,1 kHz, bruitages et bandes-son à la demande.",
+    "features_en": [
+      "Text-to-music generation up to 3-minute 44.1 kHz stereo tracks",
+      "Sound effects (SFX) and text-to-speech modalities from one API key",
+      "Metered pay-per-use billing with no monthly commitment or seat fees",
+      "Low-latency inference built for games, mobile apps, and creator tools"
+    ],
+    "features_fr": [
+      "Génération texte-vers-musique jusqu'à 3 minutes en stéréo 44,1 kHz",
+      "Bruitages (SFX) et synthèse vocale accessibles depuis une seule clé API",
+      "Facturation à l'usage sans abonnement mensuel fixe ni frais par siège",
+      "Inférence faible latence pensée pour les jeux, apps mobiles et créateurs"
+    ],
+    "howTo_en": [
+      "Create an API key on cassetteai.com and pick music or SFX mode",
+      "Send a text prompt with tempo, mood, and duration parameters",
+      "Stream or download the generated stereo audio directly into your app"
+    ],
+    "howTo_fr": [
+      "Crée une clé API sur cassetteai.com et choisis le mode musique ou SFX",
+      "Envoie un prompt texte avec tempo, ambiance et durée souhaitée",
+      "Diffuse ou télécharge l'audio stéréo généré directement dans ton projet"
+    ],
+    "pricing_en": "Pay-per-use API: 0.02 €/output minute for music generation and 0.01 €/SFX generation (no monthly seat fees; custom enterprise volumes available).",
+    "pricing_fr": "API à l'usage : 0,02 €/minute audio générée pour la musique et 0,01 €/génération SFX (sans frais mensuels par siège ; volumes entreprise sur devis).",
+    "pricing_usd_official": "Official pricing (USD): Pay-per-use API at $0.02 per output minute for music and $0.01 per SFX generation.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "audio",
+      "music",
+      "api",
+      "sound-design"
+    ],
+    "source": "Official page: cassetteai.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cassetteai.com/apple-touch-icon.png"
+  },
+  {
+    "slug": "elevenreader",
+    "name": "ElevenReader",
+    "category": "Voice & Speech",
+    "category_note": "Catégorie publique : Voice & Speech (CSV : Audio).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://elevenreader.io/",
+    "official_url_final": "https://elevenreader.io/",
+    "url": "https://elevenreader.io/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI audio reader app by ElevenLabs that narrates books, PDFs, articles, and newsletters in natural expressive voices across dozens of languages.",
+    "short_fr": "Application de lecture audio IA d'ElevenLabs qui lit livres, PDF, articles et newsletters avec des voix naturelles et expressives.",
+    "features_en": [
+      "Natural text-to-speech narration for EPUBs, PDFs, web articles, and docs",
+      "Catalog of 200,000+ audiobooks alongside custom AI voice cloning",
+      "Synchronized text highlighting with adjustable playback speed",
+      "Cross-device library sync for offline listening on mobile and web"
+    ],
+    "features_fr": [
+      "Narration texte-vers-voix naturelle pour EPUB, PDF, articles web et documents",
+      "Catalogue de plus de 200 000 livres audio et création de voix personnalisées",
+      "Surlignage synchronisé du texte avec vitesse de lecture réglable",
+      "Synchronisation multi-appareils pour écouter hors ligne sur mobile et web"
+    ],
+    "howTo_en": [
+      "Install ElevenReader or sign in on elevenreader.io with a free account",
+      "Import a PDF, EPUB, or article link into your listening library",
+      "Choose a narrator voice, adjust playback speed, and start listening"
+    ],
+    "howTo_fr": [
+      "Installe ElevenReader ou connecte-toi sur elevenreader.io avec un compte gratuit",
+      "Importe un PDF, un EPUB ou un lien d'article dans ta bibliothèque",
+      "Choisis une voix de narrateur, règle la vitesse et lance l'écoute"
+    ],
+    "pricing_en": "Free (0 €, 10 hours/month); Ultra at 7.74 €/month billed annually or 10.32 €/month billed monthly (unlimited TTS and 20 hours/month of premium audiobooks).",
+    "pricing_fr": "Free (0 €, 10 heures/mois) ; Ultra à 7,74 €/mois en facturation annuelle ou 10,32 €/mois en facturation mensuelle (TTS illimité et 20 heures/mois de livres audio premium).",
+    "pricing_usd_official": "Official pricing (USD): Free $0/month; Ultra $8.25/month billed annually ($99/year) or $11/month billed monthly.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "audio",
+      "text-to-speech",
+      "voice",
+      "productivity"
+    ],
+    "source": "Official pages: elevenreader.io/pricing and elevenreader.io",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://elevenreader.io/apple-touch-icon.png"
+  },
+  {
+    "slug": "speechelo",
+    "name": "Speechelo",
+    "category": "Voice & Speech",
+    "category_note": "Catégorie publique : Voice & Speech (CSV : Audio).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://speechelo.com/",
+    "official_url_final": "https://speechelo.com/",
+    "url": "https://speechelo.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Cloud text-to-speech voiceover generator designed to turn scripts into human-sounding narrations with breathing, pauses, and tone controls.",
+    "short_fr": "Générateur de voix off texte-vers-parole en ligne conçu pour transformer tes scripts en narrations réalistes avec pauses, respirations et tons.",
+    "features_en": [
+      "AI voiceover synthesis with normal, joyful, and serious tone presets",
+      "Automatic breathing sounds, punctuation pauses, and word emphasis controls",
+      "Multi-language voice library covering 23+ languages and regional accents",
+      "MP3 audio export compatible with video editors and training courses"
+    ],
+    "features_fr": [
+      "Synthèse de voix off IA avec modes de ton normal, enjoué ou sérieux",
+      "Ajout automatique de respirations, pauses de ponctuation et emphases",
+      "Bibliothèque multilingue couvrant plus de 23 langues et accents régionaux",
+      "Export audio MP3 compatible avec les logiciels de montage vidéo"
+    ],
+    "howTo_en": [
+      "Paste your narration script into the Speechelo web editor",
+      "Pick a language, voice actor, and tone, then add pauses or emphasis",
+      "Generate the voiceover and download the MP3 file for your video"
+    ],
+    "howTo_fr": [
+      "Colle ton script de narration dans l'éditeur web de Speechelo",
+      "Sélectionne la langue, la voix et le ton, puis ajoute pauses ou emphases",
+      "Génère la voix off et télécharge le fichier MP3 pour ta vidéo"
+    ],
+    "pricing_en": "Standard one-time license at 90.98 € (one-time payment, no monthly subscription).",
+    "pricing_fr": "Licence standard en paiement unique à 90,98 € (sans abonnement mensuel).",
+    "pricing_usd_official": "Official pricing (USD): Standard one-time license $97 (promotional $47 discount excluded).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "audio",
+      "text-to-speech",
+      "voice",
+      "video"
+    ],
+    "source": "Official page: speechelo.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://speechelo.com/wordpress/wp-content/uploads/2023/06/fav.png"
+  },
+  {
+    "slug": "listen2it",
+    "name": "Listen2It",
+    "category": "Voice & Speech",
+    "category_note": "Catégorie publique : Voice & Speech (CSV : Audio).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.getlisten2it.com/",
+    "official_url_final": "https://www.getlisten2it.com/",
+    "url": "https://www.getlisten2it.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI audio studio for voiceovers, video dubbing, music, and sound effects with a multi-track editor and custom pronunciation controls.",
+    "short_fr": "Studio audio IA pour voix off, doublage vidéo, musique et bruitages avec éditeur multipiste et dictionnaire de prononciation.",
+    "features_en": [
+      "Multi-track AI audio studio combining voiceovers, music, and sound effects",
+      "Lifelike text-to-speech voices with custom pronunciation dictionaries",
+      "Automated audio dubbing and voice design for creators and agencies",
+      "Unlimited audio previews before consuming generation credits"
+    ],
+    "features_fr": [
+      "Studio audio IA multipiste combinant voix off, musique et bruitages",
+      "Voix texte-vers-parole réalistes avec dictionnaire de prononciation personnalisé",
+      "Doublage audio automatisé et création de voix pour créateurs et agences",
+      "Prévisualisations audio illimitées avant de consommer tes crédits"
+    ],
+    "howTo_en": [
+      "Create an account on getlisten2it.com and open the audio studio",
+      "Paste your script, choose a voice, and refine pacing or pronunciation",
+      "Mix voiceover tracks with music or effects and export the final audio"
+    ],
+    "howTo_fr": [
+      "Crée un compte sur getlisten2it.com et ouvre le studio audio",
+      "Colle ton script, choisis une voix et ajuste le rythme ou la prononciation",
+      "Mixe tes pistes voix avec musique ou effets puis exporte l'audio final"
+    ],
+    "pricing_en": "Starter at 17.82 €/month, Creator at 27.20 €/month, and Team at 92.85 €/month billed monthly (one-time trial allocation available; annual billing option offered).",
+    "pricing_fr": "Starter à 17,82 €/mois, Creator à 27,20 €/mois et Team à 92,85 €/mois en facturation mensuelle (allocation d'essai ponctuelle disponible ; option de facturation annuelle proposée).",
+    "pricing_usd_official": "Official pricing (USD): Starter $19/month (intro $5 first-month promo excluded), Creator $29/month, Team $99/month billed monthly.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "audio",
+      "text-to-speech",
+      "voice",
+      "dubbing"
+    ],
+    "source": "Official pages: www.getlisten2it.com/pricing and www.getlisten2it.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.getlisten2it.com/icon.svg?icon.2u8b8nmo0mgpl.svg"
+  },
+  {
+    "slug": "beyondwords",
+    "name": "BeyondWords",
+    "category": "Voice & Speech",
+    "category_note": "Catégorie publique : Voice & Speech (CSV : Audio).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://beyondwords.io/",
+    "official_url_final": "https://beyondwords.io/",
+    "url": "https://beyondwords.io/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI audio publishing platform helping newsrooms and content teams convert articles into narrated audio with embeddable players and voice cloning.",
+    "short_fr": "Plateforme de publication audio IA permettant aux médias et équipes éditoriales de transformer leurs articles en audio avec lecteurs intégrables.",
+    "features_en": [
+      "Automated article-to-audio conversion via RSS feeds, CMS plugins, or API",
+      "Customizable embeddable audio players with interactive listening analytics",
+      "Professional custom voice cloning and editorial pronunciation rules",
+      "Audio ad insertion and podcast feed syndication for publishers"
+    ],
+    "features_fr": [
+      "Conversion automatique d'articles en audio via flux RSS, plugins CMS ou API",
+      "Lecteurs audio intégrables personnalisables avec analytique d'écoute",
+      "Clonage vocal professionnel et règles éditoriales de prononciation",
+      "Insertion publicitaire audio et diffusion podcast pour les éditeurs"
+    ],
+    "howTo_en": [
+      "Connect your CMS or RSS feed inside your BeyondWords project",
+      "Select an AI narrator or cloned voice and configure pronunciation rules",
+      "Embed the audio player on your articles and track listener engagement"
+    ],
+    "howTo_fr": [
+      "Connecte ton CMS ou ton flux RSS dans ton projet BeyondWords",
+      "Choisis un narrateur IA ou une voix clonée et règle la prononciation",
+      "Intègre le lecteur audio sur tes articles et suis l'engagement d'écoute"
+    ],
+    "pricing_en": "Starter at 92.85 €/month (500k credits/month), Standard at 309.51 €/month (2M credits/month) billed monthly; Enterprise custom.",
+    "pricing_fr": "Starter à 92,85 €/mois (500 000 crédits/mois), Standard à 309,51 €/mois (2 M crédits/mois) en facturation mensuelle ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Starter $99/month, Standard $330/month billed monthly; Enterprise custom.",
+    "hqCountry": "United Kingdom",
+    "tier_only": false,
+    "tags": [
+      "audio",
+      "text-to-speech",
+      "publishing",
+      "podcasts"
+    ],
+    "source": "Official pages: beyondwords.io/pricing and beyondwords.io/terms",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://beyondwords.io/apple-touch-icon.png"
+  },
+  {
+    "slug": "cosine",
+    "name": "Cosine",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools (CSV : Coding).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://cosine.sh/",
+    "official_url_final": "https://cosine.sh/es",
+    "url": "https://cosine.sh/es",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Autonomous AI software engineering platform that plans, writes, debugs, and ships pull requests across full production codebases.",
+    "short_fr": "Plateforme d'ingénierie logicielle IA autonome qui planifie, code, débogue et soumet des pull requests sur des bases de code complètes.",
+    "features_en": [
+      "Autonomous coding agent trained on end-to-end software engineering workflows",
+      "Deep multi-file codebase understanding, refactoring, and bug reproduction",
+      "Direct GitHub integration to open reviewed pull requests and CI fixes",
+      "Sovereign and enterprise deployment options for regulated engineering teams"
+    ],
+    "features_fr": [
+      "Agent de code autonome entraîné sur des flux complets d'ingénierie logicielle",
+      "Compréhension multi-fichiers du dépôt, refactoring et correction de bugs",
+      "Intégration directe GitHub pour ouvrir des pull requests et corriger la CI",
+      "Options de déploiement souverain et entreprise pour équipes exigeantes"
+    ],
+    "howTo_en": [
+      "Connect your GitHub repositories to your Cosine workspace",
+      "Assign a feature ticket, bug report, or refactoring task to the agent",
+      "Review the generated diff and test results before merging the pull request"
+    ],
+    "howTo_fr": [
+      "Connecte tes dépôts GitHub à ton espace de travail Cosine",
+      "Assigne un ticket de fonctionnalité, un bug ou un refactoring à l'agent",
+      "Relis le diff généré et les tests avant de fusionner la pull request"
+    ],
+    "pricing_en": "Starter from 17.82 €/month, Team at 186.64 €/month, and Enterprise at 936.97 €/month billed monthly (add-on credits available).",
+    "pricing_fr": "Starter dès 17,82 €/mois, Team à 186,64 €/mois et Enterprise à 936,97 €/mois en facturation mensuelle (crédits supplémentaires disponibles).",
+    "pricing_usd_official": "Official pricing (USD): Starter from $19/month (4M credits), Team $199/month (47M credits), Enterprise $999/month (240M credits) billed monthly.",
+    "hqCountry": "United Kingdom",
+    "tier_only": false,
+    "tags": [
+      "coding",
+      "ai-agents",
+      "developer-tools",
+      "automation"
+    ],
+    "source": "Official pages: cosine.sh/es/pricing and cosine.sh/legal/terms",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cosine.sh/manifest/apple-touch-icon-180x180.png"
+  },
+  {
+    "slug": "create-xyz",
+    "name": "Create.xyz",
+    "category": "No-code & App Builders",
+    "category_note": "Catégorie publique : No-code & App Builders (CSV : Coding).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.create.xyz/",
+    "official_url_final": "https://www.create.xyz/",
+    "url": "https://www.create.xyz/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI app builder (now branded Anything) that turns plain-English prompts into full-stack web apps, mobile apps, sites, and backend integrations.",
+    "short_fr": "Constructeur d'applications IA (désormais Anything) qui transforme tes prompts en applications web, mobiles, sites et intégrations backend.",
+    "features_en": [
+      "Prompt-to-app generation for responsive web apps, mobile apps, and sites",
+      "Built-in database, authentication, payments, and 50+ third-party integrations",
+      "Live preview canvas with iterative chat edits and custom domain hosting",
+      "Code export and private project workspaces for production launches"
+    ],
+    "features_fr": [
+      "Génération d'applications web, mobiles et sites à partir de prompts texte",
+      "Base de données, authentification, paiements et plus de 50 intégrations incluses",
+      "Aperçu temps réel avec retouches par chat et hébergement sur domaine personnalisé",
+      "Export du code et espaces privés pour lancer en production"
+    ],
+    "howTo_en": [
+      "Describe the web or mobile app you want to build on create.xyz",
+      "Iterate on screens, data models, and integrations through the live preview",
+      "Connect your custom domain and publish your project directly to users"
+    ],
+    "howTo_fr": [
+      "Décris l'application web ou mobile à créer sur create.xyz",
+      "Affine les écrans, modèles de données et intégrations dans l'aperçu temps réel",
+      "Connecte ton domaine personnalisé et publie ton projet directement en ligne"
+    ],
+    "pricing_en": "Pro 20k at 17.82 €/month billed annually (22.51 €/month billed monthly) and Max at 186.64 €/month billed annually (224.16 €/month billed monthly); Teams custom.",
+    "pricing_fr": "Pro 20k à 17,82 €/mois en facturation annuelle (22,51 €/mois en facturation mensuelle) et Max à 186,64 €/mois en facturation annuelle (224,16 €/mois en facturation mensuelle) ; Teams sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Pro 20k $19/month billed annually ($24/month billed monthly); Max $199/month billed annually ($239/month billed monthly); Teams custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "no-code",
+      "app-builder",
+      "coding",
+      "websites"
+    ],
+    "source": "Official pages: www.create.xyz/pricing and www.create.xyz",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.google.com/s2/favicons?domain=www.create.xyz&sz=128"
+  },
+  {
+    "slug": "codescene",
+    "name": "CodeScene",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools (CSV : Coding).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://codescene.com/",
+    "official_url_final": "https://codescene.com/",
+    "url": "https://codescene.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Behavioral code analysis and AI code-health platform that detects technical debt, safeguards AI-generated code, and guides refactoring.",
+    "short_fr": "Plateforme d'analyse comportementale du code et de qualité IA qui détecte la dette technique, sécurise le code généré et guide le refactoring.",
+    "features_en": [
+      "Deterministic CodeHealth scoring across 30+ programming languages",
+      "Automated pull-request quality gates for human and AI-assisted code",
+      "Hotspot detection combining Git history with code complexity metrics",
+      "IDE and CI/CD integrations with engineering-to-business impact dashboards"
+    ],
+    "features_fr": [
+      "Score déterministe CodeHealth couvrant plus de 30 langages de programmation",
+      "Contrôles automatiques de qualité sur pull requests humaines et IA",
+      "Détection des zones critiques croisant historique Git et complexité du code",
+      "Intégrations IDE et CI/CD avec tableaux de bord d'impact technique"
+    ],
+    "howTo_en": [
+      "Link your GitHub, GitLab, or Bitbucket repositories to CodeScene",
+      "Review CodeHealth scores and prioritized technical debt hotspots",
+      "Enable automated pull-request gates to keep new and AI code maintainable"
+    ],
+    "howTo_fr": [
+      "Connecte tes dépôts GitHub, GitLab ou Bitbucket à CodeScene",
+      "Consulte les scores CodeHealth et les zones prioritaires de dette technique",
+      "Active les contrôles automatiques sur pull requests pour préserver la maintenabilité"
+    ],
+    "pricing_en": "Standard at 18.00 €/author/month billed annually (20.00 €/author/month billed monthly) and Pro at 27.00 €/author/month billed annually (30.00 €/author/month billed monthly); Enterprise custom.",
+    "pricing_fr": "Standard à 18,00 €/auteur/mois en facturation annuelle (20,00 €/auteur/mois en facturation mensuelle) et Pro à 27,00 €/auteur/mois en facturation annuelle (30,00 €/auteur/mois en facturation mensuelle) ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (EUR): Standard €18/author/month billed annually (€20/author/month billed monthly); Pro €27/author/month billed annually (€30/author/month billed monthly); Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "coding",
+      "code-review",
+      "developer-tools",
+      "analytics"
+    ],
+    "source": "Official pages: codescene.com/pricing and codescene.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://codescene.com/favicon.ico"
+  },
+  {
+    "slug": "katalon",
+    "name": "Katalon",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools (CSV : Coding).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://katalon.com/",
+    "official_url_final": "https://katalon.com/",
+    "url": "https://katalon.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI-powered end-to-end software quality and test automation platform covering web, mobile, API, and desktop testing with self-healing scripts.",
+    "short_fr": "Plateforme d'automatisation de tests logiciels pilotée par IA couvrant web, mobile, API et desktop avec scripts auto-réparateurs.",
+    "features_en": [
+      "AI test authoring, self-healing locators, and automated failure analysis",
+      "Unified testing across web browsers, iOS/Android mobile apps, and APIs",
+      "Cloud test execution orchestration with CI/CD pipeline integrations",
+      "Centralized QA analytics dashboards for coverage and release readiness"
+    ],
+    "features_fr": [
+      "Création de tests IA, sélecteurs auto-réparateurs et analyse des échecs",
+      "Tests unifiés sur navigateurs web, applications mobiles iOS/Android et API",
+      "Orchestration d'exécution dans le cloud intégrée aux pipelines CI/CD",
+      "Tableaux de bord QA centralisés pour suivre la couverture et les livraisons"
+    ],
+    "howTo_en": [
+      "Install Katalon Studio or sign in to the Katalon cloud platform",
+      "Record or generate test cases for your web, mobile, or API flows",
+      "Schedule automated runs in CI/CD and inspect AI-assisted failure reports"
+    ],
+    "howTo_fr": [
+      "Installe Katalon Studio ou connecte-toi à la plateforme cloud Katalon",
+      "Enregistre ou génère des scénarios de test pour tes parcours web, mobile ou API",
+      "Planifie les exécutions en CI/CD et analyse les rapports d'échec assistés par IA"
+    ],
+    "pricing_en": "Professional at 2,062.46 €/seat/year billed annually; Enterprise custom annual contract.",
+    "pricing_fr": "Professional à 2 062,46 €/siège/an en facturation annuelle ; Enterprise sur contrat annuel personnalisé.",
+    "pricing_usd_official": "Official pricing (USD): Professional $2,199/seat/year billed annually (first-purchase promotional $1,000/seat/year excluded); Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "testing",
+      "coding",
+      "automation",
+      "developer-tools"
+    ],
+    "source": "Official pages: katalon.com/pricing and katalon.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://katalon.info/hubfs/katalon_small_transparent.svg"
+  },
+  {
+    "slug": "applitools",
+    "name": "Applitools",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools (CSV : Coding).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://applitools.com/",
+    "official_url_final": "https://applitools.com/",
+    "url": "https://applitools.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Visual AI testing platform that detects UI regressions, layout bugs, and accessibility issues across browsers and devices automatically.",
+    "short_fr": "Plateforme de test visuel IA qui détecte automatiquement les régressions d'interface, bugs de mise en page et problèmes d'accessibilité.",
+    "features_en": [
+      "Visual AI comparison engine checking full pages and UI components",
+      "Ultrafast cross-browser and multi-device rendering validation",
+      "Native SDKs for Playwright, Cypress, Selenium, Storybook, and Appium",
+      "Automated accessibility and responsive layout checks in CI/CD pipelines"
+    ],
+    "features_fr": [
+      "Moteur de comparaison visuelle IA contrôlant pages complètes et composants UI",
+      "Validation ultra-rapide multi-navigateurs et multi-appareils",
+      "SDK natifs pour Playwright, Cypress, Selenium, Storybook et Appium",
+      "Contrôles automatiques d'accessibilité et de responsive en CI/CD"
+    ],
+    "howTo_en": [
+      "Add the Applitools Eyes SDK to your existing Playwright, Cypress, or Selenium suite",
+      "Run your test suite to capture baseline UI snapshots across viewports",
+      "Review highlighted visual diffs and approve intended design changes"
+    ],
+    "howTo_fr": [
+      "Ajoute le SDK Applitools Eyes à ta suite Playwright, Cypress ou Selenium",
+      "Exécute tes tests pour capturer les écrans de référence sur chaque résolution",
+      "Examine les écarts visuels détectés et valide les changements voulus"
+    ],
+    "pricing_en": "Starter at 625.59 €/month billed annually (unlimited users); Professional and Enterprise custom.",
+    "pricing_fr": "Starter à 625,59 €/mois en facturation annuelle (utilisateurs illimités) ; Professional et Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Starter $667/month billed annually; Professional and Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "testing",
+      "coding",
+      "automation",
+      "developer-tools"
+    ],
+    "source": "Official pages: applitools.com/platform-pricing and applitools.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://applitools.com/wp-content/plugins/applitools-custom-elements-8080/assets/images/favicon-192.png"
+  },
+  {
+    "slug": "bugbug",
+    "name": "BugBug",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools (CSV : Coding).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://bugbug.io/",
+    "official_url_final": "https://bugbug.io/",
+    "url": "https://bugbug.io/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "No-code end-to-end regression testing tool with AI test generation and cloud scheduling built for fast-moving SaaS teams.",
+    "short_fr": "Outil de tests de régression end-to-end no-code avec génération IA et exécution planifiée dans le cloud pour les équipes SaaS.",
+    "features_en": [
+      "Browser recorder and AI assistant to create E2E tests in minutes",
+      "Scheduled cloud test runs with unlimited test suites on paid plans",
+      "CI/CD webhooks, Slack alerts, and parallel execution support",
+      "Free local execution tier for freelancers and solo projects"
+    ],
+    "features_fr": [
+      "Enregistreur navigateur et assistant IA pour créer des tests E2E rapidement",
+      "Exécutions planifiées dans le cloud avec suites illimitées en offre payante",
+      "Webhooks CI/CD, alertes Slack et support de l'exécution en parallèle",
+      "Offre locale gratuite pour les freelances et projets indépendants"
+    ],
+    "howTo_en": [
+      "Install the BugBug Chrome extension and record a critical user journey",
+      "Add assertions, variables, or AI-assisted steps in the visual editor",
+      "Run tests locally for free or schedule automated cloud runs in CI/CD"
+    ],
+    "howTo_fr": [
+      "Installe l'extension Chrome BugBug et enregistre un parcours utilisateur clé",
+      "Ajoute des assertions, variables ou étapes assistées par IA dans l'éditeur",
+      "Lance tes tests en local gratuitement ou planifie des exécutions cloud en CI/CD"
+    ],
+    "pricing_en": "Free (0 €, local runs); Core at 92.85 €/month billed annually and Pro at 177.27 €/month billed annually; Business custom.",
+    "pricing_fr": "Free (0 €, exécution locale) ; Core à 92,85 €/mois en facturation annuelle et Pro à 177,27 €/mois en facturation annuelle ; Business sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Free $0/month; Core $99/month billed annually; Pro $189/month billed annually; Business custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "testing",
+      "no-code",
+      "automation",
+      "developer-tools"
+    ],
+    "source": "Official pages: bugbug.io/pricing and bugbug.io",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://bugbug.io/android-icon-192x192.png"
+  },
+  {
+    "slug": "what-the-diff",
+    "name": "What The Diff",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools (CSV : Coding).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://whatthediff.ai/",
+    "official_url_final": "https://whatthediff.ai/",
+    "url": "https://whatthediff.ai/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI pull-request assistant for GitHub and GitLab that writes plain-English PR summaries, refactoring suggestions, and weekly team changelogs.",
+    "short_fr": "Assistant IA de pull requests pour GitHub et GitLab qui rédige résumés clairs, suggestions de refactoring et journaux de changements hebdomadaires.",
+    "features_en": [
+      "Automatic pull-request summaries written in clear language on every diff",
+      "Inline AI code refactoring suggestions directly inside PR comments",
+      "Automated weekly changelog digests for product and non-technical stakeholders",
+      "Supports unlimited repositories on both Free and Pro workspaces"
+    ],
+    "features_fr": [
+      "Résumés automatiques de pull requests rédigés en langage clair sur chaque diff",
+      "Suggestions de refactoring IA directement dans les commentaires de PR",
+      "Synthèses hebdomadaires automatiques pour les équipes produit et métier",
+      "Prise en charge de dépôts illimités sur les espaces Free et Pro"
+    ],
+    "howTo_en": [
+      "Install the What The Diff app on your GitHub or GitLab organization",
+      "Open a pull request to receive an automatic summary of code changes",
+      "Enable weekly digest notifications to keep stakeholders updated"
+    ],
+    "howTo_fr": [
+      "Installe l'application What The Diff sur ton organisation GitHub ou GitLab",
+      "Ouvre une pull request pour recevoir un résumé automatique des changements",
+      "Active les synthèses hebdomadaires pour tenir les parties prenantes informées"
+    ],
+    "pricing_en": "Free (0 €); Pro at 17.82 €/month billed monthly (200,000 tokens/month, unlimited repositories).",
+    "pricing_fr": "Free (0 €) ; Pro à 17,82 €/mois en facturation mensuelle (200 000 jetons/mois, dépôts illimités).",
+    "pricing_usd_official": "Official pricing (USD): Free $0/month; Pro $19/month billed monthly.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "coding",
+      "code-review",
+      "developer-tools",
+      "productivity"
+    ],
+    "source": "Official pages: whatthediff.ai/pricing and whatthediff.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://whatthediff.ai/favicon.svg"
+  },
+  {
+    "slug": "codeant-ai",
+    "name": "CodeAnt AI",
+    "category": "Coding & Dev Tools",
+    "category_note": "Catégorie publique : Coding & Dev Tools (CSV : Coding).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.codeant.ai/",
+    "official_url_final": "https://codeant.ai/",
+    "url": "https://codeant.ai/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI code review and continuous security platform that flags bugs, vulnerabilities, and code quality issues with one-click fixes on every PR.",
+    "short_fr": "Plateforme IA de revue de code et sécurité continue qui détecte bugs, failles et problèmes de qualité avec correctifs en un clic sur chaque PR.",
+    "features_en": [
+      "Automated AI code reviews on every pull request with custom review rules",
+      "Continuous SAST, secrets detection, and automated CVE fix pull requests",
+      "One-click refactoring suggestions across 30+ languages and major Git hosts",
+      "Free tier for small engineering teams of up to 10 developers"
+    ],
+    "features_fr": [
+      "Revues de code IA automatiques sur chaque pull request avec règles personnalisées",
+      "Analyse SAST continue, détection de secrets et PR automatiques de correctifs CVE",
+      "Suggestions de refactoring en un clic sur plus de 30 langages",
+      "Offre gratuite pour les petites équipes jusqu'à 10 développeurs"
+    ],
+    "howTo_en": [
+      "Connect GitHub, GitLab, Bitbucket, or Azure DevOps to CodeAnt AI",
+      "Configure custom review prompts and security scanning policies",
+      "Review inline AI findings and apply one-click fixes directly on PRs"
+    ],
+    "howTo_fr": [
+      "Connecte GitHub, GitLab, Bitbucket ou Azure DevOps à CodeAnt AI",
+      "Configure tes prompts de revue personnalisés et tes règles de sécurité",
+      "Examine les alertes IA en ligne et applique les correctifs en un clic"
+    ],
+    "pricing_en": "CodeAnt Free (0 €, up to 10 developers); AI Code Review at 22.51 €/developer/month billed annually (270.12 €/developer/year) or 28.14 €/developer/month billed monthly; Enterprise custom.",
+    "pricing_fr": "CodeAnt Free (0 €, jusqu'à 10 développeurs) ; AI Code Review à 22,51 €/développeur/mois en facturation annuelle (270,12 €/développeur/an) ou 28,14 €/développeur/mois en facturation mensuelle ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): CodeAnt Free $0 (up to 10 developers); AI Code Review $24/developer/month billed annually ($288/year) or $30/developer/month billed monthly; Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "coding",
+      "code-review",
+      "security",
+      "developer-tools"
+    ],
+    "source": "Official pages: codeant.ai/pricing and codeant.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://framerusercontent.com/images/AW7ZZfe75isjcBuCj9nz6WZ7Rrk.png"
+  },
+  {
+    "slug": "vectara",
+    "name": "Vectara",
+    "category": "Search & Research",
+    "category_note": "Catégorie publique : Search & Research (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.vectara.com/",
+    "official_url_final": "https://www.vectara.com/",
+    "url": "https://www.vectara.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Enterprise RAG and trusted AI agent platform delivering grounded semantic search, hallucination scoring, and governed retrieval across company data.",
+    "short_fr": "Plateforme entreprise de RAG et d'agents IA fiables offrant recherche sémantique ancrée, détection d'hallucinations et gouvernance des données.",
+    "features_en": [
+      "End-to-end hybrid semantic search and RAG-optimized grounded generation",
+      "Built-in hallucination evaluation and factual citation guardrails",
+      "Enterprise access controls, audit trails, and private deployment options",
+      "Document ingestion APIs supporting tables, images, and multimodal corpora"
+    ],
+    "features_fr": [
+      "Recherche sémantique hybride de bout en bout et génération ancrée RAG",
+      "Évaluation intégrée des hallucinations et citations vérifiables",
+      "Contrôles d'accès entreprise, pistes d'audit et déploiement privé",
+      "API d'ingestion documentaire prenant en charge tableaux et contenus multimodaux"
+    ],
+    "howTo_en": [
+      "Create a Vectara corpus and upload your enterprise documents via API",
+      "Configure retrieval, citation, and hallucination guardrails for your use case",
+      "Query the grounded RAG endpoint from your internal apps or AI agents"
+    ],
+    "howTo_fr": [
+      "Crée un corpus Vectara et importe tes documents d'entreprise via l'API",
+      "Configure les garde-fous de recherche, citations et contrôle d'hallucinations",
+      "Interroge le point d'accès RAG depuis tes applications ou agents IA"
+    ],
+    "pricing_en": "Enterprise annual tiers starting at 93,791.03 €/year, 234,477.58 €/year, and 468,955.17 €/year billed annually (30-day free trial available).",
+    "pricing_fr": "Paliers annuels entreprise dès 93 791,03 €/an, 234 477,58 €/an et 468 955,17 €/an en facturation annuelle (essai gratuit 30 jours disponible).",
+    "pricing_usd_official": "Official pricing (USD): Annual enterprise tiers starting at $100,000/year, $250,000/year, and $500,000/year billed annually.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "rag",
+      "search",
+      "ai-agents",
+      "enterprise"
+    ],
+    "source": "Official pages: www.vectara.com/pricing and www.vectara.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.vectara.com/favicon/favicon-512x512.png"
+  },
+  {
+    "slug": "clickhouse",
+    "name": "ClickHouse",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": false,
+    "official_currency": "USD",
+    "official_url": "https://clickhouse.com/",
+    "official_url_final": "https://clickhouse.com/",
+    "url": "https://clickhouse.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "High-speed columnar database and managed cloud analytics platform powering real-time dashboards, observability, and AI/vector workloads at scale.",
+    "short_fr": "Base de données analytique en colonnes haute vitesse et plateforme cloud managée pour tableaux de bord temps réel, observabilité et charges IA.",
+    "features_en": [
+      "Sub-second analytical SQL queries over petabyte-scale event streams",
+      "Managed ClickHouse Cloud across AWS, GCP, and Azure with auto-scaling",
+      "Built-in vector search and high-throughput ingestion for AI observability",
+      "Open-source core with separated storage and compute architecture"
+    ],
+    "features_fr": [
+      "Requêtes SQL analytiques sous la seconde sur des volumes pétaoctets",
+      "Cloud managé sur AWS, GCP et Azure avec mise à l'échelle automatique",
+      "Recherche vectorielle intégrée et ingestion rapide pour l'observabilité IA",
+      "Cœur open source avec séparation du stockage et du calcul"
+    ],
+    "howTo_en": [
+      "Provision a ClickHouse Cloud service in your preferred AWS, GCP, or Azure region",
+      "Stream data from Kafka, S3, Postgres, or OpenTelemetry into your tables",
+      "Run real-time analytical SQL queries and connect your BI or AI stack"
+    ],
+    "howTo_fr": [
+      "Déploie un service ClickHouse Cloud dans ta région AWS, GCP ou Azure",
+      "Ingère tes données depuis Kafka, S3, Postgres ou OpenTelemetry",
+      "Exécute tes requêtes SQL analytiques temps réel et relie ta stack BI ou IA"
+    ],
+    "pricing_en": "Usage-based ClickHouse Cloud tiers (Basic, Scale, and Enterprise) metered by compute, storage, and transfer; fixed flat amounts are not listed.",
+    "pricing_fr": "Paliers ClickHouse Cloud à l'usage (Basic, Scale et Enterprise) facturés selon calcul, stockage et transfert ; pas de forfait fixe public.",
+    "pricing_usd_official": "Usage-based cloud calculator (Basic, Scale, Enterprise metered by compute/storage/egress).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "analytics",
+      "data",
+      "database",
+      "open-source"
+    ],
+    "source": "Official pages: clickhouse.com/pricing and clickhouse.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://clickhouse.com/icon0.svg?icon0.14ll1zwu0qk95.svg"
+  },
+  {
+    "slug": "tinybird",
+    "name": "Tinybird",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.tinybird.co/",
+    "official_url_final": "https://www.tinybird.co/",
+    "url": "https://www.tinybird.co/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Real-time data platform built on managed ClickHouse that lets developers and AI agents turn streaming SQL queries into low-latency APIs.",
+    "short_fr": "Plateforme de données temps réel sur ClickHouse managé permettant aux développeurs et agents IA de transformer des requêtes SQL en API rapides.",
+    "features_en": [
+      "Instant low-latency REST API endpoints published directly from SQL pipes",
+      "Zero-copy branching and Git-native workflows built for developers and agents",
+      "High-throughput event ingestion from Kafka, webhooks, S3, and Snowflake",
+      "Sub-second user-facing analytics without managing ClickHouse clusters"
+    ],
+    "features_fr": [
+      "Publication instantanée d'API REST faible latence directement depuis tes pipelines SQL",
+      "Branches sans copie et flux Git conçus pour les développeurs et agents IA",
+      "Ingestion haut débit depuis Kafka, webhooks, S3 et Snowflake",
+      "Analytique orientée utilisateur sous la seconde sans gérer de clusters"
+    ],
+    "howTo_en": [
+      "Create a Tinybird workspace and connect a streaming or batch data source",
+      "Write SQL transformations as pipes and test queries against live data",
+      "Publish your pipe as a secured API endpoint for your app or AI agent"
+    ],
+    "howTo_fr": [
+      "Crée un espace Tinybird et connecte une source de données temps réel ou batch",
+      "Écris tes transformations SQL sous forme de pipes sur données réelles",
+      "Publie ton pipe comme point d'accès API sécurisé pour ton app ou agent IA"
+    ],
+    "pricing_en": "Free tier (0 €); Developer starting at 23.45 €/month and Pro at 45.96 €/month billed monthly plus usage; Enterprise custom.",
+    "pricing_fr": "Offre gratuite (0 €) ; Developer dès 23,45 €/mois et Pro à 45,96 €/mois en facturation mensuelle plus usage ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Free $0; Developer starting at $25/month; Pro $49/month billed monthly plus usage; Enterprise custom.",
+    "hqCountry": "United States",
+    "tier_only": false,
+    "tags": [
+      "analytics",
+      "data",
+      "api",
+      "developer-tools"
+    ],
+    "source": "Official pages: www.tinybird.co/pricing and www.tinybird.co/terms",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.tinybird.co/favicon.ico"
+  },
+  {
+    "slug": "labelbox",
+    "name": "Labelbox",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": false,
+    "official_currency": "USD",
+    "official_url": "https://labelbox.com/",
+    "official_url_final": "https://labelbox.com/",
+    "url": "https://labelbox.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Enterprise AI data factory and RLHF platform providing multimodal data curation, expert human evaluation, and model training environments.",
+    "short_fr": "Plateforme entreprise de données IA et RLHF combinant curation multimodale, évaluation par experts humains et environnements d'entraînement.",
+    "features_en": [
+      "Multimodal data labeling and curation across text, image, audio, and video",
+      "RLHF and reinforcement learning environments with domain-expert feedback",
+      "Model evaluation workflows to diagnose regressions and edge-case failures",
+      "Enterprise governance, API pipelines, and custom workforce orchestration"
+    ],
+    "features_fr": [
+      "Annotation et curation multimodales sur texte, image, audio et vidéo",
+      "Environnements RLHF et d'apprentissage par renforcement avec experts métier",
+      "Flux d'évaluation de modèles pour diagnostiquer régressions et cas limites",
+      "Gouvernance entreprise, pipelines API et orchestration d'équipes dédiées"
+    ],
+    "howTo_en": [
+      "Request an enterprise workspace through labelbox.com",
+      "Connect your datasets and define annotation or RLHF evaluation rubrics",
+      "Monitor expert feedback quality and export curated sets to model training"
+    ],
+    "howTo_fr": [
+      "Demande un espace entreprise via labelbox.com",
+      "Connecte tes jeux de données et définis tes grilles d'annotation ou RLHF",
+      "Suis la qualité des retours experts et exporte les données vers l'entraînement"
+    ],
+    "pricing_en": "Enterprise custom plans scoped to project budget and volume; public fixed amounts are not listed.",
+    "pricing_fr": "Offres entreprise sur mesure adaptées au volume et au périmètre ; pas de grille tarifaire fixe publique.",
+    "pricing_usd_official": "Enterprise custom sales quotes (labelbox.com/pricing redirects to labelbox.com/sales as of 2026-12-30).",
+    "hqCountry": "United States",
+    "tier_only": true,
+    "tags": [
+      "data",
+      "machine-learning",
+      "analytics",
+      "enterprise"
+    ],
+    "source": "Official pages: labelbox.com/sales and labelbox.com/about",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://labelbox.com/static/images/favicon-v4-black.png"
+  },
+  {
+    "slug": "databox",
+    "name": "Databox",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://databox.com/",
+    "official_url_final": "https://databox.com/",
+    "url": "https://databox.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI-powered business analytics and KPI reporting platform that unifies marketing, sales, and finance metrics with automated performance summaries.",
+    "short_fr": "Plateforme d'analytique et de reporting KPI assistée par IA qui unifie tes indicateurs marketing, ventes et finance avec synthèses automatiques.",
+    "features_en": [
+      "130+ native data connectors for CRM, ads, analytics, and finance tools",
+      "AI performance summaries, anomaly alerts, and custom agentic workflows",
+      "Interactive KPI dashboards, goal tracking, and automated stakeholder reports",
+      "Governed metrics layer with shared business context for teams and agencies"
+    ],
+    "features_fr": [
+      "Plus de 130 connecteurs natifs pour CRM, publicité, analytique et finance",
+      "Synthèses de performance IA, alertes d'anomalies et agents personnalisés",
+      "Tableaux de bord KPI interactifs, suivi d'objectifs et rapports automatiques",
+      "Couche d'indicateurs gouvernée avec contexte métier partagé pour équipes"
+    ],
+    "howTo_en": [
+      "Start a 14-day trial on databox.com and connect your core data sources",
+      "Choose a dashboard template or define custom KPIs in the metrics layer",
+      "Schedule automated reports and enable AI summaries for your team"
+    ],
+    "howTo_fr": [
+      "Lance un essai 14 jours sur databox.com et connecte tes sources de données",
+      "Choisis un modèle de tableau de bord ou définis tes KPI personnalisés",
+      "Planifie des rapports automatiques et active les synthèses IA pour ton équipe"
+    ],
+    "pricing_en": "Business at 374.23 €/month billed annually (4,490.71 €/year) or 468.02 €/month billed monthly; Managed AI Services starting at 14,068.66 €.",
+    "pricing_fr": "Business à 374,23 €/mois en facturation annuelle (4 490,71 €/an) ou 468,02 €/mois en facturation mensuelle ; services managés dès 14 068,66 €.",
+    "pricing_usd_official": "Official pricing (USD): Business $399/month billed annually ($4,788/year) or $499/month billed monthly; Managed Services from $15,000.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "analytics",
+      "data",
+      "dashboards",
+      "reporting"
+    ],
+    "source": "Official pages: databox.com/pricing and databox.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn1.databox.com/favicons/favicon-32x32.png"
+  },
+  {
+    "slug": "chartmogul",
+    "name": "ChartMogul",
+    "category": "Data & Analytics",
+    "category_note": "Catégorie publique : Data & Analytics (CSV : Data Processing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://chartmogul.com/",
+    "official_url_final": "https://chartmogul.com/",
+    "url": "https://chartmogul.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Subscription revenue intelligence and SaaS analytics platform with conversational AI querying for MRR, churn, cohorts, and LTV tracking.",
+    "short_fr": "Plateforme d'intelligence revenus et d'analytique SaaS avec requêtes IA conversationnelles pour suivre MRR, churn, cohortes et LTV.",
+    "features_en": [
+      "Automated MRR, ARR, churn, net retention, and cohort analytics from billing data",
+      "Conversational ChartMogul AI assistant to query revenue movements in plain text",
+      "Native connectors for Stripe, Chargebee, Recurly, App Store, and CRMs",
+      "Free tier for early-stage SaaS companies up to 10K MRR"
+    ],
+    "features_fr": [
+      "Calcul automatique du MRR, ARR, churn, rétention nette et cohortes",
+      "Assistant conversationnel ChartMogul AI pour interroger tes revenus en langage clair",
+      "Connecteurs natifs pour Stripe, Chargebee, Recurly, App Store et CRM",
+      "Offre gratuite pour les SaaS en démarrage jusqu'à 10K de MRR"
+    ],
+    "howTo_en": [
+      "Connect Stripe or your billing provider to your ChartMogul workspace",
+      "Inspect MRR movements, churn cohorts, and customer segments automatically",
+      "Ask ChartMogul AI questions about revenue trends or export reports"
+    ],
+    "howTo_fr": [
+      "Connecte Stripe ou ton outil de facturation à ton espace ChartMogul",
+      "Explore automatiquement les mouvements de MRR, cohortes de churn et segments",
+      "Pose tes questions à ChartMogul AI sur tes tendances revenus ou exporte"
+    ],
+    "pricing_en": "Free (0 €, early-stage up to 10K MRR); Starter from 53.46 €/month billed annually, Pro from 92.85 €/month billed annually (scales with MRR); Enterprise from 18,664.42 €/year billed annually.",
+    "pricing_fr": "Free (0 €, démarrage jusqu'à 10K MRR) ; Starter dès 53,46 €/mois en facturation annuelle, Pro dès 92,85 €/mois en facturation annuelle (évolutif selon MRR) ; Enterprise dès 18 664,42 €/an en facturation annuelle.",
+    "pricing_usd_official": "Official pricing (USD): Free $0 (up to $10K MRR); Starter from $57/month billed annually; Pro from $99/month billed annually; Enterprise from $19,900/year billed annually.",
+    "hqCountry": "Germany",
+    "tier_only": false,
+    "tags": [
+      "analytics",
+      "saas",
+      "finance",
+      "dashboards"
+    ],
+    "source": "Official pages: chartmogul.com/pricing and chartmogul.com/terms",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://chartmogul.com/-/brand/icon-180.png?v=cEfSdoDQ4L"
+  },
+  {
+    "slug": "snappa",
+    "name": "Snappa",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique : Design & UI (CSV : Design).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://snappa.com/",
+    "official_url_final": "https://snappa.com/",
+    "url": "https://snappa.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Fast online graphic design tool with AI prompt-to-visual generation, ready-made templates, and one-click resizing for social media, ads, and blogs.",
+    "short_fr": "Outil de création graphique en ligne rapide avec génération IA à partir de prompts, modèles prêts à l'emploi et redimensionnement en un clic.",
+    "features_en": [
+      "AI visual generation turning a single prompt into scroll-stopping graphics",
+      "Library of sized templates for social posts, blog headers, ads, and YouTube",
+      "Built-in stock photos, icons, custom fonts, and background remover",
+      "Instant format resizing and credit packs for occasional extra runs"
+    ],
+    "features_fr": [
+      "Génération visuelle IA transformant un prompt en visuel prêt à publier",
+      "Bibliothèque de modèles dimensionnés pour réseaux sociaux, blogs, pubs et YouTube",
+      "Banque de photos, icônes, polices personnalisées et détourage d'arrière-plan",
+      "Redimensionnement instantané et packs de crédits optionnels"
+    ],
+    "howTo_en": [
+      "Sign up for free on snappa.com and pick a template or enter a prompt",
+      "Customize typography, colors, brand assets, and layout in the web editor",
+      "Resize for other channels and download your ready-to-publish graphics"
+    ],
+    "howTo_fr": [
+      "Inscris-toi gratuitement sur snappa.com et choisis un modèle ou saisis un prompt",
+      "Personnalise typographie, couleurs, visuels de marque et mise en page",
+      "Redimensionne pour chaque canal et télécharge tes graphismes prêts à publier"
+    ],
+    "pricing_en": "Free (0 €); Pro at 9.38 €/month billed annually (112.55 €/year) or 14.07 €/month billed monthly.",
+    "pricing_fr": "Free (0 €) ; Pro à 9,38 €/mois en facturation annuelle (112,55 €/an) ou 14,07 €/mois en facturation mensuelle.",
+    "pricing_usd_official": "Official pricing (USD): Free $0/month; Pro $10/month billed annually ($120/year) or $15/month billed monthly.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "design",
+      "graphic-design",
+      "social-media",
+      "marketing"
+    ],
+    "source": "Official pages: snappa.com/pricing and snappa.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://snappa.com/apple-touch-icon.png"
+  },
+  {
+    "slug": "slidebean",
+    "name": "Slidebean",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique : Design & UI (CSV : Design).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://slidebean.com/",
+    "official_url_final": "https://slidebean.com/",
+    "url": "https://slidebean.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI pitch deck builder and startup financial modeling platform designed to help founders create investor-ready presentations and track engagement.",
+    "short_fr": "Créateur de pitch decks IA et plateforme de modélisation financière conçue pour aider les fondateurs à préparer leurs présentations investisseurs.",
+    "features_en": [
+      "AI pitch deck generator and automated slide design arrangement",
+      "Unlimited AI pitch deck reviews and startup-tested deck templates",
+      "Financial modeling templates and investor-engagement slide analytics",
+      "Optional advisory plan with monthly investor-prep sessions"
+    ],
+    "features_fr": [
+      "Générateur de pitch deck IA et mise en page automatique des diapositives",
+      "Revues IA illimitées de pitch decks et modèles éprouvés pour startups",
+      "Modèles financiers et suivi analytique de lecture par les investisseurs",
+      "Offre d'accompagnement optionnelle avec sessions mensuelles de préparation"
+    ],
+    "howTo_en": [
+      "Create a Slidebean account and enter your startup details or pick a template",
+      "Let the AI structure your slides and review narrative and layout quality",
+      "Share a tracked presentation link or export your deck for investor meetings"
+    ],
+    "howTo_fr": [
+      "Crée un compte Slidebean et renseigne ton projet ou choisis un modèle",
+      "Laisse l'IA structurer tes diapositives et relire le récit et le design",
+      "Partage un lien de suivi ou exporte ton deck pour tes réunions investisseurs"
+    ],
+    "pricing_en": "Starter at 6.57 €/month billed annually; Accelerate at 92.85 €/month billed monthly (monthly only); custom agency services available.",
+    "pricing_fr": "Starter à 6,57 €/mois en facturation annuelle ; Accelerate à 92,85 €/mois en facturation mensuelle (mensuel uniquement) ; services agence sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Starter $7/month billed annually; Accelerate $99/month billed monthly.",
+    "hqCountry": "United States",
+    "tier_only": false,
+    "tags": [
+      "presentations",
+      "design",
+      "startups",
+      "business"
+    ],
+    "source": "Official pages: slidebean.com/pricing and slidebean.com/terms",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/6179a66d5f9cc70024c6185c/63dabbb8f8fab925c49faa7d_S-Media-256.png"
+  },
+  {
+    "slug": "creasquare",
+    "name": "Creasquare",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique : Design & UI (CSV : Design).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://creasquare.io/",
+    "official_url_final": "https://www.creasquare.io/",
+    "url": "https://www.creasquare.io/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "All-in-one AI social media content studio combining graphic and video templates, AI caption writing, and multi-channel post scheduling.",
+    "short_fr": "Studio de contenu réseaux sociaux IA tout-en-un combinant modèles graphiques et vidéo, rédaction de légendes IA et planification multi-canaux.",
+    "features_en": [
+      "Creative Studio with templates, brand kits, and short-form video editing",
+      "AI caption and copy generator tailored to major social networks",
+      "Unlimited content scheduling calendar across Instagram, LinkedIn, TikTok, and X",
+      "Multi-brand team collaboration workflows with approval queues"
+    ],
+    "features_fr": [
+      "Creative Studio avec modèles, kits de marque et montage vidéo court",
+      "Générateur IA de légendes et textes adaptés aux principaux réseaux sociaux",
+      "Calendrier de planification illimitée pour Instagram, LinkedIn, TikTok et X",
+      "Espaces collaboratifs multi-marques avec flux de validation"
+    ],
+    "howTo_en": [
+      "Start a 14-day free trial on creasquare.io and connect your social accounts",
+      "Design a visual or short video in Creative Studio and generate AI captions",
+      "Schedule your posts across channels from the unified content calendar"
+    ],
+    "howTo_fr": [
+      "Démarre un essai gratuit 14 jours sur creasquare.io et relie tes comptes sociaux",
+      "Crée un visuel ou une vidéo courte dans Creative Studio et génère tes légendes IA",
+      "Planifie tes publications sur tous tes canaux depuis le calendrier unifié"
+    ],
+    "pricing_en": "Basic at 16.32 €/month billed annually (23.35 €/month billed monthly), Professional at 32.73 €/month billed annually (46.80 €/month billed monthly), and Team at 52.43 €/month billed annually (74.94 €/month billed monthly).",
+    "pricing_fr": "Basic à 16,32 €/mois en facturation annuelle (23,35 €/mois en facturation mensuelle), Professional à 32,73 €/mois en facturation annuelle (46,80 €/mois en facturation mensuelle) et Team à 52,43 €/mois en facturation annuelle (74,94 €/mois en facturation mensuelle).",
+    "pricing_usd_official": "Official pricing (USD): Basic $17.4/month billed annually ($24.9/month monthly); Professional $34.9/month billed annually ($49.9/month monthly); Team $55.9/month billed annually ($79.9/month monthly).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "design",
+      "social-media",
+      "marketing",
+      "scheduling"
+    ],
+    "source": "Official pages: www.creasquare.io/pricing and www.creasquare.io",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.creasquare.io/wp-content/uploads/2022/03/cropped-creasquare-logo-9-192x192.png"
+  },
+  {
+    "slug": "sivi",
+    "name": "Sivi",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique : Design & UI (CSV : Design).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://sivi.ai/",
+    "official_url_final": "https://sivi.ai/",
+    "url": "https://sivi.ai/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Text-to-design AI platform powered by a Large Design Model that generates fully editable, multi-layer brand visuals, ads, and banners.",
+    "short_fr": "Plateforme texte-vers-design IA générant des visuels de marque, bannières et publicités entièrement modifiables en calques éditables.",
+    "features_en": [
+      "Large Design Model generating structured vector and layered graphic layouts",
+      "Full layer-by-layer editing of text, images, colors, and brand assets",
+      "Brand kit consistency across ad banners, product cards, and social formats",
+      "API and team plans for automated on-brand visual generation at scale"
+    ],
+    "features_fr": [
+      "Large Design Model générant des mises en page graphiques en calques éditables",
+      "Édition complète calque par calque des textes, images, couleurs et éléments",
+      "Respect de ton kit de marque sur bannières, fiches produit et formats sociaux",
+      "API et offres équipe pour industrialiser la création de visuels de marque"
+    ],
+    "howTo_en": [
+      "Create a free Sivi account and upload your brand colors, fonts, and logo",
+      "Describe your campaign message and target dimensions in the prompt box",
+      "Edit individual layers in the canvas and export your finished design"
+    ],
+    "howTo_fr": [
+      "Crée un compte Sivi gratuit et importe les couleurs, polices et logo de ta marque",
+      "Décris le message de ta campagne et les dimensions voulues dans le prompt",
+      "Modifie chaque calque dans l'éditeur puis exporte ton visuel final"
+    ],
+    "pricing_en": "Free (0 €); Plus at 15.01 €/month billed annually (180.08 €/year), Pro at 45.02 €/month billed annually (540.24 €/year), and Power at 90.04 €/month billed annually (1,080.47 €/year).",
+    "pricing_fr": "Free (0 €) ; Plus à 15,01 €/mois en facturation annuelle (180,08 €/an), Pro à 45,02 €/mois en facturation annuelle (540,24 €/an) et Power à 90,04 €/mois en facturation annuelle (1 080,47 €/an).",
+    "pricing_usd_official": "Official pricing (USD): Free $0/month; Plus $16/month billed annually ($192/year); Pro $48/month billed annually ($576/year); Power $96/month billed annually ($1,152/year).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "design",
+      "graphic-design",
+      "marketing",
+      "branding"
+    ],
+    "source": "Official pages: sivi.ai/pricing and sivi.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://sivi.ai/icon.png?icon.2ukbnc70pz4re.png"
+  },
+  {
+    "slug": "matterport",
+    "name": "Matterport",
+    "category": "Design & UI",
+    "category_note": "Catégorie publique : Design & UI (CSV : Design).",
+    "converted_from_usd": false,
+    "official_currency": "USD",
+    "official_url": "https://matterport.com/",
+    "official_url_final": "https://matterport.com/",
+    "url": "https://matterport.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "3D spatial capture and digital twin platform using Cortex AI to turn physical properties into interactive models, floor plans, and BIM assets.",
+    "short_fr": "Plateforme de capture spatiale 3D et jumeaux numériques utilisant Cortex AI pour convertir des lieux réels en modèles interactifs et plans.",
+    "features_en": [
+      "Cortex AI 3D reconstruction from smartphone, 360 camera, or LiDAR scans",
+      "Automated 2D schematic floor plans, room measurements, and property intelligence",
+      "Interactive virtual walkthroughs for real estate, AEC, and facilities teams",
+      "BIM, 3D mesh, and Procore exports for construction and renovation workflows"
+    ],
+    "features_fr": [
+      "Reconstruction 3D Cortex AI depuis smartphone, caméra 360 ou scanner LiDAR",
+      "Génération automatique de plans 2D, mesures de pièces et données immobilières",
+      "Visites virtuelles interactives pour l'immobilier, le BTP et la gestion de sites",
+      "Exports CAO, BIM et Procore pour les flux de construction et rénovation"
+    ],
+    "howTo_en": [
+      "Create a free Matterport account and install the capture app on your device",
+      "Scan your space with a smartphone, 360 camera, or supported LiDAR camera",
+      "Publish the 3D digital twin and generate measurements or floor plans"
+    ],
+    "howTo_fr": [
+      "Crée un compte Matterport gratuit et installe l'application de capture",
+      "Scanne ton espace au smartphone, à la caméra 360 ou au scanner LiDAR",
+      "Publie le jumeau numérique 3D et génère tes mesures ou plans 2D"
+    ],
+    "pricing_en": "Free starter tier available; paid Starter, Professional, Business, and Enterprise plans scale by active spaces (custom/unlisted grid).",
+    "pricing_fr": "Offre gratuite de démarrage disponible ; paliers payants Starter, Professional, Business et Enterprise selon le nombre d'espaces actifs (grille publique non détaillée).",
+    "pricing_usd_official": "Freemium digital twin plans (Free, Starter, Professional, Business, Enterprise; fixed monthly grid not isolated on public page as of 2026-12-30).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "3d",
+      "design",
+      "real-estate",
+      "architecture"
+    ],
+    "source": "Official pages: matterport.com/pricing and matterport.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://images.ctfassets.net/icnj41gkyohw/1XJtpPGI0zKF5QBrmaiNLH/523c47127070e2a7423cece0d99e8594/favicon.svg"
+  },
+  {
+    "slug": "numerade",
+    "name": "Numerade",
+    "category": "Education & Learning",
+    "category_note": "Catégorie publique : Education & Learning (CSV : Education).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://www.numerade.com/",
+    "official_url_final": "https://www.numerade.com/home/",
+    "url": "https://www.numerade.com/home/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI STEM tutoring platform featuring Ace AI tutor, step-by-step textbook video explanations, and interactive study tools for students.",
+    "short_fr": "Plateforme de tutorat STEM IA intégrant le tuteur Ace AI, des explications vidéo pas à pas et des outils de révision interactifs.",
+    "features_en": [
+      "Ace AI STEM tutor answering math, physics, chemistry, and biology questions",
+      "Upload PDFs, images, or video links to generate study summaries and guides",
+      "Library of educator-recorded step-by-step textbook problem walkthroughs",
+      "Interactive flashcards, quizzes, and mobile study apps"
+    ],
+    "features_fr": [
+      "Tuteur STEM Ace AI répondant aux questions de maths, physique, chimie et biologie",
+      "Import de PDF, images ou liens vidéo pour créer des résumés et fiches de cours",
+      "Bibliothèque de corrections vidéo pas à pas enregistrées par des enseignants",
+      "Flashcards interactives, quiz et applications mobiles de révision"
+    ],
+    "howTo_en": [
+      "Sign in on numerade.com and open the Ace AI tutor workspace",
+      "Upload a homework image, PDF, or textbook question to get step-by-step help",
+      "Review generated study notes and video walkthroughs to master the topic"
+    ],
+    "howTo_fr": [
+      "Connecte-toi sur numerade.com et ouvre l'espace du tuteur Ace AI",
+      "Importe une photo d'exercice, un PDF ou une question pour obtenir une aide guidée",
+      "Révise avec les fiches générées et les vidéos explicatives associées"
+    ],
+    "pricing_en": "Numerade Plus subscription tiers available after sign-up; localized public amounts vary by region and are not listed.",
+    "pricing_fr": "Abonnements Numerade Plus disponibles après inscription ; les montants géolocalisés varient selon la région et ne sont pas affichés.",
+    "pricing_usd_official": "Numerade Plus subscription (localized/account-gated pricing on numerade.com/pricing as of 2026-12-30).",
+    "hqCountry": "United States",
+    "tier_only": true,
+    "tags": [
+      "education",
+      "tutoring",
+      "learning",
+      "students"
+    ],
+    "source": "Official pages: www.numerade.com/pricing and www.numerade.com/terms",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.numerade.com/favicon-96x96.png"
+  },
+  {
+    "slug": "ankihub",
+    "name": "AnkiHub",
+    "category": "Education & Learning",
+    "category_note": "Catégorie publique : Education & Learning (CSV : Education).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.ankihub.net/",
+    "official_url_final": "https://www.ankihub.net/",
+    "url": "https://www.ankihub.net/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Collaborative flashcard platform for Anki with real-time deck syncing and AI-powered study tools for medical and university learners.",
+    "short_fr": "Plateforme collaborative de flashcards pour Anki avec synchronisation en temps réel des paquets et outils de révision assistés par IA.",
+    "features_en": [
+      "Real-time collaborative Anki deck updates across thousands of learners",
+      "AI-powered flashcard search, smart study assistance, and content tagging",
+      "Community decks including curated medical and exam-prep collections",
+      "Direct Anki desktop add-on integration with automatic conflict handling"
+    ],
+    "features_fr": [
+      "Mises à jour collaboratives en temps réel de paquets Anki partagés",
+      "Recherche intelligente, assistance d'étude IA et étiquetage des cartes",
+      "Paquets communautaires incluant des collections médicales et d'examens",
+      "Extension directe pour Anki desktop avec gestion automatique des versions"
+    ],
+    "howTo_en": [
+      "Create an AnkiHub account and install the official AnkiHub Anki add-on",
+      "Subscribe to community or exam-prep decks directly from the web catalog",
+      "Sync Anki to receive live card updates and use AI study tools"
+    ],
+    "howTo_fr": [
+      "Crée un compte AnkiHub et installe l'extension officielle dans Anki",
+      "Abonne-toi aux paquets communautaires ou d'examens depuis le catalogue web",
+      "Synchronise Anki pour recevoir les mises à jour en direct et utiliser les outils IA"
+    ],
+    "pricing_en": "Free (0 €); Core at 5.63 €/month billed monthly, Premium at 9.38 €/month billed monthly, and Lifetime at 422.06 € one-time payment.",
+    "pricing_fr": "Free (0 €) ; Core à 5,63 €/mois en facturation mensuelle, Premium à 9,38 €/mois en facturation mensuelle et Lifetime à 422,06 € en paiement unique.",
+    "pricing_usd_official": "Official pricing (USD): Free $0; Core $6/month billed monthly; Premium $10/month billed monthly; Lifetime $450 one-time.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "education",
+      "learning",
+      "students",
+      "productivity"
+    ],
+    "source": "Official page: www.ankihub.net",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://static.wixstatic.com/media/478018_84f2cba42bb94b40a0ada3c8ec97f977%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/478018_84f2cba42bb94b40a0ada3c8ec97f977%7Emv2.png"
+  },
+  {
+    "slug": "century-tech",
+    "name": "Century Tech",
+    "category": "Education & Learning",
+    "category_note": "Catégorie publique : Education & Learning (CSV : Education).",
+    "converted_from_usd": false,
+    "official_currency": "GBP",
+    "official_url": "https://www.century.tech/",
+    "official_url_final": "https://www.century.tech/",
+    "url": "https://www.century.tech/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI-powered adaptive learning platform combining cognitive neuroscience and personalized study pathways for primary, secondary, and college schools.",
+    "short_fr": "Plateforme d'apprentissage adaptatif IA combinant neurosciences cognitives et parcours personnalisés pour écoles, collèges et lycées.",
+    "features_en": [
+      "Adaptive AI learning paths tailored to each student's strengths and gaps",
+      "Curriculum-aligned micro-lessons and auto-marked diagnostic assessments",
+      "Real-time teacher dashboards highlighting class progress and intervention needs",
+      "Designed for UK national curriculum, IB, and international school networks"
+    ],
+    "features_fr": [
+      "Parcours d'apprentissage adaptatifs IA ajustés au niveau de chaque élève",
+      "Micro-leçons alignées sur les programmes et évaluations corrigées automatiquement",
+      "Tableaux de bord enseignants temps réel pour cibler le soutien scolaire",
+      "Conçu pour le programme britannique, l'IB et les réseaux scolaires internationaux"
+    ],
+    "howTo_en": [
+      "Book a school demo on century.tech and configure classes and subjects",
+      "Assign diagnostic nuggets so the AI maps each learner's knowledge profile",
+      "Track class mastery and automated intervention insights from the teacher hub"
+    ],
+    "howTo_fr": [
+      "Réserve une démo établissement sur century.tech et configure tes classes",
+      "Assigne des évaluations diagnostiques pour que l'IA cartographie chaque élève",
+      "Suis la progression de la classe et les recommandations depuis le tableau de bord"
+    ],
+    "pricing_en": "Custom institutional pricing for schools, colleges, and tutoring organizations; current public fixed amounts are not listed.",
+    "pricing_fr": "Tarification sur devis pour établissements scolaires et organismes de soutien ; pas de grille fixe publique actuelle.",
+    "pricing_usd_official": "Custom institutional quotes (century.tech/pricing redirects to archived 2019 image; no current fixed public grid as of 2026-12-30).",
+    "hqCountry": "United Kingdom",
+    "tier_only": true,
+    "tags": [
+      "education",
+      "learning",
+      "analytics",
+      "students"
+    ],
+    "source": "Official pages: www.century.tech and www.century.tech/terms",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.century.tech/wp-content/themes/centurytech/assets/favicon/android-icon-192x192.png"
+  },
+  {
+    "slug": "magicform",
+    "name": "MagicForm",
+    "category": "Education & Learning",
+    "category_note": "Catégorie publique : Education & Learning (CSV : Education).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.magicform.app/",
+    "official_url_final": "https://www.magicform.app/",
+    "url": "https://www.magicform.app/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI quiz and form generator that turns PDFs, YouTube videos, web pages, and topics into ready-to-share assessments and Google Forms in seconds.",
+    "short_fr": "Générateur IA de quiz et formulaires qui transforme PDF, vidéos YouTube, pages web et sujets en évaluations prêtes à partager en quelques secondes.",
+    "features_en": [
+      "Instant AI quiz creation from PDFs, YouTube URLs, text, or any topic",
+      "Multiple question formats with answer keys and customizable quiz branding",
+      "Direct Google Forms and Google Sheets add-on workflows for educators",
+      "Free monthly tier with no credit card required to get started"
+    ],
+    "features_fr": [
+      "Création instantanée de quiz IA depuis des PDF, liens YouTube, textes ou sujets",
+      "Multiples formats de questions avec corrigés et personnalisation visuelle",
+      "Flux directs Google Forms et Google Sheets pour les enseignants et formateurs",
+      "Offre mensuelle gratuite sans carte bancaire pour démarrer"
+    ],
+    "howTo_en": [
+      "Sign up for free on magicform.app and paste a topic, PDF, or YouTube URL",
+      "Choose question types, difficulty, and count, then generate your quiz",
+      "Edit any question and export or share the live assessment with learners"
+    ],
+    "howTo_fr": [
+      "Inscris-toi gratuitement sur magicform.app et colle un sujet, un PDF ou un lien YouTube",
+      "Choisis le type, le niveau et le nombre de questions puis génère ton quiz",
+      "Ajuste les questions et exporte ou partage l'évaluation avec tes apprenants"
+    ],
+    "pricing_en": "Free (0 €, 5 quizzes/month); Pro at 6.96 €/month billed annually (83.47 €/year, unlimited quizzes).",
+    "pricing_fr": "Free (0 €, 5 quiz/mois) ; Pro à 6,96 €/mois en facturation annuelle (83,47 €/an, quiz illimités).",
+    "pricing_usd_official": "Official pricing (USD): Free $0/month; Pro $7.42/month billed annually ($89/year).",
+    "hqCountry": "India",
+    "tier_only": false,
+    "tags": [
+      "education",
+      "quizzes",
+      "learning",
+      "productivity"
+    ],
+    "source": "Official pages: www.magicform.app/pricing and www.magicform.app/about",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.magicform.app/favicon.ico"
+  },
+  {
+    "slug": "questgen",
+    "name": "Questgen",
+    "category": "Education & Learning",
+    "category_note": "Catégorie publique : Education & Learning (CSV : Education).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.questgen.ai/",
+    "official_url_final": "https://www.questgen.ai/",
+    "url": "https://www.questgen.ai/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI quiz and question generator for teachers, trainers, and students that builds MCQs, true/false, fill-in-the-blank, and higher-order assessments.",
+    "short_fr": "Générateur IA de quiz et questions pour enseignants, formateurs et étudiants créant QCM, vrai/faux, textes à trous et évaluations avancées.",
+    "features_en": [
+      "Generates MCQs, true/false, fill-in-the-blank, and Bloom's taxonomy questions",
+      "Accepts notes, PDFs, images, and web URLs as source study material",
+      "One-click export to PDF, Moodle, Canvas, Kahoot, QTI, and Google Forms",
+      "API access available for edtech platforms and LMS integrations"
+    ],
+    "features_fr": [
+      "Génère QCM, vrai/faux, textes à trous et questions selon la taxonomie de Bloom",
+      "Accepte notes, PDF, images et URL web comme matériel source",
+      "Export en un clic vers PDF, Moodle, Canvas, Kahoot, QTI et Google Forms",
+      "Accès API disponible pour les plateformes edtech et intégrations LMS"
+    ],
+    "howTo_en": [
+      "Open questgen.ai and paste your lesson text, PDF, or source URL",
+      "Select question format, language, and difficulty, then generate the quiz",
+      "Review answers and export to Google Forms, Moodle, Canvas, or PDF"
+    ],
+    "howTo_fr": [
+      "Ouvre questgen.ai et importe ton texte de cours, PDF ou lien source",
+      "Sélectionne le format de questions, la langue et la difficulté puis génère",
+      "Vérifie les réponses et exporte vers Google Forms, Moodle, Canvas ou PDF"
+    ],
+    "pricing_en": "Free (0 €); Lite at 14.07 €/month billed monthly or 93.79 €/year billed annually; Standard at 46.90 €/month billed monthly or 328.27 €/year billed annually.",
+    "pricing_fr": "Free (0 €) ; Lite à 14,07 €/mois en facturation mensuelle ou 93,79 €/an en facturation annuelle ; Standard à 46,90 €/mois en facturation mensuelle ou 328,27 €/an en facturation annuelle.",
+    "pricing_usd_official": "Official pricing (USD): Free $0; Lite $15/month billed monthly or $100/year billed annually; Standard $50/month billed monthly or $350/year billed annually.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "education",
+      "quizzes",
+      "learning",
+      "students"
+    ],
+    "source": "Official pages: www.questgen.ai/pricing and www.questgen.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.questgen.ai/apple-touch-icon.png"
+  },
+  {
+    "slug": "prepai",
+    "name": "PrepAI",
+    "category": "Education & Learning",
+    "category_note": "Catégorie publique : Education & Learning (CSV : Education).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://www.prepai.io/",
+    "official_url_final": "https://www.prepai.io/eu/",
+    "url": "https://www.prepai.io/eu/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI assessment and question generation suite for educators and institutions supporting Bloom's taxonomy, PDFs, videos, and LMS exports.",
+    "short_fr": "Suite IA de création d'évaluations et de questions pour enseignants et établissements avec taxonomie de Bloom, import PDF/vidéo et exports LMS.",
+    "features_en": [
+      "Generates MCQs, descriptive, true/false, and Bloom's taxonomy assessments",
+      "Ingests text, PDFs, DOCX files, and video links to build custom exams",
+      "Group quiz hosting, automated grading, and learner performance analytics",
+      "Exports ready-to-import question banks for major LMS and office formats"
+    ],
+    "features_fr": [
+      "Génère QCM, questions ouvertes, vrai/faux et évaluations selon Bloom",
+      "Importe textes, PDF, fichiers DOCX et liens vidéo pour créer des examens",
+      "Hébergement de quiz de groupe, correction automatique et analytique élèves",
+      "Export de banques de questions prêtes pour les LMS et formats bureautiques"
+    ],
+    "howTo_en": [
+      "Sign in on prepai.io and upload a document, topic, or video link",
+      "Pick Bloom's taxonomy levels and question types, then generate your test",
+      "Edit questions, share the quiz with learners, or export to your LMS"
+    ],
+    "howTo_fr": [
+      "Connecte-toi sur prepai.io et importe un document, un sujet ou un lien vidéo",
+      "Choisis les niveaux de Bloom et types de questions puis génère ton test",
+      "Relis les questions, partage le quiz aux élèves ou exporte vers ton LMS"
+    ],
+    "pricing_en": "Free Plan (0 €); Annual Subscription at 299.00 €/year billed annually; Lifetime Access at 699.00 € one-time payment.",
+    "pricing_fr": "Free Plan (0 €) ; Annual Subscription à 299,00 €/an en facturation annuelle ; Lifetime Access à 699,00 € en paiement unique.",
+    "pricing_usd_official": "Official EU pricing (EUR): Free Plan €0; Annual Subscription €299/year billed annually; Lifetime Access €699 one-time.",
+    "hqCountry": "United States",
+    "tier_only": false,
+    "tags": [
+      "education",
+      "quizzes",
+      "learning",
+      "students"
+    ],
+    "source": "Official pages: www.prepai.io/eu-pricing and www.prepai.io/about",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.prepai.io/wp-content/uploads/2021/01/cropped-Black-Logo-Final-270x270.png"
+  },
+  {
+    "slug": "opexams",
+    "name": "OpExams",
+    "category": "Education & Learning",
+    "category_note": "Catégorie publique : Education & Learning (CSV : Education).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://opexams.com/",
+    "official_url_final": "https://opexams.com/",
+    "url": "https://opexams.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI exam and question generation platform with grading rubrics, LMS exports, and scalable pay-as-you-go API packs for schools and edtech.",
+    "short_fr": "Plateforme IA de création d'examens et de questions avec grilles de notation, exports LMS et packs API à l'usage pour écoles et edtech.",
+    "features_en": [
+      "AI question, quiz, flashcard, and grading rubric generator for educators",
+      "Exports directly to Moodle, Canvas, QTI, Word, and printable PDF exams",
+      "Question-generation API with volume-tiered credit packs for edtech apps",
+      "Supports multi-subject exams across K-12, higher education, and training"
+    ],
+    "features_fr": [
+      "Générateur IA de questions, quiz, flashcards et grilles d'évaluation",
+      "Export direct vers Moodle, Canvas, QTI, Word et examens PDF imprimables",
+      "API de génération de questions avec packs de volume pour plateformes edtech",
+      "Adapté aux examens scolaires, universitaires et formations professionnelles"
+    ],
+    "howTo_en": [
+      "Open opexams.com and choose the quiz, question, or rubric generator",
+      "Enter your course material or topic and select question formats",
+      "Review generated items and export to Moodle, Canvas, QTI, or PDF"
+    ],
+    "howTo_fr": [
+      "Ouvre opexams.com et sélectionne le générateur de quiz, questions ou grilles",
+      "Saisis ton contenu de cours ou ton sujet puis choisis les formats",
+      "Vérifie les questions générées et exporte vers Moodle, Canvas, QTI ou PDF"
+    ],
+    "pricing_en": "Pay-as-you-go API credit packs starting at 4.69 € for 1,000 questions, 37.52 € for 10,000 questions, and 140.69 € for 50,000 questions (higher volume packs up to 35,171.64 €).",
+    "pricing_fr": "Packs de crédits API à l'usage dès 4,69 € pour 1 000 questions, 37,52 € pour 10 000 questions et 140,69 € pour 50 000 questions (packs gros volumes jusqu'à 35 171,64 €).",
+    "pricing_usd_official": "Official pricing (USD): API credit packs from $5 (1,000 questions), $40 (10,000), $150 (50,000), up to $37,500 (50,000,000).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "education",
+      "quizzes",
+      "learning",
+      "api"
+    ],
+    "source": "Official pages: opexams.com/pricing and opexams.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://opexams.com/icons/icon-512x512.png?v=efaf00373772a4dc3e1db2045e68e4c2"
+  },
+  {
+    "slug": "articulate",
+    "name": "Articulate",
+    "category": "Education & Learning",
+    "category_note": "Catégorie publique : Education & Learning (CSV : Education).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.articulate.com/",
+    "official_url_final": "https://www.articulate.com/",
+    "url": "https://www.articulate.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Workplace e-learning authoring suite featuring Articulate 360 AI to build interactive courses, assessments, and localized training at scale.",
+    "short_fr": "Suite de création e-learning professionnelle intégrant Articulate 360 AI pour concevoir cours interactifs, évaluations et formations localisées.",
+    "features_en": [
+      "Rise 360 and Storyline 360 authoring apps enhanced with AI Assistant",
+      "AI course drafting, quiz generation, voiceovers, and visual asset creation",
+      "Collaborative stakeholder review and LMS-ready SCORM/xAPI publishing",
+      "Enterprise localization and Frontline distribution add-ons for L&D teams"
+    ],
+    "features_fr": [
+      "Outils auteur Rise 360 et Storyline 360 enrichis d'un assistant IA",
+      "Rédaction IA de modules, quiz, voix off et visuels pédagogiques",
+      "Revue collaborative et publication SCORM/xAPI prête pour tout LMS",
+      "Localisation entreprise et diffusion Frontline pour les équipes formation"
+    ],
+    "howTo_en": [
+      "Start a free trial of Articulate 360 and open Rise 360 or Storyline 360",
+      "Use AI Assistant to draft course outlines, interactions, and quizzes",
+      "Collect team feedback in Review 360 and publish to your LMS or web"
+    ],
+    "howTo_fr": [
+      "Lance un essai gratuit Articulate 360 et ouvre Rise 360 ou Storyline 360",
+      "Utilise AI Assistant pour rédiger plans de cours, interactions et quiz",
+      "Recueille les retours dans Review 360 puis publie vers ton LMS ou le web"
+    ],
+    "pricing_en": "Articulate 360 Teams with AI at 1,640.41 €/seat/year billed annually; Localization add-on from 234.48 € (50,000 credits) and Reach distribution from 468.96 €/year billed annually.",
+    "pricing_fr": "Articulate 360 Teams avec IA à 1 640,41 €/siège/an en facturation annuelle ; option Localisation dès 234,48 € (50 000 crédits) et diffusion Reach dès 468,96 €/an en facturation annuelle.",
+    "pricing_usd_official": "Official pricing (USD): Articulate 360 Teams $1,749/seat/year billed annually; add-ons from $250 (50,000 credits) and $500/year.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "education",
+      "learning",
+      "e-learning",
+      "enterprise"
+    ],
+    "source": "Official pages: www.articulate.com/360/pricing and www.articulate.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.articulate.com/favicon.ico"
+  },
+  {
+    "slug": "envato",
+    "name": "Envato",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique : Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://elements.envato.com/",
+    "official_url_final": "https://elements.envato.com/",
+    "url": "https://elements.envato.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "All-in-one creative asset subscription combining unlimited stock templates, video, and audio with built-in AI image, video, and voice tools.",
+    "short_fr": "Abonnement créatif tout-en-un combinant modèles, vidéos et audios illimités avec des outils IA intégrés d'image, vidéo et synthèse vocale.",
+    "features_en": [
+      "Unlimited downloads of video templates, graphics, photos, fonts, and audio",
+      "Built-in AI suite for image generation, upscaling, background removal, and video",
+      "Lifetime commercial license covering stock assets and AI generations",
+      "Tiered monthly AI credit allocations for solo creators and studios"
+    ],
+    "features_fr": [
+      "Téléchargements illimités de modèles vidéo, graphismes, photos, polices et sons",
+      "Suite IA intégrée pour génération d'images, upscaling, détourage et vidéo",
+      "Licence commerciale à vie couvrant les ressources stock et générations IA",
+      "Allocations mensuelles de crédits IA adaptées aux créateurs et studios"
+    ],
+    "howTo_en": [
+      "Pick a Core, Plus, or Ultimate subscription on elements.envato.com",
+      "Search unlimited stock templates or open Envato AI tools to generate visuals",
+      "Register your project license and download assets for commercial use"
+    ],
+    "howTo_fr": [
+      "Choisis un abonnement Core, Plus ou Ultimate sur elements.envato.com",
+      "Parcours les ressources illimitées ou ouvre les outils IA pour créer tes visuels",
+      "Enregistre la licence de ton projet et télécharge les fichiers prêts à l'emploi"
+    ],
+    "pricing_en": "Core at 14.50 €/month billed annually (29.00 €/month billed monthly), Plus at 33.00 €/month billed annually (49.00 €/month billed monthly), and Ultimate at 145.00 €/month billed annually (225.00 €/month billed monthly); Enterprise custom.",
+    "pricing_fr": "Core à 14,50 €/mois en facturation annuelle (29,00 €/mois en facturation mensuelle), Plus à 33,00 €/mois en facturation annuelle (49,00 €/mois en facturation mensuelle) et Ultimate à 145,00 €/mois en facturation annuelle (225,00 €/mois en facturation mensuelle) ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (EUR): Core €14.50/month billed annually (€29/month monthly); Plus €33/month billed annually (€49/month monthly); Ultimate €145/month billed annually (€225/month monthly); Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "image-generation",
+      "design",
+      "video",
+      "creative"
+    ],
+    "source": "Official pages: elements.envato.com/pricing and elements.envato.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://elements.envato.com/aw-assets/apple-touch-icon-DQCTd0He.png"
+  },
+  {
+    "slug": "deepai",
+    "name": "DeepAI",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique : Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://deepai.org/",
+    "official_url_final": "https://deepai.org/",
+    "url": "https://deepai.org/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Multimodal AI creative playground offering fast text-to-image generation, photo editing, AI video, music, voice chat, and coding tools in one hub.",
+    "short_fr": "Studio créatif IA multimodal regroupant génération d'images, retouche photo, vidéo IA, musique, chat vocal et outils de code dans un seul espace.",
+    "features_en": [
+      "Text-to-image generation with HD, Genius, and 2K Super Genius modes",
+      "Built-in AI video generator, photo editor, music maker, and voice chat",
+      "Ad-free Pro, Mega, and Giga subscriptions with higher monthly quotas",
+      "Direct web access with a free tier plus developer API endpoints"
+    ],
+    "features_fr": [
+      "Génération texte-vers-image avec modes HD, Genius et Super Genius 2K",
+      "Générateur vidéo IA, éditeur photo, création musicale et chat vocal intégrés",
+      "Abonnements Pro, Mega et Giga sans publicité avec quotas mensuels étendus",
+      "Accès web direct avec offre gratuite et points d'accès API développeur"
+    ],
+    "howTo_en": [
+      "Open deepai.org and choose Image, Video, Music, Chat, or Photo Editor",
+      "Enter your prompt and select standard or Genius generation quality",
+      "Download your finished visual or upgrade for higher monthly quotas"
+    ],
+    "howTo_fr": [
+      "Ouvre deepai.org et sélectionne Image, Vidéo, Musique, Chat ou Éditeur photo",
+      "Saisis ton prompt et choisis la qualité standard ou Genius",
+      "Télécharge ta création ou passe à une offre supérieure pour plus de volume"
+    ],
+    "pricing_en": "Free (0 €); Pro at 7.03 €/month billed annually (84.40 €/year) or 9.37 €/month billed monthly; Mega at 21.10 €/month billed annually (253.23 €/year) or 28.13 €/month billed monthly; Giga at 70.34 €/month billed annually (844.11 €/year) or 93.78 €/month billed monthly.",
+    "pricing_fr": "Free (0 €) ; Pro à 7,03 €/mois en facturation annuelle (84,40 €/an) ou 9,37 €/mois en facturation mensuelle ; Mega à 21,10 €/mois en facturation annuelle (253,23 €/an) ou 28,13 €/mois en facturation mensuelle ; Giga à 70,34 €/mois en facturation annuelle (844,11 €/an) ou 93,78 €/mois en facturation mensuelle.",
+    "pricing_usd_official": "Official regular pricing (USD, HOLIDAY30 promo excluded): Free $0; Pro $7.50/month billed annually ($89.99/year) or $9.99/month monthly; Mega $22.50/month billed annually ($269.99/year) or $29.99/month monthly; Giga $75.00/month billed annually ($899.99/year) or $99.99/month monthly.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "image-generation",
+      "photo-editing",
+      "video",
+      "chatbot"
+    ],
+    "source": "Official pages: deepai.org/pricing and deepai.org",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://deepai.org/static/images/favicon.ico"
+  },
+  {
+    "slug": "imgupscaler",
+    "name": "ImgUpscaler",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique : Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://imgupscaler.com/",
+    "official_url_final": "https://imgupscaler.com/",
+    "url": "https://imgupscaler.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Online AI image and video upscaler that enlarges photos to 4K resolution, sharpens details, and batch-processes product and portrait shots.",
+    "short_fr": "Outil en ligne d'agrandissement d'images et vidéos IA permettant de passer tes photos en 4K, d'affiner les détails et de traiter par lots.",
+    "features_en": [
+      "AI photo upscaling up to 4K with noise reduction and detail sharpening",
+      "Batch image processing for up to 8 images at once on paid plans",
+      "Dedicated companion video upscaler alongside web photo enhancement",
+      "Works in the browser with no software installation required"
+    ],
+    "features_fr": [
+      "Agrandissement photo IA jusqu'en 4K avec réduction du bruit et netteté",
+      "Traitement par lots jusqu'à 8 images simultanément en offre payante",
+      "Module dédié d'upscaling vidéo en complément de la retouche photo web",
+      "Fonctionne dans le navigateur, sans aucune installation logicielle"
+    ],
+    "howTo_en": [
+      "Drag and drop a JPG, PNG, or WebP image onto imgupscaler.com",
+      "Pick your target upscale factor and start AI 4K enhancement",
+      "Compare before and after previews, then download your high-res image"
+    ],
+    "howTo_fr": [
+      "Glisse-dépose une image JPG, PNG ou WebP sur imgupscaler.com",
+      "Choisis le facteur d'agrandissement et lance l'amélioration 4K par IA",
+      "Compare l'aperçu avant/après puis télécharge ton image haute résolution"
+    ],
+    "pricing_en": "Free (0 €); Premium at 9.29 €/month (500 credits/month) and Business at 18.66 €/month billed monthly (annual billing option available).",
+    "pricing_fr": "Free (0 €) ; Premium à 9,29 €/mois (500 crédits/mois) et Business à 18,66 €/mois en facturation mensuelle (option de facturation annuelle disponible).",
+    "pricing_usd_official": "Official pricing (USD): Free $0/month; Premium $9.90/month; Business $19.90/month billed monthly.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "image-editing",
+      "upscaling",
+      "photo",
+      "image-generation"
+    ],
+    "source": "Official pages: imgupscaler.com/pricing and imgupscaler.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://imgupscaler.com/favicon.ico?favicon.12q~48piwixqs.ico"
+  },
+  {
+    "slug": "bigjpg",
+    "name": "Bigjpg",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique : Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": false,
+    "official_currency": "USD",
+    "official_url": "https://bigjpg.com/",
+    "official_url_final": "https://bigjpg.com/",
+    "url": "https://bigjpg.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Deep convolutional neural network image enlarger specialized in upscaling anime, artwork, illustrations, and photos up to 16x without blur.",
+    "short_fr": "Agrandisseur d'images par réseau neuronal convolutif spécialisé dans l'upscaling d'illustrations, anime et photos jusqu'à 16x sans flou.",
+    "features_en": [
+      "Neural network enlargement supporting 2x, 4x, 8x, and 16x upscale factors",
+      "Dedicated noise reduction preserving crisp line art, colors, and ICC profiles",
+      "CMYK JPEG support for print-ready artwork and batch processing via API",
+      "Web, desktop, and mobile apps with a free tier for standard upscaling"
+    ],
+    "features_fr": [
+      "Agrandissement par réseau neuronal aux facteurs 2x, 4x, 8x et 16x",
+      "Réduction du bruit préservant traits nets, couleurs et profils ICC",
+      "Support des JPEG CMJN pour l'impression et traitement par lots via API",
+      "Applications web, desktop et mobile avec offre gratuite pour usages courants"
+    ],
+    "howTo_en": [
+      "Upload an illustration or photo on bigjpg.com",
+      "Select image type, upscale factor, and noise-reduction strength",
+      "Wait for neural processing to finish and download the enlarged file"
+    ],
+    "howTo_fr": [
+      "Importe une illustration ou une photo sur bigjpg.com",
+      "Choisis le type d'image, le facteur d'agrandissement et la réduction de bruit",
+      "Laisse le traitement neuronal se terminer et télécharge l'image agrandie"
+    ],
+    "pricing_en": "Free tier available; paid 2-month, 6-month, and 12-month subscription plans unlock higher quotas and up to 16x upscaling (amounts shown inside the app).",
+    "pricing_fr": "Offre gratuite disponible ; abonnements payants 2, 6 et 12 mois pour quotas étendus et upscaling jusqu'à 16x (montants affichés dans l'application).",
+    "pricing_usd_official": "Freemium upscaler (2/6/12-month plans shown inside app/account modal as of 2026-12-30).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "image-editing",
+      "upscaling",
+      "photo",
+      "illustration"
+    ],
+    "source": "Official page: bigjpg.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://bigjpg.com/static/img/apple-touch-icon.png"
+  },
+  {
+    "slug": "lightx",
+    "name": "LightX",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique : Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://www.lightxeditor.com/",
+    "official_url_final": "https://www.lightxeditor.com/",
+    "url": "https://www.lightxeditor.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "All-in-one AI photo, design, and video editor offering generative fill, background replacement, AI portraits, and social templates online.",
+    "short_fr": "Éditeur photo, design et vidéo IA tout-en-un offrant remplissage génératif, changement d'arrière-plan, portraits IA et modèles sociaux.",
+    "features_en": [
+      "AI image generator, background remover, object eraser, and generative fill",
+      "AI portrait, headshot, outfit swap, and short-form video creation tools",
+      "Ready-made design templates and royalty-free stock assets in the browser",
+      "Free Starter tier plus Pro subscriptions and optional AI credit packs"
+    ],
+    "features_fr": [
+      "Générateur d'images IA, détourage, gomme magique et remplissage génératif",
+      "Outils IA de portraits, tenues et création de vidéos courtes",
+      "Modèles graphiques prêts à l'emploi et ressources libres de droits en ligne",
+      "Offre gratuite Starter complétée par des abonnements Pro et packs de crédits"
+    ],
+    "howTo_en": [
+      "Open lightxeditor.com and select an AI photo, design, or video tool",
+      "Upload your photo or type a prompt to generate or transform your visual",
+      "Refine layers, filters, or text and export your finished creative"
+    ],
+    "howTo_fr": [
+      "Ouvre lightxeditor.com et choisis un outil IA photo, design ou vidéo",
+      "Importe ta photo ou saisis un prompt pour générer ou retoucher ton visuel",
+      "Affine calques, filtres ou textes puis exporte ta création finale"
+    ],
+    "pricing_en": "Starter free tier available; Pro subscriptions (monthly or annual) and AI credit packs use geolocated regional pricing (amounts not listed).",
+    "pricing_fr": "Offre gratuite Starter disponible ; les abonnements Pro (mensuels ou annuels) et packs de crédits IA sont géolocalisés par région (tarifs variables selon la région).",
+    "pricing_usd_official": "Geolocated regional pricing (switched across USD/EUR/GBP by region; tier-only per geolocation rule as of 2026-12-30).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "image-editing",
+      "image-generation",
+      "photo",
+      "video"
+    ],
+    "source": "Official pages: www.lightxeditor.com/pricing and www.lightxeditor.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.lightxeditor.com/favicon.ico"
+  },
+  {
+    "slug": "facetune",
+    "name": "Facetune",
+    "category": "Image Generation & Editing",
+    "category_note": "Catégorie publique : Image Generation & Editing (CSV : Image).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.facetuneapp.com/",
+    "official_url_final": "https://www.facetuneapp.com/",
+    "url": "https://www.facetuneapp.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI portrait photo and video editor by Lightricks for skin retouching, lighting adjustments, virtual makeup, outfits, and background edits.",
+    "short_fr": "Éditeur photo et vidéo de portraits IA signé Lightricks pour retouche du teint, éclairage, maquillage virtuel, tenues et arrière-plans.",
+    "features_en": [
+      "One-tap AI portrait retouching, lighting correction, and blemish removal",
+      "AI virtual hairstyles, outfits, makeup presets, and headshot generation",
+      "Video selfie editing with frame-consistent smoothing and color grading",
+      "Available across web, iOS, and Android with a 7-day free trial"
+    ],
+    "features_fr": [
+      "Retouche de portrait IA en un geste, correction de lumière et lissage naturel",
+      "Coiffures, tenues, maquillage virtuel IA et génération de portraits pro",
+      "Retouche vidéo selfie avec lissage stable et étalonnage des couleurs",
+      "Disponible sur web, iOS et Android avec essai gratuit de 7 jours"
+    ],
+    "howTo_en": [
+      "Open facetuneapp.com or install the mobile app and upload a portrait",
+      "Apply AI lighting, retouch, hairstyle, or background tools as needed",
+      "Preview your edits side by side and export the final photo or video"
+    ],
+    "howTo_fr": [
+      "Ouvre facetuneapp.com ou installe l'app mobile et importe un portrait",
+      "Applique les outils IA d'éclairage, retouche, coiffure ou arrière-plan",
+      "Compare l'aperçu avant/après et exporte ta photo ou vidéo finale"
+    ],
+    "pricing_en": "Monthly at 23.45 €/month billed monthly, Quarterly at 37.52 €/3 months billed quarterly, and Annual at 73.15 €/year billed annually (7-day free trial).",
+    "pricing_fr": "Mensuel à 23,45 €/mois en facturation mensuelle, Trimestriel à 37,52 €/3 mois en facturation trimestrielle et Annuel à 73,15 €/an en facturation annuelle (essai gratuit 7 jours).",
+    "pricing_usd_official": "Official web pricing (USD): Monthly $25/month; Quarterly $40/every 3 months; Annual $77.99/year billed annually.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "photo-editing",
+      "image-editing",
+      "video",
+      "mobile"
+    ],
+    "source": "Official pages: www.facetuneapp.com/pricing and www.facetuneapp.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/650865454c2393ac25711ff2/650865454c2393ac2571211f_favicon-256x256.png"
+  },
+  {
+    "slug": "leadpages",
+    "name": "Leadpages",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO (CSV : Marketing).",
+    "converted_from_usd": false,
+    "official_currency": "USD",
+    "official_url": "https://www.leadpages.com/",
+    "official_url_final": "https://leadpages.com/",
+    "url": "https://leadpages.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI landing page builder and conversion rate optimization platform with AI copywriting, A/B testing, lead forms, and CRM integrations.",
+    "short_fr": "Créateur de pages de destination IA et plateforme CRO intégrant rédaction IA, tests A/B, formulaires de capture et intégrations CRM.",
+    "features_en": [
+      "AI Engine generating landing page headlines, copy, and custom visuals",
+      "Drag-and-drop conversion-tested templates for campaigns and webinars",
+      "Built-in A/B split testing, UTM analytics, popups, and alert bars",
+      "Direct integrations with Stripe, Mailchimp, HubSpot, Zapier, and Shopify"
+    ],
+    "features_fr": [
+      "Moteur IA générant titres, textes de vente et visuels de landing pages",
+      "Modèles glisser-déposer optimisés pour la conversion, campagnes et webinaires",
+      "Tests A/B intégrés, analytique UTM, popups et barres d'alerte",
+      "Intégrations directes avec Stripe, Mailchimp, HubSpot, Zapier et Shopify"
+    ],
+    "howTo_en": [
+      "Start a free trial on leadpages.com and describe your campaign goal",
+      "Customize the generated landing page layout, forms, and AI copy",
+      "Connect your CRM or email tool and publish to your custom domain"
+    ],
+    "howTo_fr": [
+      "Lance un essai gratuit sur leadpages.com et décris l'objectif de ta campagne",
+      "Personnalise la mise en page, les formulaires et les textes IA générés",
+      "Connecte ton CRM ou outil emailing et publie sur ton domaine personnalisé"
+    ],
+    "pricing_en": "Paid Business, Grow, Optimize, and Enterprise tiers (monthly or annual billing); regional currency display is geolocated and public fixed amounts are not listed.",
+    "pricing_fr": "Paliers payants Business, Grow, Optimize et Enterprise (facturation mensuelle ou annuelle) ; l'affichage des devises étant géolocalisé, les montants fixes ne sont pas détaillés.",
+    "pricing_usd_official": "Geolocated multi-currency tiers (Business, Grow, Optimize, Enterprise; USD title vs auto-localized EUR body + first-year promo excluded as of 2026-12-30).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "marketing",
+      "landing-pages",
+      "growth",
+      "no-code"
+    ],
+    "source": "Official pages: leadpages.com/pricing and leadpages.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://leadpages.com/favicon.ico?favicon.2xim-3lc29ehj.ico?dpl=3993d82"
+  },
+  {
+    "slug": "optimonk",
+    "name": "OptiMonk",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO (CSV : Marketing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.optimonk.com/",
+    "official_url_final": "https://www.optimonk.com/",
+    "url": "https://www.optimonk.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI-powered popup, website personalization, and conversion optimization platform with an autonomous agent that designs and tests store offers.",
+    "short_fr": "Plateforme IA de popups, personnalisation web et optimisation de conversion dotée d'un agent qui conçoit, lance et teste tes offres e-commerce.",
+    "features_en": [
+      "Autonomous AI agent designing, writing, and launching on-brand popups",
+      "Dynamic product recommendations, exit-intent offers, and cart recovery",
+      "Built-in A/B testing and pageview-based targeting for Shopify and WooCommerce",
+      "Free forever starter plan for small storefronts"
+    ],
+    "features_fr": [
+      "Agent IA autonome qui conçoit, rédige et déploie tes popups de marque",
+      "Recommandations produits dynamiques, offres d'intention de sortie et relance panier",
+      "Tests A/B intégrés et ciblage avancé pour Shopify et WooCommerce",
+      "Offre gratuite durable pour les petites boutiques"
+    ],
+    "howTo_en": [
+      "Connect your store on optimonk.com and start with the Free plan or trial",
+      "Describe the popup or offer you want and let the AI agent build it",
+      "Set targeting rules, publish live, and monitor conversion lift in A/B tests"
+    ],
+    "howTo_fr": [
+      "Connecte ta boutique sur optimonk.com avec le plan Free ou l'essai gratuit",
+      "Décris le popup ou l'offre souhaitée et laisse l'agent IA la concevoir",
+      "Configure tes règles de ciblage, publie et suis la conversion en tests A/B"
+    ],
+    "pricing_en": "Free (0 €, free forever); Essential from 17.82 €/month billed annually (213.84 €/year) or 27.20 €/month billed monthly; Growth from 64.72 €/month billed annually (776.59 €/year) or 92.85 €/month billed monthly; Premium from 167.89 €/month billed annually (2,014.63 €/year) or 233.54 €/month billed monthly; Master custom.",
+    "pricing_fr": "Free (0 €, gratuit à vie) ; Essential dès 17,82 €/mois en facturation annuelle (213,84 €/an) ou 27,20 €/mois en facturation mensuelle ; Growth dès 64,72 €/mois en facturation annuelle (776,59 €/an) ou 92,85 €/mois en facturation mensuelle ; Premium dès 167,89 €/mois en facturation annuelle (2 014,63 €/an) ou 233,54 €/mois en facturation mensuelle ; Master sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Free $0; Essential from $19/month billed annually ($228/year) or $29/month monthly; Growth from $69/month billed annually ($828/year) or $99/month monthly; Premium from $179/month billed annually ($2,148/year) or $249/month monthly; Master custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "marketing",
+      "ecommerce",
+      "growth",
+      "automation"
+    ],
+    "source": "Official pages: www.optimonk.com/pricing and www.optimonk.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.optimonk.com/favicon-512x512.png"
+  },
+  {
+    "slug": "omneky",
+    "name": "Omneky",
+    "category": "Marketing & SEO",
+    "category_note": "Catégorie publique : Marketing & SEO (CSV : Marketing).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.omneky.com/",
+    "official_url_final": "https://www.omneky.com/",
+    "url": "https://www.omneky.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI ad creative generation and performance marketing platform that produces on-brand image and video ads and launches them across paid channels.",
+    "short_fr": "Plateforme IA de génération de créations publicitaires qui produit des annonces image et vidéo à ta charte et les lance sur tes canaux payants.",
+    "features_en": [
+      "Generates on-brand static, commercial video, and UGC avatar ad creatives",
+      "Direct omnichannel campaign launch to Meta, Google, TikTok, and LinkedIn",
+      "Creative performance analytics identifying winning hooks and visual patterns",
+      "Brand workspaces with monthly credit allocations and top-up packs"
+    ],
+    "features_fr": [
+      "Génère créations statiques, vidéos publicitaires et avatars UGC à ta marque",
+      "Lancement direct des campagnes vers Meta, Google, TikTok et LinkedIn",
+      "Analytique de performance créative identifiant les accroches gagnantes",
+      "Espaces de marque avec crédits mensuels et recharges sans expiration"
+    ],
+    "howTo_en": [
+      "Start a 7-day trial on omneky.com and paste your website URL for brand setup",
+      "Generate image, video, or UGC ad variations tailored to your campaign brief",
+      "Launch winning creatives directly to Meta, Google, or TikTok and track ROAS"
+    ],
+    "howTo_fr": [
+      "Démarre un essai 7 jours sur omneky.com et renseigne l'URL de ta marque",
+      "Génère des variantes d'annonces image, vidéo ou UGC selon ton brief",
+      "Lance tes meilleures créations sur Meta, Google ou TikTok et suis le ROAS"
+    ],
+    "pricing_en": "Lite at 27.20 €/month, Standard at 92.85 €/month, and Pro at 233.54 €/month billed monthly (7-day free trial; annual billing and credit top-ups available).",
+    "pricing_fr": "Lite à 27,20 €/mois, Standard à 92,85 €/mois et Pro à 233,54 €/mois en facturation mensuelle (essai gratuit 7 jours ; facturation annuelle et recharges de crédits disponibles).",
+    "pricing_usd_official": "Official pricing (USD): Lite $29/month, Standard $99/month, Pro $249/month billed monthly.",
+    "hqCountry": "United States",
+    "tier_only": false,
+    "tags": [
+      "marketing",
+      "advertising",
+      "video",
+      "image-generation"
+    ],
+    "source": "Official pages: www.omneky.com/pricing-plans and www.omneky.com/terms",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.omneky.com/favicon.ico"
+  },
+  {
+    "slug": "textexpander",
+    "name": "TextExpander",
+    "category": "Productivity & Workspace",
+    "category_note": "Catégorie publique : Productivity & Workspace (CSV : Productivity).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://textexpander.com/",
+    "official_url_final": "https://textexpander.com/",
+    "url": "https://textexpander.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Cross-platform text expansion and shared knowledge snippet tool that eliminates repetitive typing across email, support, CRM, and chat apps.",
+    "short_fr": "Outil multiplateforme d'expansion de texte et de bibliothèque partagée d'extraits pour supprimer la saisie répétitive dans tes emails, CRM et chats.",
+    "features_en": [
+      "Instant keyboard shortcuts expanding into rich templates, forms, and variables",
+      "Shared team snippet libraries keeping support and sales messaging consistent",
+      "Cross-device sync across macOS, Windows, Chrome, iPhone, and iPad",
+      "Usage analytics tracking hours saved and team snippet adoption"
+    ],
+    "features_fr": [
+      "Raccourcis clavier instantanés dépliant modèles enrichis, champs et variables",
+      "Bibliothèques partagées assurant la cohérence des réponses support et ventes",
+      "Synchronisation complète sur macOS, Windows, Chrome, iPhone et iPad",
+      "Statistiques d'usage mesurant les heures gagnées et l'adoption en équipe"
+    ],
+    "howTo_en": [
+      "Create a free TextExpander account and install the desktop or Chrome app",
+      "Save your frequent replies and templates with short trigger abbreviations",
+      "Type any abbreviation in email, Slack, or your CRM to expand it instantly"
+    ],
+    "howTo_fr": [
+      "Crée un compte TextExpander gratuit et installe l'app desktop ou Chrome",
+      "Enregistre tes réponses fréquentes et modèles avec de courts raccourcis",
+      "Tape ton abréviation dans un email, Slack ou ton CRM pour la déplier"
+    ],
+    "pricing_en": "Free (0 €, free forever); Pro at 4.69 €/user/month billed annually (56.27 €/user/year); Business at 9.38 €/user/month billed annually (112.55 €/user/year); Enterprise custom.",
+    "pricing_fr": "Free (0 €, gratuit à vie) ; Pro à 4,69 €/utilisateur/mois en facturation annuelle (56,27 €/utilisateur/an) ; Business à 9,38 €/utilisateur/mois en facturation annuelle (112,55 €/utilisateur/an) ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Free $0 forever; Pro $5/user/month billed annually ($60/year); Business $10/user/month billed annually ($120/year); Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "productivity",
+      "writing",
+      "automation",
+      "workspace"
+    ],
+    "source": "Official pages: textexpander.com/pricing and textexpander.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://textexpander.com/wp-content/themes/textexpander-web/images/icons/favicon196.png"
+  },
+  {
+    "slug": "mycase",
+    "name": "MyCase",
+    "category": "Legal",
+    "category_note": "Catégorie publique : Legal (CSV : Productivity).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.mycase.com/",
+    "official_url_final": "https://www.mycase.com/",
+    "url": "https://www.mycase.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Cloud legal practice management software with built-in AI case and discovery assistants for law firm billing, documents, and client portals.",
+    "short_fr": "Logiciel cloud de gestion de cabinet juridique intégrant des assistants IA de dossiers et d'analyse documentaire pour facturation et suivi client.",
+    "features_en": [
+      "8am IQ AI Case Assistant and OCR Discovery Assistant for legal documents",
+      "Unified matter management, time tracking, invoicing, and online payments",
+      "Secure client portal, e-signatures, and unlimited document storage",
+      "Customizable firm reporting, intake forms, and accounting integrations"
+    ],
+    "features_fr": [
+      "Assistants IA 8am IQ pour dossiers juridiques et analyse documentaire OCR",
+      "Gestion unifiée des affaires, suivi du temps, facturation et paiements en ligne",
+      "Portail client sécurisé, signatures électroniques et stockage documentaire illimité",
+      "Rapports personnalisables, formulaires d'accueil et intégrations comptables"
+    ],
+    "howTo_en": [
+      "Start a 10-day free trial on mycase.com and import your active matters",
+      "Configure time tracking, billing workflows, and secure client portals",
+      "Use the AI assistant to summarize case files and draft client updates"
+    ],
+    "howTo_fr": [
+      "Démarre un essai gratuit 10 jours sur mycase.com et importe tes dossiers",
+      "Configure suivi du temps, facturation et portails clients sécurisés",
+      "Utilise l'assistant IA pour résumer les pièces et préparer les suivis clients"
+    ],
+    "pricing_en": "MyCase Basic at 46.90 €/user/month billed annually (56.27 €/user/month billed monthly), MyCase Pro at 93.79 €/user/month billed annually (112.55 €/user/month billed monthly), and MyCase Advanced at 121.93 €/user/month billed annually (140.69 €/user/month billed monthly).",
+    "pricing_fr": "MyCase Basic à 46,90 €/utilisateur/mois en facturation annuelle (56,27 €/utilisateur/mois en facturation mensuelle), MyCase Pro à 93,79 €/utilisateur/mois en facturation annuelle (112,55 €/utilisateur/mois en facturation mensuelle) et MyCase Advanced à 121,93 €/utilisateur/mois en facturation annuelle (140,69 €/utilisateur/mois en facturation mensuelle).",
+    "pricing_usd_official": "Official pricing (USD): MyCase Basic $50/user/month billed annually ($60 monthly); MyCase Pro $100/user/month billed annually ($120 monthly); MyCase Advanced $130/user/month billed annually ($150 monthly).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "legal",
+      "productivity",
+      "automation",
+      "crm"
+    ],
+    "source": "Official pages: www.mycase.com/pricing and www.mycase.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.mycase.com/favicon.png"
+  },
+  {
+    "slug": "dixa",
+    "name": "Dixa",
+    "category": "Customer Support",
+    "category_note": "Catégorie publique : Customer Support (CSV : Productivity).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://www.dixa.com/",
+    "official_url_final": "https://www.dixa.com/",
+    "url": "https://www.dixa.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Agentic customer service platform for e-commerce and consumer brands unifying phone, email, chat, and social with Mim AI agents.",
+    "short_fr": "Plateforme de service client agentique pour marques e-commerce unifiant téléphone, email, chat et réseaux sociaux avec les agents IA Mim.",
+    "features_en": [
+      "Mim AI agents resolving customer conversations across chat, email, and voice",
+      "Unified omnichannel agent workspace with intelligent routing and IVR",
+      "Native Shopify, Klaviyo, and 35+ e-commerce stack integrations",
+      "AI intent detection, knowledge base management, and QA analytics"
+    ],
+    "features_fr": [
+      "Agents IA Mim résolvant les demandes clients par chat, email et voix",
+      "Espace agent omnicanal unifié avec routage intelligent et SVI",
+      "Intégrations natives Shopify, Klaviyo et plus de 35 outils e-commerce",
+      "Détection d'intention IA, base de connaissances et analytique qualité"
+    ],
+    "howTo_en": [
+      "Book a demo on dixa.com and connect your store, email, chat, and phone channels",
+      "Configure routing queues, knowledge base articles, and Mim AI agent rules",
+      "Monitor resolution rates and customer satisfaction from the unified console"
+    ],
+    "howTo_fr": [
+      "Réserve une démo sur dixa.com et relie ta boutique, tes emails, chats et appels",
+      "Configure tes files de routage, ta base de connaissances et l'agent IA Mim",
+      "Suis les taux de résolution et la satisfaction client depuis la console"
+    ],
+    "pricing_en": "Team at 49.00 €/agent/month billed annually and Professional at 139.00 €/agent/month billed annually (AI agent conversations at 0.40 €/conversation); Enterprise custom.",
+    "pricing_fr": "Team à 49,00 €/agent/mois en facturation annuelle et Professional à 139,00 €/agent/mois en facturation annuelle (conversations agent IA à 0,40 €/conversation) ; Enterprise sur devis.",
+    "pricing_usd_official": "Official EUR pricing: Team €49/agent/month billed annually; Professional €139/agent/month billed annually; Mim AI agent €0.40/conversation; Enterprise custom.",
+    "hqCountry": "Denmark",
+    "tier_only": false,
+    "tags": [
+      "customer-support",
+      "ai-agents",
+      "ecommerce",
+      "automation"
+    ],
+    "source": "Official pages: www.dixa.com/pricing and www.dixa.com/privacy",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/694a79a0b33f026ed61a478b/6a4caeea3cb10dcecacaaa17_logo%20dark.jpeg"
+  },
+  {
+    "slug": "richpanel",
+    "name": "Richpanel",
+    "category": "Customer Support",
+    "category_note": "Catégorie publique : Customer Support (CSV : Productivity).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.richpanel.com/",
+    "official_url_final": "https://www.richpanel.com/",
+    "url": "https://www.richpanel.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI helpdesk and self-service customer support platform built for e-commerce brands to automate order tracking, returns, and multi-channel tickets.",
+    "short_fr": "Helpdesk IA et portail de self-service conçus pour les marques e-commerce afin d'automatiser suivi de commandes, retours et tickets multicanaux.",
+    "features_en": [
+      "AI-powered self-service portal resolving routine order and return inquiries",
+      "Unified helpdesk across email, live chat, SMS, WhatsApp, and social media",
+      "Deep Shopify, Magento, and WooCommerce order context right beside tickets",
+      "Automated workflows, macros, and multi-brand analytics for support teams"
+    ],
+    "features_fr": [
+      "Portail self-service IA résolvant automatiquement suivis de commandes et retours",
+      "Helpdesk unifié couvrant email, chat en direct, SMS, WhatsApp et réseaux sociaux",
+      "Contexte commandes Shopify, Magento et WooCommerce affiché face aux tickets",
+      "Automatisations, macros et analytique multi-marques pour équipes support"
+    ],
+    "howTo_en": [
+      "Connect your Shopify or e-commerce store to Richpanel",
+      "Enable the self-service portal and configure AI ticket automation rules",
+      "Manage escalated customer conversations from the shared omnichannel inbox"
+    ],
+    "howTo_fr": [
+      "Connecte ta boutique Shopify ou e-commerce à Richpanel",
+      "Active le portail self-service et configure tes règles d'automatisation IA",
+      "Traite les demandes complexes depuis la boîte de réception omnicanale"
+    ],
+    "pricing_en": "Pro at 64.72 €/agent/month billed annually (776.59 €/agent/year) and Pro Max at 92.85 €/agent/month billed annually (1,114.24 €/agent/year); Enterprise custom.",
+    "pricing_fr": "Pro à 64,72 €/agent/mois en facturation annuelle (776,59 €/agent/an) et Pro Max à 92,85 €/agent/mois en facturation annuelle (1 114,24 €/agent/an) ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD, annual contracts only): Pro $69/agent/month billed annually ($828/year); Pro Max $99/agent/month billed annually ($1,188/year); Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "customer-support",
+      "ecommerce",
+      "automation",
+      "chatbot"
+    ],
+    "source": "Official pages: www.richpanel.com/pricing and www.richpanel.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.richpanel.com/favicon.png"
+  },
+  {
+    "slug": "edesk",
+    "name": "eDesk",
+    "category": "Customer Support",
+    "category_note": "Catégorie publique : Customer Support (CSV : Productivity).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://www.edesk.com/",
+    "official_url_final": "https://www.edesk.com/",
+    "url": "https://www.edesk.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "E-commerce helpdesk with outcome-based AI Agents integrating Amazon, eBay, Shopify, and 200+ marketplaces to resolve buyer inquiries automatically.",
+    "short_fr": "Helpdesk e-commerce avec agents IA facturés à la résolution, intégré à Amazon, eBay, Shopify et plus de 200 marketplaces.",
+    "features_en": [
+      "Built-in AI Agent automating order status, refund, and product inquiries",
+      "Native integrations with Amazon, eBay, Walmart, Shopify, and 200+ channels",
+      "Centralized SLA tracking, auto-translation, and smart ticket classification",
+      "Multi-brand support reporting and agent productivity dashboards"
+    ],
+    "features_fr": [
+      "Agent IA intégré automatisant suivi de colis, remboursements et questions produits",
+      "Intégrations natives avec Amazon, eBay, Walmart, Shopify et 200+ canaux",
+      "Suivi centralisé des SLA, traduction automatique et tri intelligent des tickets",
+      "Reporting multi-marques et tableaux de bord de productivité support"
+    ],
+    "howTo_en": [
+      "Start a free trial on edesk.com and link your marketplaces and webstores",
+      "Configure AI Agent resolution rules and automated reply templates",
+      "Track SLA compliance and automated ticket outcomes in the helpdesk"
+    ],
+    "howTo_fr": [
+      "Lance un essai gratuit sur edesk.com et connecte tes marketplaces et boutiques",
+      "Configure les règles de résolution de l'agent IA et tes modèles de réponses",
+      "Suis le respect des SLA et les résolutions automatiques depuis le helpdesk"
+    ],
+    "pricing_en": "Paid Essential, Growth, Professional, and Enterprise plans (monthly or annual billing) plus outcome-based AI Agent fees; regional currency is geolocated and fixed amounts are not listed.",
+    "pricing_fr": "Paliers payants Essential, Growth, Professional et Enterprise (facturation mensuelle ou annuelle) plus tarification à la résolution de l'agent IA ; devise géolocalisée, tarifs variables selon la région.",
+    "pricing_usd_official": "Geolocated multi-currency tiers (Essential, Growth, Professional, Enterprise; switched USD/EUR automatically by IP as of 2026-12-30).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "customer-support",
+      "ecommerce",
+      "ai-agents",
+      "automation"
+    ],
+    "source": "Official pages: www.edesk.com/pricing and www.edesk.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.edesk.com/favicon.ico"
+  },
+  {
+    "slug": "maven-agi",
+    "name": "Maven AGI",
+    "category": "Customer Support",
+    "category_note": "Catégorie publique : Customer Support (CSV : Productivity).",
+    "converted_from_usd": false,
+    "official_currency": "USD",
+    "official_url": "https://www.mavenagi.com/",
+    "official_url_final": "https://www.mavenagi.com/",
+    "url": "https://www.mavenagi.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Enterprise AI customer agent platform that unifies help desk, CRM, and telephony systems to resolve complex multi-step customer journeys.",
+    "short_fr": "Plateforme entreprise d'agents clients IA qui connecte helpdesk, CRM et téléphonie pour résoudre de bout en bout les parcours clients complexes.",
+    "features_en": [
+      "Autonomous enterprise AI agents across chat, email, voice, and product UI",
+      "Deep integrations with Zendesk, Salesforce, HubSpot, and internal APIs",
+      "Real-time action execution for refunds, account updates, and lead qualification",
+      "Enterprise-grade security, auditability, and human-in-the-loop guardrails"
+    ],
+    "features_fr": [
+      "Agents IA entreprise autonomes sur chat, email, voix et interface produit",
+      "Intégrations profondes avec Zendesk, Salesforce, HubSpot et tes API internes",
+      "Exécution d'actions en temps réel pour remboursements, mises à jour et qualification",
+      "Sécurité entreprise, traçabilité complète et garde-fous supervisés"
+    ],
+    "howTo_en": [
+      "Book an enterprise demo on mavenagi.com and scope your CX channels",
+      "Connect your knowledge bases, help desk, CRM, and backend action APIs",
+      "Deploy governed AI agents and monitor automated resolution metrics"
+    ],
+    "howTo_fr": [
+      "Réserve une démo entreprise sur mavenagi.com et définis tes canaux CX",
+      "Connecte tes bases de connaissances, helpdesk, CRM et API métier",
+      "Déploie tes agents IA gouvernés et suis les indicateurs de résolution"
+    ],
+    "pricing_en": "Enterprise custom pricing tailored to support volume and integrations; public fixed amounts are not listed.",
+    "pricing_fr": "Tarification entreprise sur devis selon le volume de support et les intégrations ; pas de grille fixe publique.",
+    "pricing_usd_official": "Enterprise custom pricing (no public fixed grid on mavenagi.com/pricing as of 2026-12-30).",
+    "hqCountry": "",
+    "tier_only": true,
+    "tags": [
+      "customer-support",
+      "ai-agents",
+      "enterprise",
+      "automation"
+    ],
+    "source": "Official pages: www.mavenagi.com/pricing and www.mavenagi.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.mavenagi.com/icon.png?icon.0v4ucmi5sfn9l.png"
+  },
+  {
+    "slug": "cuppa",
+    "name": "Cuppa",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique : Writing & Content (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.cuppa.ai/",
+    "official_url_final": "https://cuppa.ai/",
+    "url": "https://cuppa.ai/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI content and multi-brand marketing workspace for agencies and publishers to generate SEO articles, social posts, emails, and images at scale.",
+    "short_fr": "Espace de création de contenu et marketing multi-marques IA pour agences et éditeurs afin de produire articles SEO, posts sociaux, emails et visuels.",
+    "features_en": [
+      "Long-form SEO article generation with SERP research and custom templates",
+      "Multi-client brand workspaces covering search, social, video, and email",
+      "Unlimited words, chat, and image generation with Canva integration",
+      "Team collaboration seats and bulk content publishing workflows"
+    ],
+    "features_fr": [
+      "Rédaction d'articles SEO longs avec recherche SERP et modèles personnalisés",
+      "Espaces multi-clients couvrant recherche, réseaux sociaux, vidéo et emailing",
+      "Mots, chat et images illimités avec intégration Canva incluse",
+      "Sièges collaboratifs d'équipe et flux de publication en volume"
+    ],
+    "howTo_en": [
+      "Start a 7-day free trial on cuppa.ai and set up your brand workspace",
+      "Pick a content template or SEO brief and generate articles or social posts",
+      "Edit, add visuals, and publish or export directly to your CMS"
+    ],
+    "howTo_fr": [
+      "Lance un essai gratuit 7 jours sur cuppa.ai et crée ton espace de marque",
+      "Choisis un modèle de contenu ou un brief SEO et génère articles ou posts",
+      "Relis, ajoute tes visuels puis publie ou exporte directement vers ton CMS"
+    ],
+    "pricing_en": "Solo Plan at 92.85 €/month billed annually (1,114.24 €/year) or 111.61 €/month billed monthly; Studio Plan at 186.64 €/month billed annually (2,239.73 €/year) or 233.54 €/month billed monthly; Scale Plan at 346.09 €/month billed annually (4,153.07 €/year) or 421.12 €/month billed monthly.",
+    "pricing_fr": "Solo Plan à 92,85 €/mois en facturation annuelle (1 114,24 €/an) ou 111,61 €/mois en facturation mensuelle ; Studio Plan à 186,64 €/mois en facturation annuelle (2 239,73 €/an) ou 233,54 €/mois en facturation mensuelle ; Scale Plan à 346,09 €/mois en facturation annuelle (4 153,07 €/an) ou 421,12 €/mois en facturation mensuelle.",
+    "pricing_usd_official": "Official pricing (USD): Solo Plan $99/month billed annually ($1,188/year) or $119/month monthly; Studio Plan $199/month billed annually ($2,388/year) or $249/month monthly; Scale Plan $369/month billed annually ($4,428/year) or $449/month monthly.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "writing",
+      "seo",
+      "content",
+      "marketing"
+    ],
+    "source": "Official pages: cuppa.ai/pricing and cuppa.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.google.com/s2/favicons?domain=cuppa.ai&sz=128"
+  },
+  {
+    "slug": "zimmwriter",
+    "name": "ZimmWriter",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique : Writing & Content (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.rankingtactics.com/zimmwriter/",
+    "official_url_final": "https://www.rankingtactics.com/zimmwriter/",
+    "url": "https://www.rankingtactics.com/zimmwriter/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "Desktop AI SEO writing app for Windows using your own API keys or local Ollama models to generate unlimited long-form articles and bulk blogs.",
+    "short_fr": "Application desktop Windows de rédaction SEO IA fonctionnant avec tes propres clés API ou modèles locaux Ollama pour produire des articles en volume.",
+    "features_en": [
+      "BYOK architecture connecting directly to OpenAI, Anthropic, or local Ollama",
+      "Bulk blog writer, Penny Arcade, and SEO product roundup generators",
+      "System-wide Magic Commands working inside any Windows text editor",
+      "Custom prompt layering, WordPress publishing, and SERP scraping support"
+    ],
+    "features_fr": [
+      "Architecture BYOK connectée directement à OpenAI, Anthropic ou Ollama en local",
+      "Générateur d'articles en masse, comparatifs produits et guides SEO complets",
+      "Commandes magiques utilisables dans n'importe quelle application Windows",
+      "Empilement de prompts personnalisés, publication WordPress et analyse SERP"
+    ],
+    "howTo_en": [
+      "Subscribe on rankingtactics.com/zimmwriter and install the Windows app",
+      "Add your OpenAI, Anthropic, or local Ollama API key in settings",
+      "Select Bulk Blog Writer or SEO Writer to generate and export articles"
+    ],
+    "howTo_fr": [
+      "Abonne-toi sur rankingtactics.com/zimmwriter et installe l'application Windows",
+      "Renseigne ta clé API OpenAI, Anthropic ou ton serveur local Ollama",
+      "Choisis Bulk Blog Writer ou SEO Writer pour générer et exporter tes articles"
+    ],
+    "pricing_en": "Monthly Plan at 23.42 €/month billed monthly or Yearly Plan at 231.66 €/year billed annually (BYOK API usage billed separately).",
+    "pricing_fr": "Forfait mensuel à 23,42 €/mois en facturation mensuelle ou Forfait annuel à 231,66 €/an en facturation annuelle (consommation API BYOK facturée séparément).",
+    "pricing_usd_official": "Official pricing (USD): Monthly Plan $24.97/month billed monthly; Yearly Plan $247/year billed annually.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "writing",
+      "seo",
+      "byok",
+      "desktop-app"
+    ],
+    "source": "Official page: www.rankingtactics.com/zimmwriter",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.rankingtactics.com/wp-content/uploads/2022/11/cropped-rt-favicon-270x270.png"
+  },
+  {
+    "slug": "closerscopy",
+    "name": "ClosersCopy",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique : Writing & Content (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.closerscopy.com/",
+    "official_url_final": "https://www.closerscopy.com/",
+    "url": "https://www.closerscopy.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI copywriting and SEO content platform featuring dedicated sales, blog, and story models, 700+ marketing frameworks, and built-in SEO audits.",
+    "short_fr": "Plateforme de copywriting et rédaction SEO IA équipée de modèles dédiés vente, blog et storytelling, plus de 700 frameworks et audits SEO.",
+    "features_en": [
+      "Three specialized AI models tailored for sales copy, blog posts, and stories",
+      "Library of 700+ proven copywriting frameworks and custom workflow builder",
+      "Built-in SEO planner and SERP content audit tool in the document editor",
+      "Multi-seat team collaboration with unlimited writing on top plans"
+    ],
+    "features_fr": [
+      "Trois modèles IA spécialisés pour la vente, les articles de blog et le récit",
+      "Bibliothèque de plus de 700 frameworks de copywriting et flux personnalisés",
+      "Planificateur SEO et outil d'audit de contenu intégrés à l'éditeur",
+      "Collaboration multi-utilisateurs avec rédaction illimitée sur les plans avancés"
+    ],
+    "howTo_en": [
+      "Choose a ClosersCopy plan and open the web copywriting editor",
+      "Select a sales, blog, or story framework and enter your product brief",
+      "Generate copy, run an SEO audit, and export your finished text"
+    ],
+    "howTo_fr": [
+      "Choisis un abonnement ClosersCopy et ouvre l'éditeur de copywriting web",
+      "Sélectionne un framework vente, blog ou récit et saisis ton brief produit",
+      "Génère ton texte, lance l'audit SEO intégré et exporte la version finale"
+    ],
+    "pricing_en": "Power at 46.89 €/month (2 seats), Superpower at 75.02 €/month (3 seats, unlimited AI writing), and Superpower Squad at 93.78 €/month billed monthly (annual billing option available).",
+    "pricing_fr": "Power à 46,89 €/mois (2 sièges), Superpower à 75,02 €/mois (3 sièges, rédaction IA illimitée) et Superpower Squad à 93,78 €/mois en facturation mensuelle (option annuelle disponible).",
+    "pricing_usd_official": "Official pricing (USD): Power $49.99/month, Superpower $79.99/month, Superpower Squad $99.99/month billed monthly.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "copywriting",
+      "writing",
+      "seo",
+      "marketing"
+    ],
+    "source": "Official page: www.closerscopy.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://www.closerscopy.com/favicon-196x196.png"
+  },
+  {
+    "slug": "chibi-ai",
+    "name": "Chibi AI",
+    "category": "Writing & Content",
+    "category_note": "Catégorie publique : Writing & Content (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://chibi.ai/",
+    "official_url_final": "https://chibi.ai/",
+    "url": "https://chibi.ai/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "No-code AI writing workbench for creators that combines custom voice personas, transparent multi-step workflows, and OpenRouter model freedom.",
+    "short_fr": "Atelier d'écriture IA no-code pour créateurs combinant personas de voix sur mesure, flux transparents multi-étapes et libre choix de modèles OpenRouter.",
+    "features_en": [
+      "Custom AI writing personas trained to match your exact tone and style",
+      "Transparent multi-step content workflows you control at every stage",
+      "Direct OpenRouter integration giving access to GPT, Claude, Llama, and more",
+      "Unlimited documents and workspaces with real-time token budget tracking"
+    ],
+    "features_fr": [
+      "Personas d'écriture IA sur mesure reflétant exactement ta voix et ton style",
+      "Workflows de rédaction multi-étapes transparents contrôlés à chaque phase",
+      "Intégration directe OpenRouter donnant accès à GPT, Claude, Llama et d'autres",
+      "Documents et espaces illimités avec suivi en temps réel du budget de jetons"
+    ],
+    "howTo_en": [
+      "Start a 3-day free trial on chibi.ai and connect your OpenRouter key",
+      "Build a custom writing persona and chain reusable editing tasks",
+      "Draft and refine articles in the document editor with full model control"
+    ],
+    "howTo_fr": [
+      "Lance un essai gratuit 3 jours sur chibi.ai et connecte ta clé OpenRouter",
+      "Crée un persona d'écriture personnalisé et enchaîne tes tâches réutilisables",
+      "Rédige et affine tes textes dans l'éditeur avec contrôle total des modèles"
+    ],
+    "pricing_en": "Single plan at 27.20 €/month billed monthly or 271.99 €/year billed annually (3-day free trial; AI model usage paid separately via OpenRouter).",
+    "pricing_fr": "Forfait unique à 27,20 €/mois en facturation mensuelle ou 271,99 €/an en facturation annuelle (essai gratuit 3 jours ; consommation des modèles IA réglée à part via OpenRouter).",
+    "pricing_usd_official": "Official pricing (USD): $29/month billed monthly or $290/year billed annually.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "writing",
+      "content",
+      "byok",
+      "workflows"
+    ],
+    "source": "Official pages: chibi.ai/pricing and chibi.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://chibi.ai/favicon.png"
+  },
+  {
+    "slug": "bearly",
+    "name": "Bearly",
+    "category": "Productivity & Workspace",
+    "category_note": "Catégorie publique : Productivity & Workspace (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://bearly.ai/",
+    "official_url_final": "https://bearly.ai/",
+    "url": "https://bearly.ai/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "All-in-one desktop and browser AI workspace unifying Claude, GPT, Gemini, and Grok with deep research, meeting notes, and MCP tool connectors.",
+    "short_fr": "Espace de travail IA desktop et navigateur réunissant Claude, GPT, Gemini et Grok avec recherche approfondie, notes de réunion et connecteurs MCP.",
+    "features_en": [
+      "Single workspace uniting frontier models including Claude, GPT, Gemini, and Grok",
+      "Built-in deep research, meeting notes, voice, image, and video tools",
+      "MCP server connectors, local file access, and browser automation",
+      "Zero-training privacy guarantee across personal and team workspaces"
+    ],
+    "features_fr": [
+      "Espace unique réunissant Claude, GPT, Gemini et Grok dans une seule app",
+      "Recherche approfondie, notes de réunion, voix, image et vidéo intégrées",
+      "Connecteurs MCP, accès aux fichiers locaux et automatisation navigateur",
+      "Garantie de confidentialité sans entraînement sur tes conversations"
+    ],
+    "howTo_en": [
+      "Sign up for free on bearly.ai or install the macOS and Windows app",
+      "Pick a model or enable deep research, meeting notes, or MCP connectors",
+      "Chat with your documents, summarize meetings, and automate daily tasks"
+    ],
+    "howTo_fr": [
+      "Inscris-toi gratuitement sur bearly.ai ou installe l'app macOS ou Windows",
+      "Choisis un modèle ou active recherche approfondie, notes ou connecteurs MCP",
+      "Échange avec tes documents, résume tes réunions et automatise tes tâches"
+    ],
+    "pricing_en": "Free (0 €); Pro at 18.76 €/month, Research at 56.27 €/month, and Business at 23.45 €/seat/month billed monthly (annual billing option available); Enterprise custom.",
+    "pricing_fr": "Free (0 €) ; Pro à 18,76 €/mois, Research à 56,27 €/mois et Business à 23,45 €/siège/mois en facturation mensuelle (option annuelle disponible) ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Free $0; Pro $20/month; Research $60/month; Business $25/seat/month billed monthly; Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "productivity",
+      "llm",
+      "workspace",
+      "mcp"
+    ],
+    "source": "Official pages: bearly.ai/pricing and bearly.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://bearly.ai/favicon.png"
+  },
+  {
+    "slug": "sharly",
+    "name": "Sharly",
+    "category": "Search & Research",
+    "category_note": "Catégorie publique : Search & Research (CSV : Text).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.sharly.ai/",
+    "official_url_final": "https://sharly.ai/",
+    "url": "https://sharly.ai/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI research and document analysis workspace that summarizes long PDFs, cross-examines multiple files, and answers questions with verified citations.",
+    "short_fr": "Espace de recherche et d'analyse documentaire IA qui résume longs PDF, croise plusieurs fichiers et répond avec des citations vérifiables.",
+    "features_en": [
+      "Cross-document Q&A with clickable page-level source citations",
+      "Instant summaries, key-point extraction, and structured tables from PDFs",
+      "Shared team annotations and collaborative research folders",
+      "Enterprise security protocols with SOC-aligned privacy controls"
+    ],
+    "features_fr": [
+      "Questions-réponses multi-documents avec citations cliquables à la page",
+      "Résumés instantanés, extraction de points clés et tableaux depuis tes PDF",
+      "Annotations d'équipe partagées et dossiers de recherche collaboratifs",
+      "Protocoles de sécurité avancés pour protéger tes documents sensibles"
+    ],
+    "howTo_en": [
+      "Create a free Sharly account and upload PDFs, reports, or research papers",
+      "Ask questions across one or several documents to get cited answers",
+      "Highlight findings, share annotated folders, and export your synthesis"
+    ],
+    "howTo_fr": [
+      "Crée un compte Sharly gratuit et importe tes PDF, rapports ou études",
+      "Pose tes questions sur un ou plusieurs fichiers pour obtenir des réponses sourcées",
+      "Annote les passages clés, partage tes dossiers et exporte ta synthèse"
+    ],
+    "pricing_en": "Free (0 €); Pro at 11.72 €/month billed annually and Team at 22.51 €/seat/month billed annually; Business custom.",
+    "pricing_fr": "Free (0 €) ; Pro à 11,72 €/mois en facturation annuelle et Team à 22,51 €/siège/mois en facturation annuelle ; Business sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Free $0; Pro $12.50/month billed annually; Team $24/seat/month billed annually; Business custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "research",
+      "pdf",
+      "summarization",
+      "productivity"
+    ],
+    "source": "Official pages: sharly.ai/pricing and sharly.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://framerusercontent.com/images/hdvO8aJtdWut6Wcskxn4tEJU.png"
+  },
+  {
+    "slug": "plask",
+    "name": "Plask",
+    "category": "Video",
+    "category_note": "Catégorie publique : Video (CSV : Video).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://plask.ai/",
+    "official_url_final": "https://plask.ai/en-US",
+    "url": "https://plask.ai/en-US",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "Browser-based AI motion capture platform that extracts 3D skeletal animations from ordinary videos for Blender, Unreal Engine, and Unity.",
+    "short_fr": "Plateforme web de capture de mouvement IA qui extrait des animations 3D squelettiques depuis de simples vidéos pour Blender, Unreal et Unity.",
+    "features_en": [
+      "Markerless AI motion capture converting standard MP4 videos into 3D rigs",
+      "Browser-based 3D animation editor with retargeting and keyframe cleanup",
+      "Direct FBX, BVH, and GLB export plus live plugins for Blender and Unreal",
+      "Free tier for testing mocap workflows alongside Standard and Pro plans"
+    ],
+    "features_fr": [
+      "Capture de mouvement IA sans capteur convertissant tes vidéos en animations 3D",
+      "Éditeur d'animation 3D dans le navigateur avec retargeting et nettoyage",
+      "Exports FBX, BVH et GLB plus extensions directes pour Blender et Unreal",
+      "Offre gratuite pour tester la mocap complétée par les plans Standard et Pro"
+    ],
+    "howTo_en": [
+      "Create a free Plask account and upload a video clip of human movement",
+      "Extract the 3D motion track and retarget it onto your character rig",
+      "Clean keyframes in the browser editor and export as FBX, BVH, or GLB"
+    ],
+    "howTo_fr": [
+      "Crée un compte Plask gratuit et importe une vidéo de mouvement humain",
+      "Extrais la piste de mouvement 3D et applique-la sur ton personnage",
+      "Affûte les images clés dans l'éditeur puis exporte en FBX, BVH ou GLB"
+    ],
+    "pricing_en": "Freemium (0 €); Standard at 16.88 €/month billed annually (37.52 €/month billed monthly) and Pro at 46.90 €/month billed annually (131.31 €/month billed monthly).",
+    "pricing_fr": "Freemium (0 €) ; Standard à 16,88 €/mois en facturation annuelle (37,52 €/mois en facturation mensuelle) et Pro à 46,90 €/mois en facturation annuelle (131,31 €/mois en facturation mensuelle).",
+    "pricing_usd_official": "Official pricing (USD): Freemium $0; Standard $18/month billed annually ($40/month monthly); Pro $50/month billed annually ($140/month monthly).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "video",
+      "3d",
+      "animation",
+      "creative"
+    ],
+    "source": "Official pages: plask.ai/en-US/pricing and plask.ai/en-US",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://plask.ai/api/icon?tenant=plask"
+  },
+  {
+    "slug": "rokoko",
+    "name": "Rokoko",
+    "category": "Video",
+    "category_note": "Catégorie publique : Video (CSV : Video).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.rokoko.com/",
+    "official_url_final": "https://www.rokoko.com/",
+    "url": "https://www.rokoko.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "3D motion capture software and AI video mocap platform combining Rokoko Vision, text-to-motion generation, and real-time studio streaming.",
+    "short_fr": "Logiciel de capture de mouvement 3D et mocap vidéo IA réunissant Rokoko Vision, génération texte-vers-mouvement et streaming temps réel.",
+    "features_en": [
+      "Rokoko Vision AI video-to-mocap from single or dual standard cameras",
+      "Unlimited text-to-motion clip generation and custom character retargeting",
+      "Real-time live streaming into Blender, Unreal Engine, Unity, and Maya",
+      "Free forever Starter tier plus Basic, Plus, and Pro studio plans"
+    ],
+    "features_fr": [
+      "Rokoko Vision convertissant tes vidéos caméra standard en capture de mouvement IA",
+      "Génération texte-vers-mouvement illimitée et retargeting de personnages",
+      "Streaming temps réel vers Blender, Unreal Engine, Unity et Maya",
+      "Offre Starter gratuite à vie complétée par les plans Basic, Plus et Pro"
+    ],
+    "howTo_en": [
+      "Create a free Rokoko account and launch Rokoko Vision or Rokoko Studio",
+      "Upload a video clip or generate a text-to-motion animation sequence",
+      "Retarget the motion onto your 3D character and export FBX, BVH, or GLB"
+    ],
+    "howTo_fr": [
+      "Crée un compte Rokoko gratuit et lance Rokoko Vision ou Rokoko Studio",
+      "Importe une vidéo ou génère une séquence d'animation texte-vers-mouvement",
+      "Applique le mouvement sur ton personnage 3D et exporte en FBX, BVH ou GLB"
+    ],
+    "pricing_en": "Starter (0 €, free forever); Basic at 9.38 €/month billed annually, Plus at 18.76 €/month billed annually, and Pro at 46.90 €/month billed annually; Enterprise custom.",
+    "pricing_fr": "Starter (0 €, gratuit à vie) ; Basic à 9,38 €/mois en facturation annuelle, Plus à 18,76 €/mois en facturation annuelle et Pro à 46,90 €/mois en facturation annuelle ; Enterprise sur devis.",
+    "pricing_usd_official": "Official pricing (USD): Starter $0 forever; Basic $10/month billed annually; Plus $20/month billed annually; Pro $50/month billed annually; Enterprise custom.",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "video",
+      "3d",
+      "animation",
+      "creative"
+    ],
+    "source": "Official pages: www.rokoko.com/pricing and www.rokoko.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/5e6b63ac3b6e253f11889f39/637b526fcdac988127315abf_256x256_rokoko_logo.png"
+  },
+  {
+    "slug": "oxolo",
+    "name": "Oxolo",
+    "category": "Voice & Speech",
+    "category_note": "Catégorie publique : Voice & Speech (CSV : Video).",
+    "converted_from_usd": false,
+    "official_currency": "EUR",
+    "official_url": "https://www.oxolo.com/",
+    "official_url_final": "https://www.oxolo.com/",
+    "url": "https://www.oxolo.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI voice assistant for construction teams that turns spoken site dictations into structured daily reports, tasks, and protocols via WhatsApp or email.",
+    "short_fr": "Assistant vocal IA pour le secteur du bâtiment qui transforme tes dictées de chantier en rapports journaliers structurés, tâches et comptes rendus.",
+    "features_en": [
+      "Industry-trained voice dictation converting site notes into formatted reports",
+      "Automatic extraction of tasks, defects, and protocols from natural speech",
+      "Instant delivery of completed construction documentation via WhatsApp or email",
+      "GDPR-compliant European hosting with custom company report templates"
+    ],
+    "features_fr": [
+      "Dictée vocale spécialisée BTP transformant tes notes en rapports structurés",
+      "Extraction automatique des tâches, réserves et comptes rendus depuis la voix",
+      "Envoi immédiat de la documentation chantier par WhatsApp ou email",
+      "Hébergement européen conforme RGPD avec modèles de rapports personnalisés"
+    ],
+    "howTo_en": [
+      "Start a 7-day trial on oxolo.com and configure your site report templates",
+      "Dictate daily progress, issues, or tasks directly from your smartphone",
+      "Review the structured report and dispatch it to your team via email or WhatsApp"
+    ],
+    "howTo_fr": [
+      "Démarre un essai 7 jours sur oxolo.com et configure tes modèles de rapports",
+      "Dicte l'avancement du chantier, les points bloquants ou tâches sur mobile",
+      "Vérifie le rapport structuré et transmets-le par email ou WhatsApp"
+    ],
+    "pricing_en": "Basic at 99.00 €/month billed annually (1,188.00 €/year, up to 5 licenses) and Pro at 199.00 €/month billed annually (2,388.00 €/year, up to 20 licenses); Enterprise custom.",
+    "pricing_fr": "Basic à 99,00 €/mois en facturation annuelle (1 188,00 €/an, jusqu'à 5 licences) et Pro à 199,00 €/mois en facturation annuelle (2 388,00 €/an, jusqu'à 20 licences) ; Enterprise sur devis.",
+    "pricing_usd_official": "Official EUR pricing: Basic €99.00/month billed annually (€1,188.00/year, up to 5 licenses); Pro €199.00/month billed annually (€2,388.00/year, up to 20 licenses); Enterprise custom.",
+    "hqCountry": "United States",
+    "tier_only": false,
+    "tags": [
+      "voice",
+      "transcription",
+      "productivity",
+      "automation"
+    ],
+    "source": "Official pages: www.oxolo.com/pricing and www.oxolo.com/about",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://framerusercontent.com/images/CSnxTnkUOkSgZnctwuQBj1m88.png"
+  },
+  {
+    "slug": "zeemo",
+    "name": "Zeemo",
+    "category": "Video",
+    "category_note": "Catégorie publique : Video (CSV : Video).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://zeemo.ai/",
+    "official_url_final": "https://zeemo.ai/",
+    "url": "https://zeemo.ai/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI video studio and automatic captioning platform offering dynamic multilingual subtitles, video translation, and generative visual canvas tools.",
+    "short_fr": "Studio vidéo IA et outil de sous-titrage automatique offrant sous-titres dynamiques multilingues, traduction vidéo et canevas créatif génératif.",
+    "features_en": [
+      "Automatic speech-to-captions in 95+ languages with viral subtitle styles",
+      "Bilingual subtitle translation and AI video/image generation canvas",
+      "Built-in video upscaling, resizing, and social-ready aspect ratios",
+      "Shared team Canvas workspace available on Business plans"
+    ],
+    "features_fr": [
+      "Sous-titrage automatique en plus de 95 langues avec styles dynamiques",
+      "Traduction bilingue des sous-titres et canevas de génération image/vidéo IA",
+      "Upscaling vidéo, recadrage et formats prêts pour les réseaux sociaux",
+      "Espace Canvas collaboratif partagé sur les offres Business"
+    ],
+    "howTo_en": [
+      "Sign in on zeemo.ai and upload your video or open the AI Studio canvas",
+      "Generate automatic captions, pick a subtitle template, or translate text",
+      "Preview timing and styling, then export your subtitled video in HD"
+    ],
+    "howTo_fr": [
+      "Connecte-toi sur zeemo.ai et importe ta vidéo ou ouvre le studio IA",
+      "Génère les sous-titres automatiques, choisis un style ou traduis le texte",
+      "Vérifie la synchronisation et exporte ta vidéo sous-titrée en HD"
+    ],
+    "pricing_en": "Free tier available (0 €); Pro at 7.50 €/month billed annually (9.37 €/month billed monthly), Expert at 12.56 €/month billed annually (18.75 €/month billed monthly), and Business at 15.07 €/month billed annually (22.50 €/month billed monthly, 2 seats included).",
+    "pricing_fr": "Offre gratuite disponible (0 €) ; Pro à 7,50 €/mois en facturation annuelle (9,37 €/mois en facturation mensuelle), Expert à 12,56 €/mois en facturation annuelle (18,75 €/mois en facturation mensuelle) et Business à 15,07 €/mois en facturation annuelle (22,50 €/mois en facturation mensuelle, 2 sièges inclus).",
+    "pricing_usd_official": "Official pricing (USD): Free tier; Pro $8/month billed annually ($9.99 monthly); Expert $13.39/month billed annually ($19.99 monthly); Business $16.07/month billed annually ($23.99 monthly, 2 seats).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "video",
+      "subtitles",
+      "video-editing",
+      "translation"
+    ],
+    "source": "Official pages: zeemo.ai/pricing and zeemo.ai",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://zeemo.ai/zeemo.png"
+  },
+  {
+    "slug": "vsub",
+    "name": "Vsub",
+    "category": "Video",
+    "category_note": "Catégorie publique : Video (CSV : Video).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://vsub.io/",
+    "official_url_final": "https://vsub.io/",
+    "url": "https://vsub.io/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Premium",
+    "short_en": "AI faceless video generator built for YouTube Shorts, TikTok, and Reels that automates scripts, visuals, voiceovers, and animated captions.",
+    "short_fr": "Générateur IA de vidéos faceless conçu pour YouTube Shorts, TikTok et Reels automatisant scripts, visuels, voix off et sous-titres animés.",
+    "features_en": [
+      "End-to-end faceless short video templates for stories, quizzes, and explainers",
+      "Automated AI scriptwriting, scene visuals, voiceovers, and dynamic captions",
+      "Batch creation credits with pay-as-you-go credit top-ups",
+      "Team collaboration tools for multi-channel creator studios"
+    ],
+    "features_fr": [
+      "Modèles complets de vidéos courtes faceless pour récits, quiz et vulgarisation",
+      "Scripts IA, visuels de scènes, voix off et sous-titres dynamiques automatisés",
+      "Crédits de production mensuels avec recharges complémentaires à l'usage",
+      "Outils de collaboration en équipe pour studios multi-chaînes"
+    ],
+    "howTo_en": [
+      "Sign in on vsub.io and pick a faceless short-video template style",
+      "Enter your topic or script and select voiceover and caption presets",
+      "Render the vertical video and download it ready for TikTok or Shorts"
+    ],
+    "howTo_fr": [
+      "Connecte-toi sur vsub.io et choisis un modèle de vidéo courte faceless",
+      "Saisis ton sujet ou script puis sélectionne voix off et style de sous-titres",
+      "Lance le rendu vertical et télécharge ta vidéo prête pour TikTok ou Shorts"
+    ],
+    "pricing_en": "Premium at 92.85 €/month billed monthly (or 69.71 €/month billed quarterly), Premium+ at 186.64 €/month billed monthly (or 140.06 €/month billed quarterly), and Max at 468.02 €/month billed monthly (or 351.09 €/month billed quarterly).",
+    "pricing_fr": "Premium à 92,85 €/mois en facturation mensuelle (ou 69,71 €/mois en facturation trimestrielle), Premium+ à 186,64 €/mois en facturation mensuelle (ou 140,06 €/mois en facturation trimestrielle) et Max à 468,02 €/mois en facturation mensuelle (ou 351,09 €/mois en facturation trimestrielle).",
+    "pricing_usd_official": "Official pricing (USD): Premium $99/month monthly ($74.33/month quarterly); Premium+ $199/month monthly ($149.33/month quarterly); Max $499/month monthly ($374.33/month quarterly).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "video",
+      "video-generation",
+      "social-media",
+      "subtitles"
+    ],
+    "source": "Official pages: vsub.io/pricing and vsub.io",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://vsub.io/favicon.png"
+  },
+  {
+    "slug": "choppity",
+    "name": "Choppity",
+    "category": "Video",
+    "category_note": "Catégorie publique : Video (CSV : Video).",
+    "converted_from_usd": true,
+    "official_currency": "USD",
+    "official_url": "https://www.choppity.com/",
+    "official_url_final": "https://www.choppity.com/",
+    "url": "https://www.choppity.com/",
+    "source_csv": "2026-12-18-lotF7.csv",
+    "pricing_verified_on": "2026-12-30",
+    "publishable": true,
+    "hold_reason": null,
+    "pricing_label": "Freemium",
+    "short_en": "AI video clipping and repurposing platform that turns podcasts and long-form videos into viral vertical shorts with auto-reframe and captions.",
+    "short_fr": "Plateforme IA de découpage vidéo qui transforme podcasts et vidéos longues en extraits verticaux viraux avec recadrage automatique et sous-titres.",
+    "features_en": [
+      "AI highlight detection extracting viral clips from long videos and podcasts",
+      "Automatic speaker face-tracking reframing for 9:16 vertical channels",
+      "Animated captions, filler-word cleanup, and multi-channel social scheduling",
+      "Free monthly tier with Starter, Creator, and Team plans for higher hours"
+    ],
+    "features_fr": [
+      "Détection IA des meilleurs moments pour extraire des clips depuis tes vidéos longues",
+      "Recadrage automatique centré sur l'orateur pour les formats verticaux 9:16",
+      "Sous-titres animés, nettoyage des hésitations et planification sociale",
+      "Offre gratuite complétée par les plans Starter, Creator et Team"
+    ],
+    "howTo_en": [
+      "Sign up for free on choppity.com and paste a YouTube link or upload a video",
+      "Let the AI identify top moments, reframe speakers, and generate captions",
+      "Fine-tune clips in the editor and export or schedule them to social channels"
+    ],
+    "howTo_fr": [
+      "Inscris-toi gratuitement sur choppity.com et colle un lien YouTube ou une vidéo",
+      "Laisse l'IA repérer les meilleurs extraits, recadrer et générer les sous-titres",
+      "Ajuste tes clips dans l'éditeur puis exporte-les ou planifie leur publication"
+    ],
+    "pricing_en": "Free (0 €); Starter at 15.76 €/month billed annually (189.08 €/year) or 22.51 €/month billed monthly; Creator at 21.01 €/month billed annually (30.01 €/month billed monthly); Team at 31.51 €/month billed annually (45.02 €/month billed monthly).",
+    "pricing_fr": "Free (0 €) ; Starter à 15,76 €/mois en facturation annuelle (189,08 €/an) ou 22,51 €/mois en facturation mensuelle ; Creator à 21,01 €/mois en facturation annuelle (30,01 €/mois en facturation mensuelle) ; Team à 31,51 €/mois en facturation annuelle (45,02 €/mois en facturation mensuelle).",
+    "pricing_usd_official": "Official pricing (USD): Free $0/month; Starter $16.80/month billed annually ($201.60/year) or $24/month monthly; Creator $22.40/month billed annually ($32/month monthly); Team $33.60/month billed annually ($48/month monthly).",
+    "hqCountry": "",
+    "tier_only": false,
+    "tags": [
+      "video",
+      "video-editing",
+      "podcasts",
+      "social-media"
+    ],
+    "source": "Official pages: www.choppity.com/pricing and www.choppity.com",
+    "fx": {
+      "ecb_date": "2026-12-29",
+      "usd_per_eur": "1.0662",
+      "gbp_per_eur": "0.83415",
+      "cad_per_eur": "1.5336",
+      "rounding": "half-up, 2 decimals, never rounded to whole euro"
+    },
+    "promos": [],
+    "flags": [],
+    "logo_source_url": "https://cdn.prod.website-files.com/692a943646370e7ce46b7c7b/693122f0f0c5c255bee45565_67476743b19d8b1ab822eb53_Webclip.png"
+  }
+]

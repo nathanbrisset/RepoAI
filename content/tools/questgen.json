@@ -1,0 +1,82 @@
+{
+  "id": "questgen",
+  "name": "Questgen",
+  "url": "https://www.questgen.ai/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI quiz and question generator for teachers, trainers, and students that builds MCQs, true/false, fill-in-the-blank, and higher-order assessments.",
+  "description": "AI quiz and question generator for teachers, trainers, and students that builds MCQs, true/false, fill-in-the-blank, and higher-order assessments.",
+  "categories": [
+    "education"
+  ],
+  "tags": [
+    "education",
+    "quizzes",
+    "learning",
+    "students"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free (0 €); Lite at 14.07 €/month billed monthly or 93.79 €/year billed annually; Standard at 46.90 €/month billed monthly or 328.27 €/year billed annually.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/questgen.png",
+  "image": "/screenshots/questgen.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Generates MCQs, true/false, fill-in-the-blank, and Bloom's taxonomy questions",
+    "Accepts notes, PDFs, images, and web URLs as source study material",
+    "One-click export to PDF, Moodle, Canvas, Kahoot, QTI, and Google Forms",
+    "API access available for edtech platforms and LMS integrations"
+  ],
+  "howToUse": [
+    {
+      "title": "Open questgen.ai and paste your lesson text, PDF, or source URL",
+      "description": "Open questgen.ai and paste your lesson text, PDF, or source URL",
+      "links": [
+        {
+          "label": "Questgen",
+          "url": "https://www.questgen.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Select question format, language, and difficulty, then generate the quiz",
+      "description": "Select question format, language, and difficulty, then generate the quiz"
+    },
+    {
+      "title": "Review answers and export to Google Forms, Moodle, Canvas, or PDF",
+      "description": "Review answers and export to Google Forms, Moodle, Canvas, or PDF"
+    }
+  ],
+  "summary_fr": "Générateur IA de quiz et questions pour enseignants, formateurs et étudiants créant QCM, vrai/faux, textes à trous et évaluations avancées.",
+  "description_fr": "Générateur IA de quiz et questions pour enseignants, formateurs et étudiants créant QCM, vrai/faux, textes à trous et évaluations avancées.",
+  "features_fr": [
+    "Génère QCM, vrai/faux, textes à trous et questions selon la taxonomie de Bloom",
+    "Accepte notes, PDF, images et URL web comme matériel source",
+    "Export en un clic vers PDF, Moodle, Canvas, Kahoot, QTI et Google Forms",
+    "Accès API disponible pour les plateformes edtech et intégrations LMS"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Ouvre questgen.ai et importe ton texte de cours, PDF ou lien source",
+      "description": "Ouvre questgen.ai et importe ton texte de cours, PDF ou lien source",
+      "links": [
+        {
+          "label": "Questgen",
+          "url": "https://www.questgen.ai/"
+        }
+      ]
+    },
+    {
+      "title": "Sélectionne le format de questions, la langue et la difficulté puis génère",
+      "description": "Sélectionne le format de questions, la langue et la difficulté puis génère"
+    },
+    {
+      "title": "Vérifie les réponses et exporte vers Google Forms, Moodle, Canvas ou PDF",
+      "description": "Vérifie les réponses et exporte vers Google Forms, Moodle, Canvas ou PDF"
+    }
+  ]
+}

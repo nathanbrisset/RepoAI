@@ -1,0 +1,82 @@
+{
+  "id": "bugbug",
+  "name": "BugBug",
+  "url": "https://bugbug.io/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "No-code end-to-end regression testing tool with AI test generation and cloud scheduling built for fast-moving SaaS teams.",
+  "description": "No-code end-to-end regression testing tool with AI test generation and cloud scheduling built for fast-moving SaaS teams.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "testing",
+    "no-code",
+    "automation",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free (0 €, local runs); Core at 92.85 €/month billed annually and Pro at 177.27 €/month billed annually; Business custom.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/bugbug.png",
+  "image": "/screenshots/bugbug.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Browser recorder and AI assistant to create E2E tests in minutes",
+    "Scheduled cloud test runs with unlimited test suites on paid plans",
+    "CI/CD webhooks, Slack alerts, and parallel execution support",
+    "Free local execution tier for freelancers and solo projects"
+  ],
+  "howToUse": [
+    {
+      "title": "Install the BugBug Chrome extension and record a critical user journey",
+      "description": "Install the BugBug Chrome extension and record a critical user journey",
+      "links": [
+        {
+          "label": "BugBug",
+          "url": "https://bugbug.io/"
+        }
+      ]
+    },
+    {
+      "title": "Add assertions, variables, or AI-assisted steps in the visual editor",
+      "description": "Add assertions, variables, or AI-assisted steps in the visual editor"
+    },
+    {
+      "title": "Run tests locally for free or schedule automated cloud runs in CI/CD",
+      "description": "Run tests locally for free or schedule automated cloud runs in CI/CD"
+    }
+  ],
+  "summary_fr": "Outil de tests de régression end-to-end no-code avec génération IA et exécution planifiée dans le cloud pour les équipes SaaS.",
+  "description_fr": "Outil de tests de régression end-to-end no-code avec génération IA et exécution planifiée dans le cloud pour les équipes SaaS.",
+  "features_fr": [
+    "Enregistreur navigateur et assistant IA pour créer des tests E2E rapidement",
+    "Exécutions planifiées dans le cloud avec suites illimitées en offre payante",
+    "Webhooks CI/CD, alertes Slack et support de l'exécution en parallèle",
+    "Offre locale gratuite pour les freelances et projets indépendants"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe l'extension Chrome BugBug et enregistre un parcours utilisateur clé",
+      "description": "Installe l'extension Chrome BugBug et enregistre un parcours utilisateur clé",
+      "links": [
+        {
+          "label": "BugBug",
+          "url": "https://bugbug.io/"
+        }
+      ]
+    },
+    {
+      "title": "Ajoute des assertions, variables ou étapes assistées par IA dans l'éditeur",
+      "description": "Ajoute des assertions, variables ou étapes assistées par IA dans l'éditeur"
+    },
+    {
+      "title": "Lance tes tests en local gratuitement ou planifie des exécutions cloud en CI/CD",
+      "description": "Lance tes tests en local gratuitement ou planifie des exécutions cloud en CI/CD"
+    }
+  ]
+}

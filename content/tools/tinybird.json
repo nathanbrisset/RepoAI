@@ -1,0 +1,84 @@
+{
+  "id": "tinybird",
+  "name": "Tinybird",
+  "url": "https://www.tinybird.co/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Real-time data platform built on managed ClickHouse that lets developers and AI agents turn streaming SQL queries into low-latency APIs.",
+  "description": "Real-time data platform built on managed ClickHouse that lets developers and AI agents turn streaming SQL queries into low-latency APIs.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "analytics",
+    "data",
+    "api",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free tier (0 €); Developer starting at 23.45 €/month and Pro at 45.96 €/month billed monthly plus usage; Enterprise custom.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/tinybird.png",
+  "image": "/screenshots/tinybird.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Instant low-latency REST API endpoints published directly from SQL pipes",
+    "Zero-copy branching and Git-native workflows built for developers and agents",
+    "High-throughput event ingestion from Kafka, webhooks, S3, and Snowflake",
+    "Sub-second user-facing analytics without managing ClickHouse clusters"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Tinybird workspace and connect a streaming or batch data source",
+      "description": "Create a Tinybird workspace and connect a streaming or batch data source",
+      "links": [
+        {
+          "label": "Tinybird",
+          "url": "https://www.tinybird.co/"
+        }
+      ]
+    },
+    {
+      "title": "Write SQL transformations as pipes and test queries against live data",
+      "description": "Write SQL transformations as pipes and test queries against live data"
+    },
+    {
+      "title": "Publish your pipe as a secured API endpoint for your app or AI agent",
+      "description": "Publish your pipe as a secured API endpoint for your app or AI agent"
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme de données temps réel sur ClickHouse managé permettant aux développeurs et agents IA de transformer des requêtes SQL en API rapides.",
+  "description_fr": "Plateforme de données temps réel sur ClickHouse managé permettant aux développeurs et agents IA de transformer des requêtes SQL en API rapides.",
+  "features_fr": [
+    "Publication instantanée d'API REST faible latence directement depuis tes pipelines SQL",
+    "Branches sans copie et flux Git conçus pour les développeurs et agents IA",
+    "Ingestion haut débit depuis Kafka, webhooks, S3 et Snowflake",
+    "Analytique orientée utilisateur sous la seconde sans gérer de clusters"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un espace Tinybird et connecte une source de données temps réel ou batch",
+      "description": "Crée un espace Tinybird et connecte une source de données temps réel ou batch",
+      "links": [
+        {
+          "label": "Tinybird",
+          "url": "https://www.tinybird.co/"
+        }
+      ]
+    },
+    {
+      "title": "Écris tes transformations SQL sous forme de pipes sur données réelles",
+      "description": "Écris tes transformations SQL sous forme de pipes sur données réelles"
+    },
+    {
+      "title": "Publie ton pipe comme point d'accès API sécurisé pour ton app ou agent IA",
+      "description": "Publie ton pipe comme point d'accès API sécurisé pour ton app ou agent IA"
+    }
+  ]
+}

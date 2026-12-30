@@ -1,0 +1,82 @@
+{
+  "id": "matterport",
+  "name": "Matterport",
+  "url": "https://matterport.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "3D spatial capture and digital twin platform using Cortex AI to turn physical properties into interactive models, floor plans, and BIM assets.",
+  "description": "3D spatial capture and digital twin platform using Cortex AI to turn physical properties into interactive models, floor plans, and BIM assets.",
+  "categories": [
+    "design"
+  ],
+  "tags": [
+    "3d",
+    "design",
+    "real-estate",
+    "architecture"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free starter tier available; paid Starter, Professional, Business, and Enterprise plans scale by active spaces (custom/unlisted grid).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/matterport.png",
+  "image": "/screenshots/matterport.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Cortex AI 3D reconstruction from smartphone, 360 camera, or LiDAR scans",
+    "Automated 2D schematic floor plans, room measurements, and property intelligence",
+    "Interactive virtual walkthroughs for real estate, AEC, and facilities teams",
+    "BIM, 3D mesh, and Procore exports for construction and renovation workflows"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a free Matterport account and install the capture app on your device",
+      "description": "Create a free Matterport account and install the capture app on your device",
+      "links": [
+        {
+          "label": "Matterport",
+          "url": "https://matterport.com/"
+        }
+      ]
+    },
+    {
+      "title": "Scan your space with a smartphone, 360 camera, or supported LiDAR camera",
+      "description": "Scan your space with a smartphone, 360 camera, or supported LiDAR camera"
+    },
+    {
+      "title": "Publish the 3D digital twin and generate measurements or floor plans",
+      "description": "Publish the 3D digital twin and generate measurements or floor plans"
+    }
+  ],
+  "summary_fr": "Plateforme de capture spatiale 3D et jumeaux numériques utilisant Cortex AI pour convertir des lieux réels en modèles interactifs et plans.",
+  "description_fr": "Plateforme de capture spatiale 3D et jumeaux numériques utilisant Cortex AI pour convertir des lieux réels en modèles interactifs et plans.",
+  "features_fr": [
+    "Reconstruction 3D Cortex AI depuis smartphone, caméra 360 ou scanner LiDAR",
+    "Génération automatique de plans 2D, mesures de pièces et données immobilières",
+    "Visites virtuelles interactives pour l'immobilier, le BTP et la gestion de sites",
+    "Exports CAO, BIM et Procore pour les flux de construction et rénovation"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte Matterport gratuit et installe l'application de capture",
+      "description": "Crée un compte Matterport gratuit et installe l'application de capture",
+      "links": [
+        {
+          "label": "Matterport",
+          "url": "https://matterport.com/"
+        }
+      ]
+    },
+    {
+      "title": "Scanne ton espace au smartphone, à la caméra 360 ou au scanner LiDAR",
+      "description": "Scanne ton espace au smartphone, à la caméra 360 ou au scanner LiDAR"
+    },
+    {
+      "title": "Publie le jumeau numérique 3D et génère tes mesures ou plans 2D",
+      "description": "Publie le jumeau numérique 3D et génère tes mesures ou plans 2D"
+    }
+  ]
+}

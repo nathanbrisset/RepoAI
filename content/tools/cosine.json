@@ -1,0 +1,84 @@
+{
+  "id": "cosine",
+  "name": "Cosine",
+  "url": "https://cosine.sh/es",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Autonomous AI software engineering platform that plans, writes, debugs, and ships pull requests across full production codebases.",
+  "description": "Autonomous AI software engineering platform that plans, writes, debugs, and ships pull requests across full production codebases.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "coding",
+    "ai-agents",
+    "developer-tools",
+    "automation"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Starter from 17.82 €/month, Team at 186.64 €/month, and Enterprise at 936.97 €/month billed monthly (add-on credits available).",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/cosine.png",
+  "image": "/screenshots/cosine.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Autonomous coding agent trained on end-to-end software engineering workflows",
+    "Deep multi-file codebase understanding, refactoring, and bug reproduction",
+    "Direct GitHub integration to open reviewed pull requests and CI fixes",
+    "Sovereign and enterprise deployment options for regulated engineering teams"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect your GitHub repositories to your Cosine workspace",
+      "description": "Connect your GitHub repositories to your Cosine workspace",
+      "links": [
+        {
+          "label": "Cosine",
+          "url": "https://cosine.sh/es"
+        }
+      ]
+    },
+    {
+      "title": "Assign a feature ticket, bug report, or refactoring task to the agent",
+      "description": "Assign a feature ticket, bug report, or refactoring task to the agent"
+    },
+    {
+      "title": "Review the generated diff and test results before merging the pull request",
+      "description": "Review the generated diff and test results before merging the pull request"
+    }
+  ],
+  "hqCountry": "GB",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme d'ingénierie logicielle IA autonome qui planifie, code, débogue et soumet des pull requests sur des bases de code complètes.",
+  "description_fr": "Plateforme d'ingénierie logicielle IA autonome qui planifie, code, débogue et soumet des pull requests sur des bases de code complètes.",
+  "features_fr": [
+    "Agent de code autonome entraîné sur des flux complets d'ingénierie logicielle",
+    "Compréhension multi-fichiers du dépôt, refactoring et correction de bugs",
+    "Intégration directe GitHub pour ouvrir des pull requests et corriger la CI",
+    "Options de déploiement souverain et entreprise pour équipes exigeantes"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte tes dépôts GitHub à ton espace de travail Cosine",
+      "description": "Connecte tes dépôts GitHub à ton espace de travail Cosine",
+      "links": [
+        {
+          "label": "Cosine",
+          "url": "https://cosine.sh/es"
+        }
+      ]
+    },
+    {
+      "title": "Assigne un ticket de fonctionnalité, un bug ou un refactoring à l'agent",
+      "description": "Assigne un ticket de fonctionnalité, un bug ou un refactoring à l'agent"
+    },
+    {
+      "title": "Relis le diff généré et les tests avant de fusionner la pull request",
+      "description": "Relis le diff généré et les tests avant de fusionner la pull request"
+    }
+  ]
+}

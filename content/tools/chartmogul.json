@@ -1,0 +1,84 @@
+{
+  "id": "chartmogul",
+  "name": "ChartMogul",
+  "url": "https://chartmogul.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Subscription revenue intelligence and SaaS analytics platform with conversational AI querying for MRR, churn, cohorts, and LTV tracking.",
+  "description": "Subscription revenue intelligence and SaaS analytics platform with conversational AI querying for MRR, churn, cohorts, and LTV tracking.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "analytics",
+    "saas",
+    "finance",
+    "dashboards"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free (0 €, early-stage up to 10K MRR); Starter from 53.46 €/month billed annually, Pro from 92.85 €/month billed annually (scales with MRR); Enterprise from 18,664.42 €/year billed annually.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/chartmogul.png",
+  "image": "/screenshots/chartmogul.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Automated MRR, ARR, churn, net retention, and cohort analytics from billing data",
+    "Conversational ChartMogul AI assistant to query revenue movements in plain text",
+    "Native connectors for Stripe, Chargebee, Recurly, App Store, and CRMs",
+    "Free tier for early-stage SaaS companies up to 10K MRR"
+  ],
+  "howToUse": [
+    {
+      "title": "Connect Stripe or your billing provider to your ChartMogul workspace",
+      "description": "Connect Stripe or your billing provider to your ChartMogul workspace",
+      "links": [
+        {
+          "label": "ChartMogul",
+          "url": "https://chartmogul.com/"
+        }
+      ]
+    },
+    {
+      "title": "Inspect MRR movements, churn cohorts, and customer segments automatically",
+      "description": "Inspect MRR movements, churn cohorts, and customer segments automatically"
+    },
+    {
+      "title": "Ask ChartMogul AI questions about revenue trends or export reports",
+      "description": "Ask ChartMogul AI questions about revenue trends or export reports"
+    }
+  ],
+  "hqCountry": "DE",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme d'intelligence revenus et d'analytique SaaS avec requêtes IA conversationnelles pour suivre MRR, churn, cohortes et LTV.",
+  "description_fr": "Plateforme d'intelligence revenus et d'analytique SaaS avec requêtes IA conversationnelles pour suivre MRR, churn, cohortes et LTV.",
+  "features_fr": [
+    "Calcul automatique du MRR, ARR, churn, rétention nette et cohortes",
+    "Assistant conversationnel ChartMogul AI pour interroger tes revenus en langage clair",
+    "Connecteurs natifs pour Stripe, Chargebee, Recurly, App Store et CRM",
+    "Offre gratuite pour les SaaS en démarrage jusqu'à 10K de MRR"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Connecte Stripe ou ton outil de facturation à ton espace ChartMogul",
+      "description": "Connecte Stripe ou ton outil de facturation à ton espace ChartMogul",
+      "links": [
+        {
+          "label": "ChartMogul",
+          "url": "https://chartmogul.com/"
+        }
+      ]
+    },
+    {
+      "title": "Explore automatiquement les mouvements de MRR, cohortes de churn et segments",
+      "description": "Explore automatiquement les mouvements de MRR, cohortes de churn et segments"
+    },
+    {
+      "title": "Pose tes questions à ChartMogul AI sur tes tendances revenus ou exporte",
+      "description": "Pose tes questions à ChartMogul AI sur tes tendances revenus ou exporte"
+    }
+  ]
+}

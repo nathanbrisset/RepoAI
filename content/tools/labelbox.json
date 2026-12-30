@@ -1,0 +1,84 @@
+{
+  "id": "labelbox",
+  "name": "Labelbox",
+  "url": "https://labelbox.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Enterprise AI data factory and RLHF platform providing multimodal data curation, expert human evaluation, and model training environments.",
+  "description": "Enterprise AI data factory and RLHF platform providing multimodal data curation, expert human evaluation, and model training environments.",
+  "categories": [
+    "data"
+  ],
+  "tags": [
+    "data",
+    "machine-learning",
+    "analytics",
+    "enterprise"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Enterprise custom plans scoped to project budget and volume; public fixed amounts are not listed.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/labelbox.png",
+  "image": "/screenshots/labelbox.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Multimodal data labeling and curation across text, image, audio, and video",
+    "RLHF and reinforcement learning environments with domain-expert feedback",
+    "Model evaluation workflows to diagnose regressions and edge-case failures",
+    "Enterprise governance, API pipelines, and custom workforce orchestration"
+  ],
+  "howToUse": [
+    {
+      "title": "Request an enterprise workspace through labelbox.com",
+      "description": "Request an enterprise workspace through labelbox.com",
+      "links": [
+        {
+          "label": "Labelbox",
+          "url": "https://labelbox.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your datasets and define annotation or RLHF evaluation rubrics",
+      "description": "Connect your datasets and define annotation or RLHF evaluation rubrics"
+    },
+    {
+      "title": "Monitor expert feedback quality and export curated sets to model training",
+      "description": "Monitor expert feedback quality and export curated sets to model training"
+    }
+  ],
+  "hqCountry": "US",
+  "hqCountrySource": "import",
+  "summary_fr": "Plateforme entreprise de données IA et RLHF combinant curation multimodale, évaluation par experts humains et environnements d'entraînement.",
+  "description_fr": "Plateforme entreprise de données IA et RLHF combinant curation multimodale, évaluation par experts humains et environnements d'entraînement.",
+  "features_fr": [
+    "Annotation et curation multimodales sur texte, image, audio et vidéo",
+    "Environnements RLHF et d'apprentissage par renforcement avec experts métier",
+    "Flux d'évaluation de modèles pour diagnostiquer régressions et cas limites",
+    "Gouvernance entreprise, pipelines API et orchestration d'équipes dédiées"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Demande un espace entreprise via labelbox.com",
+      "description": "Demande un espace entreprise via labelbox.com",
+      "links": [
+        {
+          "label": "Labelbox",
+          "url": "https://labelbox.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes jeux de données et définis tes grilles d'annotation ou RLHF",
+      "description": "Connecte tes jeux de données et définis tes grilles d'annotation ou RLHF"
+    },
+    {
+      "title": "Suis la qualité des retours experts et exporte les données vers l'entraînement",
+      "description": "Suis la qualité des retours experts et exporte les données vers l'entraînement"
+    }
+  ]
+}

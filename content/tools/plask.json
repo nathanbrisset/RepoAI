@@ -1,0 +1,82 @@
+{
+  "id": "plask",
+  "name": "Plask",
+  "url": "https://plask.ai/en-US",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "Browser-based AI motion capture platform that extracts 3D skeletal animations from ordinary videos for Blender, Unreal Engine, and Unity.",
+  "description": "Browser-based AI motion capture platform that extracts 3D skeletal animations from ordinary videos for Blender, Unreal Engine, and Unity.",
+  "categories": [
+    "video"
+  ],
+  "tags": [
+    "video",
+    "3d",
+    "animation",
+    "creative"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Freemium (0 €); Standard at 16.88 €/month billed annually (37.52 €/month billed monthly) and Pro at 46.90 €/month billed annually (131.31 €/month billed monthly).",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/plask.png",
+  "image": "/screenshots/plask.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Markerless AI motion capture converting standard MP4 videos into 3D rigs",
+    "Browser-based 3D animation editor with retargeting and keyframe cleanup",
+    "Direct FBX, BVH, and GLB export plus live plugins for Blender and Unreal",
+    "Free tier for testing mocap workflows alongside Standard and Pro plans"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a free Plask account and upload a video clip of human movement",
+      "description": "Create a free Plask account and upload a video clip of human movement",
+      "links": [
+        {
+          "label": "Plask",
+          "url": "https://plask.ai/en-US"
+        }
+      ]
+    },
+    {
+      "title": "Extract the 3D motion track and retarget it onto your character rig",
+      "description": "Extract the 3D motion track and retarget it onto your character rig"
+    },
+    {
+      "title": "Clean keyframes in the browser editor and export as FBX, BVH, or GLB",
+      "description": "Clean keyframes in the browser editor and export as FBX, BVH, or GLB"
+    }
+  ],
+  "summary_fr": "Plateforme web de capture de mouvement IA qui extrait des animations 3D squelettiques depuis de simples vidéos pour Blender, Unreal et Unity.",
+  "description_fr": "Plateforme web de capture de mouvement IA qui extrait des animations 3D squelettiques depuis de simples vidéos pour Blender, Unreal et Unity.",
+  "features_fr": [
+    "Capture de mouvement IA sans capteur convertissant tes vidéos en animations 3D",
+    "Éditeur d'animation 3D dans le navigateur avec retargeting et nettoyage",
+    "Exports FBX, BVH et GLB plus extensions directes pour Blender et Unreal",
+    "Offre gratuite pour tester la mocap complétée par les plans Standard et Pro"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte Plask gratuit et importe une vidéo de mouvement humain",
+      "description": "Crée un compte Plask gratuit et importe une vidéo de mouvement humain",
+      "links": [
+        {
+          "label": "Plask",
+          "url": "https://plask.ai/en-US"
+        }
+      ]
+    },
+    {
+      "title": "Extrais la piste de mouvement 3D et applique-la sur ton personnage",
+      "description": "Extrais la piste de mouvement 3D et applique-la sur ton personnage"
+    },
+    {
+      "title": "Affûte les images clés dans l'éditeur puis exporte en FBX, BVH ou GLB",
+      "description": "Affûte les images clés dans l'éditeur puis exporte en FBX, BVH ou GLB"
+    }
+  ]
+}

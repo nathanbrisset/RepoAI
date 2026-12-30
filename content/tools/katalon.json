@@ -1,0 +1,82 @@
+{
+  "id": "katalon",
+  "name": "Katalon",
+  "url": "https://katalon.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "AI-powered end-to-end software quality and test automation platform covering web, mobile, API, and desktop testing with self-healing scripts.",
+  "description": "AI-powered end-to-end software quality and test automation platform covering web, mobile, API, and desktop testing with self-healing scripts.",
+  "categories": [
+    "coding"
+  ],
+  "tags": [
+    "testing",
+    "coding",
+    "automation",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Professional at 2,062.46 €/seat/year billed annually; Enterprise custom annual contract.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/katalon.png",
+  "image": "/screenshots/katalon.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "AI test authoring, self-healing locators, and automated failure analysis",
+    "Unified testing across web browsers, iOS/Android mobile apps, and APIs",
+    "Cloud test execution orchestration with CI/CD pipeline integrations",
+    "Centralized QA analytics dashboards for coverage and release readiness"
+  ],
+  "howToUse": [
+    {
+      "title": "Install Katalon Studio or sign in to the Katalon cloud platform",
+      "description": "Install Katalon Studio or sign in to the Katalon cloud platform",
+      "links": [
+        {
+          "label": "Katalon",
+          "url": "https://katalon.com/"
+        }
+      ]
+    },
+    {
+      "title": "Record or generate test cases for your web, mobile, or API flows",
+      "description": "Record or generate test cases for your web, mobile, or API flows"
+    },
+    {
+      "title": "Schedule automated runs in CI/CD and inspect AI-assisted failure reports",
+      "description": "Schedule automated runs in CI/CD and inspect AI-assisted failure reports"
+    }
+  ],
+  "summary_fr": "Plateforme d'automatisation de tests logiciels pilotée par IA couvrant web, mobile, API et desktop avec scripts auto-réparateurs.",
+  "description_fr": "Plateforme d'automatisation de tests logiciels pilotée par IA couvrant web, mobile, API et desktop avec scripts auto-réparateurs.",
+  "features_fr": [
+    "Création de tests IA, sélecteurs auto-réparateurs et analyse des échecs",
+    "Tests unifiés sur navigateurs web, applications mobiles iOS/Android et API",
+    "Orchestration d'exécution dans le cloud intégrée aux pipelines CI/CD",
+    "Tableaux de bord QA centralisés pour suivre la couverture et les livraisons"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Installe Katalon Studio ou connecte-toi à la plateforme cloud Katalon",
+      "description": "Installe Katalon Studio ou connecte-toi à la plateforme cloud Katalon",
+      "links": [
+        {
+          "label": "Katalon",
+          "url": "https://katalon.com/"
+        }
+      ]
+    },
+    {
+      "title": "Enregistre ou génère des scénarios de test pour tes parcours web, mobile ou API",
+      "description": "Enregistre ou génère des scénarios de test pour tes parcours web, mobile ou API"
+    },
+    {
+      "title": "Planifie les exécutions en CI/CD et analyse les rapports d'échec assistés par IA",
+      "description": "Planifie les exécutions en CI/CD et analyse les rapports d'échec assistés par IA"
+    }
+  ]
+}
