@@ -1,0 +1,85 @@
+{
+  "id": "lelu",
+  "name": "Lelu",
+  "url": "https://lelu-ai.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "An open-source authorization engine that checks every tool call made by Claude Code, Codex and other AI agents, with human approval and an audit log.",
+  "description": "An open-source authorization engine that checks every tool call made by Claude Code, Codex and other AI agents, with human approval and an audit log.",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "ai-agents",
+    "coding-agent",
+    "privacy",
+    "open-source",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Open source 0 € forever (self-hosted); Free 0 €/month (1,000 authorize calls a month); Starter 18.76 €/month and Growth 92.85 €/month, both billed monthly; extra calls on paid plans 0.47 € per 1,000 calls; Enterprise custom pricing, billed annually.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/lelu.png",
+  "image": "/screenshots/lelu.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Authorization checks for each tool call made by Claude Code, Codex and other AI agents",
+    "Recording mode that lets you review agent actions before enabling blocking",
+    "Human approval for risky actions and an audit log",
+    "Self-hosted engine or hosted service with a dashboard and sandbox"
+  ],
+  "howToUse": [
+    {
+      "title": "Run npx -y lelu-mcp setup on Linux or macOS to connect your coding agent.",
+      "description": "Run npx -y lelu-mcp setup on Linux or macOS to connect your coding agent.",
+      "links": [
+        {
+          "label": "Lelu",
+          "url": "https://lelu-ai.com/"
+        }
+      ]
+    },
+    {
+      "title": "Review the tool calls recorded by Lelu.",
+      "description": "Review the tool calls recorded by Lelu."
+    },
+    {
+      "title": "Enable blocking and require your approval for risky actions.",
+      "description": "Enable blocking and require your approval for risky actions."
+    }
+  ],
+  "hqCountry": "ET",
+  "hqCountrySource": "import",
+  "summary_fr": "Un moteur d'autorisation open source qui contrôle chaque appel d'outil de Claude Code, Codex et d'autres agents IA, avec validation humaine et journal d'audit.",
+  "description_fr": "Un moteur d'autorisation open source qui contrôle chaque appel d'outil de Claude Code, Codex et d'autres agents IA, avec validation humaine et journal d'audit.",
+  "features_fr": [
+    "Contrôle des autorisations à chaque appel d’outil de Claude Code, Codex et d’autres agents IA",
+    "Mode enregistrement pour examiner les actions des agents avant d’activer le blocage",
+    "Validation humaine des actions risquées et journal d’audit",
+    "Moteur auto-hébergé ou service hébergé avec tableau de bord et bac à sable"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Lance npx -y lelu-mcp setup sous Linux ou macOS pour connecter ton agent.",
+      "description": "Lance npx -y lelu-mcp setup sous Linux ou macOS pour connecter ton agent.",
+      "links": [
+        {
+          "label": "Lelu",
+          "url": "https://lelu-ai.com/"
+        }
+      ]
+    },
+    {
+      "title": "Examine les appels d’outils enregistrés par Lelu.",
+      "description": "Examine les appels d’outils enregistrés par Lelu."
+    },
+    {
+      "title": "Active le blocage et demande ton approbation pour les actions risquées.",
+      "description": "Active le blocage et demande ton approbation pour les actions risquées."
+    }
+  ]
+}

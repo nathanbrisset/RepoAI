@@ -1,0 +1,85 @@
+{
+  "id": "conjuro",
+  "name": "Conjuro",
+  "url": "https://conjuro.app/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "An AI workspace for service businesses that records client calls, turns commitments into assigned tasks and puts finished work on invoices.",
+  "description": "An AI workspace for service businesses that records client calls, turns commitments into assigned tasks and puts finished work on invoices.",
+  "categories": [
+    "productivity"
+  ],
+  "tags": [
+    "meeting-notes",
+    "task-management",
+    "workspace",
+    "accounting",
+    "sales"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "13-day free trial, then priced per active project: first 2 projects (minimum) 14.07 € every 4 weeks or 154.76 €/year billed annually; projects 3–5: 14.07 € every 4 weeks or 154.76 €/year billed annually, per project; projects 6–20: 11.25 € every 4 weeks or 123.80 €/year billed annually, per project; projects 21+: 8.44 € every 4 weeks or 92.85 €/year billed annually, per project; extra prepaid AMP credits: 25 AMPs 23.45 €, 100 AMPs 93.79 €, 500 AMPs 468.96 €.",
+    "model": "paid",
+    "label": "Premium"
+  },
+  "logo": "/logos/conjuro.png",
+  "image": "/screenshots/conjuro.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Client call recording and transcription",
+    "Client commitments turned into tasks assigned to team members",
+    "Project Wizard tracking of work that falls behind schedule",
+    "Invoicing for completed work",
+    "MCP connection for your own AI assistant"
+  ],
+  "howToUse": [
+    {
+      "title": "Create a Conjuro project and invite your team.",
+      "description": "Create a Conjuro project and invite your team.",
+      "links": [
+        {
+          "label": "Conjuro",
+          "url": "https://conjuro.app/"
+        }
+      ]
+    },
+    {
+      "title": "Record a client call and review the tasks it generates.",
+      "description": "Record a client call and review the tasks it generates."
+    },
+    {
+      "title": "Add completed work to an invoice for your client.",
+      "description": "Add completed work to an invoice for your client."
+    }
+  ],
+  "summary_fr": "Un espace de travail IA pour les entreprises de services qui enregistre les appels clients, transforme les engagements en tâches attribuées et facture le travail terminé.",
+  "description_fr": "Un espace de travail IA pour les entreprises de services qui enregistre les appels clients, transforme les engagements en tâches attribuées et facture le travail terminé.",
+  "features_fr": [
+    "Enregistrement et transcription des appels clients",
+    "Engagements clients transformés en tâches attribuées aux membres de l’équipe",
+    "Suivi des travaux en retard par Project Wizard",
+    "Facturation du travail terminé",
+    "Connexion MCP pour ton propre assistant IA"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un projet Conjuro et invite ton équipe.",
+      "description": "Crée un projet Conjuro et invite ton équipe.",
+      "links": [
+        {
+          "label": "Conjuro",
+          "url": "https://conjuro.app/"
+        }
+      ]
+    },
+    {
+      "title": "Enregistre un appel client et relis les tâches générées.",
+      "description": "Enregistre un appel client et relis les tâches générées."
+    },
+    {
+      "title": "Ajoute le travail terminé à une facture pour ton client.",
+      "description": "Ajoute le travail terminé à une facture pour ton client."
+    }
+  ]
+}

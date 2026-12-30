@@ -1,0 +1,83 @@
+{
+  "id": "soterai",
+  "name": "SoterAI",
+  "url": "https://soterai.in/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "A security layer for LLM applications and AI agents that checks prompts and replies, redacts secrets and personal data, and holds risky actions for approval.",
+  "description": "A security layer for LLM applications and AI agents that checks prompts and replies, redacts secrets and personal data, and holds risky actions for approval.",
+  "categories": [
+    "security"
+  ],
+  "tags": [
+    "privacy",
+    "detection",
+    "llm-apps",
+    "ai-agents",
+    "api"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free 0 € forever; Starter 10.01 €/month (5 projects); Pro 30.06 €/month (20 projects); Agency 100.22 €/month; Enterprise custom pricing.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/soterai.png",
+  "image": "/screenshots/soterai.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Detection of prompt injection in LLM applications and AI agents",
+    "Redaction of personal data and secrets before they reach models",
+    "API and integrations for RAG systems and automated workflows",
+    "White-label reports and client management for agencies"
+  ],
+  "howToUse": [
+    {
+      "title": "Try the public playground on the SoterAI website.",
+      "description": "Try the public playground on the SoterAI website.",
+      "links": [
+        {
+          "label": "SoterAI",
+          "url": "https://soterai.in/"
+        }
+      ]
+    },
+    {
+      "title": "Create an account and set up your first project.",
+      "description": "Create an account and set up your first project."
+    },
+    {
+      "title": "Send your app's prompts and model replies through the SoterAI API.",
+      "description": "Send your app's prompts and model replies through the SoterAI API."
+    }
+  ],
+  "summary_fr": "Une couche de sécurité pour applications LLM et agents IA qui contrôle les prompts et les réponses, masque les secrets et les données personnelles et suspend les actions risquées en attente d'approbation.",
+  "description_fr": "Une couche de sécurité pour applications LLM et agents IA qui contrôle les prompts et les réponses, masque les secrets et les données personnelles et suspend les actions risquées en attente d'approbation.",
+  "features_fr": [
+    "Détection des injections de prompt dans les applications LLM et les agents IA",
+    "Masquage des données personnelles et des secrets avant leur envoi aux modèles",
+    "API et intégrations pour les systèmes RAG et les flux automatisés",
+    "Rapports en marque blanche et gestion des clients pour les agences"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Essaie l’espace de test public sur le site de SoterAI.",
+      "description": "Essaie l’espace de test public sur le site de SoterAI.",
+      "links": [
+        {
+          "label": "SoterAI",
+          "url": "https://soterai.in/"
+        }
+      ]
+    },
+    {
+      "title": "Crée un compte et configure ton premier projet.",
+      "description": "Crée un compte et configure ton premier projet."
+    },
+    {
+      "title": "Fais passer les prompts et réponses de ton application par l’API SoterAI.",
+      "description": "Fais passer les prompts et réponses de ton application par l’API SoterAI."
+    }
+  ]
+}

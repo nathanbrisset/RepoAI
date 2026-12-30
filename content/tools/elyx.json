@@ -1,0 +1,85 @@
+{
+  "id": "elyx",
+  "name": "Elyx",
+  "url": "https://elyx.design/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "A design editor that keeps designs in your code repository so you and your coding agents can work on the same canvas.",
+  "description": "A design editor that keeps designs in your code repository so you and your coding agents can work on the same canvas.",
+  "categories": [
+    "design"
+  ],
+  "tags": [
+    "prototyping",
+    "ui",
+    "coding-agent",
+    "editor",
+    "developer-tools"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Free 0 €; Pro 20 €/user/month; taxes may apply.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/elyx.png",
+  "image": "/screenshots/elyx.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "Designs stored directly in your code repository",
+    "Desktop editor for macOS, Windows and Linux",
+    "CLI and plugins for Claude Code and Codex coding agents",
+    "React components and real-time collaboration on the canvas"
+  ],
+  "howToUse": [
+    {
+      "title": "Download Elyx for macOS, Windows or Linux.",
+      "description": "Download Elyx for macOS, Windows or Linux.",
+      "links": [
+        {
+          "label": "Elyx",
+          "url": "https://elyx.design/"
+        }
+      ]
+    },
+    {
+      "title": "Open your project and start designing on the canvas.",
+      "description": "Open your project and start designing on the canvas."
+    },
+    {
+      "title": "Connect your coding agent through the CLI or a plugin.",
+      "description": "Connect your coding agent through the CLI or a plugin."
+    }
+  ],
+  "hqCountry": "NL",
+  "hqCountrySource": "import",
+  "summary_fr": "Un éditeur de design qui conserve les maquettes dans ton dépôt de code, afin que toi et tes agents de code travailliez sur le même canevas.",
+  "description_fr": "Un éditeur de design qui conserve les maquettes dans ton dépôt de code, afin que toi et tes agents de code travailliez sur le même canevas.",
+  "features_fr": [
+    "Maquettes conservées directement dans ton dépôt de code",
+    "Éditeur de bureau pour macOS, Windows et Linux",
+    "CLI et plugins pour les agents de code Claude Code et Codex",
+    "Composants React et collaboration sur le canevas"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Télécharge Elyx pour macOS, Windows ou Linux.",
+      "description": "Télécharge Elyx pour macOS, Windows ou Linux.",
+      "links": [
+        {
+          "label": "Elyx",
+          "url": "https://elyx.design/"
+        }
+      ]
+    },
+    {
+      "title": "Ouvre ton projet et commence à créer sur le canevas.",
+      "description": "Ouvre ton projet et commence à créer sur le canevas."
+    },
+    {
+      "title": "Connecte ton agent de code via la CLI ou un plugin.",
+      "description": "Connecte ton agent de code via la CLI ou un plugin."
+    }
+  ]
+}

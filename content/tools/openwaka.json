@@ -1,0 +1,83 @@
+{
+  "id": "openwaka",
+  "name": "OpenWaka",
+  "url": "https://openwaka.com/",
+  "affiliateUrl": "",
+  "status": "active",
+  "summary": "An open-source AI coworker for teams that prepares reports, briefs and updates in the browser, Slack, WhatsApp or Telegram, and asks for approval before sending external emails.",
+  "description": "An open-source AI coworker for teams that prepares reports, briefs and updates in the browser, Slack, WhatsApp or Telegram, and asks for approval before sending external emails.",
+  "categories": [
+    "ai-agents"
+  ],
+  "tags": [
+    "ai-agents",
+    "automation",
+    "integrations",
+    "self-hosted",
+    "workflows"
+  ],
+  "pricing": {
+    "verified": true,
+    "details": "Self-hosted 0 € in platform fees; Team billed monthly: 20,000 credits 23.45 €/month, 40,000 credits 46.90 €/month, 80,000 credits 93.79 €/month, 200,000 credits 234.48 €/month or 400,000 credits 468.96 €/month; one-time top-ups at the same credit prices.",
+    "model": "freemium",
+    "label": "Freemium"
+  },
+  "logo": "/logos/openwaka.png",
+  "image": "/screenshots/openwaka.webp",
+  "dateAdded": "2026-12-30",
+  "lastVerified": "2026-12-30",
+  "features": [
+    "AI coworker available in the browser, Slack, WhatsApp and Telegram",
+    "Reports, briefs and recurring team updates",
+    "Approval required before sending external emails",
+    "Integrations, custom MCP servers, automations and shared docs"
+  ],
+  "howToUse": [
+    {
+      "title": "Create an OpenWaka account or install it on your own infrastructure.",
+      "description": "Create an OpenWaka account or install it on your own infrastructure.",
+      "links": [
+        {
+          "label": "OpenWaka",
+          "url": "https://openwaka.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connect your tools and your preferred chat app.",
+      "description": "Connect your tools and your preferred chat app."
+    },
+    {
+      "title": "Ask Waka for a report or schedule a recurring update.",
+      "description": "Ask Waka for a report or schedule a recurring update."
+    }
+  ],
+  "summary_fr": "Un collaborateur IA open source pour les équipes, qui prépare rapports, synthèses et mises à jour dans le navigateur, Slack, WhatsApp ou Telegram et demande ton accord avant d'envoyer des e-mails externes.",
+  "description_fr": "Un collaborateur IA open source pour les équipes, qui prépare rapports, synthèses et mises à jour dans le navigateur, Slack, WhatsApp ou Telegram et demande ton accord avant d'envoyer des e-mails externes.",
+  "features_fr": [
+    "Collaborateur IA disponible dans le navigateur, Slack, WhatsApp et Telegram",
+    "Rapports, synthèses et mises à jour récurrentes pour les équipes",
+    "Approbation requise avant l’envoi d’e-mails externes",
+    "Intégrations, serveurs MCP personnalisés, automatisations et documents partagés"
+  ],
+  "howToUse_fr": [
+    {
+      "title": "Crée un compte OpenWaka ou installe-le sur ta propre infrastructure.",
+      "description": "Crée un compte OpenWaka ou installe-le sur ta propre infrastructure.",
+      "links": [
+        {
+          "label": "OpenWaka",
+          "url": "https://openwaka.com/"
+        }
+      ]
+    },
+    {
+      "title": "Connecte tes outils et ta messagerie préférée.",
+      "description": "Connecte tes outils et ta messagerie préférée."
+    },
+    {
+      "title": "Demande un rapport à Waka ou programme une mise à jour récurrente.",
+      "description": "Demande un rapport à Waka ou programme une mise à jour récurrente."
+    }
+  ]
+}
